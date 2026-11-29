@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-11-29",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es domingo y no hay cole: cena ligera con mucha verdura y pescado, pollo o huevo para cerrar el fin de semana y empezar bien la semana.",
+    "explicacion": "Es domingo, así que no hay menú del cole ni cuentas de la semana. Repito dos de las cenas previstas en el plan del fin de semana (la crema de calabacín con quesito y el pulpo a la gallega de capricho) y añado cuatro nuevas: un bacalao al horno con pisto y una ensalada templada de pollo, ligeras y con mucha verdura, unas empanadillas de atún en air fryer que suelen gustar a los peques y unas gyozas a la sartén para darle un toque japonés.",
+    "cenas": [
+      { "reutilizar": "crema-calabacin-quesito-tostas", "porque": "Es una de las cenas previstas para este domingo: ligera, con verdura y apta para el peque." },
+      {
+        "id": "bacalao-horno-pisto-suave", "titulo": "Bacalao al horno con pisto suave", "subtitulo": "Lomos jugosos sobre pisto de calabacín y pimiento", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Pescado blanco y mucha verdura para una cena de domingo ligera.",
+        "truco": "Tritura su parte de pisto para que sea una salsita y desmiga el bacalao encima.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Lomos de bacalao fresco desalado o fresco sin espinas (unos 450 g) al horno a 200 °C 12 minutos sobre un pisto suave hecho en sartén con cebolla, calabacín, pimiento rojo y tomate triturado, sin picante y con poca sal.",
+        "busqueda_foto": "baked cod tomato vegetables"
+      },
+      {
+        "id": "empanadillas-atun-tomate-airfryer", "titulo": "Empanadillas de atún y tomate en air fryer", "subtitulo": "Crujientes y sin freír, con ensalada", "cocina": "Española", "imagen": "generico",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 30, "hidratos": 40 },
+        "porque": "Un formato que le gusta a todos los niños, con pescado y verdura escondida.",
+        "truco": "Que él ayude a cerrar las empanadillas con un tenedor.",
+        "etiquetas": ["Pescado", "Air fryer"],
+        "guia": "Obleas de empanadilla compradas (unas 16) rellenas de atún en aceite escurrido, tomate frito, huevo duro picado y un poco de pimiento rojo y cebolla muy picados y pochados. Pintadas con huevo batido, en la air fryer a 180 °C 8-10 minutos, en tandas sin amontonar. Se sirven con ensalada de lechuga y zanahoria rallada.",
+        "busqueda_foto": "tuna empanadas"
+      },
+      {
+        "id": "ensalada-templada-pollo-aguacate-maiz", "titulo": "Ensalada templada de pollo, aguacate y maíz", "subtitulo": "Con zanahoria rallada y vinagreta suave de limón", "cocina": "Casera", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 35, "hidratos": 15 },
+        "porque": "Proteína magra y verdura fresca, con poco hidrato.",
+        "truco": "Sírvele su parte en un plato con cada cosa separada, como un arcoíris.",
+        "etiquetas": ["Pollo", "Sartén"],
+        "guia": "Pechuga de pollo en tiras finas a la plancha con un poco de aceite y orégano, servida templada sobre lechuga, aguacate en dados, maíz dulce, zanahoria rallada y pepino pelado en dados; vinagreta suave de aceite y limón aparte.",
+        "busqueda_foto": "chicken avocado corn salad"
+      },
+      {
+        "id": "gyozas-cerdo-sarten-verduras", "titulo": "Gyozas a la sartén con verduras salteadas", "subtitulo": "Gyozas compradas doradas y al vapor, con brócoli y zanahoria", "cocina": "Japonesa", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 25, "hidratos": 30 },
+        "porque": "Un toque japonés fácil para variar, con mucha verdura al lado.",
+        "truco": "Córtale las gyozas por la mitad y que las moje en un poco de salsa de soja baja en sal con agua.",
+        "etiquetas": ["Cerdo", "Sartén"],
+        "guia": "Gyozas congeladas compradas de cerdo y verduras (unas 18), doradas por la base en sartén con 1 cucharada de aceite, luego con un chorrito de agua tapadas 5-6 minutos al vapor y destapadas hasta que se seque. Aparte, brócoli en arbolitos pequeños y zanahoria en tiras salteados con unas gotas de soja baja en sal. Salsa para mojar: soja baja en sal con agua y unas gotas de vinagre de arroz, sin picante.",
+        "busqueda_foto": "pan fried gyoza"
+      },
+      { "reutilizar": "pulpo-gallega-cachelos", "porque": "La cena de capricho prevista para este domingo." }
+    ]
+  },
+  "finde": null
+}
