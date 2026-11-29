@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T05:53:48+01:00",
+ "actualizado": "2026-11-29T05:56:52+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -8944,6 +8944,442 @@
     {
      "fecha": "2026-11-28",
      "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bacalao-horno-pisto-suave",
+   "titulo": "Bacalao al horno con pisto suave",
+   "subtitulo": "Lomos jugosos sobre pisto de calabacín y pimiento",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco y mucha verdura para una cena de domingo ligera.",
+   "truco": "Tritura su parte de pisto para que sea una salsita y desmiga el bacalao encima.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "https://images.unsplash.com/photo-1592320653519-2516280983b2?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjBjb2QlMjB0b21hdG8lMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTU5Mjc4MDh8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Hanna Balan / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de lomos de bacalao desalado sin espinas",
+    "1 cebolla mediana (150 g)",
+    "1 pimiento rojo pequeño (150 g)",
+    "1 calabacín mediano (200 g)",
+    "200 g de tomate triturado",
+    "3 cucharadas de aceite de oliva virgen extra (45 ml)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Lavar bien la cebolla, el pimiento rojo y el calabacín bajo el grifo de agua fría para eliminar cualquier resto de tierra.",
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar la cebolla, el pimiento rojo y el calabacín en dados pequeños de aproximadamente 1 cm.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "1 pimiento rojo pequeño (150 g)",
+      "1 calabacín mediano (200 g)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar 2 cucharadas de aceite de oliva en una sartén a fuego medio y añadir la cebolla y el pimiento. Pochar: cocinar a fuego suave hasta que estén blanditos y transparentes.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (45 ml)"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Si ves que la cebolla se dora demasiado rápido, baja un poco el fuego."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir el calabacín, el tomate triturado y una pizca de sal. Cocinar todo junto a fuego suave removiendo de vez en cuando.",
+     "usa": [
+      "200 g de tomate triturado",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 10
+    },
+    {
+     "icono": "horno",
+     "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Verter el pisto en una fuente para horno y colocar encima los lomos de bacalao pintados con 1 cucharada de aceite de oliva.",
+     "usa": [
+      "450 g de lomos de bacalao desalado sin espinas"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "horno",
+     "texto": "Hornear durante 12 minutos a 200 °C hasta que el bacalao esté jugoso y su carne se separe fácilmente en lascas.",
+     "min": 12,
+     "consejo": "Sabrás que el bacalao está listo si al pinchar con un tenedor las capas de carne se abren con facilidad."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los adultos, servir las lascas de bacalao sobre la cama de pisto. Para el niño de 4 años, triturar su ración de pisto para formar una salsa suave y desmigar el bacalao encima asegurando que no haya ninguna espina.",
+     "min": 3
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@fu_psi?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-11-29",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "empanadillas-atun-tomate-airfryer",
+   "titulo": "Empanadillas de atún y tomate en air fryer",
+   "subtitulo": "Crujientes y sin freír, con ensalada",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 30,
+    "hidratos": 40
+   },
+   "porque": "Un formato que le gusta a todos los niños, con pescado y verdura escondida.",
+   "truco": "Que él ayude a cerrar las empanadillas con un tenedor.",
+   "etiquetas": [
+    "Pescado",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1543738066-49621e5b1f87?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8dHVuYSUyMGVtcGFuYWRhc3xlbnwxfDB8fHwxNzk1OTI3ODA4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Louis Hansel / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "16 obleas de empanadilla",
+    "160 g de atún en aceite de oliva (2 latas, escurrido)",
+    "100 g de tomate frito",
+    "1 huevo L (para el relleno)",
+    "1 huevo M (para pintar)",
+    "1/2 cebolla pequeña (50 g)",
+    "1/4 de pimiento rojo (40 g)",
+    "1 cucharada de aceite de oliva (15 ml)",
+    "150 g de lechuga variada",
+    "1 zanahoria grande (100 g)",
+    "1 cucharada de vinagre de manzana (15 ml)"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Poner a cocer el huevo L en una olla pequeña cubierta de agua hirviendo durante 10 minutos. Pasar por agua fría, pelar y picar muy fino.",
+     "usa": [
+      "1 huevo L (para el relleno)"
+     ],
+     "fuego": "fuerte",
+     "min": 10
+    },
+    {
+     "icono": "sarten",
+     "texto": "Picar la cebolla y el pimiento rojo en trocitos muy pequeños. Pochar en una sartén con 1 cucharada de aceite de oliva a fuego suave.",
+     "usa": [
+      "1/2 cebolla pequeña (50 g)",
+      "1/4 de pimiento rojo (40 g)",
+      "1 cucharada de aceite de oliva (15 ml)"
+     ],
+     "fuego": "suave",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol amplio, mezclar el atún bien escurrido, el tomate frito, la verdura pochada y el huevo duro picado.",
+     "usa": [
+      "160 g de atún en aceite de oliva (2 latas, escurrido)",
+      "100 g de tomate frito"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "envolver",
+     "texto": "Repartir una cucharadita del relleno en el centro de cada oblea. Doblar por la mitad y presionar los bordes con un tenedor para sellar (el niño puede ayudar en este paso).",
+     "usa": [
+      "16 obleas de empanadilla"
+     ],
+     "min": 7,
+     "consejo": "No pongas demasiado relleno para que las empanadillas no se abran al cocinarse."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire a 180 °C durante 3 minutos. Batir el huevo M y pintar la superficie de las empanadillas con un pincel de cocina.",
+     "usa": [
+      "1 huevo M (para pintar)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar las empanadillas en la cesta de la air fryer en tandas, sin amontonarlas. Cocinar a 180 °C durante 8-10 minutos, dándoles la vuelta a mitad de cocción hasta que estén doradas y crujientes.",
+     "min": 10,
+     "consejo": "Si es necesario, aplica un ligero spray de aceite para que queden más doraditas."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Lavar la lechuga y la zanahoria. Pelar la zanahoria y rallarla. Mezclar en un bol con la lechuga y aliñar con el vinagre de manzana.",
+     "usa": [
+      "150 g de lechuga variada",
+      "1 zanahoria grande (100 g)",
+      "1 cucharada de vinagre de manzana (15 ml)"
+     ],
+     "min": 4
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir las empanadillas templadas acompañadas de la ensalada fresca de lechuga y zanahoria.",
+     "min": 2
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@louishansel?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-11-29",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "ensalada-templada-pollo-aguacate-maiz",
+   "titulo": "Ensalada templada de pollo, aguacate y maíz",
+   "subtitulo": "Con zanahoria rallada y vinagreta suave de limón",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 35,
+    "hidratos": 15
+   },
+   "porque": "Proteína magra y verdura fresca, con poco hidrato.",
+   "truco": "Sírvele su parte en un plato con cada cosa separada, como un arcoíris.",
+   "etiquetas": [
+    "Pollo",
+    "Sartén"
+   ],
+   "foto": "https://images.unsplash.com/photo-1564844536311-de546a28c87d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBjb3JuJTIwc2FsYWR8ZW58MXwwfHx8MTc5NTkyNzgwOXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Louis Hansel / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de pechuga de pollo limpia sin hueso",
+    "150 g de lechuga variada",
+    "1 aguacate maduro (150 g)",
+    "140 g de maíz dulce en conserva (1 lata pequeña)",
+    "1 zanahoria grande (100 g)",
+    "1 pepino mediano (150 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1/2 cucharadita de orégano seco",
+    "2 cucharadas de zumo de limón (30 ml)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Lavar bajo agua fría la lechuga variada, la zanahoria y el pepino. Escurrir bien las hojas de lechuga.",
+     "usa": [
+      "150 g de lechuga variada",
+      "1 zanahoria grande (100 g)",
+      "1 pepino mediano (150 g)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pelar el pepino y cortarlo en dados pequeños. Pelar la zanahoria y rallarla. Cortar el aguacate por la mitad, retirar el hueso y cortarlo en dados.",
+     "usa": [
+      "1 aguacate maduro (150 g)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar la pechuga de pollo limpia en tiras finas de unos 3-4 cm de largo.",
+     "usa": [
+      "400 g de pechuga de pollo limpia sin hueso"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar 1 cucharada de aceite de oliva en una sartén a fuego medio. Añadir las tiras de pollo, la pizca de sal y el orégano. Saltear hasta que el pollo esté bien dorado por fuera y cocinado por dentro.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (30 ml)",
+      "1/2 cucharadita de orégano seco",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Corta un trozo de pollo por la mitad para comprobar que esté completamente blanco por dentro sin zonas rosadas."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Preparar la vinagreta mezclando en un vaso la cucharada restante de aceite de oliva con el zumo de limón hasta que quede homogéneo.",
+     "usa": [
+      "2 cucharadas de zumo de limón (30 ml)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los adultos, mezclar la lechuga, el pepino, la zanahoria, el aguacate, el maíz dulce y colocar el pollo templado por encima con la vinagreta. Para el niño de 4 años, presentar los ingredientes en su plato por separado (pollo, maíz, aguacate, zanahoria, pepino) formando un colorido arcoíris.",
+     "usa": [
+      "140 g de maíz dulce en conserva (1 lata pequeña)"
+     ],
+     "min": 3
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@louishansel?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-11-29",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "gyozas-cerdo-sarten-verduras",
+   "titulo": "Gyozas a la sartén con verduras salteadas",
+   "subtitulo": "Gyozas compradas doradas y al vapor, con brócoli y zanahoria",
+   "cocina": "Japonesa",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 25,
+    "hidratos": 30
+   },
+   "porque": "Un toque japonés fácil para variar, con mucha verdura al lado.",
+   "truco": "Córtale las gyozas por la mitad y que las moje en un poco de salsa de soja baja en sal con agua.",
+   "etiquetas": [
+    "Cerdo",
+    "Sartén"
+   ],
+   "foto": "https://images.unsplash.com/photo-1738681336104-608b4e7dc3b0?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8M3x8cGFuJTIwZnJpZWQlMjBneW96YXxlbnwxfDB8fHwxNzk1OTI3ODA5fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Mikey Frost / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "18 gyozas congeladas de cerdo y verduras (aprox. 360 g)",
+    "1 brócoli mediano (250 g)",
+    "1 zanahoria grande (120 g)",
+    "2 cucharadas de aceite de oliva (30 ml)",
+    "50 ml de agua (para cocinar al vapor)",
+    "3 cucharadas de salsa de soja baja en sal (45 ml)",
+    "2 cucharadas de agua (30 ml, para la salsa de mojar)",
+    "1 cucharadita de vinagre de arroz (5 ml)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava bien el brócoli y la zanahoria con agua del grifo. Pela la zanahoria con un pelador de patatas y córtala en tiras finas; separa el brócoli en arbolitos pequeños para que se cocinen rápidamente.",
+     "usa": [
+      "1 brócoli mediano (250 g)",
+      "1 zanahoria grande (120 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara la salsa para mojar mezclando en un cuenco pequeño 2 cucharadas de salsa de soja baja en sal, 2 cucharadas de agua y 1 cucharadita de vinagre de arroz. Remueve bien con una cuchara y reserva.",
+     "usa": [
+      "2 cucharadas de salsa de soja baja en sal (45 ml)",
+      "2 cucharadas de agua (30 ml, para la salsa de mojar)",
+      "1 cucharadita de vinagre de arroz (5 ml)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén antiadherente a fuego medio con 1 cucharada de aceite de oliva. Coloca las 18 gyozas congeladas apoyadas sobre su base plana y déjalas dorar sin moverlas durante 2 minutos.",
+     "usa": [
+      "18 gyozas congeladas de cerdo y verduras (aprox. 360 g)",
+      "2 cucharadas de aceite de oliva (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 2,
+     "consejo": "Levanta ligeramente una gyoza con una espátula para comprobar que la base está dorada y crujiente antes de seguir."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Vierte con cuidado los 50 ml de agua en la sartén y tápala de inmediato. Deja cocinar al vapor (cocinar tapado con el vapor generado por el agua caliente) durante 5 minutos a fuego medio.",
+     "usa": [
+      "50 ml de agua (para cocinar al vapor)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "Retira la tapa de la sartén y mantén el fuego medio durante 2 minutos hasta que el agua restante se evapore del todo y las bases queden de nuevo crujientes.",
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras se termina de evaporar el agua de las gyozas, calienta otra sartén con 1 cucharada de aceite de oliva a fuego medio. Añade el brócoli y la zanahoria, saltea (cocinar moviendo los ingredientes sin parar) durante 5 minutos y añade 1 cucharada de salsa de soja baja en sal al final.",
+     "usa": [
+      "1 cucharada de salsa de soja baja en sal (45 ml)"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Comprueba que las verduras estén tiernas pinchando un trozo de zanahoria con un tenedor."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve 6 gyozas y una ración de verduras salteadas en cada plato junto con el cuenco de salsa. Para el niño de 4 años, corta sus gyozas por la mitad para facilitar el bocado y comprueba la temperatura antes de servir."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@frostyfilmsandphoto?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-11-29",
+     "dia": "Domingo",
      "momento": "Cena"
     }
    ]

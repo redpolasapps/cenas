@@ -1,116 +1,123 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-11-28T05:53:48+01:00",
- "plan": "2026-11-28.json",
+ "actualizado": "2026-11-29T05:56:52+01:00",
+ "plan": "2026-11-29.json",
  "hoy": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "cole": {},
-  "consejo": "Hoy es sábado y no hay cole: cena libre, con alguna opción ligera de pescado, pollo o huevo y mucha verdura para compensar un día de fin de semana.",
-  "explicacion": "Es sábado, así que no hay menú del cole ni cuentas de la semana. Repito dos de las cenas del plan del fin de semana (la pizza casera y el solomillo con salsa de queso) y añado cuatro nuevas: tres más ligeras de salmón, pollo y huevo con mucha verdura, y un arroz tres delicias casero que suele gustar a los peques.",
+  "consejo": "Hoy es domingo y no hay cole: cena ligera con mucha verdura y pescado, pollo o huevo para cerrar el fin de semana y empezar bien la semana.",
+  "explicacion": "Es domingo, así que no hay menú del cole ni cuentas de la semana. Repito dos de las cenas previstas en el plan del fin de semana (la crema de calabacín con quesito y el pulpo a la gallega de capricho) y añado cuatro nuevas: un bacalao al horno con pisto y una ensalada templada de pollo, ligeras y con mucha verdura, unas empanadillas de atún en air fryer que suelen gustar a los peques y unas gyozas a la sartén para darle un toque japonés.",
   "cenas": [
    {
-    "id": "pizza-casera-york-champinones",
-    "titulo": "Pizza casera de jamón york y champiñones",
-    "subtitulo": "Masa fina con tomate y mozzarella",
-    "cocina": "Italiana",
-    "imagen": "pizza",
+    "id": "crema-calabacin-quesito-tostas",
+    "titulo": "Crema de calabacín con quesito",
+    "subtitulo": "Con tostas de pan y huevo duro picado",
+    "cocina": "Casera",
+    "imagen": "crema",
     "peques": true,
-    "healthy": false,
+    "healthy": true,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 35,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 25,
-     "proteina": 35,
-     "hidratos": 40
+     "verdura": 60,
+     "proteina": 25,
+     "hidratos": 15
     },
-    "porque": "Es una de las cenas previstas para este sábado.",
-    "truco": "Que él decore su porción con el jamón y los champiñones.",
+    "porque": "Es una de las cenas previstas para este domingo: ligera, con verdura y apta para el peque.",
+    "truco": "Que él eche el huevo picado y los trocitos de tosta por encima como si fueran 'tropezones'.",
     "etiquetas": [
-     "Pizza",
-     "Horno",
+     "Verdura",
+     "Olla",
      "Peques"
     ],
-    "foto": "https://images.unsplash.com/photo-1724116382291-02878f4a13e5?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8UGl6emElMjBjYXNlcmElMjBkZSUyMGphbSVDMyVCM24lMjB5b3JrJTIweSUyMGNoYW1waSVDMyVCMW9uZXN8ZW58MXwwfHx8MTc5NTg0MTU1MHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Gina's Auckland / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1613478881379-175a54184a27?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8Q3JlbWElMjBkZSUyMGNhbGFiYWMlQzMlQURuJTIwY29uJTIwcXVlc2l0b3xlbnwxfDB8fHwxNzk1OTI3ODA4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Aneta Pawlik / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "1 masa fresca de pizza (redonda o rectangular, aprox. 260 g)",
-     "5 cucharadas de tomate triturado natural (aprox. 80 g)",
-     "1 cucharadita de orégano seco",
-     "1 cucharada de aceite de oliva virgen extra",
-     "1 pizca de sal",
-     "150 g de queso mozzarella rallado",
-     "100 g de jamón york de calidad en lonchas o taquitos",
-     "80 g de champiñones frescos limpios"
+     "500 g de calabacín (2 unidades medianas)",
+     "150 g de puerro (1 unidad grande)",
+     "100 g de patata (1 unidad pequeña)",
+     "45 g de quesitos en porciones (3 unidades)",
+     "120 g de huevo (2 huevos L)",
+     "50 g de pan de molde o baguette",
+     "30 ml de aceite de oliva virgen extra (2 cucharadas)",
+     "400 ml de agua",
+     "2 g de sal (1 pizca)"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Enciende el horno a 230 °C con calor arriba y abajo. Coloca la rejilla en la parte más baja del horno para que la base quede bien crujiente.",
-      "min": 10,
-      "consejo": "Precalentar bien el horno es el secreto para que la masa no quede blanda ni gomosa."
+      "icono": "lavar",
+      "texto": "Lava bien los calabacines y el puerro bajo el grifo con agua fría para quitar la tierra. Pónlos a escurrir sobre un paño limpio.",
+      "usa": [
+       "500 g de calabacín (2 unidades medianas)",
+       "150 g de puerro (1 unidad grande)"
+      ]
      },
      {
       "icono": "cortar",
-      "texto": "Corta los champiñones limpios en láminas muy finas con un cuchillo. Corta el jamón york en tiras o cuadraditos pequeños de tamaño adecuado para que el niño los mastique bien.",
+      "texto": "Corta los extremos del calabacín y trocéalo con piel en rodajas gruesas de unos 2 cm. Pela la patata y córtala en dados. Retira la parte verde oscura del puerro y la primera capa, y córtalo en rodajas finas.",
       "usa": [
-       "80 g de champiñones frescos limpios",
-       "100 g de jamón york de calidad en lonchas o taquitos"
-      ],
-      "min": 5
+       "500 g de calabacín (2 unidades medianas)",
+       "150 g de puerro (1 unidad grande)",
+       "100 g de patata (1 unidad pequeña)"
+      ]
      },
      {
-      "icono": "mezclar",
-      "texto": "En un cuenco pequeño, mezcla el tomate triturado con una pizca suave de sal, la cucharadita de orégano y la cucharada de aceite de oliva.",
+      "icono": "olla",
+      "texto": "En una olla a fuego medio, añade 2 cucharadas de aceite de oliva y rehoga (cocinar suavemente sin dorar) el puerro y la patata durante 4 minutos removiendo con una cuchara de madera.",
       "usa": [
-       "5 cucharadas de tomate triturado natural (aprox. 80 g)",
-       "1 cucharadita de orégano seco",
-       "1 cucharada de aceite de oliva virgen extra",
-       "1 pizca de sal"
+       "150 g de puerro (1 unidad grande)",
+       "100 g de patata (1 unidad pequeña)",
+       "30 ml de aceite de oliva virgen extra (2 cucharadas)"
       ],
-      "min": 2
-     },
-     {
-      "icono": "envolver",
-      "texto": "Desenrolla la masa de pizza sobre la bandeja del horno usando el propio papel de hornear que trae. Extiende la salsa de tomate por encima con el dorso de una cuchara, dejando un dedo libre alrededor en los bordes.",
-      "usa": [
-       "1 masa fresca de pizza (redonda o rectangular, aprox. 260 g)"
-      ],
-      "min": 3
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Reparte la mozzarella rallada por toda la superficie. Añade las tiras de jamón york y las láminas de champiñón bien repartidas (puedes dejar que el niño coloque su propia parte).",
-      "usa": [
-       "150 g de queso mozzarella rallado"
-      ],
+      "fuego": "medio",
       "min": 4,
-      "consejo": "Involucrar al niño en poner los ingredientes sobre su trozo hace que luego coma con más ilusión."
+      "consejo": "El puerro debe quedar tierno y transparente, nunca quemado o marrón."
      },
      {
-      "icono": "horno",
-      "texto": "Mete la bandeja en la parte baja del horno a 230 °C. Hornea durante 12 a 15 minutos, hasta que los bordes estén dorados y el queso esté burbujeante y fundido.",
-      "min": 14,
-      "consejo": "Mira la base levantando una esquina con una espátula; debe verse dorada y no blanquecina."
+      "icono": "olla",
+      "texto": "Añade el calabacín a la olla, vierte los 400 ml de agua y una pizca de sal. Tapa la olla y cocina a fuego medio durante 15 minutos. Al mismo tiempo, pon los 2 huevos a cocer en un cazo con agua hirviendo durante 10 minutos.",
+      "usa": [
+       "500 g de calabacín (2 unidades medianas)",
+       "120 g de huevo (2 huevos L)",
+       "400 ml de agua",
+       "2 g de sal (1 pizca)"
+      ],
+      "fuego": "medio",
+      "min": 15
+     },
+     {
+      "icono": "cortar",
+      "texto": "Tuesta las 2 rodajas de pan en una tostadora o sartén y córtalas en dados pequeños de 1 cm para hacer las tostas. Enfría los huevos cocidos en agua fría, pélalos y picalos finamente con un cuchillo.",
+      "usa": [
+       "120 g de huevo (2 huevos L)",
+       "50 g de pan de molde o baguette"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Retira la olla del fuego. Añade los 3 quesitos y tritura todo con la batidora de mano dentro de la olla hasta conseguir una crema fina y sin grumos.",
+      "usa": [
+       "45 g de quesitos en porciones (3 unidades)"
+      ],
+      "consejo": "Si pinchas la patata con un tenedor y se deshace easily, ya puedes triturar."
      },
      {
       "icono": "emplatar",
-      "texto": "Saca la pizza con cuidado de no quemarte, córtala en porciones sobre una tabla y sirve templada. Corta la ración del peque en trocitos pequeños fáciles de agarrar.",
-      "min": 3,
-      "consejo": "Espera un par de minutos antes de cortarla para que el queso no se desparrame."
+      "texto": "Sirve la crema tibia en platos hondos. Deja que el niño participe echando su parte de huevo picado y dados de pan tostado por encima como si fueran 'tropezones'."
      }
     ],
-    "fotoAutorUrl": "https://unsplash.com/@ginasauckland?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoAutorUrl": "https://unsplash.com/@anetakpawlik?utm_source=cenas_en_casa&utm_medium=referral",
     "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "salmon-horno-esparragos-calabaza",
-    "titulo": "Salmón al horno con espárragos y calabaza",
-    "subtitulo": "Todo en la misma bandeja",
+    "id": "bacalao-horno-pisto-suave",
+    "titulo": "Bacalao al horno con pisto suave",
+    "subtitulo": "Lomos jugosos sobre pisto de calabacín y pimiento",
     "cocina": "Mediterránea",
     "imagen": "pescado",
     "peques": false,
@@ -122,506 +129,496 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 50,
-     "proteina": 40,
+     "verdura": 55,
+     "proteina": 35,
      "hidratos": 10
     },
-    "porque": "Pescado azul con verdura asada para una cena de sábado ligera.",
-    "truco": "Desmígale el salmón comprobando que no quede ninguna espina y sírvele la calabaza en daditos dulces al lado.",
+    "porque": "Pescado blanco y mucha verdura para una cena de domingo ligera.",
+    "truco": "Tritura su parte de pisto para que sea una salsita y desmiga el bacalao encima.",
     "etiquetas": [
      "Pescado",
      "Horno"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.unsplash.com/photo-1592320653519-2516280983b2?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjBjb2QlMjB0b21hdG8lMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTU5Mjc4MDh8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Hanna Balan / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de salmón sin piel ni espinas (unos 400 g)",
-     "300 g de calabaza limpia",
-     "1 manojo de espárragos verdes (unos 200 g)",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal",
-     "Medio limón para exprimir",
-     "1 cucharadita de perejil fresco picado o eneldo"
-    ],
-    "pasos": [
-     {
-      "icono": "horno",
-      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que se vaya calentando mientras preparas los ingredientes. Coloca una hoja de papel vegetal sobre la bandeja del horno.",
-      "consejo": "El papel de horno evita que la verdura y el pescado se peguen y ayuda a limpiar más rápido."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta la calabaza limpia en daditos pequeños de aproximadamente 1 centímetro. Dobla los espárragos por la base con las manos: se romperán solos por donde empieza la parte tierna. Tira la parte dura del tallo y corta el resto en trozos de unos 3 centímetros.",
-      "usa": [
-       "300 g de calabaza limpia",
-       "1 manojo de espárragos verdes (unos 200 g)"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pon los dados de calabaza y los trozos de espárragos en la bandeja del horno. Añade 2 cucharadas de aceite de oliva y una pizca suave de sal, y mezcla con las manos para que toda la verdura quede bien impregnada.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra",
-       "1 pizca de sal"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Mete la bandeja en el horno a 200 °C y hornea durante 15 minutos para que la verdura empiece a ablandarse.",
-      "min": 15,
-      "consejo": "Comprueba pinchando un dado de calabaza con la punta del cuchillo: debe entrar casi blando."
-     },
-     {
-      "icono": "horno",
-      "texto": "Saca la bandeja con cuidado de no quemarte. Haz un hueco entre las verduras y coloca los 3 lomos de salmón. Píntalos por encima con la cucharada restante de aceite de oliva.",
-      "usa": [
-       "3 lomos de salmón sin piel ni espinas (unos 400 g)",
-       "1 cucharada de aceite de oliva virgen extra"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Vuelve a meter la bandeja al horno a 200 °C durante 12 minutos más, hasta que el salmón cambie a un color rosa claro uniforme.",
-      "min": 12,
-      "consejo": "Para saber si el salmón está listo, ábrelo un poco por el centro: las lascas deben separarse con facilidad sin verse oscuras o crudas."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Saca la bandeja del horno y riega todo con unas gotas de zumo de limón fresco y el perejil o eneldo picado por encima.",
-      "usa": [
-       "Medio limón para exprimir",
-       "1 cucharadita de perejil fresco picado o eneldo"
-      ]
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Sirve en los platos. Para el peque, desmiga su trozo de salmón con un tenedor revisando con los dedos que no tenga ninguna espina rebelde, y ponle al lado los daditos tiernos de calabaza.",
-      "consejo": "La calabaza asada tiene un sabor dulce natural que les encanta a los niños."
-     }
-    ]
-   },
-   {
-    "id": "pollo-relleno-espinacas-queso-airfryer",
-    "titulo": "Pechuga rellena de espinacas y queso en air fryer",
-    "subtitulo": "Con ensalada de tomate y pepino",
-    "cocina": "Casera",
-    "imagen": "pollo-horno",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": true,
-    "rapida": false,
-    "tiempo": 30,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 45,
-     "proteina": 45,
-     "hidratos": 10
-    },
-    "porque": "Carne blanca magra con verdura dentro y fuera, sin hidrato.",
-    "truco": "Córtasela en rodajas para que vea la 'espiral verde' del relleno con el queso fundido.",
-    "etiquetas": [
-     "Pollo",
-     "Air fryer"
-    ],
-    "foto": "https://images.pexels.com/photos/6358977/pexels-photo-6358977.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
-    "fotosUrl": "",
-    "ingredientes": [
-     "2 pechugas de pollo enteras limpias (unos 500 g)",
-     "100 g de espinacas frescas",
-     "4 lonchas de queso mozzarella o havarti (unos 80 g)",
-     "2 cucharaditas de aceite de oliva virgen extra",
-     "Media cucharadita de pimentón dulce",
-     "1 pizca de sal",
-     "2 tomates medianos maduros (unos 300 g)",
-     "1 pepino mediano (unos 150 g)"
-    ],
-    "pasos": [
-     {
-      "icono": "sarten",
-      "texto": "Pon una sartén a fuego medio con 1 cucharadita de aceite de oliva. Añade las espinacas frescas con una pizca mínima de sal y saltea removiendo durante 1 o 2 minutos hasta que reduzcan de tamaño y queden tiernas. Retíralas a un plato.",
-      "usa": [
-       "100 g de espinacas frescas",
-       "1 cucharadita de aceite de oliva virgen extra",
-       "1 pizca de sal"
-      ],
-      "fuego": "medio",
-      "min": 2,
-      "consejo": "Saltear significa cocinarlas rápidamente moviéndolas con una cuchara de madera."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Abre las pechugas de pollo por la mitad a lo largo con un cuchillo afilado, sin llegar a cortar el borde final, para abrirlas como si fueran un libro. Si lo prefieres, pide en la carnicería que te las abran en libro.",
-      "usa": [
-       "2 pechugas de pollo enteras limpias (unos 500 g)"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Coloca en el interior de cada pechuga abierta 2 lonchas de queso y reparte las espinacas salteadas. Ciérralas sobre sí mismas apretando un poco y sujeta los bordes abiertos con 2 o 3 palillos de madera para que no se escape el relleno.",
-      "usa": [
-       "4 lonchas de queso mozzarella o havarti (unos 80 g)"
-      ],
-      "consejo": "Asegúrate de clavar los palillos planos para que las pechugas entren bien en la freidora."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pinta el exterior de las pechugas con 1 cucharadita de aceite de oliva y espolvorea por encima el pimentón dulce de manera homogénea.",
-      "usa": [
-       "1 cucharadita de aceite de oliva virgen extra",
-       "Media cucharadita de pimentón dulce"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Precalienta la freidora de aire a 185 °C durante 3 minutos. Coloca las pechugas en la cesta sin que se monten una encima de otra y programa 18 minutos a 185 °C.",
-      "min": 18,
-      "consejo": "A los 9 minutos (la mitad del tiempo), abre la cesta y dales la vuelta con unas pinzas con cuidado para que se doren igual por ambos lados."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Mientras se cocina el pollo, pela los 2 tomates y el pepino. Córtalos en daditos pequeños y mézclalos en un cuenco para tener lista la ensalada de acompañamiento.",
-      "usa": [
-       "2 tomates medianos maduros (unos 300 g)",
-       "1 pepino mediano (unos 150 g)"
-      ]
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Saca las pechugas de la freidora y retira todos los palillos de madera con mucho cuidado antes de servir. Corta la carne en rodajas gruesas para que se vea el relleno enrollado de queso fundido y espinacas, y acompáñala con la ensalada fresca.",
-      "consejo": "Para el niño, muéstrale la divertida espiral verde y asegúrate de comprobar dos veces que no quede ningún resto de palillo."
-     }
-    ]
-   },
-   {
-    "id": "arroz-tres-delicias-casero-gambas",
-    "titulo": "Arroz tres delicias casero con gambas",
-    "subtitulo": "Con huevo, guisantes y zanahoria",
-    "cocina": "Asiática",
-    "imagen": "arroz",
-    "peques": true,
-    "healthy": false,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 25,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 35,
-     "proteina": 30,
-     "hidratos": 35
-    },
-    "porque": "Un clásico de sábado que se hace en una sartén y lleva la verdura en trocitos.",
-    "truco": "Corta las gambas en trocitos pequeños y deja que él mezcle la tortilla troceada con el arroz.",
-    "etiquetas": [
-     "Arroz",
-     "Gambas",
-     "Sartén"
-    ],
-    "foto": "https://images.unsplash.com/photo-1551326844-4df70f78d0e9?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8ZnJpZWQlMjByaWNlJTIwc2hyaW1wJTIwZWdnfGVufDF8MHx8fDE3OTU4NDE1NTF8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Mae Mu / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "300 g de arroz blanco cocido (del día anterior o 2 vasitos de arroz para microondas calentados)",
-     "2 huevos medianos",
-     "150 g de gambas peladas crudas o descongeladas",
-     "1 zanahoria mediana (unos 100 g)",
-     "80 g de guisantes congelados o cocidos",
-     "2 cucharadas de aceite de oliva virgen extra",
-     "1 cucharada de salsa de soja baja en sal",
+     "450 g de lomos de bacalao desalado sin espinas",
+     "1 cebolla mediana (150 g)",
+     "1 pimiento rojo pequeño (150 g)",
+     "1 calabacín mediano (200 g)",
+     "200 g de tomate triturado",
+     "3 cucharadas de aceite de oliva virgen extra (45 ml)",
      "1 pizca de sal"
     ],
     "pasos": [
      {
+      "icono": "lavar",
+      "texto": "Lavar bien la cebolla, el pimiento rojo y el calabacín bajo el grifo de agua fría para eliminar cualquier resto de tierra.",
+      "min": 3
+     },
+     {
       "icono": "cortar",
-      "texto": "Pela la zanahoria y córtala en daditos muy pequeños, del tamaño aproximado de un guisante. Corta las gambas peladas en 2 o 3 trozos pequeños cada una.",
+      "texto": "Cortar la cebolla, el pimiento rojo y el calabacín en dados pequeños de aproximadamente 1 cm.",
       "usa": [
-       "1 zanahoria mediana (unos 100 g)",
-       "150 g de gambas peladas crudas o descongeladas"
+       "1 cebolla mediana (150 g)",
+       "1 pimiento rojo pequeño (150 g)",
+       "1 calabacín mediano (200 g)"
       ],
-      "consejo": "Al cortar la zanahoria bien menuda, se cocinará rápido en la sartén y quedará tierna para el niño."
+      "min": 5
      },
      {
       "icono": "sarten",
-      "texto": "Bate los 2 huevos en un plato hondo con una pizca pequeña de sal. Pon una sartén grande a fuego medio con media cucharada de aceite y vierte el huevo para cuajar una tortilla francesa fina por ambos lados (1 minuto por lado).",
+      "texto": "Calentar 2 cucharadas de aceite de oliva en una sartén a fuego medio y añadir la cebolla y el pimiento. Pochar: cocinar a fuego suave hasta que estén blanditos y transparentes.",
       "usa": [
-       "2 huevos medianos",
-       "Media cucharada de aceite de oliva virgen extra",
+       "2 cucharadas de aceite de oliva virgen extra (45 ml)"
+      ],
+      "fuego": "medio",
+      "min": 7,
+      "consejo": "Si ves que la cebolla se dora demasiado rápido, baja un poco el fuego."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añadir el calabacín, el tomate triturado y una pizca de sal. Cocinar todo junto a fuego suave removiendo de vez en cuando.",
+      "usa": [
+       "200 g de tomate triturado",
        "1 pizca de sal"
       ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "cortar",
-      "texto": "Pasa la tortilla a una tabla, córtala en tiras finas y luego en trocitos pequeños. Reserva en un plato."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén grande, añade 1 cucharada y media de aceite de oliva a fuego medio. Echa los daditos de zanahoria y los guisantes y saltea durante 4 minutos hasta que la zanahoria empiece a estar tierna.",
-      "usa": [
-       "1 cucharada y media de aceite de oliva virgen extra",
-       "80 g de guisantes congelados o cocidos"
-      ],
-      "fuego": "medio",
-      "min": 4
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añade a la sartén las gambas troceadas y cocina durante 2 minutos más junto con las verduras, removiendo continuamente hasta que las gambas se vuelvan rosadas y opacas.",
-      "fuego": "medio",
-      "min": 2,
-      "consejo": "Las gambas se hacen enseguida; en cuanto cambien de color gris a rosa ya no están crudas."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Incorpora el arroz blanco cocido desgranándolo con las manos o con la cuchara para que no forme bolas, y agrega la tortilla en tiras. Saltea todo junto durante 2 minutos para que coja calor.",
-      "usa": [
-       "300 g de arroz blanco cocido (del día anterior o 2 vasitos de arroz para microondas calentados)"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Riega con 1 cucharada de salsa de soja baja en sal y mezcla bien durante 1 minuto a fuego suave para repartir el sabor y el color sin que quede fuerte ni salado.",
-      "usa": [
-       "1 cucharada de salsa de soja baja en sal"
-      ],
       "fuego": "suave",
-      "min": 1
+      "min": 10
+     },
+     {
+      "icono": "horno",
+      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Verter el pisto en una fuente para horno y colocar encima los lomos de bacalao pintados con 1 cucharada de aceite de oliva.",
+      "usa": [
+       "450 g de lomos de bacalao desalado sin espinas"
+      ],
+      "min": 3
+     },
+     {
+      "icono": "horno",
+      "texto": "Hornear durante 12 minutos a 200 °C hasta que el bacalao esté jugoso y su carne se separe fácilmente en lascas.",
+      "min": 12,
+      "consejo": "Sabrás que el bacalao está listo si al pinchar con un tenedor las capas de carne se abren con facilidad."
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve el arroz en los platos. Deja que el peque participe en la mesa mezclando su ración con la cuchara y comprueba que las gambas estén en trozos cómodos para él."
+      "texto": "Para los adultos, servir las lascas de bacalao sobre la cama de pisto. Para el niño de 4 años, triturar su ración de pisto para formar una salsa suave y desmigar el bacalao encima asegurando que no haya ninguna espina.",
+      "min": 3
      }
     ],
-    "fotoAutorUrl": "https://unsplash.com/@picoftasty?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoAutorUrl": "https://unsplash.com/@fu_psi?utm_source=cenas_en_casa&utm_medium=referral",
     "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "huevos-plato-guisantes-jamon",
-    "titulo": "Huevos al plato con guisantes y jamón",
-    "subtitulo": "En cazuelitas al horno con tomate",
+    "id": "empanadillas-atun-tomate-airfryer",
+    "titulo": "Empanadillas de atún y tomate en air fryer",
+    "subtitulo": "Crujientes y sin freír, con ensalada",
     "cocina": "Española",
-    "imagen": "tortilla",
+    "imagen": "generico",
     "peques": true,
-    "healthy": true,
+    "healthy": false,
     "gourmet": false,
-    "airfryer": false,
+    "airfryer": true,
     "rapida": false,
     "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 45,
-     "hidratos": 10
+     "verdura": 30,
+     "proteina": 30,
+     "hidratos": 40
     },
-    "porque": "Huevo con legumbre verde y tomate, ligero y muy de casa.",
-    "truco": "Que moje un trocito de pan en la yema, y que él eche los guisantes en su cazuelita.",
+    "porque": "Un formato que le gusta a todos los niños, con pescado y verdura escondida.",
+    "truco": "Que él ayude a cerrar las empanadillas con un tenedor.",
     "etiquetas": [
-     "Huevo",
-     "Horno"
+     "Pescado",
+     "Air fryer"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.unsplash.com/photo-1543738066-49621e5b1f87?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8dHVuYSUyMGVtcGFuYWRhc3xlbnwxfDB8fHwxNzk1OTI3ODA4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Louis Hansel / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "1 cebolla pequeña (100 g)",
-     "2 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "250 g de tomate triturado",
-     "1 pizca de sal",
-     "150 g de guisantes congelados",
-     "75 g de taquitos de jamón serrano",
-     "5 huevos"
+     "16 obleas de empanadilla",
+     "160 g de atún en aceite de oliva (2 latas, escurrido)",
+     "100 g de tomate frito",
+     "1 huevo L (para el relleno)",
+     "1 huevo M (para pintar)",
+     "1/2 cebolla pequeña (50 g)",
+     "1/4 de pimiento rojo (40 g)",
+     "1 cucharada de aceite de oliva (15 ml)",
+     "150 g de lechuga variada",
+     "1 zanahoria grande (100 g)",
+     "1 cucharada de vinagre de manzana (15 ml)"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que vaya cogiendo temperatura. Prepara tres cazuelitas individuales de barro o recipientes aptos para horno sobre una bandeja.",
-      "consejo": "Si usas cazuelas de barro tradicionales, asegúrate de que sean aptas para horno."
+      "icono": "olla",
+      "texto": "Poner a cocer el huevo L en una olla pequeña cubierta de agua hirviendo durante 10 minutos. Pasar por agua fría, pelar y picar muy fino.",
+      "usa": [
+       "1 huevo L (para el relleno)"
+      ],
+      "fuego": "fuerte",
+      "min": 10
+     },
+     {
+      "icono": "sarten",
+      "texto": "Picar la cebolla y el pimiento rojo en trocitos muy pequeños. Pochar en una sartén con 1 cucharada de aceite de oliva a fuego suave.",
+      "usa": [
+       "1/2 cebolla pequeña (50 g)",
+       "1/4 de pimiento rojo (40 g)",
+       "1 cucharada de aceite de oliva (15 ml)"
+      ],
+      "fuego": "suave",
+      "min": 5
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol amplio, mezclar el atún bien escurrido, el tomate frito, la verdura pochada y el huevo duro picado.",
+      "usa": [
+       "160 g de atún en aceite de oliva (2 latas, escurrido)",
+       "100 g de tomate frito"
+      ],
+      "min": 3
+     },
+     {
+      "icono": "envolver",
+      "texto": "Repartir una cucharadita del relleno en el centro de cada oblea. Doblar por la mitad y presionar los bordes con un tenedor para sellar (el niño puede ayudar en este paso).",
+      "usa": [
+       "16 obleas de empanadilla"
+      ],
+      "min": 7,
+      "consejo": "No pongas demasiado relleno para que las empanadillas no se abran al cocinarse."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalentar la freidora de aire a 180 °C durante 3 minutos. Batir el huevo M y pintar la superficie de las empanadillas con un pincel de cocina.",
+      "usa": [
+       "1 huevo M (para pintar)"
+      ],
+      "min": 3
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Colocar las empanadillas en la cesta de la air fryer en tandas, sin amontonarlas. Cocinar a 180 °C durante 8-10 minutos, dándoles la vuelta a mitad de cocción hasta que estén doradas y crujientes.",
+      "min": 10,
+      "consejo": "Si es necesario, aplica un ligero spray de aceite para que queden más doraditas."
+     },
+     {
+      "icono": "lavar",
+      "texto": "Lavar la lechuga y la zanahoria. Pelar la zanahoria y rallarla. Mezclar en un bol con la lechuga y aliñar con el vinagre de manzana.",
+      "usa": [
+       "150 g de lechuga variada",
+       "1 zanahoria grande (100 g)",
+       "1 cucharada de vinagre de manzana (15 ml)"
+      ],
+      "min": 4
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir las empanadillas templadas acompañadas de la ensalada fresca de lechuga y zanahoria.",
+      "min": 2
+     }
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@louishansel?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+   },
+   {
+    "id": "ensalada-templada-pollo-aguacate-maiz",
+    "titulo": "Ensalada templada de pollo, aguacate y maíz",
+    "subtitulo": "Con zanahoria rallada y vinagreta suave de limón",
+    "cocina": "Casera",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 35,
+     "hidratos": 15
+    },
+    "porque": "Proteína magra y verdura fresca, con poco hidrato.",
+    "truco": "Sírvele su parte en un plato con cada cosa separada, como un arcoíris.",
+    "etiquetas": [
+     "Pollo",
+     "Sartén"
+    ],
+    "foto": "https://images.unsplash.com/photo-1564844536311-de546a28c87d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMGF2b2NhZG8lMjBjb3JuJTIwc2FsYWR8ZW58MXwwfHx8MTc5NTkyNzgwOXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Louis Hansel / Unsplash",
+    "fotosUrl": "",
+    "ingredientes": [
+     "400 g de pechuga de pollo limpia sin hueso",
+     "150 g de lechuga variada",
+     "1 aguacate maduro (150 g)",
+     "140 g de maíz dulce en conserva (1 lata pequeña)",
+     "1 zanahoria grande (100 g)",
+     "1 pepino mediano (150 g)",
+     "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "1/2 cucharadita de orégano seco",
+     "2 cucharadas de zumo de limón (30 ml)",
+     "1 pizca de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "lavar",
+      "texto": "Lavar bajo agua fría la lechuga variada, la zanahoria y el pepino. Escurrir bien las hojas de lechuga.",
+      "usa": [
+       "150 g de lechuga variada",
+       "1 zanahoria grande (100 g)",
+       "1 pepino mediano (150 g)"
+      ],
+      "min": 3
      },
      {
       "icono": "cortar",
-      "texto": "Pela la cebolla y córtala en trocitos muy pequeños (lo más fino posible para que se deshaga en la boca del peque).",
+      "texto": "Pelar el pepino y cortarlo en dados pequeños. Pelar la zanahoria y rallarla. Cortar el aguacate por la mitad, retirar el hueso y cortarlo en dados.",
       "usa": [
-       "1 cebolla pequeña (100 g)"
+       "1 aguacate maduro (150 g)"
+      ],
+      "min": 5
+     },
+     {
+      "icono": "cortar",
+      "texto": "Cortar la pechuga de pollo limpia en tiras finas de unos 3-4 cm de largo.",
+      "usa": [
+       "400 g de pechuga de pollo limpia sin hueso"
+      ],
+      "min": 3
+     },
+     {
+      "icono": "sarten",
+      "texto": "Calentar 1 cucharada de aceite de oliva en una sartén a fuego medio. Añadir las tiras de pollo, la pizca de sal y el orégano. Saltear hasta que el pollo esté bien dorado por fuera y cocinado por dentro.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra (30 ml)",
+       "1/2 cucharadita de orégano seco",
+       "1 pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 7,
+      "consejo": "Corta un trozo de pollo por la mitad para comprobar que esté completamente blanco por dentro sin zonas rosadas."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Preparar la vinagreta mezclando en un vaso la cucharada restante de aceite de oliva con el zumo de limón hasta que quede homogéneo.",
+      "usa": [
+       "2 cucharadas de zumo de limón (30 ml)"
+      ],
+      "min": 2
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Para los adultos, mezclar la lechuga, el pepino, la zanahoria, el aguacate, el maíz dulce y colocar el pollo templado por encima con la vinagreta. Para el niño de 4 años, presentar los ingredientes en su plato por separado (pollo, maíz, aguacate, zanahoria, pepino) formando un colorido arcoíris.",
+      "usa": [
+       "140 g de maíz dulce en conserva (1 lata pequeña)"
+      ],
+      "min": 3
+     }
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@louishansel?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+   },
+   {
+    "id": "gyozas-cerdo-sarten-verduras",
+    "titulo": "Gyozas a la sartén con verduras salteadas",
+    "subtitulo": "Gyozas compradas doradas y al vapor, con brócoli y zanahoria",
+    "cocina": "Japonesa",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 45,
+     "proteina": 25,
+     "hidratos": 30
+    },
+    "porque": "Un toque japonés fácil para variar, con mucha verdura al lado.",
+    "truco": "Córtale las gyozas por la mitad y que las moje en un poco de salsa de soja baja en sal con agua.",
+    "etiquetas": [
+     "Cerdo",
+     "Sartén"
+    ],
+    "foto": "https://images.unsplash.com/photo-1738681336104-608b4e7dc3b0?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8M3x8cGFuJTIwZnJpZWQlMjBneW96YXxlbnwxfDB8fHwxNzk1OTI3ODA5fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Mikey Frost / Unsplash",
+    "fotosUrl": "",
+    "ingredientes": [
+     "18 gyozas congeladas de cerdo y verduras (aprox. 360 g)",
+     "1 brócoli mediano (250 g)",
+     "1 zanahoria grande (120 g)",
+     "2 cucharadas de aceite de oliva (30 ml)",
+     "50 ml de agua (para cocinar al vapor)",
+     "3 cucharadas de salsa de soja baja en sal (45 ml)",
+     "2 cucharadas de agua (30 ml, para la salsa de mojar)",
+     "1 cucharadita de vinagre de arroz (5 ml)"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Lava bien el brócoli y la zanahoria con agua del grifo. Pela la zanahoria con un pelador de patatas y córtala en tiras finas; separa el brócoli en arbolitos pequeños para que se cocinen rápidamente.",
+      "usa": [
+       "1 brócoli mediano (250 g)",
+       "1 zanahoria grande (120 g)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Prepara la salsa para mojar mezclando en un cuenco pequeño 2 cucharadas de salsa de soja baja en sal, 2 cucharadas de agua y 1 cucharadita de vinagre de arroz. Remueve bien con una cuchara y reserva.",
+      "usa": [
+       "2 cucharadas de salsa de soja baja en sal (45 ml)",
+       "2 cucharadas de agua (30 ml, para la salsa de mojar)",
+       "1 cucharadita de vinagre de arroz (5 ml)"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "Pon una sartén a fuego medio con el aceite de oliva. Añade la cebolla picada y póchala (cocínala despacio removiendo de vez en cuando hasta que esté blandita y transparente, sin quemarse).",
+      "texto": "Pon una sartén antiadherente a fuego medio con 1 cucharada de aceite de oliva. Coloca las 18 gyozas congeladas apoyadas sobre su base plana y déjalas dorar sin moverlas durante 2 minutos.",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+       "18 gyozas congeladas de cerdo y verduras (aprox. 360 g)",
+       "2 cucharadas de aceite de oliva (30 ml)"
       ],
       "fuego": "medio",
-      "min": 5,
-      "consejo": "Si ves que coge color demasiado rápido, baja un punto el fuego."
+      "min": 2,
+      "consejo": "Levanta ligeramente una gyoza con una espátula para comprobar que la base está dorada y crujiente antes de seguir."
      },
      {
       "icono": "sarten",
-      "texto": "Añade el tomate triturado y una pizca mínima de sal a la sartén. Remueve y deja que se cocine a fuego suave para que pierda el agua y espese ligeramente.",
+      "texto": "Vierte con cuidado los 50 ml de agua en la sartén y tápala de inmediato. Deja cocinar al vapor (cocinar tapado con el vapor generado por el agua caliente) durante 5 minutos a fuego medio.",
       "usa": [
-       "250 g de tomate triturado",
-       "1 pizca de sal"
+       "50 ml de agua (para cocinar al vapor)"
       ],
-      "fuego": "suave",
-      "min": 5,
-      "consejo": "Pon muy poca sal, ya que el jamón serrano aportará bastante sabor salado después."
+      "fuego": "medio",
+      "min": 5
      },
      {
-      "icono": "mezclar",
-      "texto": "Incorpora los guisantes directamente congelados a la sartén. Remueve todo junto durante un par de minutos para que se integren bien con la salsa de tomate.",
-      "usa": [
-       "150 g de guisantes congelados"
-      ],
+      "icono": "sarten",
+      "texto": "Retira la tapa de la sartén y mantén el fuego medio durante 2 minutos hasta que el agua restante se evapore del todo y las bases queden de nuevo crujientes.",
       "fuego": "medio",
       "min": 2
      },
      {
-      "icono": "mezclar",
-      "texto": "Reparte la mezcla de tomate y guisantes de manera uniforme en el fondo de las tres cazuelitas. Aquí el niño puede ayudarte echando algunos guisantes en su propio plato."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Distribuye los taquitos de jamón serrano por encima de la capa de tomate y guisantes en cada cazuela.",
+      "icono": "sarten",
+      "texto": "Mientras se termina de evaporar el agua de las gyozas, calienta otra sartén con 1 cucharada de aceite de oliva a fuego medio. Añade el brócoli y la zanahoria, saltea (cocinar moviendo los ingredientes sin parar) durante 5 minutos y añade 1 cucharada de salsa de soja baja en sal al final.",
       "usa": [
-       "75 g de taquitos de jamón serrano"
+       "1 cucharada de salsa de soja baja en sal (45 ml)"
       ],
-      "consejo": "Elige taquitos de jamón pequeñitos y tiernos para que el niño los mastique con facilidad."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Casca los huevos con cuidado encima de cada cazuela: pon 2 huevos en cada cazuela de adulto y 1 huevo en la del niño. Intenta que la yema no se rompa al caer.",
-      "usa": [
-       "5 huevos"
-      ],
-      "consejo": "Casca cada huevo primero en una taza o vaso pequeño antes de volcarlo en la cazuela; así evitarás que caigan trozos de cáscara."
-     },
-     {
-      "icono": "horno",
-      "texto": "Introduce la bandeja con las cazuelas en el horno a media altura y hornea a 200 °C durante unos 10 a 12 minutos, hasta que las claras se vean completamente blancas y cuajadas.",
-      "min": 11,
-      "consejo": "Para la cazuela del peque, pincha ligeramente la yema y déjala 2 minutos extra para que quede bien cocinada y segura."
+      "fuego": "medio",
+      "min": 5,
+      "consejo": "Comprueba que las verduras estén tiernas pinchando un trozo de zanahoria con un tenedor."
      },
      {
       "icono": "emplatar",
-      "texto": "Saca las cazuelas del horno con manoplas protectoras porque quemarán mucho. Deja reposar 3 minutos para que pierdan el calor fuerte y sirve con una rebanada de pan tierno para que el peque pueda mojar.",
-      "min": 3,
-      "consejo": "Avisa al niño de que la cazuela de barro quema mucho en los bordes; si lo prefieres, pasa su ración a su plato infantil habitual."
+      "texto": "Sirve 6 gyozas y una ración de verduras salteadas en cada plato junto con el cuenco de salsa. Para el niño de 4 años, corta sus gyozas por la mitad para facilitar el bocado y comprueba la temperatura antes de servir."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@frostyfilmsandphoto?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "solomillo-ternera-salsa-queso-verduras",
-    "titulo": "Solomillo de ternera con salsa suave de queso",
-    "subtitulo": "Con espárragos trigueros y puré de patata",
-    "cocina": "Mediterránea",
+    "id": "pulpo-gallega-cachelos",
+    "titulo": "Pulpo a la gallega con cachelos",
+    "subtitulo": "Con pimentón dulce y aceite de oliva",
+    "cocina": "Española",
     "imagen": "generico",
     "peques": false,
     "healthy": false,
     "gourmet": true,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 40,
-    "dificultad": "Media",
+    "tiempo": 30,
+    "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 30,
-     "proteina": 40,
-     "hidratos": 30
+     "verdura": 20,
+     "proteina": 45,
+     "hidratos": 35
     },
-    "porque": "La cena de capricho prevista para este sábado.",
-    "truco": "Córtale la carne en tiras finas, bien hecha por dentro, con el puré y la salsa aparte.",
+    "porque": "La cena de capricho prevista para este domingo.",
+    "truco": "Córtale el pulpo en trocitos muy pequeños y sin pimentón, sobre las patatas.",
     "etiquetas": [
-     "Carne",
-     "Sartén",
+     "Marisco",
+     "Olla",
      "Capricho"
     ],
-    "foto": "https://images.pexels.com/photos/14077455/pexels-photo-14077455.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 medallones de solomillo de ternera de 3 cm de grosor (aprox. 150 g cada uno, uno de ellos de 100 g para el niño)",
-     "3 patatas medianas para cocer (aprox. 500 g)",
-     "30 g de mantequilla",
-     "60 ml de leche entera tibia",
-     "1 manojo de espárragos trigueros finos (aprox. 250 g)",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "70 g de queso suave tipo azul suave o crema de queso torta suave",
-     "150 ml de nata líquida ligera de cocina (18% M.G.)",
-     "1 cucharadita de sal"
+     "500 g de pulpo cocido",
+     "600 g de patatas medianas para cocer (4 unidades)",
+     "2 hojas de laurel",
+     "3 g de pimentón dulce (1 cucharadita)",
+     "45 ml de aceite de oliva virgen extra (3 cucharadas)",
+     "3 g de sal en escamas o sal fina",
+     "1.5 l de agua"
     ],
     "pasos": [
      {
-      "icono": "olla",
-      "texto": "Pela las patatas y córtalas en dados de 2 o 3 cm. Ponlas en una olla cubiertas con agua fría y media cucharadita de sal a fuego medio-fuerte durante 18-20 minutos hasta que estén tiernas.",
+      "icono": "lavar",
+      "texto": "Lava muy bien las patatas bajo el grifo dejando la piel intacta para quitar cualquier resto de tierra.",
       "usa": [
-       "3 patatas medianas para cocer (aprox. 500 g)",
-       "1 cucharadita de sal"
+       "600 g de patatas medianas para cocer (4 unidades)"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla grande, pon a calentar 1.5 litros de agua a fuego fuerte con las 2 hojas de laurel y una pizca de sal hasta que empiece a hervir.",
+      "usa": [
+       "2 hojas de laurel",
+       "1.5 l de agua"
+      ],
+      "fuego": "fuerte",
+      "min": 5
+     },
+     {
+      "icono": "olla",
+      "texto": "Añade las patatas enteras con piel a la olla y cocina a fuego medio durante 20 minutos hasta que estén completamente cocidas.",
+      "usa": [
+       "600 g de patatas medianas para cocer (4 unidades)"
       ],
       "fuego": "medio",
       "min": 20,
-      "consejo": "Para saber si están listas, pínchalas con la punta de un cuchillo: deben deshacerse con facilidad."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Escurre las patatas, devuélvelas a la olla templada y cháfalas con un tenedor o pasapurés. Añade la mantequilla y la leche tibia, batiendo con una cuchara hasta conseguir un puré suave y sin grumos.",
-      "usa": [
-       "30 g de mantequilla",
-       "60 ml de leche entera tibia"
-      ],
-      "min": 4
-     },
-     {
-      "icono": "cortar",
-      "texto": "Lava los espárragos y desecha la parte inferior más dura doblándolos con las manos (se romperán solos por donde empieza la parte tierna).",
-      "usa": [
-       "1 manojo de espárragos trigueros finos (aprox. 250 g)"
-      ],
-      "min": 3
+      "consejo": "Para saber si están listas, pincha el centro con un cuchillo: debe entrar y salir sin resistencia."
      },
      {
       "icono": "olla",
-      "texto": "En un cazo pequeño a fuego suave, calienta la nata ligera junto con el queso troceado. Remueve con varillas o cuchara de madera durante 4-5 minutos hasta que el queso se disuelva y quede una crema lisa.",
+      "texto": "Apaga el fuego pero deja la olla al calor. Sumerge el pulpo cocido entero en el agua caliente de las patatas durante 2 minutos para que coja temperatura sin endurecerse.",
       "usa": [
-       "70 g de queso suave tipo azul suave o crema de queso torta suave",
-       "150 ml de nata líquida ligera de cocina (18% M.G.)"
+       "500 g de pulpo cocido"
       ],
       "fuego": "suave",
-      "min": 5,
-      "consejo": "Mantén el fuego suave para que la nata no hierva a borbotones ni se corte la salsa."
+      "min": 2
      },
      {
-      "icono": "sarten",
-      "texto": "En una sartén grande a fuego medio con 1 cucharada de aceite, cocina los espárragos con una pizca de sal durante 6-7 minutos, girándolos hasta que estén tiernos y ligeramente dorados. Retíralos y resérvalos en un plato.",
+      "icono": "cortar",
+      "texto": "Saca las patatas y el pulpo del agua. Con cuidado de no quemarte, pela las patatas templadas y córtalas en rodajas gruesas de 1.5 cm para hacer los cachelos.",
       "usa": [
-       "1 cucharada de aceite de oliva virgen extra"
-      ],
-      "fuego": "medio",
-      "min": 7
+       "600 g de patatas medianas para cocer (4 unidades)"
+      ]
      },
      {
-      "icono": "sarten",
-      "texto": "En la misma sartén muy caliente a fuego fuerte con 2 cucharadas de aceite, coloca los medallones de carne. Cocina 2-3 minutos por lado para los adultos (la ración del niño déjala 2 minutos extra a fuego medio para que quede bien hecha por dentro). Retira y deja reposar 2 minutos.",
+      "icono": "cortar",
+      "texto": "Con unas tijeras de cocina o cuchillo, corta los rejos del pulpo en rodajas de 1 cm. Para el niño de 4 años, corta su ración de pulpo en trocitos muy pequeños para evitar atragantamientos.",
       "usa": [
-       "3 medallones de solomillo de ternera de 3 cm de grosor (aprox. 150 g cada uno, uno de ellos de 100 g para el niño)",
-       "2 cucharadas de aceite de oliva virgen extra"
-      ],
-      "fuego": "fuerte",
-      "min": 6,
-      "consejo": "Reposar la carne 2 minutos sobre una tabla permite que los jugos se asienten y no se pierdan al cortarla."
+       "500 g de pulpo cocido"
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Emplata los medallones de los adultos regados con la salsa de queso, acompañados del puré y los espárragos. Para el niño, corta su carne en tiras finas bien cocinadas, añade una ración de puré y pon la salsita y las puntas tiernas de espárrago a su lado.",
-      "min": 4,
-      "consejo": "Cortar la ternera en tiras transversales a la fibra hace que sea facilísima de masticar para un niño pequeño."
+      "texto": "Coloca las rodajas de patata en una tabla de madera y el pulpo encima. Riega todo con las 3 cucharadas de aceite de oliva. Espolvorea sal y el pimentón dulce solo en las raciones de los adultos; sirve la ración del niño sin pimentón.",
+      "usa": [
+       "3 g de pimentón dulce (1 cucharadita)",
+       "45 ml de aceite de oliva virgen extra (3 cucharadas)",
+       "3 g de sal en escamas o sal fina"
+      ]
      }
     ]
    }
