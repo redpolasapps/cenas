@@ -188,4 +188,4 @@ Cada día el agente escribe **el plan del día (`plan/`)**. En modo completo, ta
 
 - Familia: hijo de 4 años (en noviembre de 2026). Por defecto, 3 raciones.
 - El menú del colegio llega en papel, en catalán. **No escribas nunca el nombre del colegio, del niño ni datos personales en ningún archivo: el repositorio y la web son públicos.**
-- Cuando el usuario mande el menú de un mes nuevo, guárdalo en `menus/AAAA-MM.json` con el mismo formato que `menus/2026-11.json`, traducido al castellano.
+- Cuando el usuario mande el menú de un mes nuevo, guárdalo en `menus/AAAA-MM.json` con el mismo formato que `menus/2026-12.json`, **en catalán, tal como viene** (el usuario lo prefiere así; no lo traduzcas). Al planificar, entiende los platos en catalán con normalidad.
