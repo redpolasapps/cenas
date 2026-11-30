@@ -1,0 +1,22 @@
+{
+ "mes": "2026-12",
+ "fuente": "Menú del comedor (catalán), traducido",
+ "notas": "Acompañan agua y pan. Vacaciones de Navidad a partir del 22 de diciembre.",
+ "dias": {
+  "2026-12-01": { "platos": ["Escudella con fideos integrales", "Butifarra con cebolla y tomate", "Lechuga y pimiento rojo", "Fruta de temporada"] },
+  "2026-12-02": { "platos": ["Judías verdes a la italiana", "Tortilla de patatas", "Tomate aliñado", "Fruta de temporada"] },
+  "2026-12-03": { "platos": ["Crema de zanahoria con aceite de albahaca", "Tallarines a la boloñesa vegetal con mozzarella", "Lechuga y cebolla", "Yogur"] },
+  "2026-12-04": { "platos": ["Arroz con samfaina", "Merluza en salsa verde", "Ensalada de brotes", "Fruta de temporada"] },
+  "2026-12-07": { "platos": [], "nota": "Festivo" },
+  "2026-12-08": { "platos": [], "nota": "Festivo" },
+  "2026-12-09": { "platos": ["Lentejas estofadas", "Croquetas de jamón", "Ensalada de zanahoria rallada, aceitunas verdes y maíz", "Fruta de temporada"] },
+  "2026-12-10": { "platos": ["Macarrones con bechamel", "Pollo al horno", "Ensalada de lechuga y tomate", "Fruta de temporada"] },
+  "2026-12-11": { "platos": ["Arroz tres delicias (guisantes, maíz y zanahoria)", "Rape a la bilbaína", "Tomate aliñado", "Yogur"] },
+  "2026-12-14": { "platos": ["Crema de calabacín", "Secreto de cerdo al horno", "Lechuga, tomate y aceitunas", "Fruta de temporada"] },
+  "2026-12-15": { "platos": ["Alubias con arroz integral", "Tortilla de patatas", "Lechuga y espárragos", "Yogur"] },
+  "2026-12-16": { "platos": ["Arroz a la cazuela con verduras", "Abadejo a la llauna", "Lechuga y pimiento rojo", "Fruta de temporada"] },
+  "2026-12-17": { "platos": ["Escudella con fideos integrales", "Hamburguesa de pavo con cebolla caramelizada", "Fruta de temporada"] },
+  "2026-12-18": { "platos": ["Judías verdes con patatas", "Pizza de jamón, tomate y queso", "Fruta de temporada"] },
+  "2026-12-21": { "platos": ["Crema de calabaza y boniato con picatostes integrales", "Pollo asado a la catalana (orejones y pasas)", "Patatas asadas", "Postres de Navidad"], "nota": "Menú especial de Navidad" }
+ }
+}
