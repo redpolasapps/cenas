@@ -1,0 +1,566 @@
+{
+ "fecha": "2026-11-30",
+ "hoy": {
+  "cole": {
+   "platos": [
+    "Lentejas con verduras (cebolla y pimiento)",
+    "Calamares a la andaluza",
+    "Lechuga y maíz",
+    "Fruta de temporada"
+   ]
+  },
+  "consejo": "Hoy ha comido lentejas y calamares a la andaluza (legumbre, pescado y algo de fritura): para cenar, huevo o carne blanca, mucha verdura y poco hidrato. Falta el menú de diciembre: hay que pasárselo al agente.",
+  "explicacion": "Al mediodía ha comido lentejas con verduras y calamares rebozados, así que la legumbre y el pescado de hoy ya están cubiertos. Es lunes y solo tengo el menú de hoy para esta semana (falta el de diciembre), así que las cenas van a lo que falta hoy: huevo y pollo o pavo con mucha verdura y poco frito. Hay un revuelto súper rápido, una crema de brócoli con pollo, escalopines de pavo en air fryer y croquetas al horno para el peque, un oyakodon japonés y unas supremas con setas de capricho.",
+  "cenas": [
+   {
+    "id": "revuelto-calabacin-maiz-tostada-rapido",
+    "titulo": "Revuelto de calabacín y maíz",
+    "subtitulo": "Con tostada integral fina",
+    "cocina": "Casera",
+    "imagen": "tortilla",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": true,
+    "tiempo": 12,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 35,
+     "hidratos": 15
+    },
+    "porque": "Al mediodía hubo legumbre y pescado: huevo y verdura para cerrar un lunes cansado en 12 minutos.",
+    "truco": "Que él eche el maíz a la sartén y lo remueva contigo.",
+    "etiquetas": [
+     "Huevo",
+     "Sartén",
+     "Rápida"
+    ],
+    "guia": "Súper rápida (máx. 5 pasos): calabacín en dados pequeños salteado 5 min con un poco de aceite, maíz de lata escurrido, 5 huevos batidos con una pizca de sal; revuelto jugoso a fuego suave. Una tostada fina de pan integral por persona.",
+    "busqueda_foto": "zucchini scrambled eggs"
+   },
+   {
+    "id": "escalopines-pavo-airfryer-ensalada",
+    "titulo": "Escalopines de pavo crujientes en air fryer",
+    "subtitulo": "Con ensalada de tomate y pepino",
+    "cocina": "Casera",
+    "imagen": "pollo-horno",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": true,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 45,
+     "proteina": 40,
+     "hidratos": 15
+    },
+    "porque": "Carne blanca ligera, sin freír, que compensa la legumbre y el rebozado del mediodía.",
+    "truco": "Córtale el escalopín en tiras para mojar en un poco de tomate triturado.",
+    "etiquetas": [
+     "Carne blanca",
+     "Air fryer"
+    ],
+    "guia": "Filetes finos de pechuga de pavo rebozados en huevo y pan rallado con un poco de queso rallado; air fryer a 190 °C 10–12 min, dándoles la vuelta a mitad, con un chorrito de aceite en spray. Ensalada de tomate pelado en dados y pepino sin piel, aliñada suave.",
+    "busqueda_foto": "breaded turkey cutlet salad"
+   },
+   {
+    "id": "crema-brocoli-pollo-desmigado",
+    "titulo": "Crema de brócoli con pollo desmigado",
+    "subtitulo": "Con un hilo de aceite y queso rallado",
+    "cocina": "Casera",
+    "imagen": "crema",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 60,
+     "proteina": 30,
+     "hidratos": 10
+    },
+    "porque": "Mucha verdura y proteína magra, poco hidrato: ideal después de lentejas.",
+    "truco": "Sírvele la crema en taza y que él ponga el pollo y el queso por encima.",
+    "etiquetas": [
+     "Verdura",
+     "Carne blanca",
+     "Olla"
+    ],
+    "guia": "Brócoli, puerro y una patata pequeña cocidos en caldo suave, triturados con un quesito; pechuga de pollo cocida en el mismo caldo y desmigada por encima; un poco de queso rallado.",
+    "busqueda_foto": "broccoli cream soup chicken"
+   },
+   {
+    "id": "croquetas-pollo-puerro-horno",
+    "titulo": "Croquetas de pollo y puerro al horno",
+    "subtitulo": "Con bastones de zanahoria y pepino",
+    "cocina": "Casera",
+    "imagen": "generico",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 40,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 40,
+     "proteina": 30,
+     "hidratos": 30
+    },
+    "porque": "Formato que el peque se come seguro, con verdura escondida y horneado en vez de frito.",
+    "truco": "Que te ayude a pasarlas por el pan rallado y a contarlas en la bandeja.",
+    "etiquetas": [
+     "Carne blanca",
+     "Horno"
+    ],
+    "guia": "Bechamel espesa con leche, harina y aceite, con pechuga de pollo cocida picada muy fina y puerro pochado muy picado; enfriar, formar croquetas, rebozar en huevo y pan rallado, pincelar con aceite y hornear a 200 °C arriba y abajo 15–18 min. Si no hay tiempo de enfriar, usar masa de la nevera. Acompañar con bastones de zanahoria y pepino.",
+    "busqueda_foto": "chicken croquettes baked"
+   },
+   {
+    "id": "oyakodon-pollo-huevo-suave",
+    "titulo": "Oyakodon suave",
+    "subtitulo": "Pollo y huevo sobre arroz, a la japonesa",
+    "cocina": "Japonesa",
+    "imagen": "arroz",
+    "peques": false,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 30,
+     "proteina": 40,
+     "hidratos": 30
+    },
+    "porque": "Pollo y huevo como proteína, con cebolla y guisantes; el toque japonés de la semana.",
+    "truco": "Pon su ración en un bol pequeño con los guisantes alrededor como un dibujo.",
+    "etiquetas": [
+     "Carne blanca",
+     "Huevo",
+     "Sartén"
+    ],
+    "guia": "Contramuslo de pollo deshuesado en dados pequeños cocido en sartén con cebolla en juliana fina, un poco de caldo, salsa de soja baja en sal y una cucharadita de azúcar (sin mirin si no hay); se cuaja encima con huevo batido tapado 2 min, con guisantes. Sobre poca cantidad de arroz blanco. Nada de picante.",
+    "busqueda_foto": "oyakodon chicken egg rice bowl"
+   },
+   {
+    "id": "supremas-pollo-salsa-setas-pure-coliflor",
+    "titulo": "Supremas de pollo con salsa de setas",
+    "subtitulo": "Sobre puré de coliflor y un toque de tomillo",
+    "cocina": "Mediterránea",
+    "imagen": "pollo-horno",
+    "peques": false,
+    "healthy": false,
+    "gourmet": true,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 50,
+    "dificultad": "Media",
+    "raciones": 3,
+    "plato": {
+     "verdura": 40,
+     "proteina": 45,
+     "hidratos": 15
+    },
+    "porque": "Una cena de capricho con carne blanca y verdura, ligera en hidratos.",
+    "truco": "Sírvele el pollo en tiras con el puré y la salsa aparte para que moje si quiere.",
+    "etiquetas": [
+     "Carne blanca",
+     "Horno",
+     "Sartén"
+    ],
+    "guia": "Pechugas de pollo con piel (supremas) doradas en sartén por el lado de la piel y terminadas al horno a 190 °C 15 min; salsa con champiñones y setas variadas salteadas con chalota, un chorrito de vino blanco reducido y un poco de nata ligera; puré de coliflor cocida con un poco de mantequilla y leche. Emplatado: puré, pollo cortado en láminas, salsa y tomillo.",
+    "busqueda_foto": "chicken breast mushroom sauce"
+   }
+  ]
+ },
+ "finde": {
+  "fechas": "Sábado 5 y domingo 6 de diciembre",
+  "hasta": "2026-12-06",
+  "comidas": [
+   {
+    "dia": "Sábado",
+    "momento": "Comida",
+    "fecha": "2026-12-05",
+    "opciones": [
+     {
+      "id": "pollo-ajillo-suave-patatas",
+      "titulo": "Pollo al ajillo suave",
+      "subtitulo": "Con patatas al horno y pimiento",
+      "cocina": "Española",
+      "imagen": "pollo-horno",
+      "peques": false,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 45,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 40,
+       "hidratos": 30
+      },
+      "porque": "Un clásico de sábado, sin picante y con el ajo suave.",
+      "truco": "Deshuesa y corta su parte en trocitos y sírvele las patatas aparte.",
+      "etiquetas": [
+       "Carne blanca",
+       "Sartén",
+       "Horno"
+      ],
+      "guia": "Contramuslos deshuesados en trozos dorados en cazuela con ajos enteros sin dorar demasiado, laurel, un chorrito de vino blanco y caldo; patatas en gajos y pimiento rojo al horno a 200 °C. Sin guindilla.",
+      "busqueda_foto": "garlic chicken potatoes"
+     },
+     {
+      "id": "lasana-carne-verdura-escondida",
+      "titulo": "Lasaña de carne con verdura escondida",
+      "subtitulo": "Con zanahoria y calabacín en la salsa",
+      "cocina": "Italiana",
+      "imagen": "pasta",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 60,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 35,
+       "hidratos": 35
+      },
+      "porque": "La lasaña la come todo el mundo y lleva verdura sin que se note.",
+      "truco": "Que él ponga la última capa de queso antes de meterla al horno.",
+      "etiquetas": [
+       "Carne",
+       "Horno",
+       "Pasta"
+      ],
+      "guia": "Boloñesa de carne picada mixta con zanahoria y calabacín rallados muy finos y tomate triturado; placas de lasaña precocidas, bechamel ligera y mozzarella; horno a 190 °C 30 min.",
+      "busqueda_foto": "beef lasagna"
+     },
+     {
+      "id": "arroz-meloso-rape-langostinos",
+      "titulo": "Arroz meloso de rape y langostinos",
+      "subtitulo": "Con sofrito de tomate y un toque de azafrán",
+      "cocina": "Española",
+      "imagen": "arroz",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 55,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 40,
+       "hidratos": 35
+      },
+      "porque": "Arroz de capricho para el sábado, con pescado sin espinas.",
+      "truco": "Pela sus langostinos y quita cualquier hueso del rape antes de servirle.",
+      "etiquetas": [
+       "Pescado",
+       "Marisco",
+       "Arroz"
+      ],
+      "guia": "Sofrito de cebolla, pimiento y tomate rallado; arroz bomba nacarado, fumet de pescado (puede ser de brik) con azafrán, rape en dados sin espinas y langostinos pelados añadidos al final; textura melosa, reposo 3 min.",
+      "busqueda_foto": "creamy seafood rice"
+     }
+    ]
+   },
+   {
+    "dia": "Sábado",
+    "momento": "Cena",
+    "fecha": "2026-12-05",
+    "opciones": [
+     {
+      "id": "pizza-pollo-barbacoa-maiz",
+      "titulo": "Pizza de pollo barbacoa y maíz",
+      "subtitulo": "Con cebolla y mozzarella",
+      "cocina": "Americana",
+      "imagen": "pizza",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 20,
+       "proteina": 35,
+       "hidratos": 45
+      },
+      "porque": "Noche de pizza casera para el sábado, con proteína y algo de verdura.",
+      "truco": "Que él reparta el maíz y el queso sobre la masa.",
+      "etiquetas": [
+       "Carne blanca",
+       "Horno"
+      ],
+      "guia": "Masa de pizza comprada, base de tomate con un poco de salsa barbacoa suave, pollo cocinado desmigado, cebolla en juliana fina, maíz y mozzarella; horno a 220 °C 12–15 min.",
+      "busqueda_foto": "bbq chicken pizza"
+     },
+     {
+      "id": "coca-recapte-verduras-asadas",
+      "titulo": "Coca de recapte",
+      "subtitulo": "Coca catalana de verduras asadas y atún",
+      "cocina": "Española",
+      "imagen": "pizza",
+      "peques": false,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 45,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 50,
+       "proteina": 20,
+       "hidratos": 30
+      },
+      "porque": "Un clásico catalán ligero, con mucha verdura asada.",
+      "truco": "Córtale una tira estrecha y ponle el atún por encima a su gusto.",
+      "etiquetas": [
+       "Verdura",
+       "Horno",
+       "Pescado"
+      ],
+      "guia": "Masa de coca o de pizza estirada fina; encima escalivada de pimiento rojo, berenjena y cebolla en tiras (asadas antes o de bote), con un poco de atún en aceite; horno a 220 °C 15–18 min y un hilo de aceite al salir.",
+      "busqueda_foto": "coca de recapte catalan flatbread"
+     },
+     {
+      "id": "magret-pato-naranja-pure-boniato",
+      "titulo": "Magret de pato con salsa de naranja",
+      "subtitulo": "Sobre puré de boniato",
+      "cocina": "Mediterránea",
+      "imagen": "generico",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 45,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 40,
+       "hidratos": 35
+      },
+      "porque": "Capricho de sábado noche con un buen producto y una salsa sencilla.",
+      "truco": "Corta su parte muy fina, bien hecha, con el puré y la salsa aparte.",
+      "etiquetas": [
+       "Carne",
+       "Sartén"
+      ],
+      "guia": "Magret con la grasa marcada en rombos, a la sartén por el lado de la grasa a fuego medio 8 min y 3–4 min por el otro, reposo y en láminas; salsa de zumo de naranja reducido con un poco de miel y caldo; puré de boniato asado con un poco de mantequilla.",
+      "busqueda_foto": "duck breast orange sauce"
+     }
+    ]
+   },
+   {
+    "dia": "Domingo",
+    "momento": "Comida",
+    "fecha": "2026-12-06",
+    "opciones": [
+     {
+      "id": "fideos-cazuela-costilla",
+      "titulo": "Fideos a la cazuela con costilla",
+      "subtitulo": "Con sofrito y un poco de alioli suave aparte",
+      "cocina": "Española",
+      "imagen": "pasta",
+      "peques": false,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 55,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 35,
+       "hidratos": 40
+      },
+      "porque": "Un guiso de cuchara catalán de domingo.",
+      "truco": "Retira los huesos de su ración y sírvesela con la costilla deshuesada en trocitos.",
+      "etiquetas": [
+       "Carne",
+       "Olla",
+       "Pasta"
+      ],
+      "guia": "Costilla de cerdo en trozos dorada en cazuela, sofrito de cebolla, pimiento y tomate, caldo, fideo grueso cocido en el caldo hasta meloso; un poco de pimentón dulce. Alioli suave aparte para los adultos.",
+      "busqueda_foto": "fideos a la cazuela"
+     },
+     {
+      "id": "macarrones-tomate-atun-gratinados",
+      "titulo": "Macarrones con tomate y atún gratinados",
+      "subtitulo": "Con zanahoria rallada en la salsa",
+      "cocina": "Italiana",
+      "imagen": "pasta",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 30,
+       "hidratos": 45
+      },
+      "porque": "Los macarrones gratinados son un acierto seguro para el peque.",
+      "truco": "Que él espolvoree el queso antes de gratinar.",
+      "etiquetas": [
+       "Pescado",
+       "Pasta",
+       "Horno"
+      ],
+      "guia": "Macarrones cocidos, salsa de tomate con cebolla y zanahoria pochadas y trituradas, atún en conserva escurrido, queso rallado por encima y gratinado a 220 °C 8–10 min.",
+      "busqueda_foto": "tuna pasta bake"
+     },
+     {
+      "id": "paletilla-cordero-horno-patatas-romero",
+      "titulo": "Paletilla de cordero al horno",
+      "subtitulo": "Con patatas, cebolla y romero",
+      "cocina": "Española",
+      "imagen": "generico",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 60,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 45,
+       "hidratos": 30
+      },
+      "porque": "El asado de domingo, tierno y sencillo.",
+      "truco": "Sírvele la carne bien deshuesada en trocitos con patatas y su jugo.",
+      "etiquetas": [
+       "Carne",
+       "Horno"
+      ],
+      "guia": "Paletilla de cordero lechal sobre cama de patatas en rodajas y cebolla, con ajo, romero, aceite, vino blanco y agua; horno a 180 °C unos 60 min regando y dando la vuelta a mitad, último toque a 210 °C para dorar.",
+      "busqueda_foto": "roast lamb shoulder potatoes"
+     }
+    ]
+   },
+   {
+    "dia": "Domingo",
+    "momento": "Cena",
+    "fecha": "2026-12-06",
+    "opciones": [
+     {
+      "id": "crema-champinones-picatostes",
+      "titulo": "Crema de champiñones",
+      "subtitulo": "Con picatostes al horno",
+      "cocina": "Casera",
+      "imagen": "crema",
+      "peques": false,
+      "healthy": true,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 30,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 60,
+       "proteina": 20,
+       "hidratos": 20
+      },
+      "porque": "Cena de domingo suave y caliente después del asado.",
+      "truco": "Que él eche los picatostes justo antes de comérsela.",
+      "etiquetas": [
+       "Verdura",
+       "Olla"
+      ],
+      "guia": "Champiñones laminados con puerro y una patata pequeña pochados, caldo de verduras, triturado con un chorrito de leche; picatostes de pan en dados con un poco de aceite al horno a 200 °C 6–8 min.",
+      "busqueda_foto": "mushroom cream soup croutons"
+     },
+     {
+      "id": "mini-hamburguesas-pavo-boniato",
+      "titulo": "Mini hamburguesas de pavo",
+      "subtitulo": "Con bastones de boniato al horno",
+      "cocina": "Americana",
+      "imagen": "hamburguesa",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 40,
+       "hidratos": 35
+      },
+      "porque": "Hamburguesitas a su medida, con carne blanca.",
+      "truco": "Monta la suya como un mini bocadillo con un poco de lechuga y tomate en rodajas.",
+      "etiquetas": [
+       "Carne blanca",
+       "Horno",
+       "Sartén"
+      ],
+      "guia": "Carne picada de pavo con un poco de cebolla rallada y pan rallado, mini hamburguesas a la plancha 3–4 min por lado; boniato en bastones al horno a 200 °C 25 min; panecillos pequeños, lechuga y tomate.",
+      "busqueda_foto": "turkey sliders sweet potato fries"
+     },
+     {
+      "id": "raviolis-setas-salsa-parmesano",
+      "titulo": "Raviolis de setas con salsa de parmesano",
+      "subtitulo": "Con champiñones salteados y un toque de tomillo",
+      "cocina": "Italiana",
+      "imagen": "pasta",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 30,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 30,
+       "hidratos": 45
+      },
+      "porque": "Capricho italiano fácil para cerrar el fin de semana.",
+      "truco": "Sírvele los raviolis con un poco de mantequilla y queso, sin la salsa si no le gusta.",
+      "etiquetas": [
+       "Pasta",
+       "Sartén"
+      ],
+      "guia": "Raviolis frescos de setas comprados, cocidos 3–4 min; salsa de nata ligera reducida con parmesano rallado y pimienta suave para adultos; setas laminadas salteadas por encima y tomillo.",
+      "busqueda_foto": "mushroom ravioli parmesan sauce"
+     }
+    ]
+   }
+  ]
+ }
+}
