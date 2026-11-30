@@ -41,8 +41,8 @@ window.MENU_DATA = {
      "Sartén",
      "Rápida"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/35672963/pexels-photo-35672963.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "1 calabacín mediano (250 g)",
@@ -226,8 +226,8 @@ window.MENU_DATA = {
      "Carne blanca",
      "Olla"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/5644944/pexels-photo-5644944.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "350 g de brócoli",
@@ -829,8 +829,8 @@ window.MENU_DATA = {
        "Horno",
        "Pasta"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/5949900/pexels-photo-5949900.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "400 g de carne picada mixta (ternera y cerdo)",
@@ -942,8 +942,8 @@ window.MENU_DATA = {
        "Marisco",
        "Arroz"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/32629172/pexels-photo-32629172.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "250 g de arroz bomba",
@@ -1480,8 +1480,8 @@ window.MENU_DATA = {
        "Pasta",
        "Horno"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/11889305/pexels-photo-11889305.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "250 g de macarrones",
@@ -1906,8 +1906,8 @@ window.MENU_DATA = {
        "Pasta",
        "Sartén"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/33474122/pexels-photo-33474122.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "300 g de raviolis frescos de setas",
