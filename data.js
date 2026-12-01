@@ -1,319 +1,214 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-11-30T06:10:22+01:00",
- "plan": "2026-11-30.json",
+ "actualizado": "2026-12-01T05:51:50+01:00",
+ "plan": "2026-12-01.json",
  "hoy": {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "cole": {
    "platos": [
-    "Lentejas con verduras (cebolla y pimiento)",
-    "Calamares a la andaluza",
-    "Lechuga y maíz",
-    "Fruta de temporada"
+    "Escudella amb fideu integral",
+    "Botifarra amb ceba i tomàquet",
+    "Enciam i pebrot vermell",
+    "Fruita de temporada"
    ]
   },
-  "consejo": "Hoy ha comido lentejas y calamares a la andaluza (legumbre, pescado y algo de fritura): para cenar, huevo o carne blanca, mucha verdura y poco hidrato. Falta el menú de diciembre: hay que pasárselo al agente.",
-  "explicacion": "Al mediodía ha comido lentejas con verduras y calamares rebozados, así que la legumbre y el pescado de hoy ya están cubiertos. Es lunes y solo tengo el menú de hoy para esta semana (falta el de diciembre), así que las cenas van a lo que falta hoy: huevo y pollo o pavo con mucha verdura y poco frito. Hay un revuelto súper rápido, una crema de brócoli con pollo, escalopines de pavo en air fryer y croquetas al horno para el peque, un oyakodon japonés y unas supremas con setas de capricho.",
+  "consejo": "Al mediodía ha comido escudella con fideos y butifarra (carne y bastante hidrato): esta noche mejor pescado, huevo o legumbre, con mucha verdura y poco hidrato.",
+  "explicacion": "Hoy en el cole ha tocado escudella con fideos y butifarra, así que la carne ya está cubierta y las cenas tiran de pescado, huevo y legumbre. La semana lleva 1 de legumbre, 1 de pescado y 1 de carne roja; en el cole aún vienen tortilla el miércoles y merluza el viernes, así que conviene sumar legumbre y pescado en casa. Dos cenas son healthy (gallo al horno y huevos rellenos de atún) y hay nuggets de garbanzo en la air fryer para el peque.",
   "cenas": [
    {
-    "id": "revuelto-calabacin-maiz-tostada-rapido",
-    "titulo": "Revuelto de calabacín y maíz",
-    "subtitulo": "Con tostada integral fina",
-    "cocina": "Casera",
-    "imagen": "tortilla",
+    "id": "gallo-horno-calabacin-tomate",
+    "titulo": "Gallo al horno con calabacín y tomate",
+    "subtitulo": "Sobre cama de verduras laminadas",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
     "peques": false,
     "healthy": true,
     "gourmet": false,
     "airfryer": false,
-    "rapida": true,
-    "tiempo": 12,
+    "rapida": false,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 50,
-     "proteina": 35,
-     "hidratos": 15
+     "verdura": 55,
+     "proteina": 40,
+     "hidratos": 5
     },
-    "porque": "Al mediodía hubo legumbre y pescado: huevo y verdura para cerrar un lunes cansado en 12 minutos.",
-    "truco": "Que él eche el maíz a la sartén y lo remueva contigo.",
+    "porque": "Pescado blanco ligero y sin hidrato para compensar la escudella con fideos y la butifarra del mediodía.",
+    "truco": "Sírvele el filete ya desmigado sobre el calabacín, con un hilo de aceite y unas gotas de limón.",
     "etiquetas": [
-     "Huevo",
-     "Sartén",
-     "Rápida"
+     "Pescado",
+     "Horno"
     ],
-    "foto": "https://images.pexels.com/photos/35672963/pexels-photo-35672963.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "https://images.unsplash.com/photo-1592320653519-2516280983b2?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YmFrZWQlMjBmaXNoJTIwZmlsbGV0JTIwenVjY2hpbmklMjB0b21hdG98ZW58MXwwfHx8MTc5NjEwMDY0MXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Hanna Balan / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "1 calabacín mediano (250 g)",
-     "1 lata pequeña de maíz dulce escurrido (140 g)",
-     "5 huevos M",
-     "2 cucharadas de aceite de oliva (20 ml)",
-     "1 pizca de sal",
-     "3 rebanadas finas de pan integral (90 g)"
+     "400 g de filetes de gallo limpios y sin espinas",
+     "1 calabacín mediano (200 g)",
+     "2 tomates maduros (250 g)",
+     "1 cebolla tierna pequeña (100 g)",
+     "1 diente de ajo (5 g)",
+     "3 cucharadas (45 ml) de aceite de oliva virgen extra",
+     "1 cucharada de perejil fresco picado",
+     "1/2 limón (jugo)",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
+      "icono": "horno",
+      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar muy bien el calabacín, los tomates y la cebolla tierna."
+     },
+     {
       "icono": "cortar",
-      "texto": "Lavar el calabacín y cortarlo en dados muy pequeños de medio centímetro. Batir en un bol grande los 5 huevos con una pizca ligera de sal.",
+      "texto": "Cortar el calabacín, los tomates y la cebolla tierna en rodajas muy finas (de unos 3-4 mm). Picar el diente de ajo muy finito.",
       "usa": [
-       "1 calabacín mediano (250 g)",
-       "5 huevos M",
+       "1 calabacín mediano (200 g)",
+       "2 tomates maduros (250 g)",
+       "1 cebolla tierna pequeña (100 g)",
+       "1 diente de ajo (5 g)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En una fuente grande apta para horno, colocar las rodajas de verdura haciendo capas (cama de verduras). Añadir 2 cucharadas de aceite de oliva y una pizca de sal.",
+      "usa": [
+       "2 cucharadas (30 ml) de aceite de oliva virgen extra",
        "1 pizca de sal"
       ]
      },
      {
-      "icono": "sarten",
-      "texto": "Poner una sartén grande a fuego medio con 2 cucharadas de aceite de oliva. Añadir los dados de calabacín y pochar (cocinar suavemente hasta que esté tierno y transparente) durante 5 minutos moviendo con una cuchara de madera.",
-      "usa": [
-       "2 cucharadas de aceite de oliva (20 ml)",
-       "1 calabacín mediano (250 g)"
-      ],
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Sabrás que el calabacín está listo cuando al pincharlo con un tenedor esté blandito."
+      "icono": "horno",
+      "texto": "Meter la fuente con las verduras al horno a 200 °C durante 10 minutos para que empiecen a ablandarse.",
+      "min": 10,
+      "consejo": "Saber si están listas: la cebolla y el calabacín se verán algo transparentes y tiernos."
      },
      {
-      "icono": "sarten",
-      "texto": "Agregar los 140 g de maíz dulce escurrido a la sartén junto con el calabacín y remover bien durante 1 minuto a fuego medio para que coja temperatura.",
+      "icono": "mezclar",
+      "texto": "Sacar la fuente del horno con cuidado de no quemarte. Colocar los filetes de gallo bien extendidos sobre la cama de verduras, espolvorear el ajo picado, el perejil fresco, el jugo de medio limón y la cucharada restante de aceite de oliva por encima.",
       "usa": [
-       "1 lata pequeña de maíz dulce escurrido (140 g)"
-      ],
-      "fuego": "medio",
-      "min": 1
+       "400 g de filetes de gallo limpios y sin espinas",
+       "1 cucharada de perejil fresco picado",
+       "1/2 limón (jugo)",
+       "1 cucharada (15 ml) de aceite de oliva virgen extra"
+      ]
      },
      {
-      "icono": "sarten",
-      "texto": "Bajar el fuego a suave, verter los 5 huevos batidos y remover despacio y sin parar con una espátula durante 2 minutos hasta que el huevo esté cuajado pero jugoso. Al mismo tiempo, tostar las 3 rebanadas de pan integral en tostadora.",
-      "usa": [
-       "5 huevos M",
-       "3 rebanadas finas de pan integral (90 g)"
-      ],
-      "fuego": "suave",
-      "min": 2,
-      "consejo": "Retira la sartén del fuego un poco antes de que parezca seco totalmente, ya que con el calor residual terminará de hacerse."
+      "icono": "horno",
+      "texto": "Volver a meter la fuente al horno a 200 °C y hornear todo junto durante 10-12 minutos.",
+      "min": 11,
+      "consejo": "El pescado estará listo cuando su carne se vuelva completamente blanca y opaca, separándose fácil con un tenedor."
      },
      {
       "icono": "emplatar",
-      "texto": "Servir el revuelto jugoso repartido en 3 platos, acompañado de una tostada fina de pan integral por ración. Dejar enfriar un par de minutos la ración del niño de 4 años para que no se queme."
+      "texto": "Servir los raciones en los platos. Para el niño de 4 años, desmigar su filete de gallo asegurándote de que no quede ninguna espina y servirlo sobre su ración de calabacín y tomate con unas gotas de limón y un hilo de aceite."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@fu_psi?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "escalopines-pavo-airfryer-ensalada",
-    "titulo": "Escalopines de pavo crujientes en air fryer",
-    "subtitulo": "Con ensalada de tomate y pepino",
-    "cocina": "Casera",
-    "imagen": "pollo-horno",
+    "id": "huevos-rellenos-atun-ensalada-pimiento",
+    "titulo": "Huevos rellenos de atún",
+    "subtitulo": "Con ensalada de pimiento asado y lechuga",
+    "cocina": "Española",
+    "imagen": "tortilla",
     "peques": true,
-    "healthy": false,
+    "healthy": true,
     "gourmet": false,
-    "airfryer": true,
+    "airfryer": false,
     "rapida": false,
     "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
      "verdura": 45,
-     "proteina": 40,
-     "hidratos": 15
+     "proteina": 50,
+     "hidratos": 5
     },
-    "porque": "Carne blanca ligera, sin freír, que compensa la legumbre y el rebozado del mediodía.",
-    "truco": "Córtale el escalopín en tiras para mojar en un poco de tomate triturado.",
+    "porque": "Huevo y pescado azul en una cena fresca y sin hidrato, justo lo que pide un mediodía de sopa con fideos y carne.",
+    "truco": "Que él rellene los huevos con una cucharilla y les ponga encima un poco de yema rallada.",
     "etiquetas": [
-     "Carne blanca",
-     "Air fryer"
-    ],
-    "foto": "",
-    "fotoCredito": "",
-    "fotosUrl": "",
-    "ingredientes": [
-     "400 g de filetes finos de pechuga de pavo",
-     "2 huevos M",
-     "80 g de pan rallado",
-     "30 g de queso rallado",
-     "1 pizca de sal",
-     "5 ml de aceite de oliva en spray",
-     "2 tomates medianos maduros (300 g)",
-     "1 pepino pequeño (150 g)",
-     "1 cucharada de aceite de oliva virgen extra (10 ml)",
-     "3 cucharadas de tomate triturado (45 g)"
-    ],
-    "pasos": [
-     {
-      "icono": "airfryer",
-      "texto": "Precalentar la freidora de aire (air fryer) a 190 °C durante 3 minutos. En un plato hondo batir los 2 huevos con una pizca de sal, y en otro plato hondo mezclar los 80 g de pan rallado con los 30 g de queso rallado.",
-      "usa": [
-       "2 huevos M",
-       "1 pizca de sal",
-       "80 g de pan rallado",
-       "30 g de queso rallado"
-      ],
-      "min": 3
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pasar cada uno de los filetes de pavo de 400 g primero por el huevo batido y después por la mezcla de pan rallado y queso, apretando suavemente con los dedos para que la capa quede bien pegada.",
-      "usa": [
-       "400 g de filetes finos de pechuga de pavo"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Colocar los escalopines rebozados en la cesta de la freidora de aire en una sola capa sin amontonar. Pulverizar por encima un chorrito de aceite de oliva en spray (unos 2 ml).",
-      "usa": [
-       "5 ml de aceite de oliva en spray"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Programar la freidora de aire a 190 °C durante 11 minutos en total. A los 6 minutos, abrir la cesta, dar la vuelta a los escalopines con unas pinzas, pulverizar de nuevo con el spray de aceite (3 ml) y dejar cocinar los 5 minutos restantes.",
-      "usa": [
-       "5 ml de aceite de oliva en spray"
-      ],
-      "min": 11,
-      "consejo": "Estarán hechos cuando la corteza tenga un color dorado uniforme y al cortar uno por el centro se vea la carne blanca y sin jugos rosados."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Mientras se cocina el pavo, pelar los 2 tomates y cortarlos en dados pequeños de 1 cm. Pelar el pepino por completo, cortarlo a lo largo por la mitad y luego en rodajitas finas.",
-      "usa": [
-       "2 tomates medianos maduros (300 g)",
-       "1 pepino pequeño (150 g)"
-      ],
-      "consejo": "Asegúrate de pelar bien el tomate y el pepino para que las pieles no atraganten al pequeño."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Mezclar en un bol los dados de tomate pelado y las rodajitas de pepino. Aliñar con 1 cucharada de aceite de oliva virgen extra y una pizca ligera de sal.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
-       "1 pizca de sal"
-      ]
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Servir los escalopines crujientes con la ensalada fresca. Para el niño de 4 años, cortar su escalopín en tiras finas para que las pueda coger fácilmente y mojar en las 3 cucharadas de tomate triturado.",
-      "usa": [
-       "3 cucharadas de tomate triturado (45 g)"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "crema-brocoli-pollo-desmigado",
-    "titulo": "Crema de brócoli con pollo desmigado",
-    "subtitulo": "Con un hilo de aceite y queso rallado",
-    "cocina": "Casera",
-    "imagen": "crema",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 30,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 60,
-     "proteina": 30,
-     "hidratos": 10
-    },
-    "porque": "Mucha verdura y proteína magra, poco hidrato: ideal después de lentejas.",
-    "truco": "Sírvele la crema en taza y que él ponga el pollo y el queso por encima.",
-    "etiquetas": [
-     "Verdura",
-     "Carne blanca",
+     "Huevo",
+     "Pescado",
      "Olla"
     ],
-    "foto": "https://images.pexels.com/photos/5644944/pexels-photo-5644944.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "https://images.unsplash.com/photo-1626895597772-74988e263fab?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3R1ZmZlZCUyMGVnZ3MlMjB0dW5hfGVufDF8MHx8fDE3OTYxMDA2NDJ8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Rosalie Barley / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "350 g de brócoli",
-     "1 puerro (120 g)",
-     "1 patata pequeña (100 g)",
-     "1 pechuga de pollo entera limpia sin piel ni huesos (250 g)",
-     "750 ml de caldo suave de verduras",
-     "1 quesito en porción (15 g)",
-     "1 cucharada de aceite de oliva virgen extra (10 ml)",
-     "30 g de queso rallado",
+     "6 huevos grandes",
+     "120 g de atún en aceite de oliva (escurrido, 2 latas)",
+     "2 cucharadas (30 g) de tomate frito",
+     "1 cucharada (15 g) de mayonesa o yogur natural",
+     "100 g de lechuga variada",
+     "100 g de pimiento rojo asado en tiras (de bote)",
+     "1 zanahoria mediana (80 g)",
+     "2 cucharadas (30 ml) de aceite de oliva virgen extra",
+     "1 cucharada (15 ml) de jugo de limón",
      "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Lavar el brócoli y separarlo en ramilletes. Pelar la patata y cortarla en trozos pequeños. Retirar la parte verde y las raíces del puerro, lavar la parte blanca y cortarla en rodajas finas.",
-      "usa": [
-       "350 g de brócoli",
-       "1 patata pequeña (100 g)",
-       "1 puerro (120 g)"
-      ]
-     },
-     {
       "icono": "olla",
-      "texto": "Verter los 750 ml de caldo suave de verduras en una olla mediana y calentarlo a fuego fuerte hasta que empiece a hervir.",
+      "texto": "Poner agua a hervir en una olla mediana. Cuando empiece a hervir a borbotones, introducir los huevos con cuidado con una cuchara y cocer durante 10 minutos a fuego medio.",
       "usa": [
-       "750 ml de caldo suave de verduras"
-      ],
-      "fuego": "fuerte",
-      "min": 4
-     },
-     {
-      "icono": "olla",
-      "texto": "Añadir a la olla con el caldo hirviendo el puerro en rodajas, la patata, los ramilletes de brócoli y la pechuga de pollo entera (250 g). Tapar la olla, bajar a fuego medio y dejar cocer durante 15 minutos.",
-      "usa": [
-       "1 puerro (120 g)",
-       "1 patata pequeña (100 g)",
-       "350 g de brócoli",
-       "1 pechuga de pollo entera limpia sin piel ni huesos (250 g)"
+       "6 huevos grandes"
       ],
       "fuego": "medio",
-      "min": 15,
-      "consejo": "La patata y el brócoli estarán cocidos cuando un cuchillo los atraviese casi sin hacer presión."
+      "min": 10
      },
      {
-      "icono": "olla",
-      "texto": "Con la ayuda de unas pinzas de cocina, sacar la pechuga de pollo cocida de la olla y colocarla en un plato para que pierda algo de calor."
+      "icono": "lavar",
+      "texto": "Sacar los huevos de la olla y pasarlos inmediatamente a un bol con agua muy fría durante 5 minutos para cortar la cocción. Pelarlos con cuidado.",
+      "min": 5
      },
      {
       "icono": "cortar",
-      "texto": "Desmigar la pechuga de pollo templada en hilitos muy finos usando dos tenedores. Revisar con las manos bien limpias que no quede ningún huesecillo ni trozo duro.",
+      "texto": "Cortar los huevos cocidos por la mitad a lo largo. Con una cucharilla, extraer las yemas amarillas con cuidado de no romper las claras."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol, chafar con un tenedor 5 de las yemas (reservar 1 para decorar). Añadir el atún escurrido, el tomate frito y la mayonesa o yogur. Mezclar bien hasta tener una pasta homogénea.",
       "usa": [
-       "1 pechuga de pollo entera limpia sin piel ni huesos (250 g)"
+       "120 g de atún en aceite de oliva (escurrido, 2 latas)",
+       "2 cucharadas (30 g) de tomate frito",
+       "1 cucharada (15 g) de mayonesa o yogur natural"
       ]
      },
      {
       "icono": "mezclar",
-      "texto": "Añadir a la olla con las verduras el quesito en porción (15 g), 1 cucharada de aceite de oliva virgen extra y una pizca suave de sal. Triturar todo muy bien con la batidora de mano hasta lograr una crema fina y suave sin grumos.",
+      "texto": "Lavar la lechuga y rallar la zanahoria pelada. En un bol grande, mezclar la lechuga, la zanahoria rallada y el pimiento rojo asado en tiras. Aliñar con el aceite de oliva, el jugo de limón y una pizca de sal.",
       "usa": [
-       "1 quesito en porción (15 g)",
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
+       "100 g de lechuga variada",
+       "100 g de pimiento rojo asado en tiras (de bote)",
+       "1 zanahoria mediana (80 g)",
+       "2 cucharadas (30 ml) de aceite de oliva virgen extra",
+       "1 cucharada (15 ml) de jugo de limón",
        "1 pizca de sal"
-      ],
-      "consejo": "Si la crema queda muy espesa para el niño, añade un chorrito extra de caldo caliente antes de terminar de batir."
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Servir la crema caliente en los platos. Para el niño de 4 años, poner su ración en una taza o bol divertido e invitarle a que él mismo añada el pollo desmigado y los 30 g de queso rallado por encima.",
-      "usa": [
-       "30 g de queso rallado"
-      ]
+      "texto": "Rellenar los huecos de las claras con la mezcla de atún ayudándote de dos cucharillas. Dejar que el niño de 4 años rellene su parte con una cucharilla y desmenuce la yema reservada por encima a modo de lluvia.",
+      "consejo": "Sirve la mitad de la bandeja con los huevos rellenos y la otra mitad con la ensalada colorida."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@rosiebarley?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "croquetas-pollo-puerro-horno",
-    "titulo": "Croquetas de pollo y puerro al horno",
-    "subtitulo": "Con bastones de zanahoria y pepino",
+    "id": "nuggets-garbanzo-zanahoria-airfryer",
+    "titulo": "Nuggets de garbanzo y zanahoria",
+    "subtitulo": "En air fryer, con salsa de yogur y pepino",
     "cocina": "Casera",
-    "imagen": "generico",
+    "imagen": "garbanzos",
     "peques": true,
     "healthy": false,
     "gourmet": false,
-    "airfryer": false,
+    "airfryer": true,
     "rapida": false,
-    "tiempo": 40,
+    "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
@@ -321,237 +216,331 @@ window.MENU_DATA = {
      "proteina": 30,
      "hidratos": 30
     },
-    "porque": "Formato que el peque se come seguro, con verdura escondida y horneado en vez de frito.",
-    "truco": "Que te ayude a pasarlas por el pan rallado y a contarlas en la bandeja.",
+    "porque": "Suma legumbre a la semana en un formato que al peque le encanta, sin freír.",
+    "truco": "Dale forma de estrellitas o bolitas con él y que los moje en la salsa de yogur.",
     "etiquetas": [
-     "Carne blanca",
-     "Horno"
+     "Legumbre",
+     "Air fryer"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.unsplash.com/photo-1564844536325-08c9e7f70617?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8Y2hpY2twZWElMjBudWdnZXRzfGVufDF8MHx8fDE3OTYxMDA2NDJ8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Louis Hansel / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "250 g de pechuga de pollo cocida (sin piel ni huesos)",
-     "1 puerro grande (120 g, solo la parte blanca)",
-     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "60 g de harina de trigo",
-     "400 ml de leche entera",
-     "1 pizca de sal",
-     "1 pizca de nuez moscada",
-     "2 huevos medianos",
-     "120 g de pan rallado",
-     "2 zanahorias medianas (200 g)",
-     "1 pepino mediano (200 g)"
+     "400 g de garbanzos cocidos en bote (escurridos y aclarados)",
+     "1 zanahoria mediana (100 g)",
+     "1 huevo grande",
+     "40 g de queso rallado suave",
+     "1/4 cucharadita de comino molido",
+     "80 g de pan rallado",
+     "1 pepino mediano (200 g)",
+     "1 yogur natural no edulcorado (125 g)",
+     "2 tomates medianos (250 g)",
+     "2 cucharaditas de aceite de oliva en spray (10 ml)",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
       "icono": "lavar",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar muy bien el puerro, las zanahorias y el pepino."
+      "texto": "Aclarar los garbanzos cocidos bajo el grifo en un colador y escurrir muy bien. Lavar la zanahoria, el pepino y los tomates.",
+      "usa": [
+       "400 g de garbanzos cocidos en bote (escurridos y aclarados)",
+       "1 zanahoria mediana (100 g)",
+       "1 pepino mediano (200 g)",
+       "2 tomates medianos (250 g)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pelar la zanahoria y rallarla muy fina. En un bol grande, chafar los garbanzos con un tenedor hasta tener un puré con pequeños trocitos."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Añadir al bol de los garbanzos la zanahoria rallada, el huevo, el queso rallado, el comino molido, una pizca de sal y la mitad del pan rallado (40 g). Mezclar con la mano o espátula hasta conseguir una masa moldeable.",
+      "usa": [
+       "1 huevo grande",
+       "40 g de queso rallado suave",
+       "1/4 cucharadita de comino molido",
+       "40 g de pan rallado",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Colocar los otros 40 g de pan rallado en un plato hondo. Formar porciones de masa aplastadas con las manos (o formas de estrellita/bolitas junto al niño) y pasarlas por el pan rallado para cubrir bien la superficie.",
+      "usa": [
+       "40 g de pan rallado"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalentar la freidora de aire (air fryer) a 190 °C durante 3 minutos.",
+      "min": 3
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Colocar los nuggets en la cesta de la air fryer en una sola capa sin amontonarlos (hacer dos tandas si es necesario) y pulverizar por encima con el aceite en spray.",
+      "usa": [
+       "2 cucharaditas de aceite de oliva en spray (10 ml)"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Cocinar en la freidora de aire a 190 °C durante 12-14 minutos. Abrir la cesta a mitad del tiempo (minuto 6-7) y darles la vuelta suavemente con unas pinzas para que se doren por igual.",
+      "min": 13,
+      "consejo": "Estarán hechos cuando estén doraditos y crujientes por fuera."
      },
      {
       "icono": "cortar",
-      "texto": "Picar el puerro y la pechuga de pollo cocida en trozos muy pequeñitos. Pelar y cortar las zanahorias y el pepino en bastones alargados y gruesos, seguros para el niño.",
+      "texto": "Mientras se doran, pelar el pepino. Rallar la mitad y mezclarla en un cuenco con el yogur natural para la salsa. Cortar la otra mitad del pepino y los tomates en bastones y trozos seguros (sin trozos pequeños ni duros) para acompañar.",
       "usa": [
-       "1 puerro grande (120 g, solo la parte blanca)",
-       "250 g de pechuga de pollo cocida (sin piel ni huesos)",
-       "2 zanahorias medianas (200 g)",
-       "1 pepino mediano (200 g)"
+       "1 yogur natural no edulcorado (125 g)"
       ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén, añadir 1 cucharada de aceite de oliva y pochar el puerro picado a fuego suave durante 5 minutos. Pochar: cocinar lentamente a temperatura baja hasta que la verdura esté blanda y transparente sin dorarse.",
-      "usa": [
-       "1 puerro grande (120 g, solo la parte blanca)",
-       "1 cucharada de aceite de oliva virgen extra (30 ml)"
-      ],
-      "fuego": "suave",
-      "min": 5
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir el pollo picado a la sartén junto con el puerro pochado, remover bien durante 1 minuto a fuego medio y reservar todo en un plato.",
-      "usa": [
-       "250 g de pechuga de pollo cocida (sin piel ni huesos)"
-      ],
-      "fuego": "medio",
-      "min": 1
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén, poner otra cucharada de aceite de oliva a fuego medio y añadir la harina de trigo. Remover continuamente durante 1 minuto para cocinar la harina y quitarle el sabor a crudo.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (30 ml)",
-       "60 g de harina de trigo"
-      ],
-      "fuego": "medio",
-      "min": 1
-     },
-     {
-      "icono": "sarten",
-      "texto": "Verter la leche entera poco a poco mientras se remueve sin parar con unas varillas a fuego medio hasta formar una bechamel espesa. Añadir la pizca de sal y la nuez moscada.",
-      "usa": [
-       "400 ml de leche entera",
-       "1 pizca de sal",
-       "1 pizca de nuez moscada"
-      ],
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Si salen grumos, se puede pasar la bechamel por la batidora un segundo para dejarla perfectamente fina."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Mezclar el pollo con puerro en la bechamel espesa hasta repartirlos homogéneamente. Verter la masa en una fuente plana, tapar con film transparente y dejar enfriar en la nevera hasta que esté firme."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Batir los 2 huevos medianos en un plato hondo y poner el pan rallado en otro plato amplio. sacar la masa de la nevera y formar bolitas alargadas con las manos.",
-      "usa": [
-       "2 huevos medianos",
-       "120 g de pan rallado"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pasar cada croqueta por el huevo batido y luego por el pan rallado hasta cubrirla por completo. Colocarlas sobre una bandeja de horno cubierta con papel vegetal.",
-      "usa": [
-       "2 huevos medianos",
-       "120 g de pan rallado"
-      ],
-      "consejo": "El niño de 4 años puede participar activamente ayudando a rodar las croquetas en el pan rallado y contándolas sobre la bandeja."
-     },
-     {
-      "icono": "horno",
-      "texto": "Pincelar ligeramente las croquetas por encima con 1 cucharada de aceite de oliva y hornear a 200 °C con calor arriba y abajo durante 15 minutos hasta que estén doraditas.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (30 ml)"
-      ],
-      "min": 15,
-      "consejo": "Comprobar que el exterior esté crujiente y dejar templar unos minutos antes de servir para evitar quemaduras."
      },
      {
       "icono": "emplatar",
-      "texto": "Servir las croquetas templadas acompañadas de los bastones frescos de zanahoria y pepino. Servir la ración del niño dejándolo contar sus propias croquetas en el plato.",
-      "usa": [
-       "2 zanahorias medianas (200 g)",
-       "1 pepino mediano (200 g)"
-      ]
+      "texto": "Servir los nuggets crujientes calientes en el plato junto con los bastones de verdura y el cuenco de salsa de yogur para mojar."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@louishansel?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "oyakodon-pollo-huevo-suave",
-    "titulo": "Oyakodon suave",
-    "subtitulo": "Pollo y huevo sobre arroz, a la japonesa",
+    "id": "albondigas-merluza-salsa-tomate-guisantes",
+    "titulo": "Albóndigas de merluza en salsa de tomate",
+    "subtitulo": "Con guisantes",
+    "cocina": "Española",
+    "imagen": "pescado",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 40,
+     "proteina": 40,
+     "hidratos": 20
+    },
+    "porque": "Pescado en formato albóndiga para que el peque lo coma sin protestar, con verdura en la salsa.",
+    "truco": "Tritura la cebolla y la zanahoria en la salsa para que no se vean.",
+    "etiquetas": [
+     "Pescado",
+     "Sartén"
+    ],
+    "foto": "https://images.unsplash.com/photo-1565086869529-8c7802cca7a0?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8ZmlzaCUyMG1lYXRiYWxscyUyMHRvbWF0byUyMHNhdWNlfGVufDF8MHx8fDE3OTYxMDA2NDN8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Fidel Fernando / Unsplash",
+    "fotosUrl": "",
+    "ingredientes": [
+     "400 g de merluza en filetes sin piel ni espinas",
+     "1 huevo grande",
+     "40 g de pan rallado",
+     "1 diente de ajo pequeño (2 g)",
+     "5 g de perejil fresco picado",
+     "40 g de harina de trigo",
+     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "1 cebolla mediana (150 g)",
+     "1 zanahoria grande (100 g)",
+     "400 g de tomate triturado en conserva",
+     "100 g de guisantes tiernos",
+     "1 pizca de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Lava la cebolla y la zanahoria, pélalas y córtalas en daditos muy pequeños con un cuchillo bien afilado.",
+      "usa": [
+       "1 cebolla mediana (150 g)",
+       "1 zanahoria grande (100 g)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén a fuego suave, añade una cucharada de aceite y pocha la cebolla y la zanahoria durante 8 minutos. Pochar significa cocinar despacio hasta que la verdura esté blandita y transparente sin que se queme.",
+      "usa": [
+       "1 cebolla mediana (150 g)",
+       "1 zanahoria grande (100 g)",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ],
+      "fuego": "suave",
+      "min": 8,
+      "consejo": "Usa una cuchara de madera para mover la verdura de vez en cuando."
+     },
+     {
+      "icono": "olla",
+      "texto": "Añade el tomate triturado y una pizca de sal a la sartén. Cocina a fuego suave durante 10 minutos removiendo de vez en cuando.",
+      "usa": [
+       "400 g de tomate triturado en conserva",
+       "1 pizca de sal"
+      ],
+      "fuego": "suave",
+      "min": 10
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pasa la salsa de tomate y verduras al vaso de la batidora y tritura muy bien hasta que quede fina y sin trozos visibles.",
+      "consejo": "Triturar bien la salsa ayuda a que el niño coma la verdura sin protestar."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Corta la merluza picadita con el cuchillo. En un bol grande, mezcla la merluza con el huevo, el pan rallado, el ajo muy picado y el perejil.",
+      "usa": [
+       "400 g de merluza en filetes sin piel ni espinas",
+       "1 huevo grande",
+       "40 g de pan rallado",
+       "1 diente de ajo pequeño (2 g)",
+       "5 g de perejil fresco picado"
+      ]
+     },
+     {
+      "icono": "envolver",
+      "texto": "Con las manos limpias, forma bolitas del tamaño de una nuez con la masa y pásalas por la harina de trigo quitando el exceso.",
+      "usa": [
+       "40 g de harina de trigo"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén limpia a fuego medio con dos cucharadas de aceite, dora las albóndigas 2 minutos por cada lado. No hace falta cocinarlas por dentro del todo aún.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+      ],
+      "fuego": "medio",
+      "min": 4
+     },
+     {
+      "icono": "olla",
+      "texto": "Pon la salsa triturada en una olla a fuego suave, añade las albóndigas doradas y los guisantes. Cocina todo junto tapado durante 8 minutos.",
+      "usa": [
+       "100 g de guisantes tiernos"
+      ],
+      "fuego": "suave",
+      "min": 8,
+      "consejo": "Comprueba que las albóndigas estén tiernas pinchando una con un tenedor."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve las albóndigas en los platos con abundante salsa. Para el niño de 4 años, ponle las albóndigas cortaditas por la mitad cubiertas con la salsa suave."
+     }
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@fifernando?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+   },
+   {
+    "id": "omurice-gambas-verduras",
+    "titulo": "Omurice de gambas y verduras",
+    "subtitulo": "Tortilla japonesa rellena de arroz salteado",
     "cocina": "Japonesa",
-    "imagen": "arroz",
+    "imagen": "tortilla",
     "peques": false,
     "healthy": false,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 25,
-    "dificultad": "Fácil",
+    "tiempo": 30,
+    "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 30,
-     "proteina": 40,
+     "verdura": 35,
+     "proteina": 35,
      "hidratos": 30
     },
-    "porque": "Pollo y huevo como proteína, con cebolla y guisantes; el toque japonés de la semana.",
-    "truco": "Pon su ración en un bol pequeño con los guisantes alrededor como un dibujo.",
+    "porque": "Un toque japonés fácil con huevo y marisco, y poco arroz para no repetir el hidrato del mediodía.",
+    "truco": "Dibújale una cara con kétchup encima de su tortilla.",
     "etiquetas": [
-     "Carne blanca",
      "Huevo",
+     "Marisco",
      "Sartén"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.unsplash.com/photo-1677137261161-0095c10418ef?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8b211cmljZSUyMG9tZWxldHRlJTIwcmljZXxlbnwxfDB8fHwxNzk2MTAwNjQzfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Quang Nguyen Vinh / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "350 g de contramuslo de pollo deshuesado y sin piel",
-     "1 cebolla mediana (150 g)",
-     "150 ml de caldo de pollo bajo en sal",
-     "2 cucharadas de salsa de soja baja en sal (30 ml)",
-     "1 cucharadita de azúcar (5 g)",
-     "3 huevos grandes",
-     "80 g de guisantes cocidos",
-     "200 g de arroz blanco de grano redondo",
-     "500 ml de agua",
+     "300 g de arroz blanco cocido",
+     "150 g de gambas peladas",
+     "1 cebolla pequeña (100 g)",
+     "1 zanahoria pequeña (70 g)",
+     "60 g de guisantes congelados",
+     "6 huevos grandes",
+     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "3 cucharadas de kétchup (45 g)",
+     "1 cucharadita de salsa de soja baja en sal (5 ml)",
      "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "olla",
-      "texto": "Poner el arroz blanco con el agua y una pizca de sal en una olla a fuego medio y cocer durante 15 minutos hasta que el agua se consuma y el arroz esté tierno.",
-      "usa": [
-       "200 g de arroz blanco de grano redondo",
-       "500 ml de agua",
-       "1 pizca de sal"
-      ],
-      "fuego": "medio",
-      "min": 15
-     },
-     {
       "icono": "cortar",
-      "texto": "Pelar y cortar la cebolla en juliana fina (tiras alargadas y delgadas). Cortar el contramuslo de pollo deshuesado en dados pequeñitos de tamaño bocado.",
+      "texto": "Corta la cebolla y la zanahoria peladas en dados minuciosos. Revisa las gambas peladas para confirmar que no tengan restos de cáscara ni tripa y córtalas en 3 o 4 trozos cada una.",
       "usa": [
-       "1 cebolla mediana (150 g)",
-       "350 g de contramuslo de pollo deshuesado y sin piel"
-      ],
-      "consejo": "Asegurarse de que el pollo no contenga ningún trozo de hueso o cartílago pensando en el niño."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén grande, poner el caldo de pollo bajo en sal, la salsa de soja baja en sal y la cucharadita de azúcar. Llevar a fuego medio hasta que comience a romper a hervir.",
-      "usa": [
-       "150 ml de caldo de pollo bajo en sal",
-       "2 cucharadas de salsa de soja baja en sal (30 ml)",
-       "1 cucharadita de azúcar (5 g)"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir la cebolla en juliana fina y los dados de pollo a la sartén. Cocinar a fuego medio durante 8 minutos removiendo ocasionalmente hasta que el pollo esté bien hecho por dentro.",
-      "usa": [
-       "1 cebolla mediana (150 g)",
-       "350 g de contramuslo de pollo deshuesado y sin piel"
-      ],
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Para comprobar que el pollo está listo, cortar un dado por la mitad y verificar que no quede parte rosada."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Batir los 3 huevos en un bol solo lo justo para romper las yemas, sin mezclar del todo. Incorporar los guisantes cocidos a la sartén con el pollo.",
-      "usa": [
-       "3 huevos grandes",
-       "80 g de guisantes cocidos"
+       "1 cebolla pequeña (100 g)",
+       "1 zanahoria pequeña (70 g)",
+       "150 g de gambas peladas"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "Verter el huevo batido en forma de hilo sobre el pollo y la cebolla. Tapar la sartén y cocinar a fuego suave durante 2 minutos hasta que el huevo se cuaje de forma jugosa.",
+      "texto": "Calienta una sartén amplia a fuego medio con una cucharada de aceite. Saltea la cebolla, la zanahoria, los guisantes y las gambas troceadas durante 5 minutos removiendo con frecuencia. Saltear es cocinar a fuego medio alto moviendo rápido los alimentos.",
       "usa": [
-       "3 huevos grandes"
+       "1 cebolla pequeña (100 g)",
+       "1 zanahoria pequeña (70 g)",
+       "150 g de gambas peladas",
+       "60 g de guisantes congelados",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
       ],
-      "fuego": "suave",
-      "min": 2
+      "fuego": "medio",
+      "min": 5
+     },
+     {
+      "icono": "sarten",
+      "texto": "Agrega el arroz cocido a la sartén deshaciendo los grumos, añade dos cucharadas de kétchup y la cucharadita de soja. Remueve 3 minutos hasta que todo quede bien integrado y caliente, y reserva el arroz en un plato.",
+      "usa": [
+       "300 g de arroz blanco cocido",
+       "2 cucharadas de kétchup (30 g)",
+       "1 cucharadita de salsa de soja baja en sal (5 ml)"
+      ],
+      "fuego": "medio",
+      "min": 3
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol, bate 2 huevos con una pizca muy pequeña de sal para la primera ración (repite con los demás huevos para las otras dos raciones).",
+      "usa": [
+       "6 huevos grandes",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén antiadherente mediana a fuego medio con unas gotas de aceite, vierte los huevos batidos para hacer una tortilla fina redonda tipo crepe durante 1 o 2 minutos sin darle la vuelta.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+      ],
+      "fuego": "medio",
+      "min": 4,
+      "consejo": "Haz la tortilla a fuego suave para que no se dore demasiado ni se rompa al doblarla."
+     },
+     {
+      "icono": "envolver",
+      "texto": "Pon un tercio del arroz en el centro de la tortilla y dobla los extremos sobre el arroz para envolverlo formando un paquete u óvalo."
      },
      {
       "icono": "emplatar",
-      "texto": "Repartir el arroz cocido en bols individuales. Colocar encima el guiso de pollo y huevo jugoso. Para la ración del niño de 4 años, servir en un bol pequeño colocando los guisantes alrededor haciendo una forma divertida."
+      "texto": "Pasa la tortilla rellena a cada plato con cuidado con una espátula. Decora la parte superior con un hilo de kétchup. Para el niño de 4 años, dibújale una cara sonriente con el kétchup sobre su tortilla.",
+      "usa": [
+       "1 cucharada de kétchup (15 g)"
+      ]
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@quangpraha?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "supremas-pollo-salsa-setas-pure-coliflor",
-    "titulo": "Supremas de pollo con salsa de setas",
-    "subtitulo": "Sobre puré de coliflor y un toque de tomillo",
+    "id": "salmon-hojaldre-espinacas-queso",
+    "titulo": "Salmón en hojaldre con espinacas",
+    "subtitulo": "Con crema de queso y ensalada de canónigos",
     "cocina": "Mediterránea",
-    "imagen": "pollo-horno",
+    "imagen": "pescado",
     "peques": false,
     "healthy": false,
     "gourmet": true,
@@ -561,124 +550,90 @@ window.MENU_DATA = {
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 40,
-     "proteina": 45,
-     "hidratos": 15
+     "verdura": 35,
+     "proteina": 40,
+     "hidratos": 25
     },
-    "porque": "Una cena de capricho con carne blanca y verdura, ligera en hidratos.",
-    "truco": "Sírvele el pollo en tiras con el puré y la salsa aparte para que moje si quiere.",
+    "porque": "Un capricho con pescado azul para una noche con ganas de cocinar, que completa el pescado de la semana.",
+    "truco": "Córtale una porción en tiras crujientes y sírvele las espinacas mezcladas con la crema de queso.",
     "etiquetas": [
-     "Carne blanca",
-     "Horno",
-     "Sartén"
+     "Pescado",
+     "Horno"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.unsplash.com/photo-1543392883-914cfa6f9ed4?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8c2FsbW9uJTIwd2VsbGluZ3RvbiUyMHB1ZmYlMjBwYXN0cnl8ZW58MXwwfHx8MTc5NjEwMDY0M3ww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Roni Herdyanzah / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "3 supremas de pechuga de pollo con piel (500 g)",
-     "1 cucharada de aceite de oliva virgen extra (15 ml)",
-     "400 g de coliflor en ramilletes",
-     "15 g de mantequilla",
-     "60 ml de leche entera",
-     "1 chalota (30 g)",
-     "150 g de champiñones laminados",
-     "100 g de setas variadas picadas",
-     "50 ml de vino blanco",
-     "100 ml de nata ligera para cocinar",
-     "1 pizca de sal",
-     "2 ramitas de tomillo fresco"
+     "450 g de lomo de salmón fresco sin piel ni espinas",
+     "200 g de espinacas frescas",
+     "100 g de queso crema",
+     "1 lámina de masa de hojaldre rectangular (250 g)",
+     "1 huevo grande",
+     "1/2 cucharadita de eneldo seco (1 g)",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "100 g de canónigos frescos",
+     "1 zanahoria mediana (80 g)",
+     "1 cucharada de zumo de limón (15 ml)",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "lavar",
-      "texto": "Precalentar el horno a 190 °C con calor arriba y abajo. Lavar adecuadamente la coliflor cortada en ramilletes.",
-      "usa": [
-       "400 g de coliflor en ramilletes"
-      ]
+      "icono": "horno",
+      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que se vaya calentando. Revisa muy bien con los dedos el salmón para comprobar que no tiene ninguna espina."
      },
      {
-      "icono": "olla",
-      "texto": "Poner los ramilletes de coliflor en una olla con abundante agua hirviendo y una pizca de sal. Cocer a fuego medio durante 12 minutos hasta que esté muy tierna.",
+      "icono": "sarten",
+      "texto": "Lava las espinacas frescas y ponlas en una sartén a fuego medio con una cucharada de aceite durante 3 minutos hasta que reduzcan su tamaño. Escúrrelas muy bien con un colador apretando con una cuchara para quitar toda el agua.",
       "usa": [
-       "400 g de coliflor en ramilletes",
-       "1 pizca de sal"
+       "200 g de espinacas frescas",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
       ],
       "fuego": "medio",
-      "min": 12,
-      "consejo": "La coliflor está lista cuando al pinchar el tallo con un cuchillo entra sin ninguna resistencia."
+      "min": 3,
+      "consejo": "Es importante escurrir bien las espinacas para que el hojaldre no quede blando."
      },
      {
       "icono": "mezclar",
-      "texto": "Escurrir bien la coliflor caliente y triturarla en un vaso batidor junto con la mantequilla y la leche entera hasta conseguir un puré cremoso y uniforme.",
+      "texto": "En un bol, mezcla las espinacas bien escurridas con el queso crema y el eneldo seco hasta formar una crema homogénea.",
       "usa": [
-       "400 g de coliflor en ramilletes",
-       "15 g de mantequilla",
-       "60 ml de leche entera"
+       "100 g de queso crema",
+       "1/2 cucharadita de eneldo seco (1 g)"
       ]
      },
      {
-      "icono": "sarten",
-      "texto": "Calentar el aceite de oliva en una sartén a fuego fuerte. Colocar las supremas de pollo con el lado de la piel hacia abajo y dorar durante 3 minutos sin moverlas.",
+      "icono": "envolver",
+      "texto": "Estira la lámina de hojaldre sobre papel de hornear. Reparte la mezcla de espinacas y queso en el centro, coloca encima el lomo de salmón entero y envuélvelo cerrando las esquinas. Pincela toda la superficie con huevo batido y haz unos cortes decorativos superficiales encima.",
       "usa": [
-       "3 supremas de pechuga de pollo con piel (500 g)",
-       "1 cucharada de aceite de oliva virgen extra (15 ml)"
-      ],
-      "fuego": "fuerte",
-      "min": 3
+       "1 lámina de masa de hojaldre rectangular (250 g)",
+       "450 g de lomo de salmón fresco sin piel ni espinas",
+       "1 huevo grande"
+      ]
      },
      {
       "icono": "horno",
-      "texto": "Pasar las pechugas a una bandeja de horno y hornear a 190 °C durante 15 minutos hasta que la carne esté completamente hecha por dentro pero jugosa.",
-      "usa": [
-       "3 supremas de pechuga de pollo con piel (500 g)"
-      ],
-      "min": 15
+      "texto": "Coloca el hojaldre con el papel en la bandeja del horno a media altura y hornea a 200 °C durante 25 minutos hasta que esté dorado y crujiente.",
+      "min": 25,
+      "consejo": "Sabrás que está listo cuando el hojaldre esté bien subido y con un color dorado uniforme."
      },
      {
-      "icono": "sarten",
-      "texto": "Picar la chalota muy fina. En la misma sartén del pollo a fuego medio, pochar la chalota durante 3 minutos y luego agregar los champiñones y las setas variadas durante 5 minutos más.",
+      "icono": "mezclar",
+      "texto": "Saca el hojaldre y déjalo reposar 5 minutos. Mientras tanto, prepara en un bol la ensalada mezclando los canónigos lavados con la zanahoria rallada, la cucharada de aceite restante, el limón y una pizca de sal.",
       "usa": [
-       "1 chalota (30 g)",
-       "150 g de champiñones laminados",
-       "100 g de setas variadas picadas"
+       "100 g de canónigos frescos",
+       "1 zanahoria mediana (80 g)",
+       "1 cucharada de zumo de limón (15 ml)",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)",
+       "1 pizca de sal"
       ],
-      "fuego": "medio",
-      "min": 8
-     },
-     {
-      "icono": "sarten",
-      "texto": "Verter el vino blanco sobre la mezcla de setas y dejar reducir a fuego medio durante 2 minutos para evaporar todo el alcohol de forma segura.",
-      "usa": [
-       "50ml de vino blanco"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "sarten",
-      "texto": "Agregar la nata ligera a las setas y cocinar a fuego suave durante 3 minutos removiendo ligeramente hasta tener una salsa cremosa.",
-      "usa": [
-       "100 ml de nata ligera para cocinar"
-      ],
-      "fuego": "suave",
-      "min": 3
-     },
-     {
-      "icono": "cortar",
-      "texto": "Sacar el pollo del horno, retirar la piel de la pechuga si se prefiere y cortar la carne en láminas gruesas sobre una tabla limpia.",
-      "usa": [
-       "3 supremas de pechuga de pollo con piel (500 g)"
-      ]
+      "min": 5
      },
      {
       "icono": "emplatar",
-      "texto": "Servir una base de puré de coliflor, colocar encima las láminas de pollo con la salsa de setas y hojitas de tomillo fresco. Para el niño de 4 años, servir la pechuga cortada en tiras con el puré al lado y la salsa en un cuenquito aparte para mojar.",
-      "usa": [
-       "2 ramitas de tomillo fresco"
-      ]
+      "texto": "Corta el hojaldre de salmón en porciones con un cuchillo de sierra. Para el niño de 4 años, sírvele una porción cortada en tiras anchas fáciles de coger, acompañando el salmón con la cremita de espinacas y queso."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@roniherdyanzah?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    }
   ]
  },
