@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-12-01",
+  "hoy": {
+    "cole": { "platos": ["Escudella amb fideu integral", "Botifarra amb ceba i tomàquet", "Enciam i pebrot vermell", "Fruita de temporada"] },
+    "consejo": "Al mediodía ha comido escudella con fideos y butifarra (carne y bastante hidrato): esta noche mejor pescado, huevo o legumbre, con mucha verdura y poco hidrato.",
+    "explicacion": "Hoy en el cole ha tocado escudella con fideos y butifarra, así que la carne ya está cubierta y las cenas tiran de pescado, huevo y legumbre. La semana lleva 1 de legumbre, 1 de pescado y 1 de carne roja; en el cole aún vienen tortilla el miércoles y merluza el viernes, así que conviene sumar legumbre y pescado en casa. Dos cenas son healthy (gallo al horno y huevos rellenos de atún) y hay nuggets de garbanzo en la air fryer para el peque.",
+    "cenas": [
+      {
+        "id": "gallo-horno-calabacin-tomate", "titulo": "Gallo al horno con calabacín y tomate", "subtitulo": "Sobre cama de verduras laminadas", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+        "porque": "Pescado blanco ligero y sin hidrato para compensar la escudella con fideos y la butifarra del mediodía.",
+        "truco": "Sírvele el filete ya desmigado sobre el calabacín, con un hilo de aceite y unas gotas de limón.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Filetes de gallo (o lenguado) sin espinas al horno a 200 °C unos 10–12 min sobre una cama de calabacín y tomate maduro en rodajas finas, cebolla tierna y un poco de ajo picado (suave), con aceite de oliva, perejil y limón. Las verduras van primero 10 min solas al horno.",
+        "busqueda_foto": "baked fish fillet zucchini tomato"
+      },
+      {
+        "id": "huevos-rellenos-atun-ensalada-pimiento", "titulo": "Huevos rellenos de atún", "subtitulo": "Con ensalada de pimiento asado y lechuga", "cocina": "Española", "imagen": "tortilla",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 50, "hidratos": 5 },
+        "porque": "Huevo y pescado azul en una cena fresca y sin hidrato, justo lo que pide un mediodía de sopa con fideos y carne.",
+        "truco": "Que él rellene los huevos con una cucharilla y les ponga encima un poco de yema rallada.",
+        "etiquetas": ["Huevo", "Pescado", "Olla"],
+        "guia": "Huevos cocidos 10 min, enfriados y partidos por la mitad; relleno de yema, atún en aceite escurrido, un poco de tomate frito y una cucharada de mayonesa o yogur natural. Ensalada de lechuga, pimiento rojo asado (de bote) en tiras y zanahoria rallada, aliño suave.",
+        "busqueda_foto": "stuffed eggs tuna"
+      },
+      {
+        "id": "nuggets-garbanzo-zanahoria-airfryer", "titulo": "Nuggets de garbanzo y zanahoria", "subtitulo": "En air fryer, con salsa de yogur y pepino", "cocina": "Casera", "imagen": "garbanzos",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 30, "hidratos": 30 },
+        "porque": "Suma legumbre a la semana en un formato que al peque le encanta, sin freír.",
+        "truco": "Dale forma de estrellitas o bolitas con él y que los moje en la salsa de yogur.",
+        "etiquetas": ["Legumbre", "Air fryer"],
+        "guia": "Garbanzos cocidos de bote, escurridos y triturados con zanahoria rallada, un huevo, queso rallado, un poco de comino suave y pan rallado hasta poder formar nuggets; rebozar en pan rallado, rociar con aceite en spray y air fryer a 190 °C 12–14 min, girando a mitad. Salsa de yogur natural con pepino rallado sin piel. Acompañar con bastones de pepino y tomate.",
+        "busqueda_foto": "chickpea nuggets"
+      },
+      {
+        "id": "albondigas-merluza-salsa-tomate-guisantes", "titulo": "Albóndigas de merluza en salsa de tomate", "subtitulo": "Con guisantes", "cocina": "Española", "imagen": "pescado",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Pescado en formato albóndiga para que el peque lo coma sin protestar, con verdura en la salsa.",
+        "truco": "Tritura la cebolla y la zanahoria en la salsa para que no se vean.",
+        "etiquetas": ["Pescado", "Sartén"],
+        "guia": "Merluza en filetes sin piel ni espinas (puede ser congelada) picada con huevo, pan rallado, perejil y un poco de ajo; bolitas pasadas por harina y doradas en sartén con poco aceite. Salsa de tomate triturado con cebolla y zanahoria pochadas y trituradas; las albóndigas se terminan 8 min en la salsa con guisantes.",
+        "busqueda_foto": "fish meatballs tomato sauce"
+      },
+      {
+        "id": "omurice-gambas-verduras", "titulo": "Omurice de gambas y verduras", "subtitulo": "Tortilla japonesa rellena de arroz salteado", "cocina": "Japonesa", "imagen": "tortilla",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 35, "hidratos": 30 },
+        "porque": "Un toque japonés fácil con huevo y marisco, y poco arroz para no repetir el hidrato del mediodía.",
+        "truco": "Dibújale una cara con kétchup encima de su tortilla.",
+        "etiquetas": ["Huevo", "Marisco", "Sartén"],
+        "guia": "Poco arroz cocido (ideal del día anterior) salteado con gambas peladas troceadas, zanahoria en daditos, guisantes y cebolla, con un poco de kétchup y unas gotas de salsa de soja baja en sal. Se envuelve en una tortilla fina de 2 huevos por persona hecha a fuego medio-suave. Por encima, un hilo de kétchup.",
+        "busqueda_foto": "omurice omelette rice"
+      },
+      {
+        "id": "salmon-hojaldre-espinacas-queso", "titulo": "Salmón en hojaldre con espinacas", "subtitulo": "Con crema de queso y ensalada de canónigos", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 40, "hidratos": 25 },
+        "porque": "Un capricho con pescado azul para una noche con ganas de cocinar, que completa el pescado de la semana.",
+        "truco": "Córtale una porción en tiras crujientes y sírvele las espinacas mezcladas con la crema de queso.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Lomo de salmón sin piel ni espinas sobre una capa de espinacas salteadas y escurridas mezcladas con queso crema y un poco de eneldo; todo envuelto en una lámina de hojaldre, pincelado con huevo, con cortes decorativos. Horno a 200 °C arriba y abajo 25–30 min. Reposo 5 min y cortar en porciones. Ensalada de canónigos y zanahoria con vinagreta suave de limón.",
+        "busqueda_foto": "salmon wellington puff pastry"
+      }
+    ]
+  },
+  "finde": null
+}
