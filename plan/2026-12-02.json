@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-12-02",
+  "hoy": {
+    "cole": { "platos": ["Mongetes tendres a la italiana", "Truita de patates", "Tomàquet amanit", "Fruita de temporada"] },
+    "consejo": "Al mediodía ha comido judías verdes y tortilla de patatas: ya lleva huevo e hidrato, así que esta noche mejor pescado, legumbre o pollo con mucha verdura.",
+    "explicacion": "Hoy en el cole ha tocado judías verdes a la italiana y tortilla de patatas, así que el huevo del día ya está. La semana lleva 1 de legumbre, 1 de pescado, 1 de huevo y 1 de carne roja; el jueves viene pasta con boloñesa vegetal y el viernes merluza, así que en casa conviene sumar pescado y legumbre. Hay alubias con atún súper rápidas, dorada al horno y bacalao al pil-pil de capricho, quesadillas de alubias y tiras de pollo en air fryer para el peque, y un estofado de pavo con alcachofas.",
+    "cenas": [
+      {
+        "id": "alubias-salteadas-atun-calabacin-rapido", "titulo": "Alubias salteadas con atún y calabacín", "subtitulo": "Lista en 12 minutos", "cocina": "Mediterránea", "imagen": "garbanzos",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 12, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "Suma legumbre y pescado sin repetir huevo, y se hace en un momento.",
+        "truco": "Corta el calabacín en daditos muy pequeños y que él desmigue el atún por encima.",
+        "etiquetas": ["Legumbre", "Pescado", "Sartén", "Rápida"],
+        "guia": "Bote de alubias blancas cocidas escurridas y lavadas, salteadas en sartén con aceite, calabacín en dados pequeños y un poco de cebolla; al final 2 latas de atún al natural escurrido, tomate rallado y perejil. Máximo 5 pasos, 12 minutos.",
+        "busqueda_foto": "white beans tuna salad"
+      },
+      {
+        "id": "dorada-horno-calabaza-cebolla", "titulo": "Dorada al horno con calabaza y cebolla", "subtitulo": "Lomos sin espinas sobre verdura asada", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Pescado blanco ligero con mucha verdura para compensar la patata del mediodía.",
+        "truco": "Sírvele la calabaza chafada como un puré dulce y el pescado en trocitos encima.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Lomos de dorada sin espinas (pedir en la pescadería) al horno a 200 °C sobre cama de calabaza en dados y cebolla en juliana asadas 15 min antes; aceite, limón y perejil. Sin patata.",
+        "busqueda_foto": "baked sea bream vegetables"
+      },
+      {
+        "id": "tiras-pollo-parmesano-airfryer-zanahoria", "titulo": "Tiras de pollo con parmesano en air fryer", "subtitulo": "Con bastoncitos de zanahoria asada", "cocina": "Casera", "imagen": "pollo-horno",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Carne blanca crujiente sin freír, que no repite el huevo del cole como plato principal.",
+        "truco": "Que él reboce las tiras en el pan rallado con parmesano y las moje en tomate natural.",
+        "etiquetas": ["Pollo", "Air fryer"],
+        "guia": "Pechuga en tiras pasada por un poco de yogur y luego por pan rallado mezclado con parmesano rallado y orégano; air fryer a 190 °C 10-12 min dándoles la vuelta a mitad. Antes, bastones de zanahoria con aceite 10 min a 190 °C. Sin huevo en el rebozado.",
+        "busqueda_foto": "parmesan chicken tenders"
+      },
+      {
+        "id": "quesadillas-alubias-negras-maiz", "titulo": "Quesadillas de alubias negras y maíz", "subtitulo": "Con queso fundido y pimiento rojo", "cocina": "Mexicana", "imagen": "quesadilla",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 30, "hidratos": 40 },
+        "porque": "Otra ración de legumbre de la semana en un formato que encanta a los niños.",
+        "truco": "Chafa las alubias como una crema para que no las vea y córtalas en triángulos.",
+        "etiquetas": ["Legumbre", "Sartén"],
+        "guia": "Tortillas de trigo rellenas de alubias negras de bote chafadas con tenedor, maíz dulce, pimiento rojo muy picado y salteado, y queso rallado para fundir; a la sartén por los dos lados. Sin picante; guacamole suave o yogur aparte.",
+        "busqueda_foto": "bean quesadilla"
+      },
+      {
+        "id": "estofado-pavo-alcachofas-guisantes", "titulo": "Estofado de pavo con alcachofas y guisantes", "subtitulo": "Guiso casero suave", "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Carne blanca en guiso con verdura de temporada, en una sola olla.",
+        "truco": "Sírvele el pavo en dados pequeños con la salsa y pan para mojar.",
+        "etiquetas": ["Pavo", "Olla"],
+        "guia": "Dados de pechuga de pavo dorados en cazuela, sofrito de cebolla y zanahoria, alcachofas en conserva o congeladas en cuartos, guisantes, una patata pequeña en dados y caldo de pollo; 20 min a fuego suave. Sin vino.",
+        "busqueda_foto": "turkey stew peas"
+      },
+      {
+        "id": "bacalao-pil-pil-suave-pimientos-asados", "titulo": "Bacalao al pil-pil suave", "subtitulo": "Con pimientos rojos asados", "cocina": "Española", "imagen": "pescado",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 45, "hidratos": 15 },
+        "porque": "Un pescado de capricho con una salsa clásica, sin guindilla para que sea apto para todos.",
+        "truco": "Al peque, el bacalao en láminas sin piel con los pimientos asados dulces y un poco de salsa aparte para mojar pan.",
+        "etiquetas": ["Pescado", "Cazuela", "Capricho"],
+        "guia": "Lomos de bacalao desalado sin espinas confitados a fuego muy suave en aceite con ajos laminados (sin guindilla); retirar, dejar templar el aceite y ligar el pil-pil moviendo la cazuela en círculos o con colador con la gelatina del bacalao. Pimientos rojos asados al horno a 200 °C 40 min, pelados en tiras. Emplatado: cama de pimiento, bacalao y salsa por encima.",
+        "busqueda_foto": "bacalao pil pil"
+      }
+    ]
+  },
+  "finde": null
+}
