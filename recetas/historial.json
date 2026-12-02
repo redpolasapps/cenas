@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T05:51:50+01:00",
+ "actualizado": "2026-12-02T05:57:10+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -12105,6 +12105,657 @@
    "usos": [
     {
      "fecha": "2026-12-01",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "alubias-salteadas-atun-calabacin-rapido",
+   "titulo": "Alubias salteadas con atún y calabacín",
+   "subtitulo": "Lista en 12 minutos",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": true,
+   "tiempo": 12,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Suma legumbre y pescado sin repetir huevo, y se hace en un momento.",
+   "truco": "Corta el calabacín en daditos muy pequeños y que él desmigue el atún por encima.",
+   "etiquetas": [
+    "Legumbre",
+    "Pescado",
+    "Sartén",
+    "Rápida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 bote de alubias blancas cocidas (400 g, peso escurrido 250 g)",
+    "1 calabacín pequeño (150 g)",
+    "1/2 cebolla pequeña (50 g)",
+    "2 latas de atún al natural (160 g peso neto)",
+    "1 tomate mediano maduro (120 g)",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "1 ramita de perejil fresco picado (2 g)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Vierte las alubias de bote en un colador y enjuágalas bajo el grifo con agua fría para quitarles el líquido de conservación; déjalas escurrir bien.",
+     "usa": [
+      "1 bote de alubias blancas cocidas (400 g, peso escurrido 250 g)"
+     ],
+     "min": 2,
+     "consejo": "Sabrás que están bien enjuagadas cuando el agua salga limpia y ya no haga espuma."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica la media cebolla y el calabacín (con su piel limpia) en daditos muy pequeños, de medio centímetro.",
+     "usa": [
+      "1/2 cebolla pequeña (50 g)",
+      "1 calabacín pequeño (150 g)"
+     ],
+     "min": 3,
+     "consejo": "Cortarlos pequeños ayuda a que se cocinen muy rápido y resulten suaves para el niño."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla y el calabacín picados con una pizca de sal y sofríelos durante 4 minutos removiendo de vez en cuando hasta que estén tiernos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "medio",
+     "min": 4,
+     "consejo": "Pochar es cocinar a fuego medio-suave hasta que la cebolla se vuelva transparente y no se queme."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Ralla el tomate con un rallador. Añade el tomate rallado y las alubias escurridas a la sartén, y cocina todo junto durante 2 minutos a fuego medio removiendo suavemente para no romper las alubias.",
+     "usa": [
+      "1 tomate mediano maduro (120 g)"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Baja a fuego suave, escurre bien el agua de las 2 latas de atún y añádelo desmigado junto con el perejil fresco picado. Remueve 1 minuto para calentar el atún y sirve templado en 3 platos (el peque puede ayudar a desmigar su porción de atún por encima).",
+     "usa": [
+      "2 latas de atún al natural (160 g peso neto)",
+      "1 ramita de perejil fresco picado (2 g)"
+     ],
+     "fuego": "suave",
+     "min": 1,
+     "consejo": "Para el niño, aplasta ligeramente unas cuantas alubias con el tenedor para facilitar que lo coma."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-02",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "dorada-horno-calabaza-cebolla",
+   "titulo": "Dorada al horno con calabaza y cebolla",
+   "subtitulo": "Lomos sin espinas sobre verdura asada",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco ligero con mucha verdura para compensar la patata del mediodía.",
+   "truco": "Sírvele la calabaza chafada como un puré dulce y el pescado en trocitos encima.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "https://images.unsplash.com/photo-1682970078946-22576389f45d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8YmFrZWQlMjBzZWElMjBicmVhbSUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjE4NzIwOHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "HLS 44 / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de dorada limpios y sin espinas (450 g en total)",
+    "350 g de calabaza pelada",
+    "1 cebolla mediana (150 g)",
+    "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "El zumo de 1/2 limón (15 ml)",
+    "1 ramita de perejil fresco (2 g)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que se vaya calentando mientras preparas los ingredientes.",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta la calabaza pelada en dados pequeños (de 1 a 2 cm) y la cebolla en juliana, que consiste en cortarla en tiras finas de medio centímetro.",
+     "usa": [
+      "350 g de calabaza pelada",
+      "1 cebolla mediana (150 g)"
+     ],
+     "min": 5,
+     "consejo": "Cuanto más finos los dados de calabaza, antes se asarán y más tiernos quedarán para el niño."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Coloca la calabaza y la cebolla en una bandeja apta para horno, añade 2 cucharadas de aceite de oliva y una pizca de sal, y mezcla bien con una cuchara para que toda la verdura quede untada.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+      "1 pizca de sal (1 g)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la bandeja en el horno a media altura y hornea las verduras a 200 °C durante 15 minutos, hasta que la calabaza empiece a ablandarse.",
+     "min": 15,
+     "consejo": "Pinchando con la punta de un cuchillo un dado de calabaza sabrás si está blando; si entra con suavidad, está listo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras tanto, pica fino el perejil fresco y mézclalo en una tacita con 1 cucharada de aceite de oliva y el zumo de medio limón.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)",
+      "El zumo de 1/2 limón (15 ml)",
+      "1 ramita de perejil fresco (2 g)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "horno",
+     "texto": "Saca la bandeja del horno con una manopla, coloca los 3 lomos de dorada sobre la cama de verdura con la piel hacia abajo y píntalos por encima con la mezcla de limón, perejil y aceite.",
+     "usa": [
+      "3 lomos de dorada limpios y sin espinas (450 g en total)"
+     ],
+     "min": 2,
+     "consejo": "Pasa los dedos con suavidad por los lomos antes de colocarlos para asegurarte de que no haya quedado ninguna espina suelta."
+    },
+    {
+     "icono": "horno",
+     "texto": "Vuelve a meter la bandeja al horno y hornea a 200 °C durante 10 minutos, hasta que la carne del pescado se vea blanca y opaca.",
+     "min": 10,
+     "consejo": "La dorada está lista cuando al presionar suavemente las lascas de carne se separan con facilidad."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve un lomo de dorada en cada plato. Para el niño de 4 años, chafa su porción de calabaza con un tenedor hasta dejarla como un puré dulce y ponle el pescado desmenuzado en trocitos pequeños por encima.",
+     "min": 3
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@hls44?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-02",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tiras-pollo-parmesano-airfryer-zanahoria",
+   "titulo": "Tiras de pollo con parmesano en air fryer",
+   "subtitulo": "Con bastoncitos de zanahoria asada",
+   "cocina": "Casera",
+   "imagen": "pollo-horno",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 40,
+    "hidratos": 20
+   },
+   "porque": "Carne blanca crujiente sin freír, que no repite el huevo del cole como plato principal.",
+   "truco": "Que él reboce las tiras en el pan rallado con parmesano y las moje en tomate natural.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1680667461398-8799a1cd2633?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8cGFybWVzYW4lMjBjaGlja2VuJTIwdGVuZGVyc3xlbnwxfDB8fHwxNzk2MTg3MjA4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Hernan Contreras Bolvaran / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de pechuga de pollo limpia y sin grasa",
+    "3 zanahorias medianas (300 g)",
+    "1 yogur natural sin azúcar (125 g)",
+    "60 g de pan rallado",
+    "30 g de queso parmesano rallado",
+    "1 cucharadita de orégano seco (2 g)",
+    "1 cucharada y media de aceite de oliva virgen extra (15 ml)",
+    "1 pizca de sal (1 g)",
+    "1 tomate maduro rallado (100 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 190 °C durante 3 minutos mientras preparas las zanahorias.",
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela las zanahorias y córtalas en bastones finos de aproximadamente 1 cm de grosor, como si fueran patatas fritas.",
+     "usa": [
+      "3 zanahorias medianas (300 g)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un cuenco, mezcla los bastones de zanahoria con 1 cucharada de aceite de oliva y una pizca muy pequeña de sal.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)",
+      "1 pizca de sal (1 g)"
+     ],
+     "min": 1
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca los bastones de zanahoria en la cesta de la freidora de aire y cocina a 190 °C durante 10 minutos, abriendo a los 5 minutos para sacudir el cestillo y que se hagan por igual; al terminar, sácalas y resérvalas en un plato tapadas con papel de aluminio para que mantengan el calor.",
+     "min": 10,
+     "consejo": "Estarán listas cuando estén tiernas por dentro y ligeramente doradas en las puntas."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta las pechugas de pollo en tiras alargadas de unos 2 cm de ancho y 6 cm de largo, retirando cualquier resto de grasa o ternilla.",
+     "usa": [
+      "450 g de pechuga de pollo limpia y sin grasa"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un plato hondo pon el yogur natural. En otro plato llano, mezcla el pan rallado con el queso parmesano rallado y el orégano seco.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "60 g de pan rallado",
+      "30 g de queso parmesano rallado",
+      "1 cucharadita de orégano seco (2 g)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasa cada tira de pollo primero por el plato de yogur hasta que quede cubierta pero sin exceso, y luego pásala por la mezcla de pan rallado y parmesano presionando suavemente con los dedos para que se pegue bien.",
+     "min": 4,
+     "consejo": "¡Aquí puede ayudar el niño rebozando las tiras en el pan rallado con parmesano con sus manitas!"
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca las tiras de pollo en la cesta de la freidora de aire en una sola capa sin amontonarlas, píntalas o pulverízalas con la media cucharada restante de aceite y cocina a 190 °C durante 10 minutos, dándoles la vuelta con unas pinzas a los 5 minutos para que se doren de forma pareja.",
+     "usa": [
+      "1/2 cucharada de aceite de oliva virgen extra (5 ml)"
+     ],
+     "min": 10,
+     "consejo": "No superpongas las tiras para que el aire circule y queden bien crujientes. Corta una tira por la mitad: debe verse totalmente blanca, nunca rosada."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Ralla el tomate maduro en un cuenco pequeño. Sirve las tiras de pollo crujientes con los bastones de zanahoria al lado y el tomate natural para que el peque pueda mojar sus tiras.",
+     "usa": [
+      "1 tomate maduro rallado (100 g)"
+     ],
+     "min": 2
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@hernanfotosoficial?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-02",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "quesadillas-alubias-negras-maiz",
+   "titulo": "Quesadillas de alubias negras y maíz",
+   "subtitulo": "Con queso fundido y pimiento rojo",
+   "cocina": "Mexicana",
+   "imagen": "quesadilla",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 30,
+    "hidratos": 40
+   },
+   "porque": "Otra ración de legumbre de la semana en un formato que encanta a los niños.",
+   "truco": "Chafa las alubias como una crema para que no las vea y córtalas en triángulos.",
+   "etiquetas": [
+    "Legumbre",
+    "Sartén"
+   ],
+   "foto": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YmVhbiUyMHF1ZXNhZGlsbGF8ZW58MXwwfHx8MTc5NjE4NzIwOHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Lottie Griffiths / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 tortillas de trigo",
+    "1 bote de alubias negras cocidas (400 g)",
+    "100 g de maíz dulce en conserva",
+    "1/2 pimiento rojo (100 g)",
+    "150 g de queso rallado para fundir",
+    "1 cucharada de aceite de oliva (10 ml)",
+    "100 g de guacamole suave o yogur natural"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lavar bien el medio pimiento rojo y cortarlo sobre una tabla en dados muy pequeños.",
+     "usa": [
+      "1/2 pimiento rojo (100 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner una sartén a fuego medio con la cucharada de aceite de oliva y saltear el pimiento durante 5 minutos hasta que esté tierno.",
+     "usa": [
+      "1/2 pimiento rojo (100 g)",
+      "1 cucharada de aceite de oliva (10 ml)"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Sabrás que está listo porque se vuelve suave al pincharlo con el tenedor."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Enjuagar las alubias negras en un colador, escurrir bien y chafarlas con un tenedor en un bol amplio hasta obtener una crema muy fina y homogénea.",
+     "usa": [
+      "1 bote de alubias negras cocidas (400 g)"
+     ],
+     "consejo": "Chafarlas bien evita que el niño rechace las alubias al no ver la piel ni el grano entero."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Añadir al bol de las alubias el pimiento salteado y el maíz dulce bien escurrido. Mezclar todo bien con una cuchara.",
+     "usa": [
+      "100 g de maíz dulce en conserva"
+     ]
+    },
+    {
+     "icono": "envolver",
+     "texto": "Colocar la mitad del queso rallado sobre 3 tortillas de trigo, repartir la mezcla de alubias y maíz por encima, añadir el resto del queso y tapar con las otras 3 tortillas.",
+     "usa": [
+      "6 tortillas de trigo",
+      "150 g de queso rallado para fundir"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar una sartén limpia a fuego medio sin aceite y dorar cada quesadilla durante 2 minutos por lado.",
+     "fuego": "medio",
+     "min": 4,
+     "consejo": "Dar la vuelta con cuidado usando una paleta cuando la tortilla esté crujiente y el queso empiece a fundirse."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Cortar las quesadillas en triángulos pequeños sobre una tabla y servir acompañadas del guacamole suave o el yogur en un cuencillo aparte.",
+     "usa": [
+      "100 g de guacamole suave o yogur natural"
+     ]
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@lottiegriffiths?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-02",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "estofado-pavo-alcachofas-guisantes",
+   "titulo": "Estofado de pavo con alcachofas y guisantes",
+   "subtitulo": "Guiso casero suave",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Carne blanca en guiso con verdura de temporada, en una sola olla.",
+   "truco": "Sírvele el pavo en dados pequeños con la salsa y pan para mojar.",
+   "etiquetas": [
+    "Pavo",
+    "Olla"
+   ],
+   "foto": "https://images.unsplash.com/photo-1666724283335-0532322fccb7?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8dHVya2V5JTIwc3RldyUyMHBlYXN8ZW58MXwwfHx8MTc5NjE4NzIwOXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Danielle Townsend / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de pechuga de pavo limpia sin huesos",
+    "1 cebolla mediana (150 g)",
+    "2 zanahorias (120 g)",
+    "1 patata pequeña (100 g)",
+    "150 g de alcachofas en conserva en cuartos",
+    "100 g de guisantes congelados",
+    "500 ml de caldo de pollo bajo en sal",
+    "3 cucharadas de aceite de oliva (30 ml)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Cortar la pechuga de pavo en dados de unos 2 cm. Pelar y picar muy fino la cebolla y la zanahoria. Pelar la patata y chascarla en dados pequeños.",
+     "usa": [
+      "450 g de pechuga de pavo limpia sin huesos",
+      "1 cebolla mediana (150 g)",
+      "2 zanahorias (120 g)",
+      "1 patata pequeña (100 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Poner una olla a fuego medio con 2 cucharadas de aceite y dorar los dados de pavo durante 4 minutos. Retirar a un plato.",
+     "usa": [
+      "450 g de pechuga de pavo limpia sin huesos",
+      "3 cucharadas de aceite de oliva (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "olla",
+     "texto": "En la misma olla a fuego suave, añadir la cucharada de aceite restante y pochar la cebolla y la zanahoria durante 8 minutos hasta que estén transparentes y blandas.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "2 zanahorias (120 g)",
+      "3 cucharadas de aceite de oliva (30 ml)"
+     ],
+     "fuego": "suave",
+     "min": 8,
+     "consejo": "Pochar significa cocinar a fuego suave para que la verdura se ablande sin quemarse ni coger color oscuro."
+    },
+    {
+     "icono": "olla",
+     "texto": "Incorporar a la olla las alcachofas escurridas, los dados de patata y el pavo reservado. Remover con cuchara de madera durante 1 minuto.",
+     "usa": [
+      "150 g de alcachofas en conserva en cuartos",
+      "1 patata pequeña (100 g)"
+     ],
+     "fuego": "suave",
+     "min": 1
+    },
+    {
+     "icono": "olla",
+     "texto": "Vertir el caldo de pollo hasta cubrir y añadir una pizca de sal. Tapar y dejar guisar a fuego suave durante 20 minutos.",
+     "usa": [
+      "500 ml de caldo de pollo bajo en sal",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 20
+    },
+    {
+     "icono": "olla",
+     "texto": "Añadir los guisantes congelados a la olla y cocinar destapado a fuego suave durante 5 minutos más.",
+     "usa": [
+      "100 g de guisantes congelados"
+     ],
+     "fuego": "suave",
+     "min": 5,
+     "consejo": "El guiso estará listo cuando el cuchillo entre en la patata sin hacer resistencia."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir en platos hondos. Para el niño de 4 años, cortar los trozos de pavo aún más pequeños y ofrecer pan para mojar en la salsa."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@danitownzen01?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-02",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bacalao-pil-pil-suave-pimientos-asados",
+   "titulo": "Bacalao al pil-pil suave",
+   "subtitulo": "Con pimientos rojos asados",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 50,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 45,
+    "hidratos": 15
+   },
+   "porque": "Un pescado de capricho con una salsa clásica, sin guindilla para que sea apto para todos.",
+   "truco": "Al peque, el bacalao en láminas sin piel con los pimientos asados dulces y un poco de salsa aparte para mojar pan.",
+   "etiquetas": [
+    "Pescado",
+    "Cazuela",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de bacalao desalado y sin espinas (450 g)",
+    "2 pimientos rojos grandes (400 g)",
+    "4 dientes de ajo",
+    "200 ml de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Colocar los pimientos lavados en una fuente de horno, pincelar con unas gotas de aceite y una pizca de sal, y asar durante 40 minutos a 200 °C.",
+     "usa": [
+      "2 pimientos rojos grandes (400 g)",
+      "200 ml de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "min": 40,
+     "consejo": "Sabrás que están listos cuando la piel esté arrugada y con zonas doradas o tostadas."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Sacar los pimientos del horno, cubrir la fuente con un paño durante 10 minutos para que suden, retirarles la piel y las semillas y cortarlos en tiras.",
+     "usa": [
+      "2 pimientos rojos grandes (400 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pelar los ajos y cortarlos en láminas finas. En una cazuela baja a fuego suave, verter el aceite de oliva y cocinar los ajos hasta que comiencen a dorarse ligeramente.",
+     "usa": [
+      "4 dientes de ajo",
+      "200 ml de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 5,
+     "consejo": "Vigila que los ajos no se quemen para evitar que el aceite amargue."
+    },
+    {
+     "icono": "olla",
+     "texto": "Retirar los ajos fritos. En el mismo aceite templado a fuego muy suave, colocar los lomos de bacalao con la piel hacia arriba y confitar durante 10 minutos sin que hierva.",
+     "usa": [
+      "3 lomos de bacalao desalado y sin espinas (450 g)"
+     ],
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Confitar consiste en cocinar un alimento sumergido en aceite a temperatura muy baja sin que llegue a freír."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Sacar el bacalao a un plato. Pasar todo el aceite tibia a un cuenco, dejando solo los jugos blancos (la gelatina) en el fondo de la cazuela."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Ir añadiendo el aceite reservado poco a poco a la cazuela mientras se mueve en círculos constantes a fuego muy suave (o pasando un colador) durante 5 minutos hasta que espese la salsa.",
+     "fuego": "suave",
+     "min": 5,
+     "consejo": "La salsa estará ligada cuando tenga el aspecto y la textura de una mayonesa líquida y cremosa."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Colocar en el plato una base de pimientos asados en tiras, el lomo de bacalao encima y napar con el pil-pil. Para el niño, separar el bacalao en láminas limpias de piel, acompañar con las tiras dulces de pimiento y servir un poco de salsa aparte con pan."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-02",
      "dia": "Entre semana",
      "momento": "Cena"
     }
