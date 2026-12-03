@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T05:57:10+01:00",
+ "actualizado": "2026-12-03T06:11:01+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -1931,6 +1931,11 @@
    "usos": [
     {
      "fecha": "2026-11-19",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-03",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -12756,6 +12761,586 @@
    "usos": [
     {
      "fecha": "2026-12-02",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "corvina-plancha-trigueros-calabacin",
+   "titulo": "Corvina a la plancha con trigueros y calabacín",
+   "subtitulo": "Con aceite de limón y perejil",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco ligero con mucha verdura para equilibrar la pasta del mediodía.",
+   "truco": "Desmígale la corvina en trocitos y ponle el calabacín en rodajitas finas para que moje en el aceite de limón.",
+   "etiquetas": [
+    "Pescado",
+    "Plancha"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de corvina sin espinas (unos 450 g)",
+    "1 manojo de espárragos trigueros (250 g)",
+    "2 calabacines medianos (500 g)",
+    "1 limón",
+    "1 cucharada de perejil fresco picado",
+    "5 cucharadas de aceite de oliva virgen extra",
+    "2 pizcas de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Saca la corvina de la nevera 10 minutos antes. Sécala bien con papel de cocina por los dos lados y pasa los dedos por la carne para comprobar que no queda ninguna espina; si notas alguna, quítala con unas pinzas.",
+     "usa": [
+      "3 lomos de corvina sin espinas (unos 450 g)"
+     ],
+     "consejo": "Pídele en la pescadería que te la limpien y te quiten las espinas: te ahorras trabajo."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lava los trigueros y parte el final duro de cada uno doblándolo con las manos: se rompe solo por donde empieza a estar tierno. Lava los calabacines, quítales las puntas y córtalos en rodajas de medio centímetro.",
+     "usa": [
+      "1 manojo de espárragos trigueros (250 g)",
+      "2 calabacines medianos (500 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara el aliño en un vaso: exprime medio limón, añade 3 cucharadas de aceite y el perejil picado, y bátelo con un tenedor hasta que se mezcle.",
+     "usa": [
+      "½ limón",
+      "3 cucharadas de aceite de oliva virgen extra",
+      "1 cucharada de perejil fresco picado"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta una sartén grande o plancha con 1 cucharada de aceite. Pon las rodajas de calabacín y los trigueros en una sola capa, con una pizca de sal, y déjalos sin mover 3 minutos; dales la vuelta y hazlos 3 minutos más.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Si no caben todos, hazlos en dos tandas: amontonados se cuecen en vez de dorarse."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Pasa la verdura a una fuente y tápala con un plato para que no se enfríe. Limpia la sartén con papel de cocina."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Vuelve a calentar la sartén con 1 cucharada de aceite. Pon la corvina con la piel hacia abajo y una pizca de sal. Apriétala suavemente con una espátula los primeros segundos para que no se encoja y déjala 4 minutos sin moverla.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 4,
+     "consejo": "La piel está lista cuando se ve dorada y crujiente y el pescado se ha vuelto blanco casi hasta arriba."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Dale la vuelta con cuidado y hazla 1 o 2 minutos más por el otro lado.",
+     "fuego": "medio",
+     "min": 2,
+     "consejo": "Está hecha cuando la carne se separa en láminas al apretarla con un tenedor."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve cada lomo sobre la verdura y riégalo con el aliño de limón. Corta el otro medio limón en gajos para quien quiera más. Al peque, desmígale el pescado en trocitos y ponle el calabacín al lado para que moje en el aliño.",
+     "usa": [
+      "½ limón"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-03",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "hamburguesitas-salmon-calabacin",
+   "titulo": "Hamburguesitas de salmón y calabacín",
+   "subtitulo": "Con ensalada de lechuga y zanahoria rallada",
+   "cocina": "Casera",
+   "imagen": "hamburguesa",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 40,
+    "hidratos": 20
+   },
+   "porque": "Otra ración de pescado de la semana en un formato que los niños aceptan sin problema.",
+   "truco": "Hazle una del tamaño de una galleta y que la moje en yogur con unas gotas de limón.",
+   "etiquetas": [
+    "Pescado",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de salmón fresco sin piel ni espinas",
+    "1 calabacín pequeño (200 g)",
+    "1 cebolleta",
+    "4 cucharadas de pan rallado",
+    "1 cucharada de perejil o eneldo picado",
+    "1 pizca de sal",
+    "2 cucharadas de aceite de oliva",
+    "1 yogur natural",
+    "½ limón",
+    "1 lechuga pequeña",
+    "2 zanahorias"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava el calabacín y rállalo por el lado grueso del rallador. Ponlo en un colador o en un paño limpio y apriétalo con las manos para sacarle todo el agua que puedas.",
+     "usa": [
+      "1 calabacín pequeño (200 g)"
+     ],
+     "consejo": "Si no lo escurres bien, las hamburguesas quedan blandas y se rompen."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica la cebolleta muy fina. Corta el salmón en tiras y luego en daditos muy pequeños con un cuchillo bien afilado, hasta que quede casi como carne picada. Pasa los dedos para comprobar que no queda ninguna espina.",
+     "usa": [
+      "1 cebolleta",
+      "400 g de salmón fresco sin piel ni espinas"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol, mezcla el salmón, el calabacín, la cebolleta, el pan rallado, el perejil y la sal. Amasa con las manos hasta que se quede todo unido.",
+     "usa": [
+      "4 cucharadas de pan rallado",
+      "1 cucharada de perejil o eneldo picado",
+      "1 pizca de sal"
+     ],
+     "consejo": "Si la masa está muy blanda, añade otra cucharada de pan rallado."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Con las manos un poco mojadas, haz bolitas del tamaño de una nuez grande y aplástalas hasta que tengan un dedo de grosor. Saldrán unas 9 hamburguesitas. Déjalas 10 minutos en la nevera para que cojan cuerpo.",
+     "min": 10
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras, prepara la salsa mezclando el yogur con el zumo de medio limón. Lava la lechuga y córtala en tiras, pela y ralla las zanahorias, y mézclalas en una ensaladera.",
+     "usa": [
+      "1 yogur natural",
+      "½ limón",
+      "1 lechuga pequeña",
+      "2 zanahorias"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta el aceite en una sartén antiadherente. Pon las hamburguesitas separadas y dóralas 3 o 4 minutos por cada lado, dándoles la vuelta con cuidado con una espátula.",
+     "usa": [
+      "2 cucharadas de aceite de oliva"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Están hechas cuando por dentro el salmón ya no está brillante ni rosado oscuro."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve las hamburguesitas con la ensalada y la salsa de yogur en un cuenco para mojar. Al peque, hazle una pequeña como una galleta y que la moje él en el yogur."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-03",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "lentejas-salteadas-calabaza-espinacas",
+   "titulo": "Lentejas salteadas con calabaza y espinacas",
+   "subtitulo": "Con queso fresco desmigado",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 35,
+    "hidratos": 15
+   },
+   "porque": "Suma legumbre a la semana con mucha verdura y sin pasta ni arroz.",
+   "truco": "Que él desmigue el queso fresco por encima; la calabaza en dados muy pequeños queda dulce y le gusta.",
+   "etiquetas": [
+    "Legumbre",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 botes de lentejas pardinas cocidas (800 g en total, unos 500 g escurridas)",
+    "1 cebolla",
+    "300 g de calabaza pelada",
+    "100 g de espinacas baby",
+    "100 g de queso fresco",
+    "3 cucharadas de aceite de oliva",
+    "½ cucharadita de comino molido",
+    "½ cucharadita de pimentón dulce",
+    "1 pizca de sal",
+    "3 cucharadas de agua"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Echa las lentejas en un colador y lávalas bajo el grifo hasta que deje de salir espuma. Déjalas escurrir.",
+     "usa": [
+      "2 botes de lentejas pardinas cocidas (800 g en total, unos 500 g escurridas)"
+     ],
+     "consejo": "Así les quitas el líquido del bote, que lleva sal y sabe a conserva."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla y pícala fina. Corta la calabaza en dados pequeños, de 1 cm más o menos.",
+     "usa": [
+      "1 cebolla",
+      "300 g de calabaza pelada"
+     ],
+     "consejo": "Cuanto más pequeños los dados, antes se ablandan."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén grande con 2 cucharadas de aceite. Añade la cebolla y cocínala removiendo de vez en cuando hasta que esté blandita y transparente, sin dorarse.",
+     "usa": [
+      "2 cucharadas de aceite de oliva",
+      "1 cebolla"
+     ],
+     "fuego": "suave",
+     "min": 6
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade la calabaza, la sal y 3 cucharadas de agua. Tapa la sartén y deja que se haga, removiendo una vez a mitad.",
+     "usa": [
+      "300 g de calabaza pelada",
+      "1 pizca de sal",
+      "3 cucharadas de agua"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Está lista cuando un tenedor entra fácil en los dados."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Destapa, espolvorea el comino y el pimentón y remueve 10 segundos. Enseguida añade las lentejas y saltéalas con cuidado, para que no se rompan, durante 3 minutos.",
+     "usa": [
+      "½ cucharadita de comino molido",
+      "½ cucharadita de pimentón dulce",
+      "2 botes de lentejas pardinas cocidas"
+     ],
+     "fuego": "medio",
+     "min": 3,
+     "consejo": "El pimentón se quema muy rápido: añade las lentejas justo después."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade las espinacas por encima y remueve hasta que se arruguen y se mezclen con las lentejas.",
+     "usa": [
+      "100 g de espinacas baby"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en platos hondos, desmiga el queso fresco por encima y riega con 1 cucharada de aceite en crudo. Que el peque desmigue su propio queso.",
+     "usa": [
+      "100 g de queso fresco",
+      "1 cucharada de aceite de oliva"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-03",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tsukune-pollo-airfryer-verduras",
+   "titulo": "Tsukune de pollo en air fryer",
+   "subtitulo": "Brochetas japonesas con verduras salteadas",
+   "cocina": "Japonesa",
+   "imagen": "pollo-horno",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 40,
+    "hidratos": 20
+   },
+   "porque": "Carne blanca en albóndigas jugosas, sin freír, para variar con algo japonés sencillo.",
+   "truco": "Quítale el palillo y sírvele las bolitas con la salsa aparte para mojar.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer",
+    "Japonés"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de carne picada de pollo (mejor de contramuslo)",
+    "1 cebolleta",
+    "1 cucharadita de jengibre fresco rallado",
+    "2 cucharadas de pan rallado",
+    "1 pizca de sal",
+    "2 cucharadas de salsa de soja baja en sal",
+    "1 cucharada de miel",
+    "1 cabeza de brócoli (400 g)",
+    "2 zanahorias",
+    "1 cucharada de aceite de oliva",
+    "1 cucharadita de aceite en spray o aceite de oliva",
+    "6 palillos de brocheta cortos",
+    "150 g de arroz blanco (opcional)"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Si vas a poner arroz, ponlo a cocer en una olla con el doble de agua y una pizca de sal según el paquete. Pon los palillos de brocheta en un vaso con agua para que no se quemen.",
+     "usa": [
+      "150 g de arroz blanco (opcional)",
+      "6 palillos de brocheta cortos"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica la cebolleta muy, muy fina. Pela un trocito de jengibre y rállalo por el lado fino del rallador.",
+     "usa": [
+      "1 cebolleta",
+      "1 cucharadita de jengibre fresco rallado"
+     ],
+     "consejo": "Solo una cucharadita: da un toque fresco sin picar."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol, mezcla la carne de pollo con la cebolleta, el jengibre, el pan rallado y la sal. Amasa con la mano un par de minutos hasta que la masa quede pegajosa.",
+     "usa": [
+      "500 g de carne picada de pollo (mejor de contramuslo)",
+      "2 cucharadas de pan rallado",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "envolver",
+     "texto": "Con las manos mojadas, haz 12 albóndigas alargadas como un dedo gordo y pincha 2 en cada palillo. Mientras, mezcla en un vaso la soja y la miel para la salsa.",
+     "usa": [
+      "2 cucharadas de salsa de soja baja en sal",
+      "1 cucharada de miel"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la air fryer a 190 °C durante 3 minutos. Rocía la cesta y las brochetas con un poco de aceite en spray y colócalas sin que se toquen. Cocínalas a 190 °C y dales la vuelta a mitad.",
+     "usa": [
+      "1 cucharadita de aceite en spray o aceite de oliva"
+     ],
+     "min": 12,
+     "consejo": "Si no caben todas, hazlas en dos tandas: sin amontonar se doran mejor."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Pinta las brochetas con la salsa de soja y miel por todos los lados y ponlas 2 minutos más a 190 °C para que se glaseen.",
+     "min": 2,
+     "consejo": "Están hechas cuando por dentro ya no están rosadas."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras se hacen, corta el brócoli en arbolitos pequeños y la zanahoria pelada en rodajas finas. Saltéalos en una sartén con 1 cucharada de aceite y 3 cucharadas de agua, tapados los primeros 4 minutos.",
+     "usa": [
+      "1 cabeza de brócoli (400 g)",
+      "2 zanahorias",
+      "1 cucharada de aceite de oliva"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "El brócoli está listo cuando está verde intenso y tierno pero no deshecho."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve las brochetas con las verduras y, si lo has hecho, un poco de arroz. Al peque, quítale el palillo y ponle las bolitas con la salsa que sobre en un cuenquito para mojar."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-03",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "presa-iberica-romesco-alcachofas",
+   "titulo": "Presa ibérica con romesco suave y alcachofas",
+   "subtitulo": "Alcachofas confitadas y pimientos asados",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 50,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Un capricho catalán de temporada, con mucha verdura y sin pasta ni patata después de un mediodía de hidrato.",
+   "truco": "Córtale la presa en tiras finas y sírvele el romesco aparte para mojar; las alcachofas, solo los corazones tiernos.",
+   "etiquetas": [
+    "Cerdo",
+    "Plancha",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "600 g de presa ibérica en una pieza",
+    "2 tomates maduros",
+    "2 pimientos rojos",
+    "1 cabeza de ajos",
+    "40 g de almendra tostada molida",
+    "1 rebanada de pan del día anterior",
+    "1 cucharada de vinagre de Jerez",
+    "6 alcachofas",
+    "1 limón",
+    "250 ml de aceite de oliva",
+    "2 pizcas de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 200 °C, arriba y abajo. Pon en una bandeja los tomates enteros, los pimientos enteros y la cabeza de ajos con un chorrito de aceite. Ásalos dándoles la vuelta a mitad.",
+     "usa": [
+      "2 tomates maduros",
+      "2 pimientos rojos",
+      "1 cabeza de ajos",
+      "1 cucharada de aceite de oliva"
+     ],
+     "min": 35,
+     "consejo": "Los pimientos están cuando la piel está arrugada y algo tostada."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras, prepara las alcachofas: quítales las hojas de fuera hasta que salgan las amarillas tiernas, corta las puntas y el tallo, y pártelas en cuartos. Ve metiéndolas en un bol con agua y el zumo de medio limón para que no se pongan negras.",
+     "usa": [
+      "6 alcachofas",
+      "½ limón"
+     ],
+     "consejo": "Si tienen pelillos en el centro, quítalos con una cucharilla."
+    },
+    {
+     "icono": "olla",
+     "texto": "Seca las alcachofas y ponlas en un cazo pequeño cubiertas de aceite. Cocínalas a fuego muy suave, sin que el aceite llegue a hervir, hasta que estén tiernas.",
+     "usa": [
+      "200 ml de aceite de oliva"
+     ],
+     "fuego": "suave",
+     "min": 20,
+     "consejo": "Deben burbujear muy poquito. Están listas cuando un cuchillo entra sin resistencia."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Fríe la rebanada de pan en una sartén con 1 cucharada de aceite hasta que esté dorada por los dos lados.",
+     "usa": [
+      "1 rebanada de pan del día anterior",
+      "1 cucharada de aceite de oliva"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Saca la verdura del horno y deja que se temple. Pela los pimientos, quítales las semillas y guarda la mitad en tiras para servir. Pela los tomates y aprieta 4 dientes de ajo para sacar la carne. Tritura el tomate, la otra mitad del pimiento, los ajos, el pan frito, la almendra molida, el vinagre, 3 cucharadas de aceite y una pizca de sal hasta que quede una salsa muy fina.",
+     "usa": [
+      "40 g de almendra tostada molida",
+      "1 cucharada de vinagre de Jerez",
+      "3 cucharadas de aceite de oliva",
+      "1 pizca de sal"
+     ],
+     "consejo": "Tritúrala bien, sin grumos, para que sea apta para el peque."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Saca la presa 15 minutos antes de la nevera y sécala con papel. Calienta una plancha o sartén muy caliente sin aceite y pon la presa con una pizca de sal. Hazla 4 o 5 minutos por cada lado sin moverla.",
+     "usa": [
+      "600 g de presa ibérica en una pieza",
+      "1 pizca de sal"
+     ],
+     "fuego": "fuerte",
+     "min": 10,
+     "consejo": "Por dentro debe quedar rosada y jugosa. Para el peque puedes dejar un trozo 2 minutos más."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Deja reposar la presa 5 minutos sobre una tabla y córtala en tiras de un dedo de ancho, en contra de la veta de la carne.",
+     "min": 5,
+     "consejo": "El reposo hace que el jugo se quede dentro y no se escape al cortarla."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Pon una base de romesco en cada plato, encima las tiras de presa y al lado las alcachofas escurridas y las tiras de pimiento asado. Al peque, corta la presa en tiras finas y sírvele el romesco aparte para mojar, con los corazones de alcachofa más tiernos."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-03",
      "dia": "Entre semana",
      "momento": "Cena"
     }

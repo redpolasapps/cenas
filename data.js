@@ -1,117 +1,118 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-02T05:57:10+01:00",
- "plan": "2026-12-02.json",
+ "actualizado": "2026-12-03T06:11:01+01:00",
+ "plan": "2026-12-03.json",
  "hoy": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "cole": {
    "platos": [
-    "Mongetes tendres a la italiana",
-    "Truita de patates",
-    "Tomàquet amanit",
-    "Fruita de temporada"
+    "Crema de pastanagues amb oli d'alfàbrega",
+    "Tallarines amb bolonyesa vegetal i formatge mozzarella",
+    "Enciam i ceba",
+    "Iogurt"
    ]
   },
-  "consejo": "Al mediodía ha comido judías verdes y tortilla de patatas: ya lleva huevo e hidrato, así que esta noche mejor pescado, legumbre o pollo con mucha verdura.",
-  "explicacion": "Hoy en el cole ha tocado judías verdes a la italiana y tortilla de patatas, así que el huevo del día ya está. La semana lleva 1 de legumbre, 1 de pescado, 1 de huevo y 1 de carne roja; el jueves viene pasta con boloñesa vegetal y el viernes merluza, así que en casa conviene sumar pescado y legumbre. Hay alubias con atún súper rápidas, dorada al horno y bacalao al pil-pil de capricho, quesadillas de alubias y tiras de pollo en air fryer para el peque, y un estofado de pavo con alcachofas.",
+  "consejo": "Al mediodía ha comido crema de zanahoria y tallarines con boloñesa vegetal: mucho hidrato y poca proteína animal, así que esta noche mejor pescado, huevo o legumbre con verdura y poca pasta o pan.",
+  "explicacion": "Hoy en el cole ha tocado crema de zanahoria y tallarines con boloñesa vegetal, un día con bastante hidrato. La semana lleva 1 de legumbre, 1 de pescado, 1 de huevo y 1 de carne roja, y mañana viene merluza, así que en casa conviene sumar pescado y legumbre con poco hidrato. Hay corvina con trigueros y lentejas salteadas como opciones ligeras, la tortilla de calabacín y unas hamburguesitas de salmón para el peque, tsukune de pollo en air fryer para variar y presa ibérica con romesco suave de capricho.",
   "cenas": [
    {
-    "id": "alubias-salteadas-atun-calabacin-rapido",
-    "titulo": "Alubias salteadas con atún y calabacín",
-    "subtitulo": "Lista en 12 minutos",
-    "cocina": "Mediterránea",
-    "imagen": "garbanzos",
-    "peques": false,
+    "id": "tortilla-de-calabacin-y-queso-suave",
+    "titulo": "Tortilla francesa jugosa de calabacín rallado y queso fresco",
+    "subtitulo": "Esponjosa y suave para una cena ligera",
+    "cocina": "Española",
+    "imagen": "tortilla",
+    "peques": true,
     "healthy": true,
     "gourmet": false,
-    "airfryer": false,
-    "rapida": true,
-    "tiempo": 12,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 40,
+     "verdura": 50,
+     "proteina": 35,
      "hidratos": 15
     },
-    "porque": "Suma legumbre y pescado sin repetir huevo, y se hace en un momento.",
-    "truco": "Corta el calabacín en daditos muy pequeños y que él desmigue el atún por encima.",
+    "porque": "Huevo con verdura escondida y nada de hidrato, justo lo que pide un mediodía de pasta.",
+    "truco": "Ralla el calabacín muy fino para que se deshaga con el huevo batido y el peque casi no note la textura.",
     "etiquetas": [
-     "Legumbre",
-     "Pescado",
-     "Sartén",
-     "Rápida"
+     "tortilla",
+     "calabacín",
+     "huevo",
+     "peques"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "1 bote de alubias blancas cocidas (400 g, peso escurrido 250 g)",
-     "1 calabacín pequeño (150 g)",
-     "1/2 cebolla pequeña (50 g)",
-     "2 latas de atún al natural (160 g peso neto)",
-     "1 tomate mediano maduro (120 g)",
-     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-     "1 ramita de perejil fresco picado (2 g)",
-     "1 pizca de sal (1 g)"
+     "1 calabacín mediano (250 g)",
+     "5 huevos medianos",
+     "100 g de queso fresco de Burgos",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
       "icono": "lavar",
-      "texto": "Vierte las alubias de bote en un colador y enjuágalas bajo el grifo con agua fría para quitarles el líquido de conservación; déjalas escurrir bien.",
+      "texto": "Lava bien el calabacín bajo el grifo de agua fría frotando la piel con las manos.",
       "usa": [
-       "1 bote de alubias blancas cocidas (400 g, peso escurrido 250 g)"
-      ],
-      "min": 2,
-      "consejo": "Sabrás que están bien enjuagadas cuando el agua salga limpia y ya no haga espuma."
+       "1 calabacín mediano (250 g)"
+      ]
      },
      {
       "icono": "cortar",
-      "texto": "Pica la media cebolla y el calabacín (con su piel limpia) en daditos muy pequeños, de medio centímetro.",
+      "texto": "Ralla el calabacín por el lado fino del rallador y corta el queso fresco en daditos pequeños de 1 cm.",
       "usa": [
-       "1/2 cebolla pequeña (50 g)",
-       "1 calabacín pequeño (150 g)"
+       "1 calabacín mediano (250 g)",
+       "100 g de queso fresco de Burgos"
       ],
-      "min": 3,
-      "consejo": "Cortarlos pequeños ayuda a que se cocinen muy rápido y resulten suaves para el niño."
+      "consejo": "Rallarlo tan fino hará que al cocinarse se funda con el huevo y casi no se aprecie la textura vegetal."
      },
      {
       "icono": "sarten",
-      "texto": "Pon una sartén amplia a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla y el calabacín picados con una pizca de sal y sofríelos durante 4 minutos removiendo de vez en cuando hasta que estén tiernos.",
+      "texto": "Pon una sartén antiadherente a fuego suave con 1 cucharada de aceite de oliva, echa el calabacín rallado con la pizca de sal y póchalo removiendo hasta que esté bien tierno.",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-       "1 pizca de sal (1 g)"
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 calabacín mediano (250 g)",
+       "1 pizca de sal"
       ],
-      "fuego": "medio",
+      "fuego": "suave",
+      "min": 7,
+      "consejo": "Si suelta mucho líquido, déjalo un minuto más hasta que se evapore casi por completo."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Casca los huevos en un bol amplio y bátelos con un tenedor durante 1 minuto hasta que hagan un poco de espuma.",
+      "usa": [
+       "5 huevos medianos"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Agrega al bol con los huevos el calabacín pochado templado y los dados de queso fresco, removiendo con una cuchara para que quede homogéneo.",
+      "usa": [
+       "100 g de queso fresco de Burgos"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añade la otra cucharada de aceite a la sartén a fuego suave-medio, vierte la mezcla y cocina 2 minutos; con ayuda de un plato llano da la vuelta a la tortilla y cuájala otros 2 minutos por el otro lado.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "suave",
       "min": 4,
-      "consejo": "Pochar es cocinar a fuego medio-suave hasta que la cebolla se vuelva transparente y no se queme."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Ralla el tomate con un rallador. Añade el tomate rallado y las alubias escurridas a la sartén, y cocina todo junto durante 2 minutos a fuego medio removiendo suavemente para no romper las alubias.",
-      "usa": [
-       "1 tomate mediano maduro (120 g)"
-      ],
-      "fuego": "medio",
-      "min": 2
+      "consejo": "Para que quede jugosa y tierna para el niño, no la dejes resecar; los bordes deben estar cuajados y el centro esponjoso."
      },
      {
       "icono": "emplatar",
-      "texto": "Baja a fuego suave, escurre bien el agua de las 2 latas de atún y añádelo desmigado junto con el perejil fresco picado. Remueve 1 minuto para calentar el atún y sirve templado en 3 platos (el peque puede ayudar a desmigar su porción de atún por encima).",
-      "usa": [
-       "2 latas de atún al natural (160 g peso neto)",
-       "1 ramita de perejil fresco picado (2 g)"
-      ],
-      "fuego": "suave",
-      "min": 1,
-      "consejo": "Para el niño, aplasta ligeramente unas cuantas alubias con el tenedor para facilitar que lo coma."
+      "texto": "Desliza la tortilla sobre un plato, córtala en cuñas o cuadraditos fáciles de pinchar con el tenedor y sírvela templada."
      }
     ]
    },
    {
-    "id": "dorada-horno-calabaza-cebolla",
-    "titulo": "Dorada al horno con calabaza y cebolla",
-    "subtitulo": "Lomos sin espinas sobre verdura asada",
+    "id": "corvina-plancha-trigueros-calabacin",
+    "titulo": "Corvina a la plancha con trigueros y calabacín",
+    "subtitulo": "Con aceite de limón y perejil",
     "cocina": "Mediterránea",
     "imagen": "pescado",
     "peques": false,
@@ -119,7 +120,7 @@ window.MENU_DATA = {
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 30,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
@@ -127,99 +128,102 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 10
     },
-    "porque": "Pescado blanco ligero con mucha verdura para compensar la patata del mediodía.",
-    "truco": "Sírvele la calabaza chafada como un puré dulce y el pescado en trocitos encima.",
+    "porque": "Pescado blanco ligero con mucha verdura para equilibrar la pasta del mediodía.",
+    "truco": "Desmígale la corvina en trocitos y ponle el calabacín en rodajitas finas para que moje en el aceite de limón.",
     "etiquetas": [
      "Pescado",
-     "Horno"
+     "Plancha"
     ],
-    "foto": "https://images.unsplash.com/photo-1682970078946-22576389f45d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8YmFrZWQlMjBzZWElMjBicmVhbSUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjE4NzIwOHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "HLS 44 / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de dorada limpios y sin espinas (450 g en total)",
-     "350 g de calabaza pelada",
-     "1 cebolla mediana (150 g)",
-     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "El zumo de 1/2 limón (15 ml)",
-     "1 ramita de perejil fresco (2 g)",
-     "1 pizca de sal (1 g)"
+     "3 lomos de corvina sin espinas (unos 450 g)",
+     "1 manojo de espárragos trigueros (250 g)",
+     "2 calabacines medianos (500 g)",
+     "1 limón",
+     "1 cucharada de perejil fresco picado",
+     "5 cucharadas de aceite de oliva virgen extra",
+     "2 pizcas de sal"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que se vaya calentando mientras preparas los ingredientes.",
-      "min": 5
+      "icono": "lavar",
+      "texto": "Saca la corvina de la nevera 10 minutos antes. Sécala bien con papel de cocina por los dos lados y pasa los dedos por la carne para comprobar que no queda ninguna espina; si notas alguna, quítala con unas pinzas.",
+      "usa": [
+       "3 lomos de corvina sin espinas (unos 450 g)"
+      ],
+      "consejo": "Pídele en la pescadería que te la limpien y te quiten las espinas: te ahorras trabajo."
      },
      {
       "icono": "cortar",
-      "texto": "Corta la calabaza pelada en dados pequeños (de 1 a 2 cm) y la cebolla en juliana, que consiste en cortarla en tiras finas de medio centímetro.",
+      "texto": "Lava los trigueros y parte el final duro de cada uno doblándolo con las manos: se rompe solo por donde empieza a estar tierno. Lava los calabacines, quítales las puntas y córtalos en rodajas de medio centímetro.",
       "usa": [
-       "350 g de calabaza pelada",
-       "1 cebolla mediana (150 g)"
-      ],
-      "min": 5,
-      "consejo": "Cuanto más finos los dados de calabaza, antes se asarán y más tiernos quedarán para el niño."
+       "1 manojo de espárragos trigueros (250 g)",
+       "2 calabacines medianos (500 g)"
+      ]
      },
      {
       "icono": "mezclar",
-      "texto": "Coloca la calabaza y la cebolla en una bandeja apta para horno, añade 2 cucharadas de aceite de oliva y una pizca de sal, y mezcla bien con una cuchara para que toda la verdura quede untada.",
+      "texto": "Prepara el aliño en un vaso: exprime medio limón, añade 3 cucharadas de aceite y el perejil picado, y bátelo con un tenedor hasta que se mezcle.",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-       "1 pizca de sal (1 g)"
-      ],
-      "min": 2
+       "½ limón",
+       "3 cucharadas de aceite de oliva virgen extra",
+       "1 cucharada de perejil fresco picado"
+      ]
      },
      {
-      "icono": "horno",
-      "texto": "Mete la bandeja en el horno a media altura y hornea las verduras a 200 °C durante 15 minutos, hasta que la calabaza empiece a ablandarse.",
-      "min": 15,
-      "consejo": "Pinchando con la punta de un cuchillo un dado de calabaza sabrás si está blando; si entra con suavidad, está listo."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Mientras tanto, pica fino el perejil fresco y mézclalo en una tacita con 1 cucharada de aceite de oliva y el zumo de medio limón.",
+      "icono": "sarten",
+      "texto": "Calienta una sartén grande o plancha con 1 cucharada de aceite. Pon las rodajas de calabacín y los trigueros en una sola capa, con una pizca de sal, y déjalos sin mover 3 minutos; dales la vuelta y hazlos 3 minutos más.",
       "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
-       "El zumo de 1/2 limón (15 ml)",
-       "1 ramita de perejil fresco (2 g)"
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 pizca de sal"
       ],
-      "min": 2
-     },
-     {
-      "icono": "horno",
-      "texto": "Saca la bandeja del horno con una manopla, coloca los 3 lomos de dorada sobre la cama de verdura con la piel hacia abajo y píntalos por encima con la mezcla de limón, perejil y aceite.",
-      "usa": [
-       "3 lomos de dorada limpios y sin espinas (450 g en total)"
-      ],
-      "min": 2,
-      "consejo": "Pasa los dedos con suavidad por los lomos antes de colocarlos para asegurarte de que no haya quedado ninguna espina suelta."
-     },
-     {
-      "icono": "horno",
-      "texto": "Vuelve a meter la bandeja al horno y hornea a 200 °C durante 10 minutos, hasta que la carne del pescado se vea blanca y opaca.",
-      "min": 10,
-      "consejo": "La dorada está lista cuando al presionar suavemente las lascas de carne se separan con facilidad."
+      "fuego": "medio",
+      "min": 7,
+      "consejo": "Si no caben todos, hazlos en dos tandas: amontonados se cuecen en vez de dorarse."
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve un lomo de dorada en cada plato. Para el niño de 4 años, chafa su porción de calabaza con un tenedor hasta dejarla como un puré dulce y ponle el pescado desmenuzado en trocitos pequeños por encima.",
-      "min": 3
+      "texto": "Pasa la verdura a una fuente y tápala con un plato para que no se enfríe. Limpia la sartén con papel de cocina."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Vuelve a calentar la sartén con 1 cucharada de aceite. Pon la corvina con la piel hacia abajo y una pizca de sal. Apriétala suavemente con una espátula los primeros segundos para que no se encoja y déjala 4 minutos sin moverla.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 4,
+      "consejo": "La piel está lista cuando se ve dorada y crujiente y el pescado se ha vuelto blanco casi hasta arriba."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Dale la vuelta con cuidado y hazla 1 o 2 minutos más por el otro lado.",
+      "fuego": "medio",
+      "min": 2,
+      "consejo": "Está hecha cuando la carne se separa en láminas al apretarla con un tenedor."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve cada lomo sobre la verdura y riégalo con el aliño de limón. Corta el otro medio limón en gajos para quien quiera más. Al peque, desmígale el pescado en trocitos y ponle el calabacín al lado para que moje en el aliño.",
+      "usa": [
+       "½ limón"
+      ]
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@hls44?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "tiras-pollo-parmesano-airfryer-zanahoria",
-    "titulo": "Tiras de pollo con parmesano en air fryer",
-    "subtitulo": "Con bastoncitos de zanahoria asada",
+    "id": "hamburguesitas-salmon-calabacin",
+    "titulo": "Hamburguesitas de salmón y calabacín",
+    "subtitulo": "Con ensalada de lechuga y zanahoria rallada",
     "cocina": "Casera",
-    "imagen": "pollo-horno",
+    "imagen": "hamburguesa",
     "peques": true,
     "healthy": false,
     "gourmet": false,
-    "airfryer": true,
+    "airfryer": false,
     "rapida": false,
     "tiempo": 25,
     "dificultad": "Fácil",
@@ -229,314 +233,315 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 20
     },
-    "porque": "Carne blanca crujiente sin freír, que no repite el huevo del cole como plato principal.",
-    "truco": "Que él reboce las tiras en el pan rallado con parmesano y las moje en tomate natural.",
+    "porque": "Otra ración de pescado de la semana en un formato que los niños aceptan sin problema.",
+    "truco": "Hazle una del tamaño de una galleta y que la moje en yogur con unas gotas de limón.",
     "etiquetas": [
-     "Pollo",
-     "Air fryer"
+     "Pescado",
+     "Sartén"
     ],
-    "foto": "https://images.unsplash.com/photo-1680667461398-8799a1cd2633?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8cGFybWVzYW4lMjBjaGlja2VuJTIwdGVuZGVyc3xlbnwxfDB8fHwxNzk2MTg3MjA4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Hernan Contreras Bolvaran / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "450 g de pechuga de pollo limpia y sin grasa",
-     "3 zanahorias medianas (300 g)",
-     "1 yogur natural sin azúcar (125 g)",
-     "60 g de pan rallado",
-     "30 g de queso parmesano rallado",
-     "1 cucharadita de orégano seco (2 g)",
-     "1 cucharada y media de aceite de oliva virgen extra (15 ml)",
-     "1 pizca de sal (1 g)",
-     "1 tomate maduro rallado (100 g)"
+     "400 g de salmón fresco sin piel ni espinas",
+     "1 calabacín pequeño (200 g)",
+     "1 cebolleta",
+     "4 cucharadas de pan rallado",
+     "1 cucharada de perejil o eneldo picado",
+     "1 pizca de sal",
+     "2 cucharadas de aceite de oliva",
+     "1 yogur natural",
+     "½ limón",
+     "1 lechuga pequeña",
+     "2 zanahorias"
     ],
     "pasos": [
      {
-      "icono": "airfryer",
-      "texto": "Precalienta la freidora de aire a 190 °C durante 3 minutos mientras preparas las zanahorias.",
-      "min": 3
+      "icono": "cortar",
+      "texto": "Lava el calabacín y rállalo por el lado grueso del rallador. Ponlo en un colador o en un paño limpio y apriétalo con las manos para sacarle todo el agua que puedas.",
+      "usa": [
+       "1 calabacín pequeño (200 g)"
+      ],
+      "consejo": "Si no lo escurres bien, las hamburguesas quedan blandas y se rompen."
      },
      {
       "icono": "cortar",
-      "texto": "Pela las zanahorias y córtalas en bastones finos de aproximadamente 1 cm de grosor, como si fueran patatas fritas.",
+      "texto": "Pica la cebolleta muy fina. Corta el salmón en tiras y luego en daditos muy pequeños con un cuchillo bien afilado, hasta que quede casi como carne picada. Pasa los dedos para comprobar que no queda ninguna espina.",
       "usa": [
-       "3 zanahorias medianas (300 g)"
-      ],
-      "min": 3
+       "1 cebolleta",
+       "400 g de salmón fresco sin piel ni espinas"
+      ]
      },
      {
       "icono": "mezclar",
-      "texto": "En un cuenco, mezcla los bastones de zanahoria con 1 cucharada de aceite de oliva y una pizca muy pequeña de sal.",
+      "texto": "En un bol, mezcla el salmón, el calabacín, la cebolleta, el pan rallado, el perejil y la sal. Amasa con las manos hasta que se quede todo unido.",
       "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
-       "1 pizca de sal (1 g)"
+       "4 cucharadas de pan rallado",
+       "1 cucharada de perejil o eneldo picado",
+       "1 pizca de sal"
       ],
-      "min": 1
+      "consejo": "Si la masa está muy blanda, añade otra cucharada de pan rallado."
      },
      {
-      "icono": "airfryer",
-      "texto": "Coloca los bastones de zanahoria en la cesta de la freidora de aire y cocina a 190 °C durante 10 minutos, abriendo a los 5 minutos para sacudir el cestillo y que se hagan por igual; al terminar, sácalas y resérvalas en un plato tapadas con papel de aluminio para que mantengan el calor.",
-      "min": 10,
-      "consejo": "Estarán listas cuando estén tiernas por dentro y ligeramente doradas en las puntas."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta las pechugas de pollo en tiras alargadas de unos 2 cm de ancho y 6 cm de largo, retirando cualquier resto de grasa o ternilla.",
-      "usa": [
-       "450 g de pechuga de pollo limpia y sin grasa"
-      ],
-      "min": 3
+      "icono": "envolver",
+      "texto": "Con las manos un poco mojadas, haz bolitas del tamaño de una nuez grande y aplástalas hasta que tengan un dedo de grosor. Saldrán unas 9 hamburguesitas. Déjalas 10 minutos en la nevera para que cojan cuerpo.",
+      "min": 10
      },
      {
       "icono": "mezclar",
-      "texto": "En un plato hondo pon el yogur natural. En otro plato llano, mezcla el pan rallado con el queso parmesano rallado y el orégano seco.",
+      "texto": "Mientras, prepara la salsa mezclando el yogur con el zumo de medio limón. Lava la lechuga y córtala en tiras, pela y ralla las zanahorias, y mézclalas en una ensaladera.",
       "usa": [
-       "1 yogur natural sin azúcar (125 g)",
-       "60 g de pan rallado",
-       "30 g de queso parmesano rallado",
-       "1 cucharadita de orégano seco (2 g)"
-      ],
-      "min": 2
+       "1 yogur natural",
+       "½ limón",
+       "1 lechuga pequeña",
+       "2 zanahorias"
+      ]
      },
      {
-      "icono": "mezclar",
-      "texto": "Pasa cada tira de pollo primero por el plato de yogur hasta que quede cubierta pero sin exceso, y luego pásala por la mezcla de pan rallado y parmesano presionando suavemente con los dedos para que se pegue bien.",
-      "min": 4,
-      "consejo": "¡Aquí puede ayudar el niño rebozando las tiras en el pan rallado con parmesano con sus manitas!"
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Coloca las tiras de pollo en la cesta de la freidora de aire en una sola capa sin amontonarlas, píntalas o pulverízalas con la media cucharada restante de aceite y cocina a 190 °C durante 10 minutos, dándoles la vuelta con unas pinzas a los 5 minutos para que se doren de forma pareja.",
+      "icono": "sarten",
+      "texto": "Calienta el aceite en una sartén antiadherente. Pon las hamburguesitas separadas y dóralas 3 o 4 minutos por cada lado, dándoles la vuelta con cuidado con una espátula.",
       "usa": [
-       "1/2 cucharada de aceite de oliva virgen extra (5 ml)"
+       "2 cucharadas de aceite de oliva"
       ],
-      "min": 10,
-      "consejo": "No superpongas las tiras para que el aire circule y queden bien crujientes. Corta una tira por la mitad: debe verse totalmente blanca, nunca rosada."
+      "fuego": "medio",
+      "min": 8,
+      "consejo": "Están hechas cuando por dentro el salmón ya no está brillante ni rosado oscuro."
      },
      {
       "icono": "emplatar",
-      "texto": "Ralla el tomate maduro en un cuenco pequeño. Sirve las tiras de pollo crujientes con los bastones de zanahoria al lado y el tomate natural para que el peque pueda mojar sus tiras.",
-      "usa": [
-       "1 tomate maduro rallado (100 g)"
-      ],
-      "min": 2
+      "texto": "Sirve las hamburguesitas con la ensalada y la salsa de yogur en un cuenco para mojar. Al peque, hazle una pequeña como una galleta y que la moje él en el yogur."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@hernanfotosoficial?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "quesadillas-alubias-negras-maiz",
-    "titulo": "Quesadillas de alubias negras y maíz",
-    "subtitulo": "Con queso fundido y pimiento rojo",
-    "cocina": "Mexicana",
-    "imagen": "quesadilla",
-    "peques": true,
-    "healthy": false,
+    "id": "lentejas-salteadas-calabaza-espinacas",
+    "titulo": "Lentejas salteadas con calabaza y espinacas",
+    "subtitulo": "Con queso fresco desmigado",
+    "cocina": "Mediterránea",
+    "imagen": "garbanzos",
+    "peques": false,
+    "healthy": true,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 20,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 30,
-     "proteina": 30,
-     "hidratos": 40
+     "verdura": 50,
+     "proteina": 35,
+     "hidratos": 15
     },
-    "porque": "Otra ración de legumbre de la semana en un formato que encanta a los niños.",
-    "truco": "Chafa las alubias como una crema para que no las vea y córtalas en triángulos.",
+    "porque": "Suma legumbre a la semana con mucha verdura y sin pasta ni arroz.",
+    "truco": "Que él desmigue el queso fresco por encima; la calabaza en dados muy pequeños queda dulce y le gusta.",
     "etiquetas": [
      "Legumbre",
      "Sartén"
     ],
-    "foto": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YmVhbiUyMHF1ZXNhZGlsbGF8ZW58MXwwfHx8MTc5NjE4NzIwOHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Lottie Griffiths / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "6 tortillas de trigo",
-     "1 bote de alubias negras cocidas (400 g)",
-     "100 g de maíz dulce en conserva",
-     "1/2 pimiento rojo (100 g)",
-     "150 g de queso rallado para fundir",
-     "1 cucharada de aceite de oliva (10 ml)",
-     "100 g de guacamole suave o yogur natural"
+     "2 botes de lentejas pardinas cocidas (800 g en total, unos 500 g escurridas)",
+     "1 cebolla",
+     "300 g de calabaza pelada",
+     "100 g de espinacas baby",
+     "100 g de queso fresco",
+     "3 cucharadas de aceite de oliva",
+     "½ cucharadita de comino molido",
+     "½ cucharadita de pimentón dulce",
+     "1 pizca de sal",
+     "3 cucharadas de agua"
     ],
     "pasos": [
      {
+      "icono": "lavar",
+      "texto": "Echa las lentejas en un colador y lávalas bajo el grifo hasta que deje de salir espuma. Déjalas escurrir.",
+      "usa": [
+       "2 botes de lentejas pardinas cocidas (800 g en total, unos 500 g escurridas)"
+      ],
+      "consejo": "Así les quitas el líquido del bote, que lleva sal y sabe a conserva."
+     },
+     {
       "icono": "cortar",
-      "texto": "Lavar bien el medio pimiento rojo y cortarlo sobre una tabla en dados muy pequeños.",
+      "texto": "Pela la cebolla y pícala fina. Corta la calabaza en dados pequeños, de 1 cm más o menos.",
       "usa": [
-       "1/2 pimiento rojo (100 g)"
-      ]
+       "1 cebolla",
+       "300 g de calabaza pelada"
+      ],
+      "consejo": "Cuanto más pequeños los dados, antes se ablandan."
      },
      {
       "icono": "sarten",
-      "texto": "Poner una sartén a fuego medio con la cucharada de aceite de oliva y saltear el pimiento durante 5 minutos hasta que esté tierno.",
+      "texto": "Pon una sartén grande con 2 cucharadas de aceite. Añade la cebolla y cocínala removiendo de vez en cuando hasta que esté blandita y transparente, sin dorarse.",
       "usa": [
-       "1/2 pimiento rojo (100 g)",
-       "1 cucharada de aceite de oliva (10 ml)"
+       "2 cucharadas de aceite de oliva",
+       "1 cebolla"
       ],
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Sabrás que está listo porque se vuelve suave al pincharlo con el tenedor."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Enjuagar las alubias negras en un colador, escurrir bien y chafarlas con un tenedor en un bol amplio hasta obtener una crema muy fina y homogénea.",
-      "usa": [
-       "1 bote de alubias negras cocidas (400 g)"
-      ],
-      "consejo": "Chafarlas bien evita que el niño rechace las alubias al no ver la piel ni el grano entero."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Añadir al bol de las alubias el pimiento salteado y el maíz dulce bien escurrido. Mezclar todo bien con una cuchara.",
-      "usa": [
-       "100 g de maíz dulce en conserva"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Colocar la mitad del queso rallado sobre 3 tortillas de trigo, repartir la mezcla de alubias y maíz por encima, añadir el resto del queso y tapar con las otras 3 tortillas.",
-      "usa": [
-       "6 tortillas de trigo",
-       "150 g de queso rallado para fundir"
-      ]
+      "fuego": "suave",
+      "min": 6
      },
      {
       "icono": "sarten",
-      "texto": "Calentar una sartén limpia a fuego medio sin aceite y dorar cada quesadilla durante 2 minutos por lado.",
+      "texto": "Añade la calabaza, la sal y 3 cucharadas de agua. Tapa la sartén y deja que se haga, removiendo una vez a mitad.",
+      "usa": [
+       "300 g de calabaza pelada",
+       "1 pizca de sal",
+       "3 cucharadas de agua"
+      ],
       "fuego": "medio",
-      "min": 4,
-      "consejo": "Dar la vuelta con cuidado usando una paleta cuando la tortilla esté crujiente y el queso empiece a fundirse."
+      "min": 8,
+      "consejo": "Está lista cuando un tenedor entra fácil en los dados."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Destapa, espolvorea el comino y el pimentón y remueve 10 segundos. Enseguida añade las lentejas y saltéalas con cuidado, para que no se rompan, durante 3 minutos.",
+      "usa": [
+       "½ cucharadita de comino molido",
+       "½ cucharadita de pimentón dulce",
+       "2 botes de lentejas pardinas cocidas"
+      ],
+      "fuego": "medio",
+      "min": 3,
+      "consejo": "El pimentón se quema muy rápido: añade las lentejas justo después."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añade las espinacas por encima y remueve hasta que se arruguen y se mezclen con las lentejas.",
+      "usa": [
+       "100 g de espinacas baby"
+      ],
+      "fuego": "medio",
+      "min": 2
      },
      {
       "icono": "emplatar",
-      "texto": "Cortar las quesadillas en triángulos pequeños sobre una tabla y servir acompañadas del guacamole suave o el yogur en un cuencillo aparte.",
+      "texto": "Sirve en platos hondos, desmiga el queso fresco por encima y riega con 1 cucharada de aceite en crudo. Que el peque desmigue su propio queso.",
       "usa": [
-       "100 g de guacamole suave o yogur natural"
+       "100 g de queso fresco",
+       "1 cucharada de aceite de oliva"
       ]
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@lottiegriffiths?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "estofado-pavo-alcachofas-guisantes",
-    "titulo": "Estofado de pavo con alcachofas y guisantes",
-    "subtitulo": "Guiso casero suave",
-    "cocina": "Española",
-    "imagen": "generico",
-    "peques": false,
+    "id": "tsukune-pollo-airfryer-verduras",
+    "titulo": "Tsukune de pollo en air fryer",
+    "subtitulo": "Brochetas japonesas con verduras salteadas",
+    "cocina": "Japonesa",
+    "imagen": "pollo-horno",
+    "peques": true,
     "healthy": false,
     "gourmet": false,
-    "airfryer": false,
+    "airfryer": true,
     "rapida": false,
     "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 35,
+     "verdura": 40,
+     "proteina": 40,
      "hidratos": 20
     },
-    "porque": "Carne blanca en guiso con verdura de temporada, en una sola olla.",
-    "truco": "Sírvele el pavo en dados pequeños con la salsa y pan para mojar.",
+    "porque": "Carne blanca en albóndigas jugosas, sin freír, para variar con algo japonés sencillo.",
+    "truco": "Quítale el palillo y sírvele las bolitas con la salsa aparte para mojar.",
     "etiquetas": [
-     "Pavo",
-     "Olla"
+     "Pollo",
+     "Air fryer",
+     "Japonés"
     ],
-    "foto": "https://images.unsplash.com/photo-1666724283335-0532322fccb7?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8dHVya2V5JTIwc3RldyUyMHBlYXN8ZW58MXwwfHx8MTc5NjE4NzIwOXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Danielle Townsend / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "450 g de pechuga de pavo limpia sin huesos",
-     "1 cebolla mediana (150 g)",
-     "2 zanahorias (120 g)",
-     "1 patata pequeña (100 g)",
-     "150 g de alcachofas en conserva en cuartos",
-     "100 g de guisantes congelados",
-     "500 ml de caldo de pollo bajo en sal",
-     "3 cucharadas de aceite de oliva (30 ml)",
-     "1 pizca de sal"
+     "500 g de carne picada de pollo (mejor de contramuslo)",
+     "1 cebolleta",
+     "1 cucharadita de jengibre fresco rallado",
+     "2 cucharadas de pan rallado",
+     "1 pizca de sal",
+     "2 cucharadas de salsa de soja baja en sal",
+     "1 cucharada de miel",
+     "1 cabeza de brócoli (400 g)",
+     "2 zanahorias",
+     "1 cucharada de aceite de oliva",
+     "1 cucharadita de aceite en spray o aceite de oliva",
+     "6 palillos de brocheta cortos",
+     "150 g de arroz blanco (opcional)"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Cortar la pechuga de pavo en dados de unos 2 cm. Pelar y picar muy fino la cebolla y la zanahoria. Pelar la patata y chascarla en dados pequeños.",
+      "icono": "lavar",
+      "texto": "Si vas a poner arroz, ponlo a cocer en una olla con el doble de agua y una pizca de sal según el paquete. Pon los palillos de brocheta en un vaso con agua para que no se quemen.",
       "usa": [
-       "450 g de pechuga de pavo limpia sin huesos",
-       "1 cebolla mediana (150 g)",
-       "2 zanahorias (120 g)",
-       "1 patata pequeña (100 g)"
+       "150 g de arroz blanco (opcional)",
+       "6 palillos de brocheta cortos"
       ]
      },
      {
-      "icono": "olla",
-      "texto": "Poner una olla a fuego medio con 2 cucharadas de aceite y dorar los dados de pavo durante 4 minutos. Retirar a un plato.",
+      "icono": "cortar",
+      "texto": "Pica la cebolleta muy, muy fina. Pela un trocito de jengibre y rállalo por el lado fino del rallador.",
       "usa": [
-       "450 g de pechuga de pavo limpia sin huesos",
-       "3 cucharadas de aceite de oliva (30 ml)"
+       "1 cebolleta",
+       "1 cucharadita de jengibre fresco rallado"
+      ],
+      "consejo": "Solo una cucharadita: da un toque fresco sin picar."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol, mezcla la carne de pollo con la cebolleta, el jengibre, el pan rallado y la sal. Amasa con la mano un par de minutos hasta que la masa quede pegajosa.",
+      "usa": [
+       "500 g de carne picada de pollo (mejor de contramuslo)",
+       "2 cucharadas de pan rallado",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "envolver",
+      "texto": "Con las manos mojadas, haz 12 albóndigas alargadas como un dedo gordo y pincha 2 en cada palillo. Mientras, mezcla en un vaso la soja y la miel para la salsa.",
+      "usa": [
+       "2 cucharadas de salsa de soja baja en sal",
+       "1 cucharada de miel"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalienta la air fryer a 190 °C durante 3 minutos. Rocía la cesta y las brochetas con un poco de aceite en spray y colócalas sin que se toquen. Cocínalas a 190 °C y dales la vuelta a mitad.",
+      "usa": [
+       "1 cucharadita de aceite en spray o aceite de oliva"
+      ],
+      "min": 12,
+      "consejo": "Si no caben todas, hazlas en dos tandas: sin amontonar se doran mejor."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Pinta las brochetas con la salsa de soja y miel por todos los lados y ponlas 2 minutos más a 190 °C para que se glaseen.",
+      "min": 2,
+      "consejo": "Están hechas cuando por dentro ya no están rosadas."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Mientras se hacen, corta el brócoli en arbolitos pequeños y la zanahoria pelada en rodajas finas. Saltéalos en una sartén con 1 cucharada de aceite y 3 cucharadas de agua, tapados los primeros 4 minutos.",
+      "usa": [
+       "1 cabeza de brócoli (400 g)",
+       "2 zanahorias",
+       "1 cucharada de aceite de oliva"
       ],
       "fuego": "medio",
-      "min": 4
-     },
-     {
-      "icono": "olla",
-      "texto": "En la misma olla a fuego suave, añadir la cucharada de aceite restante y pochar la cebolla y la zanahoria durante 8 minutos hasta que estén transparentes y blandas.",
-      "usa": [
-       "1 cebolla mediana (150 g)",
-       "2 zanahorias (120 g)",
-       "3 cucharadas de aceite de oliva (30 ml)"
-      ],
-      "fuego": "suave",
-      "min": 8,
-      "consejo": "Pochar significa cocinar a fuego suave para que la verdura se ablande sin quemarse ni coger color oscuro."
-     },
-     {
-      "icono": "olla",
-      "texto": "Incorporar a la olla las alcachofas escurridas, los dados de patata y el pavo reservado. Remover con cuchara de madera durante 1 minuto.",
-      "usa": [
-       "150 g de alcachofas en conserva en cuartos",
-       "1 patata pequeña (100 g)"
-      ],
-      "fuego": "suave",
-      "min": 1
-     },
-     {
-      "icono": "olla",
-      "texto": "Vertir el caldo de pollo hasta cubrir y añadir una pizca de sal. Tapar y dejar guisar a fuego suave durante 20 minutos.",
-      "usa": [
-       "500 ml de caldo de pollo bajo en sal",
-       "1 pizca de sal"
-      ],
-      "fuego": "suave",
-      "min": 20
-     },
-     {
-      "icono": "olla",
-      "texto": "Añadir los guisantes congelados a la olla y cocinar destapado a fuego suave durante 5 minutos más.",
-      "usa": [
-       "100 g de guisantes congelados"
-      ],
-      "fuego": "suave",
-      "min": 5,
-      "consejo": "El guiso estará listo cuando el cuchillo entre en la patata sin hacer resistencia."
+      "min": 7,
+      "consejo": "El brócoli está listo cuando está verde intenso y tierno pero no deshecho."
      },
      {
       "icono": "emplatar",
-      "texto": "Servir en platos hondos. Para el niño de 4 años, cortar los trozos de pavo aún más pequeños y ofrecer pan para mojar en la salsa."
+      "texto": "Sirve las brochetas con las verduras y, si lo has hecho, un poco de arroz. Al peque, quítale el palillo y ponle las bolitas con la salsa que sobre en un cuenquito para mojar."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@danitownzen01?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "bacalao-pil-pil-suave-pimientos-asados",
-    "titulo": "Bacalao al pil-pil suave",
-    "subtitulo": "Con pimientos rojos asados",
+    "id": "presa-iberica-romesco-alcachofas",
+    "titulo": "Presa ibérica con romesco suave y alcachofas",
+    "subtitulo": "Alcachofas confitadas y pimientos asados",
     "cocina": "Española",
-    "imagen": "pescado",
+    "imagen": "generico",
     "peques": false,
     "healthy": false,
     "gourmet": true,
@@ -546,81 +551,106 @@ window.MENU_DATA = {
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 40,
-     "proteina": 45,
+     "verdura": 45,
+     "proteina": 40,
      "hidratos": 15
     },
-    "porque": "Un pescado de capricho con una salsa clásica, sin guindilla para que sea apto para todos.",
-    "truco": "Al peque, el bacalao en láminas sin piel con los pimientos asados dulces y un poco de salsa aparte para mojar pan.",
+    "porque": "Un capricho catalán de temporada, con mucha verdura y sin pasta ni patata después de un mediodía de hidrato.",
+    "truco": "Córtale la presa en tiras finas y sírvele el romesco aparte para mojar; las alcachofas, solo los corazones tiernos.",
     "etiquetas": [
-     "Pescado",
-     "Cazuela",
+     "Cerdo",
+     "Plancha",
      "Capricho"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de bacalao desalado y sin espinas (450 g)",
-     "2 pimientos rojos grandes (400 g)",
-     "4 dientes de ajo",
-     "200 ml de aceite de oliva virgen extra",
-     "1 pizca de sal"
+     "600 g de presa ibérica en una pieza",
+     "2 tomates maduros",
+     "2 pimientos rojos",
+     "1 cabeza de ajos",
+     "40 g de almendra tostada molida",
+     "1 rebanada de pan del día anterior",
+     "1 cucharada de vinagre de Jerez",
+     "6 alcachofas",
+     "1 limón",
+     "250 ml de aceite de oliva",
+     "2 pizcas de sal"
     ],
     "pasos": [
      {
       "icono": "horno",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Colocar los pimientos lavados en una fuente de horno, pincelar con unas gotas de aceite y una pizca de sal, y asar durante 40 minutos a 200 °C.",
+      "texto": "Precalienta el horno a 200 °C, arriba y abajo. Pon en una bandeja los tomates enteros, los pimientos enteros y la cabeza de ajos con un chorrito de aceite. Ásalos dándoles la vuelta a mitad.",
       "usa": [
-       "2 pimientos rojos grandes (400 g)",
-       "200 ml de aceite de oliva virgen extra",
-       "1 pizca de sal"
+       "2 tomates maduros",
+       "2 pimientos rojos",
+       "1 cabeza de ajos",
+       "1 cucharada de aceite de oliva"
       ],
-      "min": 40,
-      "consejo": "Sabrás que están listos cuando la piel esté arrugada y con zonas doradas o tostadas."
+      "min": 35,
+      "consejo": "Los pimientos están cuando la piel está arrugada y algo tostada."
      },
      {
       "icono": "cortar",
-      "texto": "Sacar los pimientos del horno, cubrir la fuente con un paño durante 10 minutos para que suden, retirarles la piel y las semillas y cortarlos en tiras.",
+      "texto": "Mientras, prepara las alcachofas: quítales las hojas de fuera hasta que salgan las amarillas tiernas, corta las puntas y el tallo, y pártelas en cuartos. Ve metiéndolas en un bol con agua y el zumo de medio limón para que no se pongan negras.",
       "usa": [
-       "2 pimientos rojos grandes (400 g)"
-      ]
+       "6 alcachofas",
+       "½ limón"
+      ],
+      "consejo": "Si tienen pelillos en el centro, quítalos con una cucharilla."
      },
      {
       "icono": "olla",
-      "texto": "Pelar los ajos y cortarlos en láminas finas. En una cazuela baja a fuego suave, verter el aceite de oliva y cocinar los ajos hasta que comiencen a dorarse ligeramente.",
+      "texto": "Seca las alcachofas y ponlas en un cazo pequeño cubiertas de aceite. Cocínalas a fuego muy suave, sin que el aceite llegue a hervir, hasta que estén tiernas.",
       "usa": [
-       "4 dientes de ajo",
-       "200 ml de aceite de oliva virgen extra"
+       "200 ml de aceite de oliva"
       ],
       "fuego": "suave",
-      "min": 5,
-      "consejo": "Vigila que los ajos no se quemen para evitar que el aceite amargue."
+      "min": 20,
+      "consejo": "Deben burbujear muy poquito. Están listas cuando un cuchillo entra sin resistencia."
      },
      {
-      "icono": "olla",
-      "texto": "Retirar los ajos fritos. En el mismo aceite templado a fuego muy suave, colocar los lomos de bacalao con la piel hacia arriba y confitar durante 10 minutos sin que hierva.",
+      "icono": "sarten",
+      "texto": "Fríe la rebanada de pan en una sartén con 1 cucharada de aceite hasta que esté dorada por los dos lados.",
       "usa": [
-       "3 lomos de bacalao desalado y sin espinas (450 g)"
+       "1 rebanada de pan del día anterior",
+       "1 cucharada de aceite de oliva"
       ],
-      "fuego": "suave",
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Saca la verdura del horno y deja que se temple. Pela los pimientos, quítales las semillas y guarda la mitad en tiras para servir. Pela los tomates y aprieta 4 dientes de ajo para sacar la carne. Tritura el tomate, la otra mitad del pimiento, los ajos, el pan frito, la almendra molida, el vinagre, 3 cucharadas de aceite y una pizca de sal hasta que quede una salsa muy fina.",
+      "usa": [
+       "40 g de almendra tostada molida",
+       "1 cucharada de vinagre de Jerez",
+       "3 cucharadas de aceite de oliva",
+       "1 pizca de sal"
+      ],
+      "consejo": "Tritúrala bien, sin grumos, para que sea apta para el peque."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Saca la presa 15 minutos antes de la nevera y sécala con papel. Calienta una plancha o sartén muy caliente sin aceite y pon la presa con una pizca de sal. Hazla 4 o 5 minutos por cada lado sin moverla.",
+      "usa": [
+       "600 g de presa ibérica en una pieza",
+       "1 pizca de sal"
+      ],
+      "fuego": "fuerte",
       "min": 10,
-      "consejo": "Confitar consiste en cocinar un alimento sumergido en aceite a temperatura muy baja sin que llegue a freír."
+      "consejo": "Por dentro debe quedar rosada y jugosa. Para el peque puedes dejar un trozo 2 minutos más."
      },
      {
-      "icono": "mezclar",
-      "texto": "Sacar el bacalao a un plato. Pasar todo el aceite tibia a un cuenco, dejando solo los jugos blancos (la gelatina) en el fondo de la cazuela."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Ir añadiendo el aceite reservado poco a poco a la cazuela mientras se mueve en círculos constantes a fuego muy suave (o pasando un colador) durante 5 minutos hasta que espese la salsa.",
-      "fuego": "suave",
+      "icono": "cortar",
+      "texto": "Deja reposar la presa 5 minutos sobre una tabla y córtala en tiras de un dedo de ancho, en contra de la veta de la carne.",
       "min": 5,
-      "consejo": "La salsa estará ligada cuando tenga el aspecto y la textura de una mayonesa líquida y cremosa."
+      "consejo": "El reposo hace que el jugo se quede dentro y no se escape al cortarla."
      },
      {
       "icono": "emplatar",
-      "texto": "Colocar en el plato una base de pimientos asados en tiras, el lomo de bacalao encima y napar con el pil-pil. Para el niño, separar el bacalao en láminas limpias de piel, acompañar con las tiras dulces de pimiento y servir un poco de salsa aparte con pan."
+      "texto": "Pon una base de romesco en cada plato, encima las tiras de presa y al lado las alcachofas escurridas y las tiras de pimiento asado. Al peque, corta la presa en tiras finas y sírvele el romesco aparte para mojar, con los corazones de alcachofa más tiernos."
      }
     ]
    }
