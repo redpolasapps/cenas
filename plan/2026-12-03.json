@@ -1,0 +1,62 @@
+{
+  "fecha": "2026-12-03",
+  "hoy": {
+    "cole": { "platos": ["Crema de pastanagues amb oli d'alfàbrega", "Tallarines amb bolonyesa vegetal i formatge mozzarella", "Enciam i ceba", "Iogurt"] },
+    "consejo": "Al mediodía ha comido crema de zanahoria y tallarines con boloñesa vegetal: mucho hidrato y poca proteína animal, así que esta noche mejor pescado, huevo o legumbre con verdura y poca pasta o pan.",
+    "explicacion": "Hoy en el cole ha tocado crema de zanahoria y tallarines con boloñesa vegetal, un día con bastante hidrato. La semana lleva 1 de legumbre, 1 de pescado, 1 de huevo y 1 de carne roja, y mañana viene merluza, así que en casa conviene sumar pescado y legumbre con poco hidrato. Hay corvina con trigueros y lentejas salteadas como opciones ligeras, la tortilla de calabacín y unas hamburguesitas de salmón para el peque, tsukune de pollo en air fryer para variar y presa ibérica con romesco suave de capricho.",
+    "cenas": [
+      { "reutilizar": "tortilla-de-calabacin-y-queso-suave", "porque": "Huevo con verdura escondida y nada de hidrato, justo lo que pide un mediodía de pasta." },
+      {
+        "id": "corvina-plancha-trigueros-calabacin", "titulo": "Corvina a la plancha con trigueros y calabacín", "subtitulo": "Con aceite de limón y perejil", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Pescado blanco ligero con mucha verdura para equilibrar la pasta del mediodía.",
+        "truco": "Desmígale la corvina en trocitos y ponle el calabacín en rodajitas finas para que moje en el aceite de limón.",
+        "etiquetas": ["Pescado", "Plancha"],
+        "guia": "Lomos de corvina sin espinas (pedir en la pescadería) a la plancha por la piel a fuego medio-fuerte; antes, espárragos trigueros y calabacín en rodajas a la plancha. Aliño de aceite, zumo de limón y perejil picado. Sin patata.",
+        "busqueda_foto": "grilled fish asparagus"
+      },
+      {
+        "id": "hamburguesitas-salmon-calabacin", "titulo": "Hamburguesitas de salmón y calabacín", "subtitulo": "Con ensalada de lechuga y zanahoria rallada", "cocina": "Casera", "imagen": "hamburguesa",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Otra ración de pescado de la semana en un formato que los niños aceptan sin problema.",
+        "truco": "Hazle una del tamaño de una galleta y que la moje en yogur con unas gotas de limón.",
+        "etiquetas": ["Pescado", "Sartén"],
+        "guia": "Salmón fresco sin piel ni espinas picado a cuchillo, mezclado con calabacín rallado y escurrido, cebolleta muy picada, un poco de pan rallado y eneldo o perejil; formar hamburguesitas pequeñas y dorar en sartén con poco aceite 3-4 min por lado. Salsa de yogur y limón aparte y ensalada de lechuga con zanahoria rallada.",
+        "busqueda_foto": "salmon patties"
+      },
+      {
+        "id": "lentejas-salteadas-calabaza-espinacas", "titulo": "Lentejas salteadas con calabaza y espinacas", "subtitulo": "Con queso fresco desmigado", "cocina": "Mediterránea", "imagen": "garbanzos",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 35, "hidratos": 15 },
+        "porque": "Suma legumbre a la semana con mucha verdura y sin pasta ni arroz.",
+        "truco": "Que él desmigue el queso fresco por encima; la calabaza en dados muy pequeños queda dulce y le gusta.",
+        "etiquetas": ["Legumbre", "Sartén"],
+        "guia": "Lentejas pardinas cocidas de bote, escurridas y lavadas, salteadas en sartén con cebolla pochada, calabaza en dados pequeños (5 min antes tapada para que se ablande) y espinacas baby al final; pizca de comino suave y pimentón dulce, sin picante. Por encima queso fresco desmigado y un chorrito de aceite.",
+        "busqueda_foto": "lentil spinach squash"
+      },
+      {
+        "id": "tsukune-pollo-airfryer-verduras", "titulo": "Tsukune de pollo en air fryer", "subtitulo": "Brochetas japonesas con verduras salteadas", "cocina": "Japonesa", "imagen": "pollo-horno",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Carne blanca en albóndigas jugosas, sin freír, para variar con algo japonés sencillo.",
+        "truco": "Quítale el palillo y sírvele las bolitas con la salsa aparte para mojar.",
+        "etiquetas": ["Pollo", "Air fryer", "Japonés"],
+        "guia": "Carne picada de pollo (o contramuslo picado) con cebolleta muy picada, un poco de jengibre rallado suave, una cucharada de pan rallado y una pizca de sal; formar albóndigas alargadas en palillos de brocheta cortos. Air fryer a 190 °C 12-14 min dándoles la vuelta a mitad y pintar al final con salsa de soja baja en sal con un poco de miel. Al lado, brócoli y zanahoria salteados en sartén. Arroz blanco opcional y en poca cantidad.",
+        "busqueda_foto": "tsukune chicken skewers"
+      },
+      {
+        "id": "presa-iberica-romesco-alcachofas", "titulo": "Presa ibérica con romesco suave y alcachofas", "subtitulo": "Alcachofas confitadas y pimientos asados", "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "Un capricho catalán de temporada, con mucha verdura y sin pasta ni patata después de un mediodía de hidrato.",
+        "truco": "Córtale la presa en tiras finas y sírvele el romesco aparte para mojar; las alcachofas, solo los corazones tiernos.",
+        "etiquetas": ["Cerdo", "Plancha", "Capricho"],
+        "guia": "Presa ibérica entera a la plancha muy caliente 4-5 min por lado, reposar y cortar en tiras. Romesco suave casero triturado muy fino: tomate y pimiento rojo asados al horno, ajo asado, almendra tostada molida, una rebanada de pan frito, vinagre y aceite, sin guindilla. Corazones de alcachofa confitados a fuego suave en aceite y pimientos asados en tiras para acompañar.",
+        "busqueda_foto": "iberian pork grilled artichokes"
+      }
+    ]
+  },
+  "finde": null
+}
