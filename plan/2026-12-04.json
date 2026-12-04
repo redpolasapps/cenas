@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-04",
+  "hoy": {
+    "cole": { "platos": ["Arròs amb samfaina", "Lluç amb salsa verda", "Amanida de brots", "Fruita de temporada"] },
+    "consejo": "Al mediodía ha comido arroz con samfaina y merluza en salsa verde: pescado y bastante hidrato, así que esta noche mejor huevo, legumbre o carne blanca con mucha verdura y poco arroz o pan.",
+    "explicacion": "Hoy en el cole ha tocado arroz con samfaina y merluza, así que el pescado del día ya está y el hidrato también. Entre semana el cole ha sumado 2 de pescado, 1 o 2 de legumbre, 1 de huevo y 1 de carne roja, así que en casa conviene cerrar la semana con legumbre, huevo y carne blanca. Hay una crema de lentejas rojas y mini pizzas para el peque, pollo con brócoli súper rápido y una tortilla de alcachofas como opciones ligeras, pinchos de lomo en air fryer y, de capricho, un solomillo de pavo relleno de ciruelas y manzana.",
+    "cenas": [
+      { "reutilizar": "crema-lentejas-rojas-calabaza-zanahoria", "porque": "Legumbre suave con verdura dulce para sumar a la semana, en formato crema que le encanta al peque." },
+      {
+        "id": "pollo-plancha-brocoli-yogur-rapido", "titulo": "Tiras de pollo a la plancha con brócoli", "subtitulo": "Con salsa de yogur y limón", "cocina": "Casera", "imagen": "pollo-horno",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 15, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 45, "hidratos": 5 },
+        "porque": "Carne blanca y mucha verdura en 15 minutos, sin hidrato después del arroz del mediodía.",
+        "truco": "Córtale el pollo en tiras finas y que moje el pollo y los arbolitos de brócoli en la salsa de yogur.",
+        "etiquetas": ["Pollo", "Sartén", "Rápida"],
+        "guia": "Pechuga de pollo fileteada fina (comprada ya fileteada) cortada en tiras, a la plancha con poco aceite y una pizca de sal y orégano, 5-6 min. Brócoli en arbolitos de bolsa al microondas 4-5 min con un chorrito de agua. Salsa: yogur natural con unas gotas de limón y una pizca de sal. Como mucho 5 pasos.",
+        "busqueda_foto": "grilled chicken broccoli"
+      },
+      {
+        "id": "pinchos-lomo-airfryer-calabacin-pimiento", "titulo": "Pinchos de lomo en air fryer", "subtitulo": "Con calabacín y pimiento rojo", "cocina": "Mediterránea", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "Carne magra sin freír y mucha verdura, para no repetir pescado por la noche.",
+        "truco": "Ponle los dados de lomo y verdura sin el palillo en su plato, con un poco de pan para mojar en los jugos.",
+        "etiquetas": ["Cerdo", "Air fryer"],
+        "guia": "Lomo de cerdo fresco en dados de 2-3 cm adobados 10 min con aceite, pimentón dulce, comino suave, ajo en polvo, una pizca de sal y zumo de limón (sin picante). Ensartar en palillos cortos alternando con dados de calabacín y pimiento rojo. Air fryer a 190 °C 12-14 min, dándoles la vuelta a mitad. Acompañar con un poco de pan o arroz en poca cantidad.",
+        "busqueda_foto": "pork skewers vegetables"
+      },
+      { "reutilizar": "mini-pizzas-pita-jamon-verduras", "porque": "Viernes de mini pizzas: un formato seguro para el peque con verdura escondida y que puede montar él." },
+      {
+        "id": "tortilla-alcachofas-cebolla", "titulo": "Tortilla de alcachofas", "subtitulo": "Con ensalada de tomate y lechuga", "cocina": "Española", "imagen": "tortilla",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Huevo con verdura de temporada y sin patata para compensar el arroz del cole.",
+        "truco": "Pica la alcachofa muy fina para que no se note y córtale la tortilla en cuadraditos.",
+        "etiquetas": ["Huevo", "Sartén"],
+        "guia": "Corazones de alcachofa (frescos limpios o de bote al natural, escurridos) en láminas finas, pochados a fuego medio-suave con cebolla picada 10 min. Batir 6 huevos con una pizca de sal, mezclar y cuajar la tortilla gruesa en sartén pequeña, dándole la vuelta con un plato. Ensalada de lechuga y tomate en dados al lado. Sin patata.",
+        "busqueda_foto": "artichoke omelette"
+      },
+      {
+        "id": "solomillo-pavo-relleno-ciruelas-manzana", "titulo": "Solomillo de pavo relleno de ciruelas y manzana", "subtitulo": "Con salsa suave de manzana y calabaza asada", "cocina": "Mediterránea", "imagen": "pollo-horno",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 55, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "Un capricho de viernes, casi de Navidad, con carne blanca y verdura asada después de un mediodía de pescado y arroz.",
+        "truco": "Sírvele los medallones en rodajitas finas con la salsa de manzana para mojar y la calabaza en dados.",
+        "etiquetas": ["Pavo", "Horno", "Capricho"],
+        "guia": "Solomillo de pavo abierto en libro, relleno con ciruelas pasas sin hueso picadas y manzana en daditos salteada con un poco de cebolla, enrollado y atado con hilo de cocina. Dorar en sartén por todos lados y hornear a 190 °C arriba y abajo 20-25 min junto a calabaza en dados. Salsa: los jugos de la sartén con manzana rallada y un chorrito de caldo de pollo, reducidos y triturados finos (sin alcohol). Cortar en medallones.",
+        "busqueda_foto": "stuffed turkey tenderloin"
+      }
+    ]
+  },
+  "finde": null
+}
