@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T06:11:01+01:00",
+ "actualizado": "2026-12-04T05:55:16+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -273,6 +273,11 @@
    "usos": [
     {
      "fecha": "2026-11-19",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-04",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -2352,6 +2357,11 @@
    "usos": [
     {
      "fecha": "2026-11-20",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-04",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -13341,6 +13351,452 @@
    "usos": [
     {
      "fecha": "2026-12-03",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pollo-plancha-brocoli-yogur-rapido",
+   "titulo": "Tiras de pollo a la plancha con brócoli",
+   "subtitulo": "Con salsa de yogur y limón",
+   "cocina": "Casera",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": true,
+   "tiempo": 15,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 45,
+    "hidratos": 5
+   },
+   "porque": "Carne blanca y mucha verdura en 15 minutos, sin hidrato después del arroz del mediodía.",
+   "truco": "Córtale el pollo en tiras finas y que moje el pollo y los arbolitos de brócoli en la salsa de yogur.",
+   "etiquetas": [
+    "Pollo",
+    "Sartén",
+    "Rápida"
+   ],
+   "foto": "https://images.unsplash.com/photo-1598511796432-32663d0875bd?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGNoaWNrZW4lMjBicm9jY29saXxlbnwxfDB8fHwxNzk2MzU5OTUzfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Sam Moghadam / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de filetes finos de pechuga de pollo",
+    "300 g de arbolitos de brócoli de bolsa para microondas",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 cucharadita de zumo de limón",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1/2 cucharadita de orégano seco",
+    "1 pizca de sal",
+    "2 cucharadas de agua"
+   ],
+   "pasos": [
+    {
+     "icono": "micro",
+     "texto": "Colocar los arbolitos de brócoli en un recipiente apto para microondas con 2 cucharadas de agua (o en su propia bolsa si indica que es para microondas). Tapar y cocinar a máxima potencia durante 4 a 5 minutos.",
+     "usa": [
+      "300 g de arbolitos de brócoli de bolsa para microondas",
+      "2 cucharadas de agua"
+     ],
+     "min": 5,
+     "consejo": "Pincha un tallo con la punta de un cuchillo; si entra suave, ya está listo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Preparar la salsa en un cuenco pequeño mezclando el yogur natural, 1 cucharadita de zumo de limón y una pizca muy pequeña de sal. Remover con una cuchara hasta que quede suave y homogénea.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "1 cucharadita de zumo de limón",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar los filetes de pollo con unas tijeras o un cuchillo en tiras alargadas de 1 a 2 cm de ancho. Espolvorear por encima media cucharadita de orégano seco.",
+     "usa": [
+      "450 g de filetes finos de pechuga de pollo",
+      "1/2 cucharadita de orégano seco"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar 2 cucharadas de aceite de oliva en una sartén grande a fuego fuerte. Añadir las tiras de pollo y dorar durante 5 a 6 minutos a fuego medio-fuerte, dándoles la vuelta con una espátula para que se hagan por todos lados.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 6,
+     "consejo": "Asegúrate de que el pollo pierde por completo el tono rosado en el centro antes de retirarlo."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir las tiras de pollo y el brócoli tierno en los platos junto al cuenco de salsa de yogur. Para el niño de 4 años, cortar el pollo en trocitos pequeños y dejar que moje los bocados y los arbolitos de brócoli en la salsa como si fuera un juego."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@sammoghadam?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-04",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pinchos-lomo-airfryer-calabacin-pimiento",
+   "titulo": "Pinchos de lomo en air fryer",
+   "subtitulo": "Con calabacín y pimiento rojo",
+   "cocina": "Mediterránea",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Carne magra sin freír y mucha verdura, para no repetir pescado por la noche.",
+   "truco": "Ponle los dados de lomo y verdura sin el palillo en su plato, con un poco de pan para mojar en los jugos.",
+   "etiquetas": [
+    "Cerdo",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1686718409809-892d56515542?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8cG9yayUyMHNrZXdlcnMlMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTYzNTk5NTR8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Vegan Foods Product / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de lomo de cerdo fresco",
+    "1 calabacín pequeño (aprox. 180 g)",
+    "1 pimiento rojo mediano (aprox. 150 g)",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1 cucharadita de pimentón dulce",
+    "1/4 cucharadita de comino molido",
+    "1/2 cucharadita de ajo en polvo",
+    "1 cucharada de zumo de limón",
+    "1 pizca de sal",
+    "6 rebanadas de pan integral (aprox. 150 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Cortar el lomo de cerdo fresco en una tabla limpia en dados regulares de unos 2 a 3 cm de grosor.",
+     "usa": [
+      "450 g de lomo de cerdo fresco"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Poner los dados de lomo en un bol mediano. Añadir 1 cucharada de aceite de oliva, 1 cucharadita de pimentón dulce, 1/4 cucharadita de comino molido, 1/2 cucharadita de ajo en polvo, 1 cucharada de zumo de limón y una pizca de sal. Remover bien para impregnar toda la carne y dejar reposar 10 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 cucharadita de pimentón dulce",
+      "1/4 cucharadita de comino molido",
+      "1/2 cucharadita de ajo en polvo",
+      "1 cucharada de zumo de limón",
+      "1 pizca de sal"
+     ],
+     "min": 10
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar el calabacín y el pimiento rojo. Desechar el rabito y las semillas del pimiento. Cortar tanto el calabacín como el pimiento en trozos planos de unos 2 a 3 cm, similares al tamaño de la carne, y mezclarlos con 1 cucharada de aceite de oliva.",
+     "usa": [
+      "1 calabacín pequeño (aprox. 180 g)",
+      "1 pimiento rojo mediano (aprox. 150 g)",
+      "1 cucharada de aceite de oliva virgen extra"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Ensartar los ingredientes en palillos cortos para brocheta alternando un trozo de lomo, un trozo de calabacín y un trozo de pimiento, montando unas 6 brochetas en total.",
+     "consejo": "Si usas palillos de madera, puedes mojarlos antes unos minutos en agua para que no se quemen."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos sin alimentos dentro.",
+     "min": 3
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar los pinchos en la cesta de la freidora de aire en una sola capa sin amontonarlos y programar 6 minutos a 190 °C.",
+     "min": 6
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abrir la cesta con cuidado, dar la vuelta a las brochetas usando unas pinzas de cocina para no quemarte, y cocinar otros 6 a 7 minutos a 190 °C hasta que el lomo esté bien hecho y la verdura tierna.",
+     "min": 7,
+     "consejo": "Corta un trozo de carne del centro para confirmar que esté completamente cocinada y sin partes crudas."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir los pinchos acompañados de rebanadas de pan. Para el niño de 4 años, retirar la carne y las verduras del palillo directamente en su plato para evitar accidentes y desmenuzar o cortar en trozos pequeños para que moje en los jugos con el pan.",
+     "usa": [
+      "6 rebanadas de pan integral (aprox. 150 g)"
+     ]
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@veganfoodsproducts?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-04",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tortilla-alcachofas-cebolla",
+   "titulo": "Tortilla de alcachofas",
+   "subtitulo": "Con ensalada de tomate y lechuga",
+   "cocina": "Española",
+   "imagen": "tortilla",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Huevo con verdura de temporada y sin patata para compensar el arroz del cole.",
+   "truco": "Pica la alcachofa muy fina para que no se note y córtale la tortilla en cuadraditos.",
+   "etiquetas": [
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "https://images.unsplash.com/photo-1766146431872-a4472ccd3889?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8YXJ0aWNob2tlJTIwb21lbGV0dGV8ZW58MXwwfHx8MTc5NjM1OTk1NHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Amin Zabardast / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "300 g de corazones de alcachofa en conserva al natural escurridos",
+    "1 cebolla mediana (150 g)",
+    "6 huevos medianos",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal",
+    "100 g de lechuga limpia en hojas",
+    "1 tomate maduro mediano (150 g)",
+    "1 cucharada de aceite de oliva virgen extra para la ensalada"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Escurrir bien los corazones de alcachofa y secarlos suavemente con papel de cocina. Cortarlos en láminas muy finas con un cuchillo. Pelar la cebolla y picarla en daditos muy pequeños.",
+     "usa": [
+      "300 g de corazones de alcachofa en conserva al natural escurridos",
+      "1 cebolla mediana (150 g)"
+     ],
+     "consejo": "Laminar las alcachofas muy finas hace que se fundan con el huevo y al peque le resulte muy suave de comer."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar 2 cucharadas de aceite de oliva en una sartén mediana a fuego medio-suave. Añadir la cebolla picada y las alcachofas laminadas con una pizca de sal. Pochar (cocinar despacio sin que se dore en exceso) durante 10 minutos hasta que todo esté muy tierno y transparente.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 10
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Cascar los 6 huevos en un bol grande y batirlos bien con un tenedor hasta que queden espumosos.",
+     "usa": [
+      "6 huevos medianos"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Añadir la verdura pochada de la sartén al bol de los huevos batidos. Remover con una cuchara para que se empape de forma uniforme y dejar reposar 2 minutos.",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén antiadherente pequeña (unos 20 cm para que la tortilla quede gruesa), calentar 1 cucharada de aceite a fuego medio. Verter toda la mezcla de huevo y alcachofa. Cocinar a fuego medio-suave unos 3 a 4 minutos, moviendo la sartén en vaivén y redondeando los bordes con una espátula.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Colocar un plato llano más ancho que la sartén encima de esta. Sujetar con una mano el plato firmemente y con la otra el mango, dar la vuelta en un solo movimiento rápido y deslizar la tortilla con suavidad de nuevo en la sartén. Cocinar el otro lado durante 2 a 3 minutos a fuego suave hasta que cuaje.",
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Asegúrate de que el huevo quede bien cuajado por dentro para mayor seguridad alimentaria del niño."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar las hojas de lechuga en tiras finas. Lavar el tomate y cortarlo en daditos pequeños sin partes duras. Colocar todo en un bol y aliñar con 1 cucharada de aceite de oliva virgen extra.",
+     "usa": [
+      "100 g de lechuga limpia en hojas",
+      "1 tomate maduro mediano (150 g)",
+      "1 cucharada de aceite de oliva virgen extra para la ensalada"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Pasar la tortilla a una fuente y servir junto a la ensalada fresca de tomate y lechuga. Para el niño de 4 años, cortar su porción de tortilla en cuadraditos pequeños tipo bocado para que pueda comerlos fácilmente con su tenedor."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@aminzabardast?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-04",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "solomillo-pavo-relleno-ciruelas-manzana",
+   "titulo": "Solomillo de pavo relleno de ciruelas y manzana",
+   "subtitulo": "Con salsa suave de manzana y calabaza asada",
+   "cocina": "Mediterránea",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 55,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Un capricho de viernes, casi de Navidad, con carne blanca y verdura asada después de un mediodía de pescado y arroz.",
+   "truco": "Sírvele los medallones en rodajitas finas con la salsa de manzana para mojar y la calabaza en dados.",
+   "etiquetas": [
+    "Pavo",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "550 g de solomillo de pavo (abierto en libro)",
+    "350 g de calabaza limpia y pelada",
+    "2 manzanas dulces medianas (300 g)",
+    "1 cebolla pequeña (100 g)",
+    "60 g de ciruelas pasas sin hueso",
+    "150 ml de caldo de pollo bajo en sal",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Enciende el horno a 190 °C con calor arriba y abajo para que vaya calentando. Pela y corta la calabaza en daditos de unos 2 cm. Pica la cebolla muy fina, corta 1 de las manzanas en dados pequeños y trocea las ciruelas pasas en trozos chiquititos con una tijera o cuchillo.",
+     "usa": [
+      "350 g de calabaza limpia y pelada",
+      "1 manzana dulce (150 g)",
+      "1 cebolla pequeña (100 g)",
+      "60 g de ciruelas pasas sin hueso"
+     ],
+     "consejo": "Asegúrate bien de palpar las ciruelas con los dedos para confirmar que no quede ningún resto de hueso duro."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio con 1 cucharada de aceite de oliva. Añade la cebolla picada y los dados de manzana, y cocina durante 5 minutos removiendo de vez en cuando (pochar: dejar que se ablanden sin quemarse). Añade las ciruelas picadas, cocina 2 minutos más y retira a un plato para que temple.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "la cebolla picada",
+      "la manzana en dados",
+      "las ciruelas pasas picadas"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "La manzana y la cebolla deben quedar blanditas al pincharlas con la punta de un tenedor."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extiende el solomillo de pavo sobre una tabla limpia y añade la mitad de la pizca de sal por dentro. Reparte el relleno de manzana y ciruelas en el centro, enrolla la carne con cuidado sobre sí misma y átala firmemente con hilo de cocina para que no se escape nada al cocinar.",
+     "usa": [
+      "550 g de solomillo de pavo (abierto en libro)",
+      "media pizca de sal",
+      "el relleno templado de manzana y ciruelas"
+     ],
+     "consejo": "Haz nudos sencillos a lo largo del rollo dejando unos 2 centímetros de distancia entre cada vuelta de hilo."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén donde hiciste el relleno, añade 1 cucharada de aceite a fuego medio-fuerte. Coloca el rollo de pavo y dóralo durante 4 o 5 minutos dándole vueltas para que coja un color dorado suave por todos lados. No laves la sartén al terminar, resérvala para la salsa.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "el rollo de pavo atado"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Solo queremos sellar la carne por fuera para que quede jugosa por dentro; no tiene que cocinarse del todo aquí."
+    },
+    {
+     "icono": "horno",
+     "texto": "Coloca el rollo de pavo dorado en una fuente apta para horno. Pon alrededor los dados de calabaza, riégalos con 1 cucharada de aceite y la otra mitad de la pizca de sal. Hornea a 190 °C durante 22 minutos.",
+     "usa": [
+      "el rollo de pavo dorado",
+      "350 g de calabaza limpia en dados",
+      "1 cucharada de aceite de oliva virgen extra",
+      "media pizca de sal"
+     ],
+     "min": 22,
+     "consejo": "Sabrás que la calabaza está lista cuando la pinches con un cuchillo y entre suavemente sin resistencia."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Ralla con un rallador la otra manzana sin piel. En la sartén reservada con los jugos de dorar el pavo, añade la manzana rallada y el caldo de pollo a fuego suave, y deja hervir despacio durante 7 minutos removiendo de vez en cuando para despegar el fondo sabroso.",
+     "usa": [
+      "1 manzana dulce (150 g)",
+      "150 ml de caldo de pollo bajo en sal"
+     ],
+     "fuego": "suave",
+     "min": 7
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasa el contenido de la sartén al vaso de la batidora y tritura durante 1 minuto hasta conseguir una salsa fina, homogénea y sin grumos.",
+     "usa": [
+      "la salsa cocinada de manzana y caldo"
+     ],
+     "min": 1,
+     "consejo": "Si notas la salsa muy espesa, añade una o dos cucharadas soperas más de caldo o agua tibia."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca el pavo del horno y déjalo reposar 3 minutos en la tabla. Corta y retira el hilo de cocina con unas tijeras y córtalo en medallones. Para el niño, corta su ración en rodajitas finas y fáciles de masticar, acompaña con los dados tiernos de calabaza y ponle un poco de salsa de manzana templada al lado para mojar.",
+     "usa": [
+      "el solomillo de pavo asado",
+      "la calabaza asada",
+      "la salsa triturada de manzana"
+     ],
+     "consejo": "Al cortar en rodajitas finas para el niño comprueba la temperatura antes de servir para que no queme."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-04",
      "dia": "Entre semana",
      "momento": "Cena"
     }
