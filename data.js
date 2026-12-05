@@ -558,8 +558,8 @@ window.MENU_DATA = {
      "Carne",
      "Sartén"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/29799014/pexels-photo-29799014.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "1 magret de pato (400 g)",
@@ -1215,8 +1215,8 @@ window.MENU_DATA = {
        "Carne",
        "Sartén"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/29799014/pexels-photo-29799014.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1 magret de pato (400 g)",
