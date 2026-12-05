@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-05",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es sábado y no hay cole: el mediodía es libre, así que la cena solo tiene que llevar mucha verdura y una proteína distinta a la de la comida.",
+    "explicacion": "Es sábado, así que hoy no aplicamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (la pizza de pollo barbacoa y el magret de pato de capricho) y cuatro nuevas más ligeras: pescado al horno, tortitas de verdura en air fryer, berenjenas rellenas de lentejas y un donburi suave de cerdo para variar.",
+    "cenas": [
+      {
+        "id": "abadejo-horno-tomate-pimiento-aceitunas", "titulo": "Abadejo al horno con tomate y pimiento", "subtitulo": "Con aceitunas negras y orégano", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Un pescado blanco ligero para un sábado por la noche, con mucha verdura asada y casi nada de hidrato.",
+        "truco": "Sírvele su lomo desmigado sobre el tomate y pimiento blanditos, sin aceitunas, y que moje pan en el jugo.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Lomos de abadejo sin piel ni espinas (unos 500 g) al horno a 200 ºC sobre una cama de pimiento rojo y cebolla en tiras finas asados 15 min antes; encima tomate rallado o triturado con un poco de ajo, orégano y aceitunas negras sin hueso en rodajas (que se puedan quitar para el niño). Sin picante.",
+        "busqueda_foto": "baked white fish tomato peppers"
+      },
+      {
+        "id": "tortitas-zanahoria-espinaca-queso-airfryer", "titulo": "Tortitas de zanahoria, espinacas y queso", "subtitulo": "En air fryer, con yogur para mojar", "cocina": "Casera", "imagen": "tortilla",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 35, "hidratos": 15 },
+        "porque": "Huevo y queso como proteína, con la verdura escondida en un formato que los niños se comen con las manos.",
+        "truco": "Que él ayude a formar las tortitas con la cuchara y las moje en la salsa de yogur.",
+        "etiquetas": ["Huevo", "Air fryer"],
+        "guia": "Zanahoria rallada fina y espinacas frescas picadas muy pequeñas, mezcladas con 3 huevos, queso rallado tipo emmental y 3-4 cucharadas de harina o pan rallado; tortitas pequeñas sobre papel de horno en la air fryer a 190 ºC unos 10-12 min, dándoles la vuelta a mitad. Salsa de yogur natural con un poco de limón y eneldo o perejil. Ensalada de tomate para los adultos.",
+        "busqueda_foto": "vegetable fritters yogurt dip"
+      },
+      {
+        "id": "berenjenas-rellenas-lentejas-tomate-gratinadas", "titulo": "Berenjenas rellenas de lentejas", "subtitulo": "Con tomate y gratinadas con queso", "cocina": "Mediterránea", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 40, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 30, "hidratos": 20 },
+        "porque": "Legumbre y verdura en un plato vegetal y saciante, sin pasta ni arroz.",
+        "truco": "Ponle el relleno en un cuenco con un poco más de queso gratinado por encima, como si fuera una lasaña.",
+        "etiquetas": ["Legumbre", "Horno"],
+        "guia": "Berenjenas partidas por la mitad a lo largo, asadas al horno a 200 ºC hasta tiernas; se vacía la pulpa y se sofríe con cebolla y zanahoria picadas, tomate triturado y un bote de lentejas cocidas lavadas; se rellenan, queso rallado encima y gratinar. Sin picante, poca sal.",
+        "busqueda_foto": "stuffed eggplant lentils"
+      },
+      {
+        "id": "butadon-cerdo-cebolla-zanahoria-suave", "titulo": "Butadon suave de cerdo", "subtitulo": "Arroz con tiras de cerdo, cebolla y zanahoria", "cocina": "Japonesa", "imagen": "arroz",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 30, "hidratos": 35 },
+        "porque": "El toque japonés fácil del día: un cuenco de arroz con cerdo tierno y verdura, dulce y suave.",
+        "truco": "Córtale el cerdo en tiras muy finas y cortas, y sírveselo en un cuenco con cuchara.",
+        "etiquetas": ["Carne", "Sartén", "Arroz"],
+        "guia": "Lomo o cinta de cerdo en lonchas muy finas cortadas en tiras, salteadas en sartén con cebolla en juliana y zanahoria en bastoncitos finos; salsa suave de salsa de soja baja en sal, un poco de miel y agua (sin sake ni picante). Sobre arroz blanco, con judías verdes o guisantes salteados al lado.",
+        "busqueda_foto": "pork rice bowl japanese"
+      },
+      { "reutilizar": "pizza-pollo-barbacoa-maiz", "porque": "Es la cena de sábado del plan del fin de semana." },
+      { "reutilizar": "magret-pato-naranja-pure-boniato", "porque": "El capricho previsto para este sábado en el plan del fin de semana." }
+    ]
+  },
+  "finde": null
+}
