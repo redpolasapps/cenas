@@ -129,8 +129,8 @@ window.MENU_DATA = {
      "Huevo",
      "Air fryer"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/5639255/pexels-photo-5639255.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "6 huevos medianos",
