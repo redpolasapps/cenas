@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-06",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es domingo y no hay cole: si a mediodía ha habido un plato contundente de pasta o carne, la cena mejor ligera, con pescado o huevo y mucha verdura.",
+    "explicacion": "Es domingo, así que no aplicamos el equilibrio del cole. Están las mini hamburguesas de pavo y los raviolis de setas del plan del fin de semana, y cuatro cenas nuevas más ligeras para cerrar la semana: bacalao en papillote, una frittata en air fryer, una crema de espinacas con huevo y unos 'espaguetis' de calabacín con gambas.",
+    "cenas": [
+      {
+        "id": "bacalao-papillote-puerro-zanahoria", "titulo": "Bacalao fresco en papillote", "subtitulo": "Con puerro y zanahoria en juliana", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Pescado blanco al vapor en su propio jugo: ligero después de una comida de domingo contundente.",
+        "truco": "Que él abra su paquetito en la mesa como si fuera un regalo; desmígale el pescado sobre la verdura.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Lomos de bacalao fresco sin piel ni espinas (unos 500 g), cada uno en un paquete de papel de horno sobre una cama de puerro y zanahoria en tiras muy finas, con un chorrito de aceite, zumo de limón y una pizca de sal y eneldo o perejil. Horno 200 ºC arriba y abajo 15-18 min. Sin picante.",
+        "busqueda_foto": "fish en papillote vegetables"
+      },
+      {
+        "id": "frittata-brocoli-jamon-queso-airfryer", "titulo": "Frittata de brócoli, jamón y queso", "subtitulo": "En air fryer, cortada en cuadraditos", "cocina": "Italiana", "imagen": "tortilla",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 45, "hidratos": 10 },
+        "porque": "Huevo con mucha verdura y casi nada de hidrato, en un formato que los niños se comen con las manos.",
+        "truco": "Córtala en cuadraditos como si fueran galletas y deja que él ponga el queso rallado por encima antes de hornear.",
+        "etiquetas": ["Huevo", "Air fryer"],
+        "guia": "6 huevos batidos con brócoli cocido picado muy pequeño (unos 250 g), taquitos de jamón cocido y queso rallado suave, en un molde apto para air fryer engrasado; air fryer a 160 ºC unos 15-18 min hasta que cuaje y se dore. Servir con tomate en rodajas aliñado.",
+        "busqueda_foto": "broccoli frittata"
+      },
+      {
+        "id": "crema-espinacas-patata-huevo-rallado", "titulo": "Crema de espinacas con huevo", "subtitulo": "Con huevo duro rallado y un toque de quesito", "cocina": "Casera", "imagen": "crema",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 25, "hidratos": 20 },
+        "porque": "Una crema templada y suave de domingo noche, con verdura de hoja y huevo como proteína.",
+        "truco": "Ponle un 'confeti' de huevo rallado por encima y que lo remueva él; si la ve muy verde, un quesito más la hace más clarita.",
+        "etiquetas": ["Huevo", "Verdura", "Olla"],
+        "guia": "Puerro y una patata pequeña pochados en aceite, se añaden 400 g de espinacas frescas y caldo de verduras; 15 min de cocción, triturar con 2 quesitos hasta que quede muy fina. Encima, 3 huevos duros rallados y un hilo de aceite de oliva.",
+        "busqueda_foto": "spinach cream soup egg"
+      },
+      {
+        "id": "espaguetis-calabacin-gambas-tomate", "titulo": "Espaguetis de calabacín con gambas", "subtitulo": "Con salsa de tomate suave y albahaca", "cocina": "Mediterránea", "imagen": "pasta",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Parece un plato de pasta pero es casi todo verdura, con gambas como proteína ligera.",
+        "truco": "Mézclale un puñado de espaguetis de verdad con los de calabacín para que no note la diferencia, y córtale las gambas en trocitos.",
+        "etiquetas": ["Marisco", "Sartén"],
+        "guia": "3 calabacines en tiras tipo espagueti (con espiralizador o pelador en juliana) salteados 2-3 min en sartén grande; aparte, 300 g de gambas peladas salteadas con un ajo suave y tomate triturado cocinado 10 min con una pizca de azúcar y albahaca. Mezclar al final y parmesano rallado opcional. Sin picante.",
+        "busqueda_foto": "zucchini noodles shrimp"
+      },
+      { "reutilizar": "mini-hamburguesas-pavo-boniato", "porque": "Es la cena de domingo para el peque del plan del fin de semana." },
+      { "reutilizar": "raviolis-setas-salsa-parmesano", "porque": "El capricho previsto para este domingo en el plan del fin de semana." }
+    ]
+  },
+  "finde": null
+}
