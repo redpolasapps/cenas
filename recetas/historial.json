@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T05:51:28+01:00",
+ "actualizado": "2026-12-06T05:51:52+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -14253,6 +14253,470 @@
     {
      "fecha": "2026-12-05",
      "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bacalao-papillote-puerro-zanahoria",
+   "titulo": "Bacalao fresco en papillote",
+   "subtitulo": "Con puerro y zanahoria en juliana",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco al vapor en su propio jugo: ligero después de una comida de domingo contundente.",
+   "truco": "Que él abra su paquetito en la mesa como si fuera un regalo; desmígale el pescado sobre la verdura.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de bacalao fresco sin piel ni espinas (aprox. 500 g en total)",
+    "1 puerro grande (unos 150 g, solo la parte blanca y verde clara)",
+    "2 zanahorias medianas (unos 150 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 cucharada de zumo de limón recién exprimido (15 ml)",
+    "1 cucharadita de perejil fresco picado",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Enciende el horno a 200 ºC con calor arriba y abajo para que vaya cogiendo temperatura."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Lava bien el puerro bajo el grifo para retirar posibles restos de tierra y pela las zanahorias con un pelador de verduras.",
+     "usa": [
+      "1 puerro grande (unos 150 g, solo la parte blanca y verde clara)",
+      "2 zanahorias medianas (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta el puerro y las zanahorias en tiras muy finitas y alargadas (corte en juliana, de unos 4 o 5 cm de largo y el grosor de una cerilla).",
+     "usa": [
+      "1 puerro grande (unos 150 g, solo la parte blanca y verde clara)",
+      "2 zanahorias medianas (unos 150 g)"
+     ],
+     "consejo": "Cuanto más finitas cortes las verduras, más tiernas quedarán al cocinarse en el vapor del papel."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Corta 3 trozos grandes de papel de horno (de unos 35x35 cm) y colócalos extendidos sobre la encimera. Reparte en el centro de cada papel una camita con las tiras de puerro y zanahoria.",
+     "usa": [
+      "1 puerro grande (unos 150 g, solo la parte blanca y verde clara)",
+      "2 zanahorias medianas (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Revisa bien con las yemas de los dedos que los lomos de bacalao no tengan ninguna espina y coloca una pieza sobre cada cama de verdura. Riega cada lomo con un poco de aceite de oliva virgen extra, el zumo de limón, una pizca diminuta de sal y el perejil fresco picado.",
+     "usa": [
+      "3 lomos de bacalao fresco sin piel ni espinas (aprox. 500 g en total)",
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 cucharada de zumo de limón recién exprimido (15 ml)",
+      "1 cucharadita de perejil fresco picado",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "envolver",
+     "texto": "Cierra cada paquete doblando los bordes del papel sobre sí mismos varias veces, formando un paquetito sellado o empanadilla hermética para que no se escape el vapor.",
+     "consejo": "Asegúrate de que quede bien cerrado para que el pescado se cocine con sus propios jugos sin resecarse."
+    },
+    {
+     "icono": "horno",
+     "texto": "Pasa los 3 paquetes a una bandeja de horno y hornea a 200 ºC durante 16 minutos.",
+     "min": 16,
+     "consejo": "Sabrás que están listos porque los paquetes de papel se hinchan como un globo debido al vapor interno."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca la bandeja del horno con cuidado de no quemarte. Pon un paquete en cada plato; deja que el niño abra el suyo con cuidado como si fuera un regalo y desmígale su lomo sobre las verduritas para que coma seguro y a gusto.",
+     "consejo": "Al abrir el papel saldrá vapor muy caliente; ábrelo tú primero por una esquina soplando suavemente antes de que lo toque el peque."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-06",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "frittata-brocoli-jamon-queso-airfryer",
+   "titulo": "Frittata de brócoli, jamón y queso",
+   "subtitulo": "En air fryer, cortada en cuadraditos",
+   "cocina": "Italiana",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 45,
+    "hidratos": 10
+   },
+   "porque": "Huevo con mucha verdura y casi nada de hidrato, en un formato que los niños se comen con las manos.",
+   "truco": "Córtala en cuadraditos como si fueran galletas y deja que él ponga el queso rallado por encima antes de hornear.",
+   "etiquetas": [
+    "Huevo",
+    "Air fryer"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 huevos medianos",
+    "250 g de brócoli cocido",
+    "100 g de jamón cocido en taquitos",
+    "80 g de queso rallado suave",
+    "1 cucharadita de aceite de oliva virgen extra (5 ml)",
+    "1 cucharada de aceite de oliva virgen extra (15 ml, para la ensalada)",
+    "1 pizca de sal (1 g)",
+    "1 pizca de sal para el tomate (1 g)",
+    "2 tomates medianos (300 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 160 ºC durante 3 minutos y ten a mano un molde redondo apto para freidora (de unos 18 a 20 cm).",
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica el brócoli cocido con el cuchillo sobre una tabla en trocitos muy pequeños, para que se integren fácilmente en la masa del huevo.",
+     "usa": [
+      "250 g de brócoli cocido"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol hondo y grande, casca los 6 huevos, añade una pizca de sal y bátelos con un tenedor o varilla durante 1 minuto hasta que hagan un poco de espuma.",
+     "usa": [
+      "6 huevos medianos",
+      "1 pizca de sal (1 g)"
+     ],
+     "min": 1
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Añade al bol de los huevos el brócoli picado, los taquitos de jamón cocido y la mitad del queso rallado suave (40 g). Remueve bien con una cuchara.",
+     "usa": [
+      "250 g de brócoli cocido",
+      "100 g de jamón cocido en taquitos",
+      "40 g de queso rallado suave"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Unta el molde con una cucharadita de aceite de oliva virgen extra cubriendo bien el fondo y las paredes con los dedos o con una brocha, y vierte dentro toda la mezcla de huevo y verdura.",
+     "usa": [
+      "1 cucharadita de aceite de oliva virgen extra (5 ml)"
+     ],
+     "consejo": "Engrasar bien el molde evita que la frittata se pegue y permite desmoldarla limpia sin romperse."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Espolvorea los otros 40 g de queso rallado por toda la superficie (aquí el niño puede ayudarte repartiéndolo con sus manitas limpias).",
+     "usa": [
+      "40 g de queso rallado suave"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca el molde dentro de la cesta de la freidora de aire y cocina a 160 ºC durante 16 minutos, sin abrir hasta que pasen al menos 12 minutos.",
+     "min": 16,
+     "consejo": "Para comprobar que está bien cuajada, pincha el centro con la punta de un cuchillo; si sale limpio y la superficie está dorada, está perfecta."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se hornea, lava los tomates, córtalos en rodajas de grosor medio y colócalas en una fuente aliñadas con una cucharada de aceite de oliva virgen extra y una pizca de sal.",
+     "usa": [
+      "2 tomates medianos (300 g)",
+      "1 cucharada de aceite de oliva virgen extra (15 ml, para la ensalada)",
+      "1 pizca de sal para el tomate (1 g)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca el molde con una manopla, déjalo templar 3 minutos, desmolda sobre una tabla y corta la frittata en cuadraditos del tamaño de galletas; sírvela junto a las rodajas de tomate.",
+     "min": 3,
+     "consejo": "Al peque le encantará comer los cuadraditos con las manos o con un tenedor pequeño."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-06",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "crema-espinacas-patata-huevo-rallado",
+   "titulo": "Crema de espinacas con huevo",
+   "subtitulo": "Con huevo duro rallado y un toque de quesito",
+   "cocina": "Casera",
+   "imagen": "crema",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 25,
+    "hidratos": 20
+   },
+   "porque": "Una crema templada y suave de domingo noche, con verdura de hoja y huevo como proteína.",
+   "truco": "Ponle un 'confeti' de huevo rallado por encima y que lo remueva él; si la ve muy verde, un quesito más la hace más clarita.",
+   "etiquetas": [
+    "Huevo",
+    "Verdura",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 puerro mediano (120 g, solo la parte blanca)",
+    "1 patata pequeña (150 g)",
+    "400 g de espinacas frescas limpias",
+    "500 ml de caldo de verduras suave",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "2 quesitos en porciones",
+    "3 huevos medianos",
+    "1 pizca de sal (1 g)",
+    "1 cucharadita de aceite de oliva virgen extra (5 ml, para rematar)"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Pon los 3 huevos en un cazo pequeño con agua tibia que los cubra por completo, llévalo a ebullición y cuécelos durante 10 minutos a fuego medio. Pasado ese tiempo, escúrrelos y pásalos por agua muy fría.",
+     "usa": [
+      "3 huevos medianos"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Enfriarlos con agua del grifo corta la cocción de inmediato y hace que la cáscara se desprenda con facilidad."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Retira la base y la parte verde oscura del puerro, lávalo bien y córtalo en rodajas finas; pela la patata y córtala en dados pequeños (de unos 2 cm).",
+     "usa": [
+      "1 puerro mediano (120 g, solo la parte blanca)",
+      "1 patata pequeña (150 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon una olla mediana a fuego suave con 2 cucharadas de aceite de oliva virgen extra. Añade el puerro y la patata y póchalos durante 6 minutos, removiendo de vez en cuando (pochar: cocinar a fuego suave sin que coja color dorado hasta que se ablanden).",
+     "usa": [
+      "1 puerro mediano (120 g, solo la parte blanca)",
+      "1 patata pequeña (150 g)",
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+     ],
+     "fuego": "suave",
+     "min": 6
+    },
+    {
+     "icono": "olla",
+     "texto": "Agrega las espinacas frescas y una pizca de sal a la olla; remueve con una cuchara de madera durante 2 minutos hasta que mengüen y pierdan volumen.",
+     "usa": [
+      "400 g de espinacas frescas limpias",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "olla",
+     "texto": "Vierte el caldo de verduras suave sobre la olla, tapa y cocina a fuego medio durante 15 minutos, hasta que pinches la patata y esté totalmente blanda.",
+     "usa": [
+      "500 ml de caldo de verduras suave"
+     ],
+     "fuego": "medio",
+     "min": 15
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras cuecen las verduras, pela con cuidado los huevos duros ya fríos y rállalos por la parte gruesa de un rallador de queso en un plato hondo.",
+     "usa": [
+      "3 huevos medianos"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Retira la olla del fuego, echa los 2 quesitos en porciones y tritura todo con la batidora de mano a máxima potencia durante 2 minutos hasta conseguir una crema muy suave, homogénea y sin grumos.",
+     "usa": [
+      "2 quesitos en porciones"
+     ],
+     "min": 2,
+     "consejo": "Si a tu hijo le impone mucho el color verde intenso, puedes añadir un tercer quesito para suavizar el tono y el sabor."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte la crema en 3 platos hondos, decora por encima con el huevo duro rallado a modo de 'confeti' divertido y añade unas gotitas de aceite de oliva virgen extra. Deja que el peque remueva su plato con la cuchara para mezclar el confeti.",
+     "usa": [
+      "1 cucharadita de aceite de oliva virgen extra (5 ml, para rematar)"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-06",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "espaguetis-calabacin-gambas-tomate",
+   "titulo": "Espaguetis de calabacín con gambas",
+   "subtitulo": "Con salsa de tomate suave y albahaca",
+   "cocina": "Mediterránea",
+   "imagen": "pasta",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Parece un plato de pasta pero es casi todo verdura, con gambas como proteína ligera.",
+   "truco": "Mézclale un puñado de espaguetis de verdad con los de calabacín para que no note la diferencia, y córtale las gambas en trocitos.",
+   "etiquetas": [
+    "Marisco",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 calabacines medianos (600 g)",
+    "300 g de gambas peladas",
+    "1 diente de ajo",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "400 g de tomate triturado",
+    "1 pizca de sal",
+    "1 pizca de azúcar",
+    "4 hojas de albahaca fresca",
+    "30 g de queso parmesano rallado"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Lava bien los calabacines bajo el grifo con agua fría y sécalos completamente con un paño limpio de cocina.",
+     "usa": [
+      "3 calabacines medianos (600 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta los dos extremos de cada calabacín y pásalos por un espiralizador o pelador dentado para sacar tiras largas finas con forma de espagueti.",
+     "consejo": "Cuando llegues al centro donde están las semillas, deja de espiralizar para que no suelten demasiada agua al cocinarse."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela el diente de ajo y pícalo muy finito con el cuchillo.",
+     "usa": [
+      "1 diente de ajo"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio con 2 cucharadas de aceite de oliva virgen extra y añade el ajo picado. Deja que se dore ligeramente durante 1 minuto sin que coja color oscuro.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 1,
+     "consejo": "El ajo quemado amarga: si ves que empieza a dorarse demasiado rápido, baja un poco el fuego."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorpora las gambas peladas a la sartén y saltéalas a fuego medio durante 2 minutos hasta que cambien de color y se pongan rosadas. Retíralas a un plato aparte y resérvalas.",
+     "usa": [
+      "300 g de gambas peladas"
+     ],
+     "fuego": "medio",
+     "min": 2,
+     "consejo": "Cocínalas solo lo justo para que no queden duras ni gomosas, así el peque las masticará con facilidad."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén donde cocinaste las gambas, vierte el tomate triturado junto con una pizca de sal y una pizca de azúcar para quitar la acidez. Cocina a fuego suave durante 10 minutos haciendo chup-chup y añade al final las hojas de albahaca troceadas con las manos.",
+     "usa": [
+      "400 g de tomate triturado",
+      "1 pizca de sal",
+      "1 pizca de azúcar",
+      "4 hojas de albahaca fresca"
+     ],
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Tapa la sartén dejando un pequeño hueco para que evapore pero no salpique."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En otra sartén grande, calienta 1 cucharada de aceite a fuego fuerte y saltea las tiras de calabacín durante 3 minutos, moviéndolas continuamente.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "fuerte",
+     "min": 3,
+     "consejo": "Deben quedar 'al dente', es decir, flexibles pero aún un poco crujientes; si las dejas más tiempo soltarán agua y se desharán."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Devuelve las gambas reservadas a la salsa de tomate, añade los espaguetis de calabacín y mezcla todo suavemente durante 1 minuto a fuego suave para que se integren bien.",
+     "fuego": "suave",
+     "min": 1
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en tres platos y espolvorea el queso parmesano rallado por encima. Para la ración del niño de 4 años, corta sus gambas en trocitos muy pequeños para evitar atragantamientos.",
+     "usa": [
+      "30 g de queso parmesano rallado"
+     ],
+     "consejo": "Si al niño le cuesta el calabacín, puedes mezclarle en su plato un puñadito de espaguetis de pasta de trigo ya cocidos para que coma con más confianza."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-06",
+     "dia": "Domingo",
      "momento": "Cena"
     }
    ]
