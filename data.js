@@ -1328,8 +1328,8 @@ window.MENU_DATA = {
        "Olla",
        "Pasta"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/10977258/pexels-photo-10977258.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1500 ml de caldo de pollo bajo en sal",
@@ -1619,8 +1619,8 @@ window.MENU_DATA = {
        "Huevo",
        "Horno"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/7004842/pexels-photo-7004842.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1 lámina de masa quebrada (230 g)",
