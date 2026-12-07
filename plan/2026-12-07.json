@@ -1,0 +1,438 @@
+{
+ "fecha": "2026-12-07",
+ "hoy": {
+  "cole": {},
+  "consejo": "Hoy es festivo (puente) y no hay cole: si a mediodía ha sido una comida contundente, la cena mejor ligera, con pescado o huevo y mucha verdura.",
+  "explicacion": "Hoy y mañana son festivos, así que el cole no vuelve hasta el miércoles (lentejas y croquetas), y el jueves y viernes toca pollo y rape: por eso esta noche priorizamos pescado y huevo, que esta semana el cole casi no pone. Hay lenguado y hamburguesitas de bacalao como opciones ligeras, una crema exprés con huevo para el cansancio del lunes, sopa de letras con albondiguitas para el peque, patatas rellenas en air fryer y unos huevos en cocotte de capricho.",
+  "cenas": [
+   {
+    "id": "lenguado-limon-judias-zanahoria",
+    "titulo": "Lenguado al limón",
+    "subtitulo": "Con judías verdes y zanahoria salteadas",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
+    },
+    "porque": "Hoy es festivo y esta semana el cole aún no ha puesto pescado hasta el viernes: un pescado blanco suave abre bien la semana.",
+    "truco": "Córtale el filete en tiras finas y que lo moje en un poquito de la salsa de limón y mantequilla.",
+    "etiquetas": [
+     "Pescado",
+     "Sartén"
+    ],
+    "guia": "Filetes de lenguado sin piel ni espinas (unos 500 g), enharinados muy ligeramente y hechos a la sartén a fuego medio 2-3 min por lado con aceite y una nuez de mantequilla; al final zumo de medio limón y perejil picado. Guarnición: judías verdes redondas y zanahoria en bastoncitos hervidas 8 min y salteadas con un hilo de aceite. Poca sal, sin picante.",
+    "busqueda_foto": "sole fish lemon green beans"
+   },
+   {
+    "reutilizar": "hamburguesitas-bacalao-calabacin-horno",
+    "porque": "Segunda opción de pescado, en formato hamburguesita que el peque acepta, y ligera."
+   },
+   {
+    "id": "sopa-letras-albondiguitas-pollo-verduras",
+    "titulo": "Sopa de letras con albondiguitas",
+    "subtitulo": "De pollo, con zanahoria y apio en trocitos",
+    "cocina": "Casera",
+    "imagen": "sopa",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 35,
+     "proteina": 35,
+     "hidratos": 30
+    },
+    "porque": "Un plato de cuchara calentito para una noche de diciembre, con proteína en forma de bolitas que los niños adoran.",
+    "truco": "Que busque su nombre con las letras de la sopa antes de comérsela.",
+    "etiquetas": [
+     "Pollo",
+     "Olla"
+    ],
+    "guia": "Caldo casero o de brick de pollo bajo en sal (1,2 l) con zanahoria, apio y puerro en daditos muy pequeños 10 min; albondiguitas del tamaño de una canica hechas con 300 g de pechuga de pollo picada, 1 huevo, pan rallado y perejil, cocidas en el caldo 8 min; al final 80 g de pasta de letras 5-6 min.",
+    "busqueda_foto": "chicken meatball soup pasta"
+   },
+   {
+    "id": "crema-calabaza-brick-huevo-poche-rapida",
+    "titulo": "Crema de calabaza exprés",
+    "subtitulo": "Con huevo poché y picatostes",
+    "cocina": "Casera",
+    "imagen": "crema",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": true,
+    "tiempo": 12,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 55,
+     "proteina": 30,
+     "hidratos": 15
+    },
+    "porque": "Lunes de puente y de cansancio: una cena lista en 12 minutos con verdura y huevo como proteína.",
+    "truco": "Rompe la yema por encima y que él ponga los picatostes como si fueran barquitos.",
+    "etiquetas": [
+     "Huevo",
+     "Verdura",
+     "Rápida"
+    ],
+    "guia": "Súper rápida (máximo 5 pasos): calentar 1 l de crema de calabaza de brick en un cazo; mientras, escalfar 3 huevos 3 min en agua con un chorrito de vinagre a fuego suave (o en taza al microondas 50 s); servir la crema con el huevo encima, un hilo de aceite y picatostes de pan integral tostado.",
+    "busqueda_foto": "pumpkin soup poached egg"
+   },
+   {
+    "id": "patatas-rellenas-atun-maiz-airfryer",
+    "titulo": "Patatas rellenas de atún y maíz",
+    "subtitulo": "En air fryer, gratinadas con queso",
+    "cocina": "Americana",
+    "imagen": "generico",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": true,
+    "rapida": false,
+    "tiempo": 35,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 25,
+     "proteina": 35,
+     "hidratos": 40
+    },
+    "porque": "Un \"jacket potato\" americano fácil, con atún como proteína y maíz y pimiento en trocitos.",
+    "truco": "Que él rellene su patata con la cuchara y ponga el queso encima antes de gratinar.",
+    "etiquetas": [
+     "Pescado",
+     "Air fryer",
+     "Americano"
+    ],
+    "guia": "3 patatas medianas: 4 min al microondas pinchadas y después air fryer a 200 ºC 20 min hasta que estén tiernas. Abrirlas, vaciar un poco y mezclar la pulpa con 2 latas de atún escurrido, 100 g de maíz dulce, pimiento rojo asado en daditos y 2 cucharadas de queso crema; rellenar, cubrir con queso rallado suave y 4-5 min más a 180 ºC. Con ensalada de lechuga y zanahoria rallada.",
+    "busqueda_foto": "stuffed baked potato tuna"
+   },
+   {
+    "id": "huevos-cocotte-setas-jamon-iberico",
+    "titulo": "Huevos en cocotte con setas",
+    "subtitulo": "Con crema de parmesano y jamón ibérico crujiente",
+    "cocina": "Mediterránea",
+    "imagen": "tortilla",
+    "peques": false,
+    "healthy": false,
+    "gourmet": true,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 35,
+    "dificultad": "Media",
+    "raciones": 3,
+    "plato": {
+     "verdura": 35,
+     "proteina": 40,
+     "hidratos": 25
+    },
+    "porque": "Un capricho de festivo: huevos al horno en cazuelita sobre setas salteadas, con jamón ibérico crujiente y pan tostado para mojar.",
+    "truco": "Su cocotte sin jamón por encima y con la yema algo más hecha; tiras de pan para mojar.",
+    "etiquetas": [
+     "Huevo",
+     "Horno",
+     "Capricho"
+    ],
+    "guia": "Saltear 300 g de setas variadas o champiñón picados con chalota y tomillo; repartir en 3 cazuelitas o ramequines, 2 cucharadas de nata con parmesano rallado por cazuelita, cascar 1-2 huevos encima y hornear al baño maría a 180 ºC arriba y abajo 12-15 min hasta que la clara cuaje y la yema siga cremosa. Coronar con 60 g de jamón ibérico tostado en sartén hasta crujiente y cebollino. Servir con tiras de pan tostado.",
+    "busqueda_foto": "baked eggs mushrooms ramekin"
+   }
+  ]
+ },
+ "finde": {
+  "fechas": "Sábado 12 y domingo 13 de diciembre",
+  "hasta": "2026-12-13",
+  "comidas": [
+   {
+    "dia": "Sábado",
+    "momento": "Comida",
+    "fecha": "2026-12-12",
+    "opciones": [
+     {
+      "reutilizar": "paella-valenciana-pollo",
+      "porque": "Clásico de sábado para toda la familia."
+     },
+     {
+      "id": "mac-and-cheese-brocoli-horno",
+      "titulo": "Mac and cheese con brócoli",
+      "subtitulo": "Gratinado al horno",
+      "cocina": "Americana",
+      "imagen": "pasta",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 20,
+       "proteina": 25,
+       "hidratos": 55
+      },
+      "porque": "El plato de pasta con queso que encanta a los niños, con brócoli escondido en arbolitos pequeños.",
+      "truco": "Corta el brócoli muy pequeñito para que se esconda entre los macarrones y que él espolvoree el pan rallado.",
+      "etiquetas": [
+       "Pasta",
+       "Queso",
+       "Horno"
+      ],
+      "guia": "300 g de macarrones cocidos al dente con 250 g de brócoli en arbolitos pequeños (los 3 últimos minutos en la misma olla); salsa de queso con 30 g de mantequilla, 30 g de harina, 500 ml de leche y 150 g de cheddar suave + 50 g de mozzarella; mezclar, a una fuente, cubrir con pan rallado y queso, y horno 200 ºC 15 min hasta dorar.",
+      "busqueda_foto": "mac and cheese broccoli"
+     },
+     {
+      "id": "arroz-caldoso-gambas-sepia",
+      "titulo": "Arroz caldoso de gambas y sepia",
+      "subtitulo": "Con sofrito de tomate y un fumet sabroso",
+      "cocina": "Mediterránea",
+      "imagen": "arroz",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 55,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 35,
+       "hidratos": 40
+      },
+      "porque": "Un arroz de sábado mediterráneo, meloso y lleno de sabor a mar.",
+      "truco": "A él sírvele con la sepia muy picadita y las gambas peladas y cortadas; caldo más espeso para que no se le escurra.",
+      "etiquetas": [
+       "Marisco",
+       "Arroz",
+       "Capricho"
+      ],
+      "guia": "Sofrito de 1 cebolla, 1 pimiento rojo, 1 ajo y 2 tomates rallados; dorar 300 g de sepia limpia en daditos, añadir 300 g de arroz bomba y 1,5 l de fumet caliente; 16-18 min a fuego medio, y los últimos 3 min 400 g de gambas peladas (cabezas usadas en el fumet). Reposar 2 min. Sin picante.",
+      "busqueda_foto": "seafood rice soupy"
+     }
+    ]
+   },
+   {
+    "dia": "Sábado",
+    "momento": "Cena",
+    "fecha": "2026-12-12",
+    "opciones": [
+     {
+      "reutilizar": "pizza-margarita-verduras",
+      "porque": "Noche de pizza casera para el sábado."
+     },
+     {
+      "id": "sandwiches-mixtos-horno-ensalada",
+      "titulo": "Bikinis al horno",
+      "subtitulo": "De jamón y queso, con ensalada de tomate y maíz",
+      "cocina": "Casera",
+      "imagen": "generico",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 20,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 35,
+       "hidratos": 35
+      },
+      "porque": "Cena fácil de sábado: los bikinis de siempre, hechos todos a la vez en el horno y con ensalada al lado.",
+      "truco": "Córtale el suyo en triángulos pequeños o con un cortapastas de estrella.",
+      "etiquetas": [
+       "Jamón cocido",
+       "Queso",
+       "Horno"
+      ],
+      "guia": "6 sándwiches de pan de molde integral con jamón cocido y queso tierno, untados por fuera con muy poca mantequilla, horneados en bandeja a 200 ºC 8-10 min dándoles la vuelta a mitad. Ensalada de tomate pera en daditos, maíz dulce y pepino con aceite.",
+      "busqueda_foto": "ham cheese toasted sandwich"
+     },
+     {
+      "id": "hamburguesa-ternera-cebolla-caramelizada-cabra",
+      "titulo": "Hamburguesa gourmet",
+      "subtitulo": "De ternera con cebolla caramelizada y queso de cabra",
+      "cocina": "Americana",
+      "imagen": "hamburguesa",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 45,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 20,
+       "proteina": 45,
+       "hidratos": 35
+      },
+      "porque": "La hamburguesa de sábado en versión capricho, con pan brioche y patatas gajo al horno.",
+      "truco": "Su hamburguesa pequeñita, solo con queso tierno y tomate, y la cebolla caramelizada aparte.",
+      "etiquetas": [
+       "Ternera",
+       "Sartén",
+       "Capricho"
+      ],
+      "guia": "500 g de carne picada de ternera de calidad con sal y pimienta suave en 3 hamburguesas (y una mini para el peque); cebolla caramelizada a fuego suave 25 min con una cucharadita de azúcar moreno; plancha 3-4 min por lado, rulo de queso de cabra encima para que se funda; pan brioche tostado, rúcula y tomate. Patatas gajo al horno 200 ºC 30 min.",
+      "busqueda_foto": "gourmet burger caramelized onion goat cheese"
+     }
+    ]
+   },
+   {
+    "dia": "Domingo",
+    "momento": "Comida",
+    "fecha": "2026-12-13",
+    "opciones": [
+     {
+      "reutilizar": "canelones-pollo-asado",
+      "porque": "Canelones de domingo, aprovechando el pollo asado."
+     },
+     {
+      "id": "escudella-galets-pilota",
+      "titulo": "Escudella con galets",
+      "subtitulo": "Con pilota, garbanzos y verduras",
+      "cocina": "Española",
+      "imagen": "sopa",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 60,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 35,
+       "hidratos": 35
+      },
+      "porque": "Plato de cuchara catalán de invierno, perfecto para un domingo de diciembre en familia.",
+      "truco": "Que él elija los galets más grandes y córtale la pilota en trocitos dentro de su plato.",
+      "etiquetas": [
+       "Legumbre",
+       "Olla",
+       "Pasta"
+      ],
+      "guia": "Caldo de 2 horas simplificado: olla con 1,5 l de caldo de pollo bajo en sal, 1 zanahoria, 1 puerro, 1 rama de apio, 1/4 de col, 1 patata y 200 g de garbanzos cocidos (añadir al final); pilota con 300 g de carne picada mixta, 1 huevo, pan rallado, ajo y perejil, cocida 20 min en el caldo; colar parte del caldo y hervir 200 g de galets grandes 12 min. Servir primero la sopa de galets y después la verdura, garbanzos y pilota en rodajas.",
+      "busqueda_foto": "spanish meatball soup pasta shells"
+     },
+     {
+      "id": "secreto-iberico-pure-manzana-patatas",
+      "titulo": "Secreto ibérico con puré de manzana",
+      "subtitulo": "Y patatas panadera al horno",
+      "cocina": "Española",
+      "imagen": "generico",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 50,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 40,
+       "hidratos": 35
+      },
+      "porque": "Un buen ibérico a la plancha para el domingo, con el dulzor del puré de manzana.",
+      "truco": "Córtale la carne en tiras muy finas y que la moje en el puré de manzana como si fuera salsa.",
+      "etiquetas": [
+       "Cerdo ibérico",
+       "Plancha",
+       "Capricho"
+      ],
+      "guia": "Patatas panadera: 600 g de patata en rodajas finas con cebolla y pimiento verde, horno 190 ºC 35-40 min con aceite. Puré de manzana: 3 manzanas golden peladas cocidas 10 min con un poco de mantequilla y canela opcional, trituradas. Secreto ibérico (600 g) a la plancha muy caliente 3-4 min por lado, reposar 3 min y cortar en tiras; escamas de sal al final.",
+      "busqueda_foto": "iberian pork apple puree"
+     }
+    ]
+   },
+   {
+    "dia": "Domingo",
+    "momento": "Cena",
+    "fecha": "2026-12-13",
+    "opciones": [
+     {
+      "reutilizar": "crema-puerro-calabaza-huevo",
+      "porque": "Cena ligera de domingo después de la comida de cuchara."
+     },
+     {
+      "id": "mini-quiches-jamon-queso-espinacas",
+      "titulo": "Mini quiches de jamón y queso",
+      "subtitulo": "Con espinacas escondidas, en molde de magdalenas",
+      "cocina": "Casera",
+      "imagen": "tortilla",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 40,
+       "hidratos": 35
+      },
+      "porque": "Bocaditos de huevo con masa quebrada que se comen con la mano, ideales para cerrar el fin de semana.",
+      "truco": "Que él ayude a meter el relleno en los moldes y a poner el queso por encima.",
+      "etiquetas": [
+       "Huevo",
+       "Horno"
+      ],
+      "guia": "1 lámina de masa quebrada cortada en círculos en molde de magdalenas; relleno de 4 huevos, 200 ml de leche, 100 g de jamón cocido en taquitos, 100 g de espinacas salteadas y muy picadas y 80 g de queso rallado; horno 180 ºC arriba y abajo 20-22 min hasta cuajar y dorar. Ensalada verde al lado.",
+      "busqueda_foto": "mini quiche ham cheese"
+     },
+     {
+      "id": "brandada-bacalao-gratinada-tostas",
+      "titulo": "Brandada de bacalao gratinada",
+      "subtitulo": "Con tostas de pan y pimientos asados",
+      "cocina": "Mediterránea",
+      "imagen": "pescado",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 45,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 40,
+       "hidratos": 35
+      },
+      "porque": "Un capricho mediterráneo de domingo noche, cremoso, gratinado y para compartir.",
+      "truco": "A él sírvele la brandada sin gratinar mucho, untada en tostas pequeñas como si fueran barquitos.",
+      "etiquetas": [
+       "Pescado",
+       "Horno",
+       "Capricho"
+      ],
+      "guia": "400 g de bacalao desalado sin piel ni espinas confitado 8 min en aceite templado con 1 ajo; triturar con 250 g de patata cocida, un chorrito de leche templada y parte del aceite hasta crema fina; en cazuela de barro, gratinar 5 min con un poco de alioli suave o queso. Servir con tostas de pan y pimientos rojos asados en tiras.",
+      "busqueda_foto": "salt cod brandade gratin"
+     }
+    ]
+   }
+  ]
+ }
+}
