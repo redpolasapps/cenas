@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-08",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es festivo (la Inmaculada) y no hay cole: si a mediodía ha habido comida de fiesta, mejor una cena ligera con legumbre, pescado o huevo y mucha verdura.",
+    "explicacion": "Segundo día de puente, así que no hay menú del cole hoy. El resto de la semana el cole pone lentejas (miércoles), pollo (jueves) y rape (viernes), por eso esta noche buscamos legumbre, pescado azul y huevo, que es lo que menos va a salir. Hay un minestrone y unas albóndigas de pavo para el peque, bonito encebollado y tortilla de berenjena como opciones ligeras, un karaage suave en air fryer para variar y un solomillo en hojaldre de capricho.",
+    "cenas": [
+      { "reutilizar": "minestrone-alubias-verduras", "porque": "Legumbre suave y mucha verdura para un día de fiesta; el peque se la suele comer bien." },
+      { "reutilizar": "albondigas-pavo-salsa-zanahoria", "porque": "Proteína blanca y ligera con la verdura escondida en la salsa." },
+      {
+        "id": "bonito-encebollado-suave-pimientos", "titulo": "Bonito encebollado suave", "subtitulo": "Con pimiento rojo y calabacín", "cocina": "Española", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Pescado azul, que el cole no pone esta semana, con mucha verdura y casi nada de hidrato.",
+        "truco": "Desmenúzale el bonito con la cebolla blandita y sírveselo con un poco de pan para mojar.",
+        "etiquetas": ["Pescado", "Sartén"],
+        "guia": "Bonito del norte fresco en tacos sin piel ni espinas (unos 450 g), marcado a la sartén y terminado 3-4 minutos en una cebolla y pimiento rojo pochados muy despacio con calabacín en daditos y un chorrito de tomate triturado; sin vino ni picante, poca sal.",
+        "busqueda_foto": "tuna with onions"
+      },
+      {
+        "id": "tortilla-berenjena-pimiento-asado", "titulo": "Tortilla de berenjena y pimiento asado", "subtitulo": "Con ensalada de tomate y zanahoria", "cocina": "Mediterránea", "imagen": "tortilla",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Huevo y verdura asada: completa la semana sin cargar de hidratos tras la comida de fiesta.",
+        "truco": "Córtala en cuadraditos pequeños y que él elija los trocitos con el tenedor.",
+        "etiquetas": ["Huevo", "Sartén", "Verdura"],
+        "guia": "Tortilla jugosa de 6 huevos con 1 berenjena pelada en dados pequeños y pochada hasta muy blanda, cebolla y pimiento rojo asado de bote en tiras finas; ensalada de tomate en dados y zanahoria rallada aparte. Sin patata.",
+        "busqueda_foto": "eggplant omelette"
+      },
+      {
+        "id": "pollo-karaage-airfryer-ensalada-col", "titulo": "Karaage de pollo en air fryer", "subtitulo": "Con ensalada suave de col y zanahoria", "cocina": "Japonesa", "imagen": "pollo-horno",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Un toque japonés fácil y crujiente sin freír, con verdura de acompañamiento.",
+        "truco": "Sírvele los bocaditos con un cuenquito de mayonesa suave para mojar y que coma la col con la mano como si fueran 'fideos'.",
+        "etiquetas": ["Pollo", "Air fryer", "Japonés"],
+        "guia": "Contramuslo de pollo deshuesado en bocados, marinado 10 min con salsa de soja baja en sal, un poco de jengibre rallado y ajo (sin picante), rebozado en maicena y hecho en la air fryer a 200 °C unos 12-14 min, dando la vuelta a mitad, con un pulverizado de aceite. Ensalada de col blanca y zanahoria en juliana muy fina con yogur y limón. Arroz blanco opcional en poca cantidad.",
+        "busqueda_foto": "chicken karaage"
+      },
+      {
+        "id": "solomillo-cerdo-hojaldre-champinones-espinacas", "titulo": "Solomillo de cerdo en hojaldre", "subtitulo": "Con champiñones y espinacas, y verduras asadas", "cocina": "Casera", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 55, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
+        "porque": "Para un día de fiesta con más tiempo: un horneado vistoso y fácil de cortar en rodajas.",
+        "truco": "A él dale una rodaja fina sin los bordes más tostados, con la salsa aparte, y que ayude a pintar el hojaldre con el huevo.",
+        "etiquetas": ["Cerdo", "Horno", "Capricho"],
+        "guia": "Solomillo de cerdo entero (unos 500 g) sellado en sartén, cubierto con un duxelles de champiñones picados muy finos y espinacas salteadas bien escurridas, envuelto en una lámina de hojaldre refrigerado, pintado con huevo y horneado a 200 °C arriba y abajo unos 25 min; reposar 5 min antes de cortar. Zanahoria y calabacín asados en la misma bandeja; salsita del jugo con un poco de caldo aparte.",
+        "busqueda_foto": "pork wellington"
+      }
+    ]
+  },
+  "finde": null
+}
