@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T06:09:01+01:00",
+ "actualizado": "2026-12-08T05:50:08+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -2982,6 +2982,11 @@
      "fecha": "2026-11-21",
      "dia": "Sábado",
      "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia": "Entre semana",
+     "momento": "Cena"
     }
    ]
   },
@@ -3798,6 +3803,11 @@
     {
      "fecha": "2026-11-22",
      "dia": "Domingo",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ],
@@ -16235,6 +16245,493 @@
     {
      "fecha": "2026-12-13",
      "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bonito-encebollado-suave-pimientos",
+   "titulo": "Bonito encebollado suave",
+   "subtitulo": "Con pimiento rojo y calabacín",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado azul, que el cole no pone esta semana, con mucha verdura y casi nada de hidrato.",
+   "truco": "Desmenúzale el bonito con la cebolla blandita y sírveselo con un poco de pan para mojar.",
+   "etiquetas": [
+    "Pescado",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de bonito del norte fresco sin piel ni espinas",
+    "2 cebollas medianas (300 g)",
+    "1 pimiento rojo grande (150 g)",
+    "1 calabacín pequeño (150 g)",
+    "100 g de tomate triturado",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal",
+    "3 rebanadas de pan"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lavar y cortar las verduras: cortar las cebollas en juliana (tiras finas), el pimiento rojo y el calabacín en daditos de 1 cm. Comprobar al tacto que los tacos de bonito estén completamente limpios de espinas.",
+     "usa": [
+      "450 g de bonito del norte fresco sin piel ni espinas",
+      "2 cebollas medianas (300 g)",
+      "1 pimiento rojo grande (150 g)",
+      "1 calabacín pequeño (150 g)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén grande, añadir 1 cucharada de aceite de oliva a fuego fuerte. Marcar los tacos de bonito 1 minuto por cada lado para dorar la superficie. Retirar a un plato.",
+     "usa": [
+      "450 g de bonito del norte fresco sin piel ni espinas",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "fuerte",
+     "min": 2,
+     "consejo": "Marcar significa dorar el exterior muy rápido dejando el interior crudo para que no se seque después."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén, verter las 2 cucharadas de aceite de oliva restantes. Añadir la cebolla y el pimiento rojo. Pochar (cocinar a fuego muy suave hasta que esté blando y transparente) durante 12 minutos moviendo de vez en cuando.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "2 cebollas medianas (300 g)",
+      "1 pimiento rojo grande (150 g)"
+     ],
+     "fuego": "suave",
+     "min": 12
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir el calabacín picado y la pizca de sal a la sartén. Continuar pochando todo junto a fuego suave durante 8 minutos más hasta que la verdura esté muy tierna.",
+     "usa": [
+      "1 calabacín pequeño (150 g)",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 8
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorporar los 100 g de tomate triturado a la sartén. Remover bien todo el conjunto y dejar cocinar a fuego medio durante 3 minutos para que se evapore el agua del tomate.",
+     "usa": [
+      "100 g de tomate triturado"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir los tacos de bonito reservados junto con los jugos que hayan soltado en el plato. Tapar la sartén y cocinar a fuego suave durante 3 minutos para que el pescado se termine de hacer por dentro.",
+     "usa": [
+      "450 g de bonito del norte fresco sin piel ni espinas"
+     ],
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Comprueba que está hecho haciendo un pequeño corte en un taco: debe verse jugoso pero no crudo."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir el bonito en cada plato cubierto con la cebolla y verduras pochadas. Para el niño de 4 años, desmenuzar su ración de bonito junto a la cebolla bien blandita y acompañar con una rebanada de pan para mojar.",
+     "usa": [
+      "3 rebanadas de pan"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-08",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tortilla-berenjena-pimiento-asado",
+   "titulo": "Tortilla de berenjena y pimiento asado",
+   "subtitulo": "Con ensalada de tomate y zanahoria",
+   "cocina": "Mediterránea",
+   "imagen": "tortilla",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Huevo y verdura asada: completa la semana sin cargar de hidratos tras la comida de fiesta.",
+   "truco": "Córtala en cuadraditos pequeños y que él elija los trocitos con el tenedor.",
+   "etiquetas": [
+    "Huevo",
+    "Sartén",
+    "Verdura"
+   ],
+   "foto": "https://images.unsplash.com/photo-1646579933415-92109f9805df?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8ZWdncGxhbnQlMjBvbWVsZXR0ZXxlbnwxfDB8fHwxNzk2NzA1MzY4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Samuel Agyeman-Duah / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 huevos grandes",
+    "1 berenjena grande (250 g)",
+    "1 cebolla mediana (150 g)",
+    "100 g de pimiento rojo asado en tiras",
+    "2 tomates medianos (250 g)",
+    "1 zanahoria grande (100 g)",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pelar la berenjena y cortarla en dados pequeños de 1 cm. Pelar la cebolla y picarla en trocitos finos. Cortar las tiras de pimiento asado en trozos más cortos de unos 2 cm.",
+     "usa": [
+      "1 berenjena grande (250 g)",
+      "1 cebolla mediana (150 g)",
+      "100 g de pimiento rojo asado en tiras"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén grande, calentar 3 cucharadas de aceite de oliva a fuego medio. Añadir la cebolla y la berenjena con la pizca de sal. Pochar (cocinar a fuego suave removiendo con frecuencia) durante 15 minutos hasta que la berenjena esté completamente blanda.",
+     "usa": [
+      "3 cucharadas de aceite de oliva virgen extra",
+      "1 cebolla mediana (150 g)",
+      "1 berenjena grande (250 g)",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 15,
+     "consejo": "La berenjena estará lista cuando al aplastarla con la paleta de cocina se deshaga fácilmente."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir las tiras de pimiento rojo asado a la sartén con la berenjena y cebolla. Remover y cocinar juntos a fuego suave durante 3 minutos más. Apagar el fuego.",
+     "usa": [
+      "100 g de pimiento rojo asado en tiras"
+     ],
+     "fuego": "suave",
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, batir los 6 huevos. Incorporar las verduras pochadas de la sartén al bol y mezclar bien durante 1 minuto para que todo el huevo se empape con la verdura.",
+     "usa": [
+      "6 huevos grandes"
+     ],
+     "min": 1
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar 1 cucharada de aceite de oliva en una sartén antiadherente mediana a fuego medio. Verter la mezcla de huevos y verduras y dejar cuajar a fuego suave durante 3 minutos, despegando los bordes con una espátula.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Colocar un plato llano sobre la sartén, dar la vuelta a la tortilla con un movimiento rápido sobre el fregadero por seguridad y volver a deslizarla en la sartén. Cuajar el otro lado a fuego suave durante 2 minutos.",
+     "fuego": "suave",
+     "min": 2,
+     "consejo": "Usa un plato más grande que la sartén para evitar que caiga huevo al dar la vuelta."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar y cortar los tomates en dados pequeños descartando las zonas duras. Pelar la zanahoria y rallarla con un rallador de queso. Mezclar ambos ingredientes en un cuenco para la ensalada.",
+     "usa": [
+      "2 tomates medianos (250 g)",
+      "1 zanahoria grande (100 g)"
+     ],
+     "min": 4
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir porciones de tortilla acompañadas con la ensalada de tomate y zanahoria. Para el niño, cortar su ración en cuadraditos pequeños para que los pinche solos con el tenedor."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@don_rex?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-08",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pollo-karaage-airfryer-ensalada-col",
+   "titulo": "Karaage de pollo en air fryer",
+   "subtitulo": "Con ensalada suave de col y zanahoria",
+   "cocina": "Japonesa",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Un toque japonés fácil y crujiente sin freír, con verdura de acompañamiento.",
+   "truco": "Sírvele los bocaditos con un cuenquito de mayonesa suave para mojar y que coma la col con la mano como si fueran 'fideos'.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer",
+    "Japonés"
+   ],
+   "foto": "https://images.unsplash.com/photo-1644203542635-e34075350a79?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMGthcmFhZ2V8ZW58MXwwfHx8MTc5NjcwNTM2OXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Markus Winkler / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de contramuslo de pollo deshuesado y sin piel",
+    "2 cucharadas de salsa de soja baja en sal",
+    "1 cucharadita de jengibre fresco rallado",
+    "1 diente de ajo pequeño",
+    "4 cucharadas de maicena",
+    "1 spray de aceite de oliva virgen extra",
+    "150 g de col blanca",
+    "1 zanahoria grande (100 g)",
+    "125 g de yogur natural sin azúcar",
+    "1 cucharada de zumo de limón",
+    "2 cucharadas de mayonesa suave",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "mezclar",
+     "texto": "Cortar los contramuslos de pollo en bocados redondos de unos 3 cm. En un bol, mezclar el pollo con las 2 cucharadas de salsa de soja, la cucharadita de jengibre rallado y el diente de ajo pelado y picado muy fino. Dejar marinar 10 minutos.",
+     "usa": [
+      "500 g de contramuslo de pollo deshuesado y sin piel",
+      "2 cucharadas de salsa de soja baja en sal",
+      "1 cucharadita de jengibre fresco rallado",
+      "1 diente de ajo pequeño"
+     ],
+     "min": 10
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Para la ensalada, lavar la col y picarla en tiras muy finas (juliana). Pelar la zanahoria y rallarla. En un cuenco, mezclar el yogur natural, la cucharada de zumo de limón y la pizca de sal, e incorporar la col y la zanahoria removiendo bien.",
+     "usa": [
+      "150 g de col blanca",
+      "1 zanahoria grande (100 g)",
+      "125 g de yogur natural sin azúcar",
+      "1 cucharada de zumo de limón",
+      "1 pizca de sal"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Poner las 4 cucharadas de maicena en un plato hondo o bolsa. Pasar los trozos de pollo marinados de uno en uno, sacudiendo el exceso de harina para que tengan una capa fina.",
+     "usa": [
+      "4 cucharadas de maicena"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la air fryer a 200 °C durante 3 minutos. Colocar los trozos de pollo en la cesta en una sola capa sin amontonar y pulverizar la superficie con el spray de aceite de oliva.",
+     "usa": [
+      "1 spray de aceite de oliva virgen extra"
+     ],
+     "min": 3,
+     "consejo": "No amontones los trozos en la cesta para que el aire circule y queden crujientes."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Cocinar el pollo en la freidora de aire a 200 °C durante 6 minutos. Pasado este tiempo, abrir la cesta, dar la vuelta a los bocaditos con unas pinzas y pulverizar de nuevo con un toque de spray de aceite.",
+     "usa": [
+      "1 spray de aceite de oliva virgen extra"
+     ],
+     "min": 6
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Cerrar la freidora de aire y continuar la cocción a 200 °C durante 6 minutos más hasta que estén bien dorados y crujientes por fuera.",
+     "min": 6,
+     "consejo": "Comprueba que la carne no quede rosada en el centro cortando un bocadito por la mitad."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir el pollo karaage caliente junto con la ensalada de col. Para el niño, poner los bocaditos con un cuenquito con 2 cucharadas de mayonesa suave para mojar y presentar la col como si fueran fideos divertidos.",
+     "usa": [
+      "2 cucharadas de mayonesa suave"
+     ]
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@markuswinkler?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-08",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "solomillo-cerdo-hojaldre-champinones-espinacas",
+   "titulo": "Solomillo de cerdo en hojaldre",
+   "subtitulo": "Con champiñones y espinacas, y verduras asadas",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 55,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 35,
+    "hidratos": 25
+   },
+   "porque": "Para un día de fiesta con más tiempo: un horneado vistoso y fácil de cortar en rodajas.",
+   "truco": "A él dale una rodaja fina sin los bordes más tostados, con la salsa aparte, y que ayude a pintar el hojaldre con el huevo.",
+   "etiquetas": [
+    "Cerdo",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 solomillo de cerdo entero (500 g)",
+    "1 lámina de hojaldre refrigerada (250 g)",
+    "200 g de champiñones",
+    "100 g de espinacas frescas",
+    "2 zanahorias (200 g)",
+    "1 calabacín mediano (200 g)",
+    "1 huevo M",
+    "150 ml de caldo de carne",
+    "3 cucharadas de aceite de oliva virgen extra (45 ml)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar bajo el grifo de agua fría las espinacas, las zanahorias y el calabacín, y secar con papel de cocina.",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pelar las 2 zanahorias con un pelador de verduras y cortarlas a lo largo en bastones finos. Cortar el calabacín en rodajas de 1 cm de grosor.",
+     "usa": [
+      "2 zanahorias (200 g)",
+      "1 calabacín mediano (200 g)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Limpiar los 200 g de champiñones con un paño húmedo y picarlos muy finos en daditos pequeños. Picamos también muy finas las 100 g de espinacas frescas.",
+     "usa": [
+      "200 g de champiñones",
+      "100 g de espinacas frescas"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén a fuego medio con 1 cucharada de aceite (15 ml), pochar (cocinar a fuego suave hasta que esté blando) la mezcla de champiñones y espinacas con una pizca de sal durante 8 minutos para eliminar toda su agua. Escurrir bien el líquido resultante en un colador y reservar.",
+     "usa": [
+      "200 g de champiñones",
+      "100 g de espinacas frescas",
+      "1 cucharada de aceite de oliva virgen extra (45 ml)",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Es clave escurrir muy bien la verdura para que la humedad no ablande la masa de hojaldre durante el horneado."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén grande a fuego fuerte con 1 cucharada de aceite (15 ml), sellar (dorar la carne por fuera muy rápido para retener sus jugos) el solomillo entero durante 4 minutos girándolo por todos sus lados. Retirar a un plato y dejar enfriar unos minutos.",
+     "usa": [
+      "1 solomillo de cerdo entero (500 g)",
+      "1 cucharada de aceite de oliva virgen extra (45 ml)"
+     ],
+     "fuego": "fuerte",
+     "min": 4
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extender la lámina de hojaldre sobre el papel vegetal que la envuelve. Repartir en el centro la mezcla de champiñones y espinacas, colocar el solomillo encima y envolver bien la carne doblando las esquinas y cerrando con los dedos.",
+     "usa": [
+      "1 lámina de hojaldre refrigerada (250 g)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un cuenco, batir el huevo (el niño de 4 años puede ayudar a pintar todo el hojaldre por encima usando un pincel de cocina). Colocar el hojaldre envuelto en una bandeja de horno y añadir alrededor los bastones de zanahoria y calabacín rociados con 1 cucharada de aceite (15 ml).",
+     "usa": [
+      "1 huevo M",
+      "1 cucharada de aceite de oliva virgen extra (45 ml)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "horno",
+     "texto": "Meter la bandeja en la zona media del horno a 200 °C (calor arriba y abajo) durante 25 minutos.",
+     "min": 25,
+     "consejo": "Estará listo cuando el hojaldre tenga un tono dorado y brillante uniforme y al pinchar la zanahoria con un tenedor este entre suavemente."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras reposa el hojaldre, verter los 150 ml de caldo de carne en la sartén donde se selló el solomillo y cocinar a fuego medio durante 4 minutos rascando el fondo con una cuchara de madera para reducir (concentrar) los jugos del asado y hacer la salsa.",
+     "usa": [
+      "150 ml de caldo de carne"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Dejar reposar el pastel de hojaldre 5 minutos antes de cortar con un cuchillo de sierra en rodajas gruesas. Para el niño de 4 años, servir una rodaja fina retirando los bordes más tostados, acompañada de sus verduras asadas y la salsa aparte en una tacita.",
+     "min": 5
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-08",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ]
