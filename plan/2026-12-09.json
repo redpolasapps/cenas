@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-09",
+  "hoy": {
+    "cole": { "platos": ["Llenties estofades", "Croquetes de pernil", "Amanida de pastanaga ratllada, olives verdes i blat de moro", "Fruita de temporada"] },
+    "consejo": "Al mediodía ha comido lentejas estofadas y croquetas de jamón (legumbre y algo de fritura con hidrato): esta noche mejor pescado o huevo, poco hidrato y mucha verdura.",
+    "explicacion": "Lunes y martes fueron festivos, así que de esta semana solo tengo el menú del cole de miércoles a viernes: lentejas hoy, pollo el jueves y rape el viernes. Hoy ya tiene la legumbre del día y algo de fritura, por eso las cenas van de pescado y huevo con mucha verdura y poco hidrato. Hay dos clásicas del recetario (las mini frittatas y la dorada en air fryer), una súper rápida de judías con atún y huevo, un pudin de merluza para el peque, un pavo teriyaki suave y un bacalao gratinado de capricho.",
+    "cenas": [
+      { "reutilizar": "mini-frittatas-verduras-molde-magdalenas", "porque": "Huevo con verdura escondida y nada de hidrato: compensa las croquetas y al peque le encanta el formato magdalena." },
+      { "reutilizar": "dorada-airfryer-judias-zanahoria", "porque": "Pescado blanco ligero con verdura, hecho casi solo en la air fryer." },
+      {
+        "id": "salteado-judias-verdes-atun-huevo-rapido", "titulo": "Salteado exprés de judías verdes con atún y huevo", "subtitulo": "Con judías de bolsa y tomate", "cocina": "Casera", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 12, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+        "porque": "Súper rápida para una noche cansada: verdura, pescado y huevo sin nada de hidrato después de lentejas y croquetas.",
+        "truco": "Sírvele las judías cortadas en trocitos cortos mezcladas con el atún y el huevo picado, y que él ponga un chorrito de tomate por encima.",
+        "etiquetas": ["Pescado", "Huevo", "Sartén", "Súper rápida"],
+        "guia": "Máximo 5 pasos. Judías verdes redondas de bolsa (ya cortadas, cocidas al microondas 5 min) salteadas 2-3 min en sartén con un poco de aceite y ajo suave opcional; se añaden 2 latas de atún al natural escurrido y 3 huevos duros (cocidos 10 min o comprados ya cocidos) en cuartos; se sirve con tomate rallado o tomate triturado templado por encima. Poca sal.",
+        "busqueda_foto": "green beans tuna egg"
+      },
+      {
+        "id": "pudin-merluza-gambas-tomate", "titulo": "Pudin de merluza y gambas", "subtitulo": "Con salsa de tomate suave y ensalada", "cocina": "Española", "imagen": "pescado",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 40, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 45, "hidratos": 15 },
+        "porque": "Pescado y huevo en un formato blandito que los niños aceptan bien, ideal después de un mediodía de legumbre.",
+        "truco": "Córtale una porción en forma de cuadradito y que él ponga la cucharadita de mayonesa o tomate por encima.",
+        "etiquetas": ["Pescado", "Huevo", "Horno"],
+        "guia": "Pudin clásico: 400 g de merluza congelada sin piel ni espinas cocida 5 min en agua, desmigada y mezclada con 100 g de gambas peladas picadas, 4 huevos, 200 ml de tomate triturado frito suave, 100 ml de nata para cocinar o leche y una zanahoria rallada fina. Al horno a 180 °C arriba y abajo al baño maría en molde de plum-cake untado unos 30-35 min (hasta que un palillo salga limpio). Se sirve templado en rodajas con ensalada de lechuga y zanahoria.",
+        "busqueda_foto": "fish terrine slice"
+      },
+      {
+        "id": "pavo-teriyaki-brocoli-zanahoria", "titulo": "Pavo teriyaki suave", "subtitulo": "Con brócoli, zanahoria y un poco de arroz", "cocina": "Japonesa", "imagen": "pollo-horno",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Un toque japonés sencillo con carne blanca magra y mucha verdura; poco arroz porque al mediodía ya hubo hidrato.",
+        "truco": "Corta su pavo en tiras finas y sírvele la salsa teriyaki aparte para que moje como si fueran palitos.",
+        "etiquetas": ["Pavo", "Sartén", "Japonés"],
+        "guia": "500 g de solomillo o pechuga de pavo en tiras finas, dorado en sartén a fuego medio-fuerte; salsa teriyaki casera suave (3 cucharadas de salsa de soja baja en sal, 1 cucharada de miel, 1 cucharadita de maicena, 4 cucharadas de agua y un poco de jengibre rallado opcional) que se reduce 1-2 min con el pavo. Brócoli en arbolitos pequeños y zanahoria en bastoncitos salteados aparte o al vapor. Ración pequeña de arroz blanco (150 g en crudo para 3) y sésamo tostado por encima solo para adultos.",
+        "busqueda_foto": "teriyaki turkey broccoli"
+      },
+      {
+        "id": "bacalao-gratinado-alioli-miel-pisto", "titulo": "Bacalao gratinado con alioli suave de miel", "subtitulo": "Sobre pisto fino de verduras", "cocina": "Española", "imagen": "pescado",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Un capricho de pescado con verdura de base y sin hidrato, que encaja después de las lentejas.",
+        "truco": "Sírvele su trozo de bacalao sin gratinar (o con muy poco alioli) sobre una cucharada de pisto, desmigado para comprobar que no hay espinas.",
+        "etiquetas": ["Pescado", "Horno", "Capricho"],
+        "guia": "3 lomos de bacalao desalado sin espinas (unos 150 g cada uno). Pisto fino de cebolla, pimiento rojo, calabacín y tomate triturado, pochado 20-25 min a fuego suave y repartido en una fuente de horno. Lomos encima, cubiertos con alioli suave (mayonesa casera o de bote con un poco de ajo muy suave y 1 cucharadita de miel); horno a 200 °C 10-12 min y luego gratinar 2-3 min hasta dorar. Sin picante.",
+        "busqueda_foto": "baked cod aioli"
+      }
+    ]
+  },
+  "finde": null
+}
