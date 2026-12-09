@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T05:50:08+01:00",
+ "actualizado": "2026-12-09T05:55:09+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -6014,6 +6014,11 @@
      "fecha": "2026-11-24",
      "dia": "Entre semana",
      "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia": "Entre semana",
+     "momento": "Cena"
     }
    ]
   },
@@ -6127,6 +6132,11 @@
    "usos": [
     {
      "fecha": "2026-11-24",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-09",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -16731,6 +16741,442 @@
    "usos": [
     {
      "fecha": "2026-12-08",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "salteado-judias-verdes-atun-huevo-rapido",
+   "titulo": "Salteado exprés de judías verdes con atún y huevo",
+   "subtitulo": "Con judías de bolsa y tomate",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": true,
+   "tiempo": 12,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 40,
+    "hidratos": 5
+   },
+   "porque": "Súper rápida para una noche cansada: verdura, pescado y huevo sin nada de hidrato después de lentejas y croquetas.",
+   "truco": "Sírvele las judías cortadas en trocitos cortos mezcladas con el atún y el huevo picado, y que él ponga un chorrito de tomate por encima.",
+   "etiquetas": [
+    "Pescado",
+    "Huevo",
+    "Sartén",
+    "Súper rápida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de judías verdes redondas en bolsa (para microondas)",
+    "3 huevos ya cocidos",
+    "2 latas de atún al natural (aprox. 120 g escurrido)",
+    "1 diente de ajo pequeño (opcional)",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "1 pizca muy pequeña de sal",
+    "150 g de tomate maduro rallado"
+   ],
+   "pasos": [
+    {
+     "icono": "micro",
+     "texto": "Introduce la bolsa de judías verdes directamente en el microondas tal y como indica su envase. Cocina a máxima potencia (800 W) durante 5 minutos para que queden tiernas.",
+     "usa": [
+      "400 g de judías verdes redondas en bolsa (para microondas)"
+     ],
+     "min": 5,
+     "consejo": "Ten cuidado al abrir la bolsa tras el microondas, saldrá vapor caliente."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela los huevos duros y córtalos en cuartos longitudinales. Escurre el líquido de las dos latas de atún y pela el diente de ajo picándolo muy fino.",
+     "usa": [
+      "3 huevos ya cocidos",
+      "2 latas de atún al natural (aprox. 120 g escurrido)",
+      "1 diente de ajo pequeño (opcional)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio con 2 cucharadas de aceite de oliva y el ajo picado. Añade las judías verdes cocidas con una pizca muy pequeña de sal y saltea (mover con una cuchara de madera) durante 3 minutos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+      "1 pizca muy pequeña de sal"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Baja el fuego a suave e incorpora el atún desmigado y los huevos duros troceados. Remueve con mucho cuidado durante 1 minuto para que tomen temperatura sin deshacer los huevos.",
+     "fuego": "suave",
+     "min": 1
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte en 3 platos y vierte por encima unas cucharadas de tomate rallado templado. Para el plato del niño, corta las judías en trozos cortitos de unos 2 cm, desmenuza su parte de huevo y deja que él vierta el tomate por encima.",
+     "usa": [
+      "150 g de tomate maduro rallado"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-09",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pudin-merluza-gambas-tomate",
+   "titulo": "Pudin de merluza y gambas",
+   "subtitulo": "Con salsa de tomate suave y ensalada",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 40,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 45,
+    "hidratos": 15
+   },
+   "porque": "Pescado y huevo en un formato blandito que los niños aceptan bien, ideal después de un mediodía de legumbre.",
+   "truco": "Córtale una porción en forma de cuadradito y que él ponga la cucharadita de mayonesa o tomate por encima.",
+   "etiquetas": [
+    "Pescado",
+    "Huevo",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de filetes de merluza congelada (sin piel ni espinas)",
+    "100 g de gambas peladas",
+    "4 huevos medianos",
+    "200 ml de tomate frito suave",
+    "100 ml de nata para cocinar",
+    "2 zanahorias medianas (160 g en total)",
+    "1 cucharada de aceite de oliva para engrasar el molde (10 ml)",
+    "1 pizca muy pequeña de sal",
+    "100 g de hojas de lechuga limpias",
+    "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Coloca en la rejilla central una fuente de horno profunda con 2 o 3 dedos de agua para preparar el baño maría."
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon una olla mediana con agua a fuego fuerte hasta que hierva. Añade los filetes de merluza sin espinas y cuécelos a fuego medio durante 5 minutos; luego sácalos y escúrrelos en un plato.",
+     "usa": [
+      "400 g de filetes de merluza congelada (sin piel ni espinas)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica las gambas peladas en trocitos muy pequeños sobre una tabla. Cuando la merluza no queme, desmígala con las manos repasando bien que no tenga ninguna espina.",
+     "usa": [
+      "100 g de gambas peladas"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela una de las zanahorias con un pelador y rállala muy fina con el rallador de cocina.",
+     "usa": [
+      "2 zanahorias medianas (160 g en total)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, bate los 4 huevos con un tenedor. Añade el tomate frito suave, la nata para cocinar y una pizca de sal, mezclando todo hasta tener un líquido homogéneo.",
+     "usa": [
+      "4 huevos medianos",
+      "200 ml de tomate frito suave",
+      "100 ml de nata para cocinar",
+      "1 pizca muy pequeña de sal"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Incorpora al bol la merluza desmigada, las gambas picadas y la zanahoria rallada. Remueve bien con una cuchara para que todos los tropezones queden bien repartidos."
+    },
+    {
+     "icono": "horno",
+     "texto": "Unta un molde alargado tipo plum-cake con 1 cucharada de aceite y vierte dentro toda la mezcla. Coloca el molde dentro de la fuente con agua en el horno y hornea a 180 °C durante 35 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva para engrasar el molde (10 ml)"
+     ],
+     "min": 35,
+     "consejo": "Pincha el centro con la punta de un cuchillo o un palillo: si sale limpio y seco, el pudin ya está completamente cuajado."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Corta la lechuga limpia en tiras finas y ralla la otra zanahoria pelada. Alíñalo todo en un bol con 1 cucharada de aceite de oliva virgen extra.",
+     "usa": [
+      "100 g de hojas de lechuga limpias",
+      "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Deja templar el pudin 10 minutos, pasa un cuchillo por los bordes y desmolda sobre una fuente para cortarlo en rodajas. Para el niño de 4 años, corta una porción en daditos fáciles de pinchar y añade una cucharadita de tomate suave por encima."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-09",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pavo-teriyaki-brocoli-zanahoria",
+   "titulo": "Pavo teriyaki suave",
+   "subtitulo": "Con brócoli, zanahoria y un poco de arroz",
+   "cocina": "Japonesa",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Un toque japonés sencillo con carne blanca magra y mucha verdura; poco arroz porque al mediodía ya hubo hidrato.",
+   "truco": "Corta su pavo en tiras finas y sírvele la salsa teriyaki aparte para que moje como si fueran palitos.",
+   "etiquetas": [
+    "Pavo",
+    "Sartén",
+    "Japonés"
+   ],
+   "foto": "https://images.unsplash.com/photo-1636401870585-a8852371e84a?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8dGVyaXlha2klMjB0dXJrZXklMjBicm9jY29saXxlbnwxfDB8fHwxNzk2NzkyMDMxfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Fernando Aguilar / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de pechuga de pavo",
+    "150 g de arroz blanco",
+    "350 ml de agua (para cocer el arroz)",
+    "200 g de brócoli",
+    "2 zanahorias medianas (150 g)",
+    "3 cucharadas de salsa de soja baja en sal (45 ml)",
+    "1 cucharada de miel (20 g)",
+    "1 cucharadita de maicena (5 g)",
+    "4 cucharadas de agua fría para la salsa (60 ml)",
+    "1 trocito muy pequeño de jengibre fresco rallado (opcional, 3 g)",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "1 cucharadita de semillas de sésamo tostado (solo adultos)"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Pon en una olla pequeña el arroz blanco con 350 ml de agua a fuego fuerte. En cuanto comience a hervir a borbotones, tapa la olla, baja el fuego al mínimo y deja cocer durante 12 minutos sin destapar.",
+     "usa": [
+      "150 g de arroz blanco",
+      "350 ml de agua (para cocer el arroz)"
+     ],
+     "fuego": "suave",
+     "min": 12
+    },
+    {
+     "icono": "cortar",
+     "texto": "Separa el brócoli en ramitos muy pequeños del tamaño de una moneda. Pela las zanahorias y córtalas en bastoncitos delgados. Corta la pechuga de pavo en tiras finas de 1 cm de grosor.",
+     "usa": [
+      "200 g de brócoli",
+      "2 zanahorias medianas (150 g)",
+      "500 g de pechuga de pavo"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén con 1 cucharada de aceite a fuego medio, saltea el brócoli y la zanahoria 2 minutos. Añade 2 cucharadas de agua, tapa la sartén y cocina al vapor 5 minutos hasta que las verduras estén tiernas; después pásalas a un plato.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Pincha la zanahoria con un tenedor: debe entrar suave sin deshacerse."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un vaso, disuelve la cucharadita de maicena en las 4 cucharadas de agua fría removiendo bien con una cuchara. Añade la salsa de soja baja en sal, la miel y el jengibre rallado fino, mezclando hasta integrar.",
+     "usa": [
+      "1 cucharadita de maicena (5 g)",
+      "4 cucharadas de agua fría para la salsa (60 ml)",
+      "3 cucharadas de salsa de soja baja en sal (45 ml)",
+      "1 cucharada de miel (20 g)",
+      "1 trocito muy pequeño de jengibre fresco rallado (opcional, 3 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén, calienta 1 cucharada de aceite a fuego medio-fuerte y añade las tiras de pavo. Cocina removiendo durante 4 minutos hasta que adquieran un color blanco y ligeramente dorado por fuera.",
+     "fuego": "fuerte",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Baja a fuego medio y vierte la salsa preparada sobre el pavo (puedes separar unas tiras limpias para el niño si prefiere mojar aparte). Cocina 2 minutos sin parar de remover hasta que la salsa espese y quede brillante.",
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en los platos una porción de arroz blanco, las verduras y las tiras de pavo teriyaki. Espolvorea las semillas de sésamo únicamente en los platos de los adultos. Para el peque, sirve el pavo en tiritas con la salsa teriyaki en un cuenquito para mojar a modo de palitos.",
+     "usa": [
+      "1 cucharadita de semillas de sésamo tostado (solo adultos)"
+     ]
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@feraguilar?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-09",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bacalao-gratinado-alioli-miel-pisto",
+   "titulo": "Bacalao gratinado con alioli suave de miel",
+   "subtitulo": "Sobre pisto fino de verduras",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 50,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Un capricho de pescado con verdura de base y sin hidrato, que encaja después de las lentejas.",
+   "truco": "Sírvele su trozo de bacalao sin gratinar (o con muy poco alioli) sobre una cucharada de pisto, desmigado para comprobar que no hay espinas.",
+   "etiquetas": [
+    "Pescado",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de bacalao desalado sin espinas (150 g cada uno)",
+    "1 cebolla mediana (150 g)",
+    "1 pimiento rojo mediano (150 g)",
+    "1 calabacín mediano (200 g)",
+    "250 g de tomate triturado",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal (2 g)",
+    "4 cucharadas de mayonesa (80 g)",
+    "1/4 de diente de ajo pelado",
+    "1 cucharadita de miel (7 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava bien el pimiento rojo y el calabacín. Pela la cebolla. Corta la cebolla, el pimiento y el calabacín en daditos pequeños y del mismo tamaño (de menos de 1 centímetro) para que se cocinen por igual.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "1 pimiento rojo mediano (150 g)",
+      "1 calabacín mediano (200 g)"
+     ],
+     "min": 8
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén grande a fuego suave con 3 cucharadas de aceite de oliva. Añade la cebolla y el pimiento cortados con una pizca de sal y cocina durante 10 minutos removiendo de vez en cuando (\"pochar\": cocinar a fuego suave hasta que la verdura quede blandita y translúcida, sin tostarse).",
+     "usa": [
+      "3 cucharadas de aceite de oliva virgen extra",
+      "1 pizca de sal (2 g)"
+     ],
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Si notas que la cebolla coge color tostado demasiado rápido, baja el fuego al mínimo y tapa la sartén."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade a la sartén el calabacín picado y los 250 g de tomate triturado. Mezcla bien y deja que se cocine todo a fuego suave durante 15 minutos más, removiendo con frecuencia, hasta que el tomate reduzca y no suelte líquido.",
+     "usa": [
+      "250 g de tomate triturado"
+     ],
+     "fuego": "suave",
+     "min": 15,
+     "consejo": "Sabrás que el pisto está listo cuando tenga una textura espesa y melosa, no aguada."
+    },
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Pasa todo el pisto cocinado al fondo de una fuente apta para horno y repártelo bien para formar una cama uniforme.",
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un cuenco pequeño, ralla o pica finísimo el cuarto de diente de ajo (sin el germen del centro). Añade las 4 cucharadas de mayonesa y la cucharadita de miel, y mezcla con una cuchara hasta conseguir una crema suave y homogénea.",
+     "usa": [
+      "1/4 de diente de ajo pelado",
+      "4 cucharadas de mayonesa (80 g)",
+      "1 cucharadita de miel (7 g)"
+     ],
+     "min": 3,
+     "consejo": "Usamos muy poco ajo y un toque de miel para conseguir un sabor muy suave, agradable y nada picante."
+    },
+    {
+     "icono": "horno",
+     "texto": "Seca los lomos de bacalao con papel de cocina y colócalos sobre la cama de pisto con la piel hacia abajo. Unta por encima de dos de los lomos una capa generosa del alioli de miel; para el lomo del niño, úntale solo 1 cucharada de aceite de oliva (o una capa casi invisible de alioli).",
+     "usa": [
+      "3 lomos de bacalao desalado sin espinas (150 g cada uno)",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "horno",
+     "texto": "Introduce la fuente en el horno a 200 °C a media altura y hornea durante 10 a 12 minutos. Pasado ese tiempo, pon la función gratinar (grill) a máxima potencia durante 2 o 3 minutos hasta que la superficie del alioli coja un tono dorado con burbujitas.",
+     "min": 14,
+     "consejo": "Vigila el horno durante el gratinado sin marcharte: el alioli puede pasar de dorado a quemado en un minuto."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los adultos, sirve una ración de pisto con el lomo gratinado encima. Para el niño de 4 años, sirve una cucharada de pisto templado, retira la piel de su trozo de bacalao y desmígalo bien con las manos en su plato para cerciorarte por completo de que no contiene ninguna espina.",
+     "min": 3,
+     "consejo": "Desmigar el pescado tibio con los dedos limpios es la forma más segura de detectar espinas antes de que coma el peque."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-09",
      "dia": "Entre semana",
      "momento": "Cena"
     }

@@ -1,283 +1,140 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-08T05:50:08+01:00",
- "plan": "2026-12-08.json",
+ "actualizado": "2026-12-09T05:55:09+01:00",
+ "plan": "2026-12-09.json",
  "hoy": {
-  "fecha": "2026-12-08",
-  "cole": {},
-  "consejo": "Hoy es festivo (la Inmaculada) y no hay cole: si a mediodía ha habido comida de fiesta, mejor una cena ligera con legumbre, pescado o huevo y mucha verdura.",
-  "explicacion": "Segundo día de puente, así que no hay menú del cole hoy. El resto de la semana el cole pone lentejas (miércoles), pollo (jueves) y rape (viernes), por eso esta noche buscamos legumbre, pescado azul y huevo, que es lo que menos va a salir. Hay un minestrone y unas albóndigas de pavo para el peque, bonito encebollado y tortilla de berenjena como opciones ligeras, un karaage suave en air fryer para variar y un solomillo en hojaldre de capricho.",
+  "fecha": "2026-12-09",
+  "cole": {
+   "platos": [
+    "Llenties estofades",
+    "Croquetes de pernil",
+    "Amanida de pastanaga ratllada, olives verdes i blat de moro",
+    "Fruita de temporada"
+   ]
+  },
+  "consejo": "Al mediodía ha comido lentejas estofadas y croquetas de jamón (legumbre y algo de fritura con hidrato): esta noche mejor pescado o huevo, poco hidrato y mucha verdura.",
+  "explicacion": "Lunes y martes fueron festivos, así que de esta semana solo tengo el menú del cole de miércoles a viernes: lentejas hoy, pollo el jueves y rape el viernes. Hoy ya tiene la legumbre del día y algo de fritura, por eso las cenas van de pescado y huevo con mucha verdura y poco hidrato. Hay dos clásicas del recetario (las mini frittatas y la dorada en air fryer), una súper rápida de judías con atún y huevo, un pudin de merluza para el peque, un pavo teriyaki suave y un bacalao gratinado de capricho.",
   "cenas": [
    {
-    "id": "minestrone-alubias-verduras",
-    "titulo": "Minestrone de alubias y verduras",
-    "subtitulo": "Sopa italiana con pasta pequeña",
+    "id": "mini-frittatas-verduras-molde-magdalenas",
+    "titulo": "Mini frittatas de verduras",
+    "subtitulo": "Al horno en molde de magdalenas, con ensalada",
     "cocina": "Italiana",
-    "imagen": "sopa",
+    "imagen": "tortilla",
     "peques": true,
-    "healthy": false,
+    "healthy": true,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 30,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 50,
-     "proteina": 25,
-     "hidratos": 25
+     "verdura": 45,
+     "proteina": 40,
+     "hidratos": 15
     },
-    "porque": "Legumbre suave y mucha verdura para un día de fiesta; el peque se la suele comer bien.",
-    "truco": "Que él eche el parmesano rallado por encima, y sírvele la sopa templada con las verduras en trocitos pequeños.",
+    "porque": "Huevo con verdura escondida y nada de hidrato: compensa las croquetas y al peque le encanta el formato magdalena.",
+    "truco": "Que él reparta el queso rallado en cada hueco del molde antes de hornear: tamaño magdalena, se come con la mano.",
     "etiquetas": [
-     "Legumbre",
-     "Olla"
+     "Huevo",
+     "Horno",
+     "Verdura"
     ],
-    "foto": "https://images.unsplash.com/photo-1654828819532-de14593c5552?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8bWluZXN0cm9uZSUyMHNvdXAlMjBiZWFucyUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NTM0MTcxM3ww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Carolyn Delacorte / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1518310532637-f5225f94f3c3?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8ZWdnJTIwbXVmZmlucyUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NTQ5NjI3NXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Kaitlyn Chow / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "1 cebolla mediana (150 g)",
-     "1 zanahoria grande (100 g)",
-     "1 rama de apio (50 g)",
-     "1 calabacín pequeño (150 g)",
-     "100 g de judías verdes planas o redondas",
-     "2 cucharadas de aceite de oliva (30 ml)",
-     "150 g de tomate triturado en conserva",
-     "750 ml de caldo de verduras bajo en sal",
-     "200 g de alubias blancas cocidas en conserva",
-     "60 g de pasta pequeña (tipo estrellitas o coditos)",
-     "30 g de queso parmesano rallado",
-     "1 pizca de sal"
+     "6 huevos grandes",
+     "30 ml de leche",
+     "1/2 pimiento rojo (80 g)",
+     "1/2 calabacín pequeño (100 g)",
+     "50 g de espinacas frescas",
+     "60 g de queso rallado suave",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 pizca de sal (2 g)",
+     "100 g de lechuga variada",
+     "1 tomate grande (150 g)"
     ],
     "pasos": [
      {
+      "icono": "horno",
+      "texto": "Enfrentar la preparación encendiendo el horno a 180 °C con calor arriba y abajo para precalentar. Pincelar los huecos de un molde para magdalenas con una cucharada de aceite de oliva para que no se peguen.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ]
+     },
+     {
       "icono": "cortar",
-      "texto": "Lava muy bien las verduras bajo el grifo con agua fría. Con ayuda de una tabla y un cuchillo, pica en dados muy pequeños la cebolla, la zanahoria pelada, la rama de apio, el calabacín y corta las judías verdes retirando las puntas.",
+      "texto": "Lavar el pimiento, el calabacín y las espinacas. Picar todo en trocitos muy pequeñitos con un cuchillo fino.",
       "usa": [
-       "1 cebolla mediana (150 g)",
-       "1 zanahoria grande (100 g)",
-       "1 rama de apio (50 g)",
-       "1 calabacín pequeño (150 g)",
-       "100 g de judías verdes planas o redondas"
-      ],
-      "min": 5,
-      "consejo": "Cortar la verdura en trocitos muy pequeños ayuda a que se cocine rápido y a que al niño le resulte fácil de masticar."
+       "1/2 pimiento rojo (80 g)",
+       "1/2 calabacín pequeño (100 g)",
+       "50 g de espinacas frescas"
+      ]
      },
      {
-      "icono": "olla",
-      "texto": "En una olla mediana, añade las 2 cucharadas de aceite de oliva y calienta a fuego medio. Agrega la cebolla, la zanahoria y el apio picados para pochar: cocinar a fuego suave/medio hasta que la cebolla esté blanda y transparente, unos 8 minutos removiendo de vez en cuando.",
+      "icono": "sarten",
+      "texto": "Poner una sartén a fuego medio con una cucharada de aceite de oliva y rehogar las verduras picadas durante 5 minutos. Rehogar: cocinar las verduras moviéndolas con una cuchara de madera hasta que se ablanden.",
       "usa": [
-       "2 cucharadas de aceite de oliva (30 ml)",
-       "1 cebolla mediana (150 g)",
-       "1 zanahoria grande (100 g)",
-       "1 rama de apio (50 g)"
-      ],
-      "fuego": "medio",
-      "min": 8
-     },
-     {
-      "icono": "olla",
-      "texto": "Añade a la olla el calabacín y las judías verdes picadas. Remueve con una cucharada de madera durante 5 minutos para que la verdura se rehogue (se cocine ligeramente con el aceite antes de añadir líquido).",
-      "usa": [
-       "1 calabacín pequeño (150 g)",
-       "100 g de judías verdes planas o redondas"
+       "1 cucharada de aceite de oliva virgen extra (10 ml)",
+       "1/2 pimiento rojo (80 g)",
+       "1/2 calabacín pequeño (100 g)",
+       "50 g de espinacas frescas"
       ],
       "fuego": "medio",
       "min": 5
      },
      {
-      "icono": "olla",
-      "texto": "Incorpora los 150 g de tomate triturado, los 750 ml de caldo de verduras y 1 pizca de sal. Remueve bien y sube la potencia a fuego fuerte hasta que el líquido empiece a hervir (a soltar burbujas grandes).",
+      "icono": "mezclar",
+      "texto": "En un bol grande, cascar los 6 huevos, añadir los 30 ml de leche y la pizca de sal. Batir bien con un tenedor hasta que quede homogéneo. Incorporar las verduras rehogadas y mezclar.",
       "usa": [
-       "150 g de tomate triturado en conserva",
-       "750 ml de caldo de verduras bajo en sal",
-       "1 pizca de sal"
-      ],
-      "fuego": "fuerte",
-      "min": 2
-     },
-     {
-      "icono": "olla",
-      "texto": "Cuando empiece a hervir, baja el fuego a suave, tapa la olla dejando un pequeño hueco y deja cocinar despacio durante 10 minutos para que las verduras estén bien tiernas.",
-      "fuego": "suave",
-      "min": 10
-     },
-     {
-      "icono": "lavar",
-      "texto": "Mientras se cocinan las verduras, coloca los 200 g de alubias blancas en un colador y lávalas bajo el grifo de agua fría hasta que dejen de soltar espuma. Deja que escurran bien.",
-      "usa": [
-       "200 g de alubias blancas cocidas en conserva"
-      ],
-      "min": 2
-     },
-     {
-      "icono": "olla",
-      "texto": "Echa en la olla los 60 g de pasta pequeña y las alubias escurridas. Cocina a fuego medio durante unos 7 minutos (o el tiempo que indique el paquete de la pasta), removiendo para que la pasta no se pegue al fondo.",
-      "usa": [
-       "60 g de pasta pequeña (tipo estrellitas o coditos)",
-       "200 g de alubias blancas cocidas en conserva"
-      ],
-      "fuego": "medio",
-      "min": 7,
-      "consejo": "Prueba una estrellita o codito antes de apagar: debe estar suave al morder para que el niño coma sin problema."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Apaga el fuego y sirve la sopa en tres platos hondos. Para la ración del niño, deja entibiar la sopa durante un par de minutos y deja que él mismo añada el queso parmesano rallado por encima.",
-      "usa": [
-       "30 g de queso parmesano rallado"
-      ],
-      "min": 3,
-      "consejo": "Prueba siempre una cucharada de la sopa del niño antes de dársela para verificar que la temperatura es tibia y no quema."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@carolyndelacorte?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "albondigas-pavo-salsa-zanahoria",
-    "titulo": "Albóndigas de pavo en salsa de zanahoria",
-    "subtitulo": "Con judías verdes salteadas",
-    "cocina": "Casera",
-    "imagen": "generico",
-    "peques": true,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 30,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 50,
-     "proteina": 40,
-     "hidratos": 10
-    },
-    "porque": "Proteína blanca y ligera con la verdura escondida en la salsa.",
-    "truco": "Hazle las albóndigas pequeñitas, como canicas, y que las pinche con un palillo de cóctel sin punta.",
-    "etiquetas": [
-     "Pavo",
-     "Olla"
-    ],
-    "foto": "https://images.pexels.com/photos/15946048/pexels-photo-15946048.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
-    "fotosUrl": "",
-    "ingredientes": [
-     "400 g de pavo picado",
-     "1 huevo",
-     "3 cucharadas de pan rallado",
-     "1 diente de ajo",
-     "1 cucharada de perejil fresco picado",
-     "3 zanahorias",
-     "1 cebolla",
-     "300 ml de caldo de pollo bajo en sal",
-     "300 g de judías verdes redondas",
-     "4 cucharadas de aceite de oliva",
-     "2 pizcas de sal"
-    ],
-    "pasos": [
-     {
-      "icono": "cortar",
-      "texto": "Pela las zanahorias y la cebolla. Corta las zanahorias en rodajas finas y la cebolla en trocitos pequeños. Pela el ajo y pícalo muy fino.",
-      "usa": [
-       "3 zanahorias",
-       "1 cebolla",
-       "1 diente de ajo"
+       "6 huevos grandes",
+       "30 ml de leche",
+       "1 pizca de sal (2 g)"
       ]
      },
      {
       "icono": "mezclar",
-      "texto": "En un bol, mezcla con las manos el pavo picado, el huevo, el pan rallado, el ajo picado, el perejil y una pizca de sal, hasta que quede una masa uniforme.",
+      "texto": "Repartir la mezcla de huevo y verduras en los huecos del molde de magdalenas. Pedir al niño que ayude repartiendo el queso rallado suave por encima de cada hueco.",
       "usa": [
-       "400 g de pavo picado",
-       "1 huevo",
-       "3 cucharadas de pan rallado",
-       "1 diente de ajo",
-       "1 cucharada de perejil fresco picado",
-       "1 pizca de sal"
-      ],
-      "consejo": "Mójate las manos con agua para que la masa no se pegue."
+       "60 g de queso rallado suave"
+      ]
      },
      {
-      "icono": "mezclar",
-      "texto": "Forma bolitas del tamaño de una nuez (unas 20) haciéndolas rodar entre las palmas de las manos. Déjalas en un plato.",
-      "consejo": "Para el peque, hazle unas cuantas más pequeñas, como canicas."
+      "icono": "horno",
+      "texto": "Meter el molde en el horno a 180 °C (arriba y abajo) durante 15-18 minutos.",
+      "min": 16,
+      "consejo": "Estarán listas cuando al clavar un palillo en el centro de una frittata, este salga completamente limpio y seco."
      },
      {
-      "icono": "sarten",
-      "texto": "Pon una sartén honda o una cazuela a fuego medio con 2 cucharadas de aceite. Dora las albóndigas por todos los lados, moviéndolas con cuidado, y sácalas a un plato. No tienen que quedar hechas por dentro.",
+      "icono": "cortar",
+      "texto": "Mientras se hornean, lavar la lechuga y el tomate. Cortar el tomate en dados medianos y mezclarlo todo en un bol de ensalada.",
       "usa": [
-       "2 cucharadas de aceite de oliva"
-      ],
-      "fuego": "medio",
-      "min": 6
-     },
-     {
-      "icono": "olla",
-      "texto": "En la misma cazuela, añade 1 cucharada de aceite, la cebolla y la zanahoria. Cocínalas a fuego suave, removiendo de vez en cuando, hasta que estén blanditas.",
-      "usa": [
-       "1 cucharada de aceite de oliva",
-       "1 cebolla",
-       "3 zanahorias"
-      ],
-      "fuego": "suave",
-      "min": 10,
-      "consejo": "Si se pegan, añade un chorrito del caldo."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Añade el caldo, deja que hierva 2 minutos y tritura todo con la batidora hasta que quede una salsa fina y naranja.",
-      "usa": [
-       "300 ml de caldo de pollo bajo en sal"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "olla",
-      "texto": "Mete las albóndigas en la salsa, tapa y cocina a fuego suave para que se hagan por dentro.",
-      "fuego": "suave",
-      "min": 12,
-      "consejo": "Están hechas cuando, al partir una, por dentro está blanca y sin parte rosada."
-     },
-     {
-      "icono": "olla",
-      "texto": "Mientras, quita las puntas a las judías y córtalas en trozos de 3 cm. Cuécelas en un cazo con agua hirviendo y una pizca de sal hasta que estén tiernas, y escúrrelas.",
-      "usa": [
-       "300 g de judías verdes redondas",
-       "1 pizca de sal"
-      ],
-      "fuego": "fuerte",
-      "min": 10
-     },
-     {
-      "icono": "sarten",
-      "texto": "Saltea las judías escurridas en una sartén con 1 cucharada de aceite durante un par de minutos.",
-      "usa": [
-       "1 cucharada de aceite de oliva"
-      ],
-      "fuego": "medio",
-      "min": 2
+       "100 g de lechuga variada",
+       "1 tomate grande (150 g)"
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve las albóndigas con bastante salsa y las judías al lado. Al peque, ponle las albóndigas pequeñas con un palillo de cóctel sin punta para que las pinche."
+      "texto": "Sacar el molde del horno, dejar templar 3 minutos para no quemarse y desmoldar con cuidado. Servir junto a la ensalada. Para el niño, presentar sus mini frittatas como magdalenas de huevo para comer con la mano."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@kaitlynraeann?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "bonito-encebollado-suave-pimientos",
-    "titulo": "Bonito encebollado suave",
-    "subtitulo": "Con pimiento rojo y calabacín",
-    "cocina": "Española",
+    "id": "dorada-airfryer-judias-zanahoria",
+    "titulo": "Lomos de dorada en air fryer",
+    "subtitulo": "Con judías verdes y zanahoria salteadas",
+    "cocina": "Mediterránea",
     "imagen": "pescado",
     "peques": false,
     "healthy": true,
     "gourmet": false,
-    "airfryer": false,
+    "airfryer": true,
     "rapida": false,
-    "tiempo": 30,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
@@ -285,222 +142,292 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 10
     },
-    "porque": "Pescado azul, que el cole no pone esta semana, con mucha verdura y casi nada de hidrato.",
-    "truco": "Desmenúzale el bonito con la cebolla blandita y sírveselo con un poco de pan para mojar.",
+    "porque": "Pescado blanco ligero con verdura, hecho casi solo en la air fryer.",
+    "truco": "Desmenúzale la dorada en trocitos comprobando que no quede ninguna espina y ponle la zanahoria en bastoncitos para comer con los dedos.",
     "etiquetas": [
      "Pescado",
-     "Sartén"
+     "Air fryer",
+     "Verdura"
+    ],
+    "foto": "https://images.pexels.com/photos/11653557/pexels-photo-11653557.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
+    "fotosUrl": "",
+    "ingredientes": [
+     "3 lomos de dorada limpios y sin espinas (450 g)",
+     "200 g de judías verdes redondas",
+     "2 zanahorias medianas (150 g)",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 pizca de sal suave (2 g)",
+     "1/2 cucharadita de ajo en polvo",
+     "1 cucharadita de perejil picado",
+     "50 ml de agua",
+     "1 limón"
+    ],
+    "pasos": [
+     {
+      "icono": "lavar",
+      "texto": "Lavar bien las judías verdes y las zanahorias. Precalentar la freidora de aire a 180 °C durante 3 minutos.",
+      "min": 3
+     },
+     {
+      "icono": "cortar",
+      "texto": "Cortar las puntas de las judías verdes y trocearlas por la mitad. Pelar las zanahorias con un pelador de patatas y cortarlas en bastoncitos finos de unos 4 cm.",
+      "usa": [
+       "200 g de judías verdes redondas",
+       "2 zanahorias medianas (150 g)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Sazonar los lomos de dorada agregando por ambos lados una pizca de sal suave, el ajo en polvo, el perejil picado y una cucharada de aceite de oliva (en spray o pincelado).",
+      "usa": [
+       "3 lomos de dorada limpios y sin espinas (450 g)",
+       "1 pizca de sal suave (2 g)",
+       "1/2 cucharadita de ajo en polvo",
+       "1 cucharadita de perejil picado",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Colocar los lomos de dorada en la cesta de la freidora de aire con la piel hacia abajo, sin que se monten unos sobre otros. Cocinar a 180 °C durante 9-10 minutos.",
+      "usa": [
+       "3 lomos de dorada limpios y sin espinas (450 g)"
+      ],
+      "min": 10,
+      "consejo": "Sabrás que está lista cuando la carne del pescado se vea opaca, blanca y se separe fácilmente con un tenedor."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Mientras se hace el pescado, poner una sartén a fuego medio con una cucharada de aceite de oliva. Añadir las judías y las zanahorias y remover durante 2 minutos.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra (10 ml)",
+       "200 g de judías verdes redondas",
+       "2 zanahorias medianas (150 g)"
+      ],
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añadir los 50 ml de agua a la sartén, tapar con una tapadera y dejar cocinar a fuego suave durante 8 minutos hasta que las verduras estén tiernas al pincharlas.",
+      "usa": [
+       "50 ml de agua"
+      ],
+      "fuego": "suave",
+      "min": 8,
+      "consejo": "Si el agua se evapora antes de tiempo y la verdura sigue dura, añade 2 cucharadas más de agua."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir la dorada con la verdura salteada al lado y unos gajos de limón. Para el niño de 4 años, desmenuzar su ración de dorada pasando los dedos para comprobar que no queda ninguna espina y ponerle la zanahoria en bastoncitos para comer con los dedos.",
+      "usa": [
+       "1 limón"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "salteado-judias-verdes-atun-huevo-rapido",
+    "titulo": "Salteado exprés de judías verdes con atún y huevo",
+    "subtitulo": "Con judías de bolsa y tomate",
+    "cocina": "Casera",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": true,
+    "tiempo": 12,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 55,
+     "proteina": 40,
+     "hidratos": 5
+    },
+    "porque": "Súper rápida para una noche cansada: verdura, pescado y huevo sin nada de hidrato después de lentejas y croquetas.",
+    "truco": "Sírvele las judías cortadas en trocitos cortos mezcladas con el atún y el huevo picado, y que él ponga un chorrito de tomate por encima.",
+    "etiquetas": [
+     "Pescado",
+     "Huevo",
+     "Sartén",
+     "Súper rápida"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "450 g de bonito del norte fresco sin piel ni espinas",
-     "2 cebollas medianas (300 g)",
-     "1 pimiento rojo grande (150 g)",
-     "1 calabacín pequeño (150 g)",
-     "100 g de tomate triturado",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal",
-     "3 rebanadas de pan"
+     "400 g de judías verdes redondas en bolsa (para microondas)",
+     "3 huevos ya cocidos",
+     "2 latas de atún al natural (aprox. 120 g escurrido)",
+     "1 diente de ajo pequeño (opcional)",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 pizca muy pequeña de sal",
+     "150 g de tomate maduro rallado"
     ],
     "pasos": [
      {
+      "icono": "micro",
+      "texto": "Introduce la bolsa de judías verdes directamente en el microondas tal y como indica su envase. Cocina a máxima potencia (800 W) durante 5 minutos para que queden tiernas.",
+      "usa": [
+       "400 g de judías verdes redondas en bolsa (para microondas)"
+      ],
+      "min": 5,
+      "consejo": "Ten cuidado al abrir la bolsa tras el microondas, saldrá vapor caliente."
+     },
+     {
       "icono": "cortar",
-      "texto": "Lavar y cortar las verduras: cortar las cebollas en juliana (tiras finas), el pimiento rojo y el calabacín en daditos de 1 cm. Comprobar al tacto que los tacos de bonito estén completamente limpios de espinas.",
+      "texto": "Pela los huevos duros y córtalos en cuartos longitudinales. Escurre el líquido de las dos latas de atún y pela el diente de ajo picándolo muy fino.",
       "usa": [
-       "450 g de bonito del norte fresco sin piel ni espinas",
-       "2 cebollas medianas (300 g)",
-       "1 pimiento rojo grande (150 g)",
-       "1 calabacín pequeño (150 g)"
-      ],
-      "min": 5
+       "3 huevos ya cocidos",
+       "2 latas de atún al natural (aprox. 120 g escurrido)",
+       "1 diente de ajo pequeño (opcional)"
+      ]
      },
      {
       "icono": "sarten",
-      "texto": "En una sartén grande, añadir 1 cucharada de aceite de oliva a fuego fuerte. Marcar los tacos de bonito 1 minuto por cada lado para dorar la superficie. Retirar a un plato.",
+      "texto": "Pon una sartén amplia a fuego medio con 2 cucharadas de aceite de oliva y el ajo picado. Añade las judías verdes cocidas con una pizca muy pequeña de sal y saltea (mover con una cuchara de madera) durante 3 minutos.",
       "usa": [
-       "450 g de bonito del norte fresco sin piel ni espinas",
-       "1 cucharada de aceite de oliva virgen extra"
-      ],
-      "fuego": "fuerte",
-      "min": 2,
-      "consejo": "Marcar significa dorar el exterior muy rápido dejando el interior crudo para que no se seque después."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén, verter las 2 cucharadas de aceite de oliva restantes. Añadir la cebolla y el pimiento rojo. Pochar (cocinar a fuego muy suave hasta que esté blando y transparente) durante 12 minutos moviendo de vez en cuando.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra",
-       "2 cebollas medianas (300 g)",
-       "1 pimiento rojo grande (150 g)"
-      ],
-      "fuego": "suave",
-      "min": 12
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir el calabacín picado y la pizca de sal a la sartén. Continuar pochando todo junto a fuego suave durante 8 minutos más hasta que la verdura esté muy tierna.",
-      "usa": [
-       "1 calabacín pequeño (150 g)",
-       "1 pizca de sal"
-      ],
-      "fuego": "suave",
-      "min": 8
-     },
-     {
-      "icono": "sarten",
-      "texto": "Incorporar los 100 g de tomate triturado a la sartén. Remover bien todo el conjunto y dejar cocinar a fuego medio durante 3 minutos para que se evapore el agua del tomate.",
-      "usa": [
-       "100 g de tomate triturado"
+       "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+       "1 pizca muy pequeña de sal"
       ],
       "fuego": "medio",
       "min": 3
      },
      {
-      "icono": "sarten",
-      "texto": "Añadir los tacos de bonito reservados junto con los jugos que hayan soltado en el plato. Tapar la sartén y cocinar a fuego suave durante 3 minutos para que el pescado se termine de hacer por dentro.",
-      "usa": [
-       "450 g de bonito del norte fresco sin piel ni espinas"
-      ],
+      "icono": "mezclar",
+      "texto": "Baja el fuego a suave e incorpora el atún desmigado y los huevos duros troceados. Remueve con mucho cuidado durante 1 minuto para que tomen temperatura sin deshacer los huevos.",
       "fuego": "suave",
-      "min": 3,
-      "consejo": "Comprueba que está hecho haciendo un pequeño corte en un taco: debe verse jugoso pero no crudo."
+      "min": 1
      },
      {
       "icono": "emplatar",
-      "texto": "Servir el bonito en cada plato cubierto con la cebolla y verduras pochadas. Para el niño de 4 años, desmenuzar su ración de bonito junto a la cebolla bien blandita y acompañar con una rebanada de pan para mojar.",
+      "texto": "Reparte en 3 platos y vierte por encima unas cucharadas de tomate rallado templado. Para el plato del niño, corta las judías en trozos cortitos de unos 2 cm, desmenuza su parte de huevo y deja que él vierta el tomate por encima.",
       "usa": [
-       "3 rebanadas de pan"
+       "150 g de tomate maduro rallado"
       ]
      }
     ]
    },
    {
-    "id": "tortilla-berenjena-pimiento-asado",
-    "titulo": "Tortilla de berenjena y pimiento asado",
-    "subtitulo": "Con ensalada de tomate y zanahoria",
-    "cocina": "Mediterránea",
-    "imagen": "tortilla",
-    "peques": false,
-    "healthy": true,
+    "id": "pudin-merluza-gambas-tomate",
+    "titulo": "Pudin de merluza y gambas",
+    "subtitulo": "Con salsa de tomate suave y ensalada",
+    "cocina": "Española",
+    "imagen": "pescado",
+    "peques": true,
+    "healthy": false,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 30,
+    "tiempo": 40,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 55,
-     "proteina": 35,
-     "hidratos": 10
+     "verdura": 40,
+     "proteina": 45,
+     "hidratos": 15
     },
-    "porque": "Huevo y verdura asada: completa la semana sin cargar de hidratos tras la comida de fiesta.",
-    "truco": "Córtala en cuadraditos pequeños y que él elija los trocitos con el tenedor.",
+    "porque": "Pescado y huevo en un formato blandito que los niños aceptan bien, ideal después de un mediodía de legumbre.",
+    "truco": "Córtale una porción en forma de cuadradito y que él ponga la cucharadita de mayonesa o tomate por encima.",
     "etiquetas": [
+     "Pescado",
      "Huevo",
-     "Sartén",
-     "Verdura"
+     "Horno"
     ],
-    "foto": "https://images.unsplash.com/photo-1646579933415-92109f9805df?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8ZWdncGxhbnQlMjBvbWVsZXR0ZXxlbnwxfDB8fHwxNzk2NzA1MzY4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Samuel Agyeman-Duah / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "6 huevos grandes",
-     "1 berenjena grande (250 g)",
-     "1 cebolla mediana (150 g)",
-     "100 g de pimiento rojo asado en tiras",
-     "2 tomates medianos (250 g)",
-     "1 zanahoria grande (100 g)",
-     "4 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal"
+     "400 g de filetes de merluza congelada (sin piel ni espinas)",
+     "100 g de gambas peladas",
+     "4 huevos medianos",
+     "200 ml de tomate frito suave",
+     "100 ml de nata para cocinar",
+     "2 zanahorias medianas (160 g en total)",
+     "1 cucharada de aceite de oliva para engrasar el molde (10 ml)",
+     "1 pizca muy pequeña de sal",
+     "100 g de hojas de lechuga limpias",
+     "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Pelar la berenjena y cortarla en dados pequeños de 1 cm. Pelar la cebolla y picarla en trocitos finos. Cortar las tiras de pimiento asado en trozos más cortos de unos 2 cm.",
+      "icono": "horno",
+      "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Coloca en la rejilla central una fuente de horno profunda con 2 o 3 dedos de agua para preparar el baño maría."
+     },
+     {
+      "icono": "olla",
+      "texto": "Pon una olla mediana con agua a fuego fuerte hasta que hierva. Añade los filetes de merluza sin espinas y cuécelos a fuego medio durante 5 minutos; luego sácalos y escúrrelos en un plato.",
       "usa": [
-       "1 berenjena grande (250 g)",
-       "1 cebolla mediana (150 g)",
-       "100 g de pimiento rojo asado en tiras"
+       "400 g de filetes de merluza congelada (sin piel ni espinas)"
       ],
+      "fuego": "medio",
       "min": 5
      },
      {
-      "icono": "sarten",
-      "texto": "En una sartén grande, calentar 3 cucharadas de aceite de oliva a fuego medio. Añadir la cebolla y la berenjena con la pizca de sal. Pochar (cocinar a fuego suave removiendo con frecuencia) durante 15 minutos hasta que la berenjena esté completamente blanda.",
+      "icono": "cortar",
+      "texto": "Pica las gambas peladas en trocitos muy pequeños sobre una tabla. Cuando la merluza no queme, desmígala con las manos repasando bien que no tenga ninguna espina.",
       "usa": [
-       "3 cucharadas de aceite de oliva virgen extra",
-       "1 cebolla mediana (150 g)",
-       "1 berenjena grande (250 g)",
-       "1 pizca de sal"
-      ],
-      "fuego": "suave",
-      "min": 15,
-      "consejo": "La berenjena estará lista cuando al aplastarla con la paleta de cocina se deshaga fácilmente."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir las tiras de pimiento rojo asado a la sartén con la berenjena y cebolla. Remover y cocinar juntos a fuego suave durante 3 minutos más. Apagar el fuego.",
-      "usa": [
-       "100 g de pimiento rojo asado en tiras"
-      ],
-      "fuego": "suave",
-      "min": 3
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un bol grande, batir los 6 huevos. Incorporar las verduras pochadas de la sartén al bol y mezclar bien durante 1 minuto para que todo el huevo se empape con la verdura.",
-      "usa": [
-       "6 huevos grandes"
-      ],
-      "min": 1
-     },
-     {
-      "icono": "sarten",
-      "texto": "Calentar 1 cucharada de aceite de oliva en una sartén antiadherente mediana a fuego medio. Verter la mezcla de huevos y verduras y dejar cuajar a fuego suave durante 3 minutos, despegando los bordes con una espátula.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra"
-      ],
-      "fuego": "suave",
-      "min": 3
-     },
-     {
-      "icono": "sarten",
-      "texto": "Colocar un plato llano sobre la sartén, dar la vuelta a la tortilla con un movimiento rápido sobre el fregadero por seguridad y volver a deslizarla en la sartén. Cuajar el otro lado a fuego suave durante 2 minutos.",
-      "fuego": "suave",
-      "min": 2,
-      "consejo": "Usa un plato más grande que la sartén para evitar que caiga huevo al dar la vuelta."
+       "100 g de gambas peladas"
+      ]
      },
      {
       "icono": "cortar",
-      "texto": "Lavar y cortar los tomates en dados pequeños descartando las zonas duras. Pelar la zanahoria y rallarla con un rallador de queso. Mezclar ambos ingredientes en un cuenco para la ensalada.",
+      "texto": "Pela una de las zanahorias con un pelador y rállala muy fina con el rallador de cocina.",
       "usa": [
-       "2 tomates medianos (250 g)",
-       "1 zanahoria grande (100 g)"
+       "2 zanahorias medianas (160 g en total)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol grande, bate los 4 huevos con un tenedor. Añade el tomate frito suave, la nata para cocinar y una pizca de sal, mezclando todo hasta tener un líquido homogéneo.",
+      "usa": [
+       "4 huevos medianos",
+       "200 ml de tomate frito suave",
+       "100 ml de nata para cocinar",
+       "1 pizca muy pequeña de sal"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Incorpora al bol la merluza desmigada, las gambas picadas y la zanahoria rallada. Remueve bien con una cuchara para que todos los tropezones queden bien repartidos."
+     },
+     {
+      "icono": "horno",
+      "texto": "Unta un molde alargado tipo plum-cake con 1 cucharada de aceite y vierte dentro toda la mezcla. Coloca el molde dentro de la fuente con agua en el horno y hornea a 180 °C durante 35 minutos.",
+      "usa": [
+       "1 cucharada de aceite de oliva para engrasar el molde (10 ml)"
       ],
-      "min": 4
+      "min": 35,
+      "consejo": "Pincha el centro con la punta de un cuchillo o un palillo: si sale limpio y seco, el pudin ya está completamente cuajado."
+     },
+     {
+      "icono": "lavar",
+      "texto": "Corta la lechuga limpia en tiras finas y ralla la otra zanahoria pelada. Alíñalo todo en un bol con 1 cucharada de aceite de oliva virgen extra.",
+      "usa": [
+       "100 g de hojas de lechuga limpias",
+       "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)"
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Servir porciones de tortilla acompañadas con la ensalada de tomate y zanahoria. Para el niño, cortar su ración en cuadraditos pequeños para que los pinche solos con el tenedor."
+      "texto": "Deja templar el pudin 10 minutos, pasa un cuchillo por los bordes y desmolda sobre una fuente para cortarlo en rodajas. Para el niño de 4 años, corta una porción en daditos fáciles de pinchar y añade una cucharadita de tomate suave por encima."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@don_rex?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "pollo-karaage-airfryer-ensalada-col",
-    "titulo": "Karaage de pollo en air fryer",
-    "subtitulo": "Con ensalada suave de col y zanahoria",
+    "id": "pavo-teriyaki-brocoli-zanahoria",
+    "titulo": "Pavo teriyaki suave",
+    "subtitulo": "Con brócoli, zanahoria y un poco de arroz",
     "cocina": "Japonesa",
     "imagen": "pollo-horno",
     "peques": false,
     "healthy": false,
     "gourmet": false,
-    "airfryer": true,
+    "airfryer": false,
     "rapida": false,
-    "tiempo": 30,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
@@ -508,119 +435,117 @@ window.MENU_DATA = {
      "proteina": 35,
      "hidratos": 20
     },
-    "porque": "Un toque japonés fácil y crujiente sin freír, con verdura de acompañamiento.",
-    "truco": "Sírvele los bocaditos con un cuenquito de mayonesa suave para mojar y que coma la col con la mano como si fueran 'fideos'.",
+    "porque": "Un toque japonés sencillo con carne blanca magra y mucha verdura; poco arroz porque al mediodía ya hubo hidrato.",
+    "truco": "Corta su pavo en tiras finas y sírvele la salsa teriyaki aparte para que moje como si fueran palitos.",
     "etiquetas": [
-     "Pollo",
-     "Air fryer",
+     "Pavo",
+     "Sartén",
      "Japonés"
     ],
-    "foto": "https://images.unsplash.com/photo-1644203542635-e34075350a79?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMGthcmFhZ2V8ZW58MXwwfHx8MTc5NjcwNTM2OXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Markus Winkler / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1636401870585-a8852371e84a?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8dGVyaXlha2klMjB0dXJrZXklMjBicm9jY29saXxlbnwxfDB8fHwxNzk2NzkyMDMxfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Fernando Aguilar / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "500 g de contramuslo de pollo deshuesado y sin piel",
-     "2 cucharadas de salsa de soja baja en sal",
-     "1 cucharadita de jengibre fresco rallado",
-     "1 diente de ajo pequeño",
-     "4 cucharadas de maicena",
-     "1 spray de aceite de oliva virgen extra",
-     "150 g de col blanca",
-     "1 zanahoria grande (100 g)",
-     "125 g de yogur natural sin azúcar",
-     "1 cucharada de zumo de limón",
-     "2 cucharadas de mayonesa suave",
-     "1 pizca de sal"
+     "500 g de pechuga de pavo",
+     "150 g de arroz blanco",
+     "350 ml de agua (para cocer el arroz)",
+     "200 g de brócoli",
+     "2 zanahorias medianas (150 g)",
+     "3 cucharadas de salsa de soja baja en sal (45 ml)",
+     "1 cucharada de miel (20 g)",
+     "1 cucharadita de maicena (5 g)",
+     "4 cucharadas de agua fría para la salsa (60 ml)",
+     "1 trocito muy pequeño de jengibre fresco rallado (opcional, 3 g)",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 cucharadita de semillas de sésamo tostado (solo adultos)"
     ],
     "pasos": [
      {
-      "icono": "mezclar",
-      "texto": "Cortar los contramuslos de pollo en bocados redondos de unos 3 cm. En un bol, mezclar el pollo con las 2 cucharadas de salsa de soja, la cucharadita de jengibre rallado y el diente de ajo pelado y picado muy fino. Dejar marinar 10 minutos.",
+      "icono": "olla",
+      "texto": "Pon en una olla pequeña el arroz blanco con 350 ml de agua a fuego fuerte. En cuanto comience a hervir a borbotones, tapa la olla, baja el fuego al mínimo y deja cocer durante 12 minutos sin destapar.",
       "usa": [
-       "500 g de contramuslo de pollo deshuesado y sin piel",
-       "2 cucharadas de salsa de soja baja en sal",
-       "1 cucharadita de jengibre fresco rallado",
-       "1 diente de ajo pequeño"
+       "150 g de arroz blanco",
+       "350 ml de agua (para cocer el arroz)"
       ],
-      "min": 10
+      "fuego": "suave",
+      "min": 12
+     },
+     {
+      "icono": "cortar",
+      "texto": "Separa el brócoli en ramitos muy pequeños del tamaño de una moneda. Pela las zanahorias y córtalas en bastoncitos delgados. Corta la pechuga de pavo en tiras finas de 1 cm de grosor.",
+      "usa": [
+       "200 g de brócoli",
+       "2 zanahorias medianas (150 g)",
+       "500 g de pechuga de pavo"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén con 1 cucharada de aceite a fuego medio, saltea el brócoli y la zanahoria 2 minutos. Añade 2 cucharadas de agua, tapa la sartén y cocina al vapor 5 minutos hasta que las verduras estén tiernas; después pásalas a un plato.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+      ],
+      "fuego": "medio",
+      "min": 7,
+      "consejo": "Pincha la zanahoria con un tenedor: debe entrar suave sin deshacerse."
      },
      {
       "icono": "mezclar",
-      "texto": "Para la ensalada, lavar la col y picarla en tiras muy finas (juliana). Pelar la zanahoria y rallarla. En un cuenco, mezclar el yogur natural, la cucharada de zumo de limón y la pizca de sal, e incorporar la col y la zanahoria removiendo bien.",
+      "texto": "En un vaso, disuelve la cucharadita de maicena en las 4 cucharadas de agua fría removiendo bien con una cuchara. Añade la salsa de soja baja en sal, la miel y el jengibre rallado fino, mezclando hasta integrar.",
       "usa": [
-       "150 g de col blanca",
-       "1 zanahoria grande (100 g)",
-       "125 g de yogur natural sin azúcar",
-       "1 cucharada de zumo de limón",
-       "1 pizca de sal"
-      ],
-      "min": 5
+       "1 cucharadita de maicena (5 g)",
+       "4 cucharadas de agua fría para la salsa (60 ml)",
+       "3 cucharadas de salsa de soja baja en sal (45 ml)",
+       "1 cucharada de miel (20 g)",
+       "1 trocito muy pequeño de jengibre fresco rallado (opcional, 3 g)"
+      ]
      },
      {
-      "icono": "mezclar",
-      "texto": "Poner las 4 cucharadas de maicena en un plato hondo o bolsa. Pasar los trozos de pollo marinados de uno en uno, sacudiendo el exceso de harina para que tengan una capa fina.",
-      "usa": [
-       "4 cucharadas de maicena"
-      ],
-      "min": 3
+      "icono": "sarten",
+      "texto": "En la misma sartén, calienta 1 cucharada de aceite a fuego medio-fuerte y añade las tiras de pavo. Cocina removiendo durante 4 minutos hasta que adquieran un color blanco y ligeramente dorado por fuera.",
+      "fuego": "fuerte",
+      "min": 4
      },
      {
-      "icono": "airfryer",
-      "texto": "Precalentar la air fryer a 200 °C durante 3 minutos. Colocar los trozos de pollo en la cesta en una sola capa sin amontonar y pulverizar la superficie con el spray de aceite de oliva.",
-      "usa": [
-       "1 spray de aceite de oliva virgen extra"
-      ],
-      "min": 3,
-      "consejo": "No amontones los trozos en la cesta para que el aire circule y queden crujientes."
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Cocinar el pollo en la freidora de aire a 200 °C durante 6 minutos. Pasado este tiempo, abrir la cesta, dar la vuelta a los bocaditos con unas pinzas y pulverizar de nuevo con un toque de spray de aceite.",
-      "usa": [
-       "1 spray de aceite de oliva virgen extra"
-      ],
-      "min": 6
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Cerrar la freidora de aire y continuar la cocción a 200 °C durante 6 minutos más hasta que estén bien dorados y crujientes por fuera.",
-      "min": 6,
-      "consejo": "Comprueba que la carne no quede rosada en el centro cortando un bocadito por la mitad."
+      "icono": "sarten",
+      "texto": "Baja a fuego medio y vierte la salsa preparada sobre el pavo (puedes separar unas tiras limpias para el niño si prefiere mojar aparte). Cocina 2 minutos sin parar de remover hasta que la salsa espese y quede brillante.",
+      "fuego": "medio",
+      "min": 2
      },
      {
       "icono": "emplatar",
-      "texto": "Servir el pollo karaage caliente junto con la ensalada de col. Para el niño, poner los bocaditos con un cuenquito con 2 cucharadas de mayonesa suave para mojar y presentar la col como si fueran fideos divertidos.",
+      "texto": "Sirve en los platos una porción de arroz blanco, las verduras y las tiras de pavo teriyaki. Espolvorea las semillas de sésamo únicamente en los platos de los adultos. Para el peque, sirve el pavo en tiritas con la salsa teriyaki en un cuenquito para mojar a modo de palitos.",
       "usa": [
-       "2 cucharadas de mayonesa suave"
+       "1 cucharadita de semillas de sésamo tostado (solo adultos)"
       ]
      }
     ],
-    "fotoAutorUrl": "https://unsplash.com/@markuswinkler?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoAutorUrl": "https://unsplash.com/@feraguilar?utm_source=cenas_en_casa&utm_medium=referral",
     "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "solomillo-cerdo-hojaldre-champinones-espinacas",
-    "titulo": "Solomillo de cerdo en hojaldre",
-    "subtitulo": "Con champiñones y espinacas, y verduras asadas",
-    "cocina": "Casera",
-    "imagen": "generico",
+    "id": "bacalao-gratinado-alioli-miel-pisto",
+    "titulo": "Bacalao gratinado con alioli suave de miel",
+    "subtitulo": "Sobre pisto fino de verduras",
+    "cocina": "Española",
+    "imagen": "pescado",
     "peques": false,
     "healthy": false,
     "gourmet": true,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 55,
+    "tiempo": 50,
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 40,
-     "proteina": 35,
-     "hidratos": 25
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
     },
-    "porque": "Para un día de fiesta con más tiempo: un horneado vistoso y fácil de cortar en rodajas.",
-    "truco": "A él dale una rodaja fina sin los bordes más tostados, con la salsa aparte, y que ayude a pintar el hojaldre con el huevo.",
+    "porque": "Un capricho de pescado con verdura de base y sin hidrato, que encaja después de las lentejas.",
+    "truco": "Sírvele su trozo de bacalao sin gratinar (o con muy poco alioli) sobre una cucharada de pisto, desmigado para comprobar que no hay espinas.",
     "etiquetas": [
-     "Cerdo",
+     "Pescado",
      "Horno",
      "Capricho"
     ],
@@ -628,100 +553,85 @@ window.MENU_DATA = {
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "1 solomillo de cerdo entero (500 g)",
-     "1 lámina de hojaldre refrigerada (250 g)",
-     "200 g de champiñones",
-     "100 g de espinacas frescas",
-     "2 zanahorias (200 g)",
+     "3 lomos de bacalao desalado sin espinas (150 g cada uno)",
+     "1 cebolla mediana (150 g)",
+     "1 pimiento rojo mediano (150 g)",
      "1 calabacín mediano (200 g)",
-     "1 huevo M",
-     "150 ml de caldo de carne",
-     "3 cucharadas de aceite de oliva virgen extra (45 ml)",
-     "1 pizca de sal"
+     "250 g de tomate triturado",
+     "4 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal (2 g)",
+     "4 cucharadas de mayonesa (80 g)",
+     "1/4 de diente de ajo pelado",
+     "1 cucharadita de miel (7 g)"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar bajo el grifo de agua fría las espinacas, las zanahorias y el calabacín, y secar con papel de cocina.",
-      "min": 5
-     },
-     {
       "icono": "cortar",
-      "texto": "Pelar las 2 zanahorias con un pelador de verduras y cortarlas a lo largo en bastones finos. Cortar el calabacín en rodajas de 1 cm de grosor.",
+      "texto": "Lava bien el pimiento rojo y el calabacín. Pela la cebolla. Corta la cebolla, el pimiento y el calabacín en daditos pequeños y del mismo tamaño (de menos de 1 centímetro) para que se cocinen por igual.",
       "usa": [
-       "2 zanahorias (200 g)",
+       "1 cebolla mediana (150 g)",
+       "1 pimiento rojo mediano (150 g)",
        "1 calabacín mediano (200 g)"
       ],
-      "min": 5
-     },
-     {
-      "icono": "cortar",
-      "texto": "Limpiar los 200 g de champiñones con un paño húmedo y picarlos muy finos en daditos pequeños. Picamos también muy finas las 100 g de espinacas frescas.",
-      "usa": [
-       "200 g de champiñones",
-       "100 g de espinacas frescas"
-      ],
-      "min": 5
+      "min": 8
      },
      {
       "icono": "sarten",
-      "texto": "En una sartén a fuego medio con 1 cucharada de aceite (15 ml), pochar (cocinar a fuego suave hasta que esté blando) la mezcla de champiñones y espinacas con una pizca de sal durante 8 minutos para eliminar toda su agua. Escurrir bien el líquido resultante en un colador y reservar.",
+      "texto": "Pon una sartén grande a fuego suave con 3 cucharadas de aceite de oliva. Añade la cebolla y el pimiento cortados con una pizca de sal y cocina durante 10 minutos removiendo de vez en cuando (\"pochar\": cocinar a fuego suave hasta que la verdura quede blandita y translúcida, sin tostarse).",
       "usa": [
-       "200 g de champiñones",
-       "100 g de espinacas frescas",
-       "1 cucharada de aceite de oliva virgen extra (45 ml)",
-       "1 pizca de sal"
+       "3 cucharadas de aceite de oliva virgen extra",
+       "1 pizca de sal (2 g)"
       ],
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Es clave escurrir muy bien la verdura para que la humedad no ablande la masa de hojaldre durante el horneado."
+      "fuego": "suave",
+      "min": 10,
+      "consejo": "Si notas que la cebolla coge color tostado demasiado rápido, baja el fuego al mínimo y tapa la sartén."
      },
      {
       "icono": "sarten",
-      "texto": "En una sartén grande a fuego fuerte con 1 cucharada de aceite (15 ml), sellar (dorar la carne por fuera muy rápido para retener sus jugos) el solomillo entero durante 4 minutos girándolo por todos sus lados. Retirar a un plato y dejar enfriar unos minutos.",
+      "texto": "Añade a la sartén el calabacín picado y los 250 g de tomate triturado. Mezcla bien y deja que se cocine todo a fuego suave durante 15 minutos más, removiendo con frecuencia, hasta que el tomate reduzca y no suelte líquido.",
       "usa": [
-       "1 solomillo de cerdo entero (500 g)",
-       "1 cucharada de aceite de oliva virgen extra (45 ml)"
+       "250 g de tomate triturado"
       ],
-      "fuego": "fuerte",
-      "min": 4
+      "fuego": "suave",
+      "min": 15,
+      "consejo": "Sabrás que el pisto está listo cuando tenga una textura espesa y melosa, no aguada."
      },
      {
-      "icono": "envolver",
-      "texto": "Extender la lámina de hojaldre sobre el papel vegetal que la envuelve. Repartir en el centro la mezcla de champiñones y espinacas, colocar el solomillo encima y envolver bien la carne doblando las esquinas y cerrando con los dedos.",
-      "usa": [
-       "1 lámina de hojaldre refrigerada (250 g)"
-      ],
-      "min": 5
+      "icono": "horno",
+      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Pasa todo el pisto cocinado al fondo de una fuente apta para horno y repártelo bien para formar una cama uniforme.",
+      "min": 3
      },
      {
       "icono": "mezclar",
-      "texto": "En un cuenco, batir el huevo (el niño de 4 años puede ayudar a pintar todo el hojaldre por encima usando un pincel de cocina). Colocar el hojaldre envuelto en una bandeja de horno y añadir alrededor los bastones de zanahoria y calabacín rociados con 1 cucharada de aceite (15 ml).",
+      "texto": "En un cuenco pequeño, ralla o pica finísimo el cuarto de diente de ajo (sin el germen del centro). Añade las 4 cucharadas de mayonesa y la cucharadita de miel, y mezcla con una cuchara hasta conseguir una crema suave y homogénea.",
       "usa": [
-       "1 huevo M",
-       "1 cucharada de aceite de oliva virgen extra (45 ml)"
+       "1/4 de diente de ajo pelado",
+       "4 cucharadas de mayonesa (80 g)",
+       "1 cucharadita de miel (7 g)"
       ],
-      "min": 5
+      "min": 3,
+      "consejo": "Usamos muy poco ajo y un toque de miel para conseguir un sabor muy suave, agradable y nada picante."
      },
      {
       "icono": "horno",
-      "texto": "Meter la bandeja en la zona media del horno a 200 °C (calor arriba y abajo) durante 25 minutos.",
-      "min": 25,
-      "consejo": "Estará listo cuando el hojaldre tenga un tono dorado y brillante uniforme y al pinchar la zanahoria con un tenedor este entre suavemente."
+      "texto": "Seca los lomos de bacalao con papel de cocina y colócalos sobre la cama de pisto con la piel hacia abajo. Unta por encima de dos de los lomos una capa generosa del alioli de miel; para el lomo del niño, úntale solo 1 cucharada de aceite de oliva (o una capa casi invisible de alioli).",
+      "usa": [
+       "3 lomos de bacalao desalado sin espinas (150 g cada uno)",
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "min": 3
      },
      {
-      "icono": "sarten",
-      "texto": "Mientras reposa el hojaldre, verter los 150 ml de caldo de carne en la sartén donde se selló el solomillo y cocinar a fuego medio durante 4 minutos rascando el fondo con una cuchara de madera para reducir (concentrar) los jugos del asado y hacer la salsa.",
-      "usa": [
-       "150 ml de caldo de carne"
-      ],
-      "fuego": "medio",
-      "min": 4
+      "icono": "horno",
+      "texto": "Introduce la fuente en el horno a 200 °C a media altura y hornea durante 10 a 12 minutos. Pasado ese tiempo, pon la función gratinar (grill) a máxima potencia durante 2 o 3 minutos hasta que la superficie del alioli coja un tono dorado con burbujitas.",
+      "min": 14,
+      "consejo": "Vigila el horno durante el gratinado sin marcharte: el alioli puede pasar de dorado a quemado en un minuto."
      },
      {
       "icono": "emplatar",
-      "texto": "Dejar reposar el pastel de hojaldre 5 minutos antes de cortar con un cuchillo de sierra en rodajas gruesas. Para el niño de 4 años, servir una rodaja fina retirando los bordes más tostados, acompañada de sus verduras asadas y la salsa aparte en una tacita.",
-      "min": 5
+      "texto": "Para los adultos, sirve una ración de pisto con el lomo gratinado encima. Para el niño de 4 años, sirve una cucharada de pisto templado, retira la piel de su trozo de bacalao y desmígalo bien con las manos en su plato para cerciorarte por completo de que no contiene ninguna espina.",
+      "min": 3,
+      "consejo": "Desmigar el pescado tibio con los dedos limpios es la forma más segura de detectar espinas antes de que coma el peque."
      }
     ]
    }
