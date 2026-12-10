@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T05:55:09+01:00",
+ "actualizado": "2026-12-10T05:51:10+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -4123,6 +4123,11 @@
      "fecha": "2026-11-23",
      "dia": "Entre semana",
      "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia": "Entre semana",
+     "momento": "Cena"
     }
    ]
   },
@@ -7387,6 +7392,11 @@
    "usos": [
     {
      "fecha": "2026-11-26",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-10",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -17177,6 +17187,464 @@
    "usos": [
     {
      "fecha": "2026-12-09",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tortilla-coliflor-queso-horno-bandeja",
+   "titulo": "Tortilla de coliflor y queso al horno",
+   "subtitulo": "En bandeja, cortada en cuadraditos",
+   "cocina": "Casera",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Huevo y verdura con muy poco hidrato después de un mediodía de pasta.",
+   "truco": "Córtala en cuadraditos como si fueran galletas y que él la moje en tomate natural rallado.",
+   "etiquetas": [
+    "Huevo",
+    "Horno",
+    "Verdura"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de coliflor fresca o congelada",
+    "1 cebolla pequeña (100 g)",
+    "2 cucharadas de aceite de oliva (20 ml)",
+    "5 huevos medianos",
+    "80 g de queso rallado suave tipo gouda o mozzarella",
+    "1 pizca de sal (opcional y muy suave)",
+    "2 tomates maduros medianos (300 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 190 °C con calor arriba y abajo. Forra una bandeja pequeña apta para horno (de unos 20x20 cm) con papel vegetal para que no se pegue la tortilla."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pela la cebolla y pícala en trocitos muy pequeños. Pon una sartén al fuego con las 2 cucharadas de aceite de oliva y pocha la cebolla (cocínala a fuego suave hasta que quede transparente y tierna, sin que se dore mucho). Luego apaga el fuego.",
+     "usa": [
+      "1 cebolla pequeña (100 g)",
+      "2 cucharadas de aceite de oliva (20 ml)"
+     ],
+     "fuego": "suave",
+     "min": 8,
+     "consejo": "Si ves que se dora demasiado rápido, baja un punto el fuego y añade una cucharadita de agua."
+    },
+    {
+     "icono": "micro",
+     "texto": "Corta la coliflor en arbolitos pequeños, lávalos y ponlos en un bol apto para microondas con dos cucharadas de agua. Tápalo con una tapa de microondas o plato y cocina a máxima potencia durante 6 minutos hasta que esté muy blanda.",
+     "usa": [
+      "400 g de coliflor fresca o congelada"
+     ],
+     "min": 6,
+     "consejo": "Pincha un tallo con el tenedor; tiene que entrar sin ninguna resistencia."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Escurre con cuidado el agua que haya quedado en el bol y chafa la coliflor con un tenedor hasta que queden trocitos muy deshechos, como si fuera cuscús grueso."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, bate los 5 huevos con una pizca suave de sal. Añade la coliflor chafada, la cebolla pochada y el queso rallado suave. Remueve bien para que quede todo integrado.",
+     "usa": [
+      "5 huevos medianos",
+      "1 pizca de sal (opcional y muy suave)",
+      "80 g de queso rallado suave tipo gouda o mozzarella"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Vierte la mezcla en la bandeja que preparaste con papel vegetal y hornea a 190 °C durante 20 minutos, hasta que el huevo haya cuajado por completo.",
+     "min": 20,
+     "consejo": "Pincha el centro con un palillo o la punta de un cuchillo; si sale limpio y seco, la tortilla ya está lista."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se hornea, pela los tomates maduros retirando completamente la piel dura. Ralla uno de ellos finamente en un cuenquito para el peque y corta el otro en daditos para los adultos con unas gotitas de aceite.",
+     "usa": [
+      "2 tomates maduros medianos (300 g)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca la tortilla del horno, deja templar 3 minutos y córtala en cuadraditos pequeños. Para el niño, sírvele los cuadraditos como si fueran 'galletas' para que los moje en su cuenquito de tomate rallado."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-10",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tofu-salteado-brocoli-zanahoria-soja-suave",
+   "titulo": "Tofu salteado con brócoli y zanahoria",
+   "subtitulo": "Con salsa de soja suave y sésamo",
+   "cocina": "Japonesa",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Proteína vegetal ligera y mucha verdura, sin pasta ni arroz.",
+   "truco": "Dora bien sus dados de tofu para que queden crujientes como 'nuggets' y sírvele la salsa aparte.",
+   "etiquetas": [
+    "Tofu",
+    "Sartén",
+    "Japonés"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "350 g de tofu firme",
+    "1 cucharada colmada de maicena (15 g)",
+    "3 cucharadas de aceite de oliva (30 ml)",
+    "250 g de brócoli (solo los arbolitos pequeños)",
+    "1 zanahoria grande (120 g)",
+    "2 cucharadas de salsa de soja baja en sal (30 ml)",
+    "1 cucharadita de miel (7 g)",
+    "4 cucharadas de agua (40 ml)",
+    "1 cucharadita de semillas de sésamo tostado (5 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Saca el tofu de su envase, escúrrelo bien y envuélvelo en papel de cocina presionando suavemente para quitarle el exceso de agua. Luego córtalo en dados de bocado (de unos 2 cm).",
+     "usa": [
+      "350 g de tofu firme"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pon los dados de tofu en un plato hondo, espolvorea la cucharada de maicena por encima y remueve suavemente con las manos para que todos los dados queden cubiertos por una capita fina.",
+     "usa": [
+      "1 cucharada colmada de maicena (15 g)"
+     ],
+     "consejo": "La maicena hace que el tofu quede crujiente por fuera y tierno por dentro."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon 2 cucharadas de aceite en una sartén amplia a fuego medio-fuerte. Añade los dados de tofu y dóralos durante unos 7 minutos, dándoles la vuelta con una espátula para que queden tostados por todos lados. Sácalos a un plato y resérvalos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Deja que los dados del peque queden bien doraditos como si fueran nuggets."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la zanahoria y córtala en tiras finas (como bastoncitos delgados). Corta el brócoli separando arbolitos muy pequeños para que se cocinen rápido y lávalos bajo el grifo.",
+     "usa": [
+      "1 zanahoria grande (120 g)",
+      "250 g de brócoli (solo los arbolitos pequeños)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén, añade 1 cucharada de aceite y echa la zanahoria y el brócoli. Saltea a fuego medio durante 5 minutos removiendo seguido. Añade 2 cucharadas de agua y tapa 3 minutos para que se ablanden con el vapor.",
+     "usa": [
+      "1 cucharada de aceite de oliva (30 ml)",
+      "2 cucharadas de agua (40 ml)"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Comprueba con la punta del cuchillo que el tallo del brócoli esté tierno para que el peque lo mastique fácilmente."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un vasito mezcla las otras 2 cucharadas de agua, la salsa de soja baja en sal y la cucharadita de miel con una cuchara hasta disolver la miel.",
+     "usa": [
+      "2 cucharadas de agua (40 ml)",
+      "2 cucharadas de salsa de soja baja en sal (30 ml)",
+      "1 cucharadita de miel (7 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Aparta en el plato del niño unos cuantos dados de tofu crujiente y verduritas tiernas antes de bañar todo. Al resto de la sartén, vuelve a añadir el resto del tofu, vierte la salsa y remueve a fuego medio 1 minuto hasta que espese y cubra todo.",
+     "fuego": "medio",
+     "min": 1
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve las verduras y el tofu en los platos. Espolvorea con semillas de sésamo tostado por encima y ponle al niño su ración de tofu crujiente con la salsita en un cuenco pequeño aparte para que moje si quiere.",
+     "usa": [
+      "1 cucharadita de semillas de sésamo tostado (5 g)"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-10",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "crema-alubias-blancas-calabaza-quesito",
+   "titulo": "Crema de alubias blancas y calabaza",
+   "subtitulo": "Con quesito y unos picatostes",
+   "cocina": "Casera",
+   "imagen": "crema",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Legumbre suave para sumar a la semana, con verdura escondida.",
+   "truco": "Que él eche los picatostes 'como barquitos' en su cuenco y le ponga el quesito él mismo.",
+   "etiquetas": [
+    "Legumbre",
+    "Olla",
+    "Crema"
+   ],
+   "foto": "https://images.unsplash.com/photo-1666083580269-6f409e1765d8?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8cHVtcGtpbiUyMGJlYW4lMjBzb3VwfGVufDF8MHx8fDE3OTY4NzgxNzh8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Elena Leya / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 puerro mediano (la parte blanca, 120 g)",
+    "1 zanahoria mediana (100 g)",
+    "350 g de calabaza pelada y limpia de semillas",
+    "1 bote de alubias blancas cocidas (400 g escurridas)",
+    "500 ml de caldo de verduras bajo en sal",
+    "2 cucharadas de aceite de oliva (20 ml)",
+    "2 quesitos en porciones suaves (30 g)",
+    "2 rebanadas de pan del día anterior (40 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava bien el puerro para quitar restos de tierra y córtalo en rodajas finas. Pela la zanahoria y córtala en rodajas. Corta la calabaza pelada en dados medianos de unos 2 o 3 cm.",
+     "usa": [
+      "1 puerro mediano (la parte blanca, 120 g)",
+      "1 zanahoria mediana (100 g)",
+      "350 g de calabaza pelada y limpia de semillas"
+     ]
+    },
+    {
+     "icono": "lavar",
+     "texto": "Pon las alubias de bote en un colador y enjuágalas bajo el chorro de agua fría del grifo hasta que deje de salir espuma blanca. Deja escurrir bien.",
+     "usa": [
+      "1 bote de alubias blancas cocidas (400 g escurridas)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "En una olla mediana, pon 1 cucharada y media de aceite de oliva a calentar a fuego medio. Añade el puerro y la zanahoria y póchalos durante 5 minutos hasta que estén tiernos y blanditos.",
+     "usa": [
+      "1 cucharada y media de aceite de oliva (20 ml)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "olla",
+     "texto": "Añade a la olla la calabaza troceada, las alubias bien escurridas y los 500 ml de caldo de verduras bajo en sal. Sube el fuego hasta que rompa a hervir, baja a fuego suave, tapa la olla y deja cocer durante 15 minutos.",
+     "usa": [
+      "500 ml de caldo de verduras bajo en sal"
+     ],
+     "fuego": "suave",
+     "min": 15,
+     "consejo": "Pincha la calabaza con un tenedor: debe estar tan blanda que se deshaga casi sola."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras cuece la verdura, corta las 2 rebanadas de pan en daditos pequeños (picatostes). En una sartén con media cucharada de aceite, tuéstalos a fuego medio removiendo hasta que estén crujientes y dorados. Reserva en un plato.",
+     "usa": [
+      "2 rebanadas de pan del día anterior (40 g)",
+      "media cucharada de aceite de oliva (20 ml)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Retira la olla del fuego. Abre los 2 quesitos y añádelos dentro de la olla. Tritura todo con la batidora de brazo durante 2 minutos hasta conseguir una crema muy fina y sin ningún grumo.",
+     "usa": [
+      "2 quesitos en porciones suaves (30 g)"
+     ],
+     "consejo": "Si la notas muy espesa, añade un chorrito más de caldo tibio o agua y vuelve a batir unos segundos."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve la crema tibia en cuencos. Deja que el peque eche sus propios picatostes en su cuenco jugando a que son 'barquitos' navegando en la crema."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@foodistika?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-10",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "vieiras-langostinos-gratinados-crema-puerro",
+   "titulo": "Vieiras y langostinos gratinados",
+   "subtitulo": "Sobre crema de puerro y un toque de parmesano",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 40,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 45,
+    "hidratos": 15
+   },
+   "porque": "Marisco ligero y especial para una noche con ganas de cocinar, sin repetir carne.",
+   "truco": "A él sírvele los langostinos pelados y cortados en trocitos sobre un poco de crema de puerro, sin gratinar.",
+   "etiquetas": [
+    "Marisco",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 puerros medianos (la parte blanca, unos 200 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 cucharada de mantequilla (15 g)",
+    "1 pizca de sal",
+    "50 ml de vino blanco",
+    "100 ml de nata ligera (15% M.G.)",
+    "6 vieiras limpias sin concha (unos 200 g)",
+    "12 langostinos crudos pelados y sin tripa (unos 180 g)",
+    "2 cucharadas de pan rallado (20 g)",
+    "3 cucharadas de queso parmesano rallado (30 g)",
+    "1 cucharada de perejil fresco picado",
+    "80 g de canónigos limpios",
+    "1 cucharada de aceite de oliva virgen extra para el aliño (15 ml)",
+    "1 cucharadita de vinagre de manzana (5 ml)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 220 °C con la función grill (o calor arriba y abajo fuerte). Prepara dos cazuelitas de barro o conchas aptas para horno para los adultos, y un platito o cuenco para el niño."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta la parte verde y las raíces de los puerros, lávalos bien con agua para eliminar cualquier resto de tierra y pícalos en rodajitas muy finas.",
+     "usa": [
+      "2 puerros medianos (la parte blanca, unos 200 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén a fuego suave con las dos cucharadas de aceite y la mantequilla. Añade el puerro picado y una pizca de sal, y deja pochar (cocinar despacio hasta que esté muy tierno y transparente, sin dorarse) durante unos 10 minutos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 cucharada de mantequilla (15 g)",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Si notas que el puerro empieza a tomar color tostado, baja el fuego al mínimo para que quede dulce y jugoso."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Sube a fuego medio, añade el vino blanco y deja que hierva 2 minutos para que se evapore por completo el alcohol. Luego baja a fuego suave, vierte la nata ligera y mezcla bien durante 2 minutos hasta conseguir una crema suave.",
+     "usa": [
+      "50 ml de vino blanco",
+      "100 ml de nata ligera (15% M.G.)"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorpora a la sartén las vieiras y los langostinos pelados. Cocínalos dentro de la crema caliente durante solo 2 minutos para que queden jugosos.",
+     "usa": [
+      "6 vieiras limpias sin concha (unos 200 g)",
+      "12 langostinos crudos pelados y sin tripa (unos 180 g)"
+     ],
+     "fuego": "medio",
+     "min": 2,
+     "consejo": "No los cocines de más en este paso, ya que los mariscos se endurecen rápido y luego terminarán de hacerse en el horno."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Aparta en el platito del niño 4 langostinos junto con 2 cucharadas de crema de puerro. Córtale los langostinos en trocitos pequeños y seguros para él, y resérvaselo templado sin meter al horno."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Reparte las vieiras, el resto de los langostinos y toda la crema restante de la sartén entre las dos cazuelitas para los adultos."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol pequeño combina el pan rallado, el queso parmesano y el perejil fresco picado. Espolvorea esta mezcla por encima de las cazuelitas de los adultos hasta cubrirlas bien.",
+     "usa": [
+      "2 cucharadas de pan rallado (20 g)",
+      "3 cucharadas de queso parmesano rallado (30 g)",
+      "1 cucharada de perejil fresco picado"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete las cazuelitas en la parte alta del horno a 220 °C con grill durante 6 a 8 minutos, hasta que la superficie esté doradita y crujiente.",
+     "min": 7,
+     "consejo": "Vigila el grill a partir del minuto 5 porque el pan rallado y el queso se doran muy rápido."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "En un cuenco, aliña los canónigos con la cucharada de aceite y la de vinagre de manzana. Sirve las cazuelitas gratinadas recién sacadas del horno para los adultos con la ensalada al lado, y acompaña con el plato tibio de langostinos en crema de puerro del niño.",
+     "usa": [
+      "80 g de canónigos limpios",
+      "1 cucharada de aceite de oliva virgen extra para el aliño (15 ml)",
+      "1 cucharadita de vinagre de manzana (5 ml)"
+     ],
+     "consejo": "Avisa en la mesa que las cazuelitas queman mucho y asegúrate de que el plato del peque esté a temperatura templada."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-10",
      "dia": "Entre semana",
      "momento": "Cena"
     }
