@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-12-10",
+  "autor": "claude",
+  "hoy": {
+    "cole": {
+      "platos": ["Macarrons amb beixamel", "Pollastre al forn", "Amanida d'enciam i tomàquet", "Fruita de temporada"]
+    },
+    "consejo": "Al mediodía ha comido macarrones con bechamel y pollo al horno: mucho hidrato y carne blanca, así que esta noche toca pescado, huevo o legumbre con mucha verdura y poco hidrato.",
+    "explicacion": "Hoy en el cole ha habido macarrones con bechamel y pollo, así que las cenas van ligeras de hidrato y tiran de pescado, sepia, huevo y legumbre. Como lunes y martes fueron festivos, solo tengo el menú de 3 días de esta semana: lleva 1 de legumbre (lentejas del miércoles) y el pescado llega mañana con el rape, así que conviene sumar pescado y legumbre en casa. Hay verdura en todas y una alubia suave para completar la semana.",
+    "cenas": [
+      { "reutilizar": "varitas-merluza-caseras-airfryer", "porque": "Pescado blanco en formato que el peque se come seguro, y la air fryer de hoy." },
+      { "reutilizar": "sepia-plancha-verduritas-ajo-perejil", "porque": "Proteína magra y verdura, sin hidrato, para compensar los macarrones." },
+      {
+        "id": "tortilla-coliflor-queso-horno-bandeja", "titulo": "Tortilla de coliflor y queso al horno", "subtitulo": "En bandeja, cortada en cuadraditos", "cocina": "Casera", "imagen": "tortilla",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Huevo y verdura con muy poco hidrato después de un mediodía de pasta.",
+        "truco": "Córtala en cuadraditos como si fueran galletas y que él la moje en tomate natural rallado.",
+        "etiquetas": ["Huevo", "Horno", "Verdura"],
+        "guia": "Coliflor en arbolitos pequeños cocida al microondas o hervida y chafada con tenedor, mezclada con 5 huevos batidos, queso rallado suave y un poco de cebolla pochada; se hornea en una bandeja pequeña con papel a 190 °C arriba y abajo unos 20 min. Se sirve con ensalada de tomate pelado.",
+        "busqueda_foto": "cauliflower frittata"
+      },
+      {
+        "id": "tofu-salteado-brocoli-zanahoria-soja-suave", "titulo": "Tofu salteado con brócoli y zanahoria", "subtitulo": "Con salsa de soja suave y sésamo", "cocina": "Japonesa", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Proteína vegetal ligera y mucha verdura, sin pasta ni arroz.",
+        "truco": "Dora bien sus dados de tofu para que queden crujientes como 'nuggets' y sírvele la salsa aparte.",
+        "etiquetas": ["Tofu", "Sartén", "Japonés"],
+        "guia": "Tofu firme escurrido en dados, pasado por un poco de maicena y dorado en sartén con poco aceite; se retira y se saltean brócoli en arbolitos pequeños y zanahoria en tiras finas hasta tiernos; se junta todo con una salsa de soja baja en sal, un poco de miel y agua; sésamo tostado por encima (sin picante).",
+        "busqueda_foto": "tofu broccoli stir fry"
+      },
+      {
+        "id": "crema-alubias-blancas-calabaza-quesito", "titulo": "Crema de alubias blancas y calabaza", "subtitulo": "Con quesito y unos picatostes", "cocina": "Casera", "imagen": "crema",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Legumbre suave para sumar a la semana, con verdura escondida.",
+        "truco": "Que él eche los picatostes 'como barquitos' en su cuenco y le ponga el quesito él mismo.",
+        "etiquetas": ["Legumbre", "Olla", "Crema"],
+        "guia": "Puerro y zanahoria pochados en olla, calabaza en dados y un bote de alubias blancas cocidas escurridas, cubiertos con caldo de verduras bajo en sal unos 15 min; se tritura con 2 quesitos hasta que quede fina. Picatostes de pan tostado en poca cantidad.",
+        "busqueda_foto": "pumpkin bean soup"
+      },
+      {
+        "id": "vieiras-langostinos-gratinados-crema-puerro", "titulo": "Vieiras y langostinos gratinados", "subtitulo": "Sobre crema de puerro y un toque de parmesano", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 40, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 45, "hidratos": 15 },
+        "porque": "Marisco ligero y especial para una noche con ganas de cocinar, sin repetir carne.",
+        "truco": "A él sírvele los langostinos pelados y cortados en trocitos sobre un poco de crema de puerro, sin gratinar.",
+        "etiquetas": ["Marisco", "Horno", "Capricho"],
+        "guia": "Vieiras (frescas o congeladas, en conchas o en cazuelitas) y langostinos pelados sobre una crema de puerro pochado con un chorrito de nata ligera y vino blanco reducido; se cubren con pan rallado, parmesano y perejil y se gratinan a 220 °C con grill unos 6-8 min. Se acompaña de canónigos aliñados.",
+        "busqueda_foto": "gratinated scallops"
+      }
+    ]
+  },
+  "finde": null
+}
