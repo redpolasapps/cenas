@@ -255,8 +255,8 @@ window.MENU_DATA = {
      "Horno",
      "Verdura"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/14302150/pexels-photo-14302150.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "400 g de coliflor fresca o congelada",
@@ -350,8 +350,8 @@ window.MENU_DATA = {
      "Sartén",
      "Japonés"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/32036920/pexels-photo-32036920.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "350 g de tofu firme",
