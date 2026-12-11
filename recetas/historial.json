@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T05:51:10+01:00",
+ "actualizado": "2026-12-11T05:55:39+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -3563,6 +3563,11 @@
     {
      "fecha": "2026-11-22",
      "dia": "Domingo",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ]
@@ -7608,6 +7613,11 @@
    "usos": [
     {
      "fecha": "2026-11-26",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-11",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -17645,6 +17655,462 @@
    "usos": [
     {
      "fecha": "2026-12-10",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "garbanzos-tomate-espinacas-huevo-sarten-rapido",
+   "titulo": "Huevos sobre garbanzos con tomate y espinacas",
+   "subtitulo": "Todo en una sartén en 15 minutos",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": true,
+   "tiempo": 15,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 40,
+    "hidratos": 20
+   },
+   "porque": "Legumbre y huevo, las dos cosas que menos lleva la semana, listos en un momento para un viernes cansado.",
+   "truco": "Sírvele su huevo con la yema bien cuajada y que moje trocitos de pan en el tomate.",
+   "etiquetas": [
+    "Legumbre",
+    "Huevo",
+    "Sartén",
+    "Súper rápida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de garbanzos cocidos de bote (escurridos)",
+    "400 g de tomate triturado en conserva",
+    "80 g de espinacas baby limpias",
+    "3 huevos medianos",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de comino molido",
+    "1 pizca de sal",
+    "3 rebanadas de pan (unos 60 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Poner los garbanzos en un colador bajo el grifo de agua fría, enjuagar bien para quitar el líquido del bote y dejar escurrir un momento.",
+     "usa": [
+      "400 g de garbanzos cocidos de bote (escurridos)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén grande, poner el aceite de oliva a fuego medio y verter el tomate triturado con una pizca suave de comino molido y una pizca de sal. Dejar cocinar 3 minutos removiendo de vez en cuando.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "400 g de tomate triturado en conserva",
+      "1 pizca de comino molido",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir los garbanzos escurridos y las espinacas baby a la sartén; remover con una cuchara de madera durante 2 minutos hasta que las hojas se ablanden y se mezclen con el tomate.",
+     "usa": [
+      "80 g de espinacas baby limpias"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Hacer 3 pequeños huecos entre los garbanzos con la cuchara y cascar un huevo dentro de cada hueco. Tapar la sartén y cocinar a fuego suave durante 4 a 5 minutos, hasta que las claras se vuelvan blancas y estén cuajadas.",
+     "usa": [
+      "3 huevos medianos"
+     ],
+     "fuego": "suave",
+     "min": 5,
+     "consejo": "Para el niño, deja su ración un par de minutos más tapada si prefieres que la yema quede totalmente cuajada y firme."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir con una espátula un huevo con su ración de garbanzos y salsa en cada plato, acompañado de una rebanada de pan para que el peque pueda mojar en el tomate.",
+     "usa": [
+      "3 rebanadas de pan (unos 60 g)"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-11",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pollo-salsa-zanahoria-naranja-judias",
+   "titulo": "Pollo en salsa suave de zanahoria y naranja",
+   "subtitulo": "Con judías verdes salteadas",
+   "cocina": "Casera",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Carne blanca y mucha verdura para compensar el arroz del mediodía.",
+   "truco": "La salsa va triturada, así la zanahoria no se ve; córtale el pollo en tiras para mojar.",
+   "etiquetas": [
+    "Pollo",
+    "Sartén",
+    "Verdura"
+   ],
+   "foto": "https://images.unsplash.com/photo-1756652242315-a700af040e0e?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGNhcnJvdCUyMHNhdWNlJTIwZ3JlZW4lMjBiZWFuc3xlbnwxfDB8fHwxNzk2OTY0ODM3fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Joceline Painho / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de pechuga de pollo limpia y sin grasa",
+    "3 zanahorias medianas (unos 250 g)",
+    "1 cebolla dulce mediana (unos 150 g)",
+    "1 naranja (unos 100 ml de zumo)",
+    "200 ml de caldo suave de pollo o verduras bajo en sal",
+    "250 g de judías verdes planas",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pelar las zanahorias y cortarlas en rodajas finas con un cuchillo; pelar la cebolla y picarla en trocitos pequeños.",
+     "usa": [
+      "3 zanahorias medianas (unos 250 g)",
+      "1 cebolla dulce mediana (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar las judías verdes, cortarles las puntas y partirlas en trozos de unos 4 centímetros. Cortar la pechuga de pollo en tiras o dados medianos para que no queden partes duras.",
+     "usa": [
+      "250 g de judías verdes planas",
+      "450 g de pechuga de pollo limpia y sin grasa"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Poner una olla con agua a hervir a fuego medio con una pizca de sal, echar las judías verdes y cocer durante 10 minutos hasta que estén tiernas; después escurrirlas y guardarlas.",
+     "usa": [
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Pínchalas con la punta de un tenedor: si entra fácil y no ofrecen resistencia, ya están bien cocidas."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar una sartén a fuego medio con 1 cucharada de aceite de oliva y dorar los trozos de pollo durante 5 minutos dándoles la vuelta para que tomen color por fuera. Sacar el pollo a un plato y reservar.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén, poner otra cucharada de aceite y pochar la cebolla y la zanahoria a fuego suave durante 8 minutos. Pochar significa cocinar despacio hasta que la cebolla esté transparente y la verdura blanda.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 8
+    },
+    {
+     "icono": "sarten",
+     "texto": "Exprimir la naranja y verter su zumo en la sartén junto con el caldo de pollo; subir a fuego medio y cocinar todo junto durante 5 minutos para que la zanahoria termine de ponerse muy tierna.",
+     "usa": [
+      "1 naranja (unos 100 ml de zumo)",
+      "200 ml de caldo suave de pollo o verduras bajo en sal"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasar todo el contenido de la sartén al vaso de la batidora y triturar a máxima velocidad durante 1 minuto hasta que quede una salsa fina, brillante y sin trozos de verdura a la vista.",
+     "min": 1
+    },
+    {
+     "icono": "sarten",
+     "texto": "Devolver la salsa a la sartén a fuego suave, añadir el pollo dorado y dejar cocinar todo junto 3 minutos para que se mezclen los sabores. En una sartén pequeña, saltear las judías cocidas con la última cucharada de aceite durante 2 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 3
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir en cada plato una ración de pollo con abundante salsa de zanahoria y naranja, acompañado de las judías verdes; para el niño, córtale el pollo en tiras finas para que las moje directamente en la salsa."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@jpainho?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-11",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "taquitos-pollo-calabacin-queso-airfryer",
+   "titulo": "Taquitos crujientes de pollo y calabacín",
+   "subtitulo": "Enrollados y dorados en la air fryer",
+   "cocina": "Mexicana",
+   "imagen": "quesadilla",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 35,
+    "hidratos": 35
+   },
+   "porque": "Un formato divertido para el peque con pollo y verdura escondida.",
+   "truco": "Que él ayude a enrollar los taquitos y los moje en yogur con un poco de aguacate chafado.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer",
+    "Peques"
+   ],
+   "foto": "https://images.unsplash.com/photo-1796000877007-88437d06bbcc?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHRhcXVpdG9zfGVufDF8MHx8fDE3OTY5NjQ4Mzh8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Kris Tian / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "300 g de pechuga de pollo cocida y desmenuzada sin piel ni huesos",
+    "1 calabacín mediano (unos 200 g)",
+    "100 g de queso rallado suave tipo mozzarella",
+    "6 tortillas de trigo pequeñas",
+    "1 cucharada de aceite de oliva virgen extra",
+    "1 cucharadita de aceite de oliva virgen extra (o spray para pincelar)",
+    "1 aguacate maduro mediano",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lavar el calabacín, secarlo bien con un paño y rallarlo entero con la parte gruesa de un rallador de cocina. Asegurarse de que el pollo cocido esté bien desmenuzado en hebras finas.",
+     "usa": [
+      "1 calabacín mediano (unos 200 g)",
+      "300 g de pechuga de pollo cocida y desmenuzada sin piel ni huesos"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner una sartén a fuego medio con 1 cucharada de aceite de oliva, añadir el calabacín rallado con una pizca de sal y saltear durante 4 minutos hasta que suelte su agua y quede blandito.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Apartar la sartén del fuego y mezclar bien en un cuenco el calabacín salteado con el pollo desmenuzado y el queso rallado suave.",
+     "usa": [
+      "100 g de queso rallado suave tipo mozzarella"
+     ]
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extender las tortillas sobre la encimera, colocar una porción del relleno en el centro de cada una y enrollarlas apretando bien para formar cilindros cerrados.",
+     "usa": [
+      "6 tortillas de trigo pequeñas"
+     ],
+     "consejo": "Pide al niño que te ayude a enrollar con sus dedos; deja el pliegue hacia abajo para que no se desenrollen."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos. Con una brocha de cocina o spray, pincelar la superficie de los 6 taquitos con la cucharadita de aceite de oliva.",
+     "usa": [
+      "1 cucharadita de aceite de oliva virgen extra (o spray para pincelar)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar los taquitos en la cesta de la freidora con la unión hacia abajo, sin amontonarlos para que el aire circule bien, y cocinar a 190 °C durante 5 minutos.",
+     "min": 5,
+     "consejo": "Si tu freidora de aire es pequeña, hazlos en dos tandas de 3 unidades para que queden bien crujientes."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abrir la cesta, dar la vuelta a cada taquito con unas pinzas de cocina con cuidado de no quemarse y cocinar a 190 °C durante 4 minutos más.",
+     "min": 4,
+     "consejo": "Estarán listos cuando los veas bien dorados y al tocarlos con la pinza se noten crujientes."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras se doran los taquitos, abrir el aguacate, retirar el hueso con una cuchara, poner la pulpa en un bol y chafarla con un tenedor junto con el yogur natural hasta tener una crema suave y homogénea.",
+     "usa": [
+      "1 aguacate maduro mediano",
+      "1 yogur natural sin azúcar (125 g)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir dos taquitos por plato junto con un cuenco pequeño de la salsa de yogur y aguacate para que toda la familia y el peque puedan mojar los taquitos a su gusto."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@kris_tian?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-11",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "entrecot-ternera-pedro-ximenez-calabaza",
+   "titulo": "Entrecot de ternera con salsa de Pedro Ximénez",
+   "subtitulo": "Con calabaza asada y champiñones",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 45,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "La única carne roja de la semana, para un viernes con ganas de cocinar algo especial.",
+   "truco": "Sírvele la carne bien hecha en tiras finas, con la calabaza y la salsa aparte por si quiere mojar.",
+   "etiquetas": [
+    "Ternera",
+    "Sartén",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "https://images.unsplash.com/photo-1585903211716-c5633c87554d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c2xpY2VkJTIwc3RlYWslMjByb2FzdGVkJTIwcHVtcGtpbnxlbnwxfDB8fHwxNzk2OTY0ODM5fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "amirali mirhashemian / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 entrecots de ternera (aprox. 500 g en total)",
+    "400 g de calabaza (sin piel ni semillas)",
+    "200 g de champiñones limpios",
+    "2 chalotas (aprox. 60 g)",
+    "150 ml de vino Pedro Ximénez",
+    "100 ml de caldo de carne bajo en sal",
+    "1 cucharadita de tomillo seco",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "10 g de mantequilla",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Pela la calabaza con un pelador o cuchillo y córtala en dados pequeños de unos 2 centímetros.",
+     "usa": [
+      "400 g de calabaza (sin piel ni semillas)"
+     ],
+     "consejo": "Corta los dados de tamaño parecido para que se cocinen todos al mismo tiempo."
+    },
+    {
+     "icono": "horno",
+     "texto": "Coloca los dados de calabaza en una bandeja de horno cubierta con papel vegetal. Añade 2 cucharadas de aceite de oliva virgen extra, el tomillo y una pizca suave de sal, mezcla con las manos para impregnar todo y hornea a 200 °C durante 25 minutos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 cucharadita de tomillo seco",
+      "1 pizca de sal"
+     ],
+     "min": 25,
+     "consejo": "Sabrás que está lista si al pincharla con un tenedor entra suave como mantequilla."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Limpia los champiñones pasándoles un paño húmedo para quitarles la tierra y córtalos en láminas o cuartos. Pela las chalotas y pícalas muy finitas a cuchillo.",
+     "usa": [
+      "200 g de champiñones limpios",
+      "2 chalotas (aprox. 60 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén a fuego medio, añade 1 cucharada de aceite de oliva y saltea los champiñones durante unos 6 minutos hasta que se doren y no suelten más agua. Retíralos a un plato y resérvalos.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 6
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén a fuego suave, echa las chalotas picadas y póchalas (cocínalas despacio hasta que queden transparentes y blandas) durante 4 minutos. Añade el vino Pedro Ximénez y el caldo, sube a fuego medio y deja hervir 8 minutos para que el alcohol se evapore por completo y el líquido reduzca a la mitad; apaga el fuego e incorpora la mantequilla removiendo para que quede brillante.",
+     "usa": [
+      "150 ml de vino Pedro Ximénez",
+      "100 ml de caldo de carne bajo en sal",
+      "10 g de mantequilla"
+     ],
+     "fuego": "medio",
+     "min": 12,
+     "consejo": "El hervor vigoroso garantiza que no quede nada de alcohol en la salsa, haciéndola totalmente segura para el niño."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta una plancha o sartén amplia a fuego fuerte con 1 cucharada de aceite. Cuando esté bien caliente, cocina los entrecots 2 minutos por cada lado para los adultos; para la ración del niño, déjala 2 minutos más por lado para que quede bien cocinada por dentro. Pasa la carne a una tabla y déjala reposar 2 minutos para que no pierda sus jugos al cortarla.",
+     "usa": [
+      "2 entrecots de ternera (aprox. 500 g en total)",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "fuerte",
+     "min": 6
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta la carne de los mayores en filetes diagonales finos. La porción bien hecha del peque córtala en tiritas muy finas y transversales para que le resulten tiernas y fáciles de masticar sin atragantarse."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Emplata colocando la carne en abanico en los platos de los adultos con los dados de calabaza y los champiñones al lado, regando la ternera con la salsa de Pedro Ximénez. Para el niño, sirve su carne bien hecha con la guarnición y ponle la salsa en un cuenco pequeño aparte por si le apetece mojar."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@amir_v_ali?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-11",
      "dia": "Entre semana",
      "momento": "Cena"
     }

@@ -1,133 +1,143 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-10T05:51:10+01:00",
- "plan": "2026-12-10.json",
+ "actualizado": "2026-12-11T05:55:39+01:00",
+ "plan": "2026-12-11.json",
  "hoy": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "cole": {
    "platos": [
-    "Macarrons amb beixamel",
-    "Pollastre al forn",
-    "Amanida d'enciam i tomàquet",
-    "Fruita de temporada"
+    "Arròs tres delícies (amb pèsols, blat de moro i pastanaga)",
+    "Filet de rap a la bilbaïna",
+    "Tomàquet amanit",
+    "Iogurt"
    ]
   },
-  "consejo": "Al mediodía ha comido macarrones con bechamel y pollo al horno: mucho hidrato y carne blanca, así que esta noche toca pescado, huevo o legumbre con mucha verdura y poco hidrato.",
-  "explicacion": "Hoy en el cole ha habido macarrones con bechamel y pollo, así que las cenas van ligeras de hidrato y tiran de pescado, sepia, huevo y legumbre. Como lunes y martes fueron festivos, solo tengo el menú de 3 días de esta semana: lleva 1 de legumbre (lentejas del miércoles) y el pescado llega mañana con el rape, así que conviene sumar pescado y legumbre en casa. Hay verdura en todas y una alubia suave para completar la semana.",
+  "consejo": "Al mediodía ha comido arroz tres delicias y rape: esta noche mejor huevo, legumbre o carne blanca, con mucha verdura y poco hidrato.",
+  "explicacion": "Esta semana solo tengo el menú de 3 días (lunes y martes fueron festivos): en el cole lleva 1 de legumbre, 1 de pescado y nada de huevo. Como hoy ya hubo arroz y pescado, las cenas tiran de huevo y legumbre, con algo de pollo y verdura en todas, y poco hidrato.",
   "cenas": [
    {
-    "id": "varitas-merluza-caseras-airfryer",
-    "titulo": "Varitas de merluza caseras en air fryer",
-    "subtitulo": "Con palitos de zanahoria y mayonesa de yogur",
-    "cocina": "Casera",
-    "imagen": "pescado",
-    "peques": true,
-    "healthy": false,
+    "id": "huevos-pisto-suave-sarten",
+    "titulo": "Huevos con pisto suave",
+    "subtitulo": "Pisto casero de calabacín, pimiento y tomate",
+    "cocina": "Española",
+    "imagen": "tortilla",
+    "peques": false,
+    "healthy": true,
     "gourmet": false,
-    "airfryer": true,
+    "airfryer": false,
     "rapida": false,
-    "tiempo": 25,
+    "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 30,
-     "proteina": 45,
-     "hidratos": 25
+     "verdura": 60,
+     "proteina": 30,
+     "hidratos": 10
     },
-    "porque": "Pescado blanco en formato que el peque se come seguro, y la air fryer de hoy.",
-    "truco": "Que él pase las varitas por el pan rallado y moje en la salsa de yogur.",
+    "porque": "Huevo con mucha verdura y sin hidrato, justo lo que falta esta semana.",
+    "truco": "Tritura su ración de pisto para que quede como una salsa y que moje un trocito de pan.",
     "etiquetas": [
-     "Pescado",
-     "Air fryer",
-     "Peques"
+     "Huevo",
+     "Sartén"
     ],
-    "foto": "https://images.unsplash.com/photo-1627435602002-745922e7221c?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8ZmlzaCUyMHN0aWNrcyUyMGhvbWVtYWRlfGVufDF8MHx8fDE3OTU0MTAzMDR8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Laårk Boshoff / Unsplash",
+    "foto": "https://images.pexels.com/photos/6275165/pexels-photo-6275165.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
-     "450 g de lomos de merluza sin piel ni espinas",
-     "2 huevos grandes",
-     "100 g de pan rallado",
-     "25 g de queso parmesano rallado",
-     "3 zanahorias (250 g)",
-     "1 yogur natural no edulcorado (125 g)",
-     "1 cucharadita de zumo de limón (5 ml)",
-     "1 cucharada de aceite de oliva en spray (15 ml)",
-     "1 pizca de sal"
+     "1 cebolla mediana (150 g)",
+     "1 pimiento rojo (150 g)",
+     "1 pimiento verde (150 g)",
+     "1 calabacín mediano (200 g)",
+     "400 g de tomate triturado en conserva",
+     "4 huevos grandes",
+     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "1 pizca de sal (2 g)",
+     "3 rebanadas de pan (90 g)"
     ],
     "pasos": [
      {
-      "icono": "airfryer",
-      "texto": "Precalienta la air fryer a 200 °C durante 3 minutos. Corta los lomos de merluza sin espinas en tiras gruesas de unos 2 cm de ancho sobre una tabla limpia.",
+      "icono": "lavar",
+      "texto": "Lava bajo el grifo de agua fría el calabacín, el pimiento rojo y el pimiento verde, y sécalos con un papel de cocina.",
       "usa": [
-       "450 g de lomos de merluza sin piel ni espinas"
-      ],
-      "min": 3
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un plato hondo bate los 2 huevos con una pizca suave de sal. En otro plato, mezcla el pan rallado con el parmesano. En un vaso, mezcla el yogur natural con la cucharadita de zumo de limón.",
-      "usa": [
-       "2 huevos grandes",
-       "100 g de pan rallado",
-       "25 g de queso parmesano rallado",
-       "1 yogur natural no edulcorado (125 g)",
-       "1 cucharadita de zumo de limón (5 ml)",
-       "1 pizca de sal"
+       "1 calabacín mediano (200 g)",
+       "1 pimiento rojo (150 g)",
+       "1 pimiento verde (150 g)"
       ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pasa cada tira de merluza primero por el huevo batido y después por la mezcla de pan rallado y parmesano, apretando suavemente para fijar el empanado.",
-      "usa": [
-       "450 g de lomos de merluza sin piel ni espinas",
-       "2 huevos grandes",
-       "100 g de pan rallado",
-       "25 g de queso parmesano rallado"
-      ],
-      "consejo": "Deja que el niño de 4 años te ayude a pasar las varitas de merluza por el pan rallado."
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Coloca las varitas en la cesta de la air fryer sin sobrecargar ni amontonar el pescado. Pulveriza un poco de aceite en spray sobre ellas y cocina a 200 °C durante 6 minutos.",
-      "usa": [
-       "1 cucharada de aceite de oliva en spray (15 ml)"
-      ],
-      "min": 6,
-      "consejo": "Si la cesta es pequeña, hazlo en dos tandas para que queden crujientes."
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Abre la cesta, da la vuelta a las varitas con cuidado usando unas pinzas, pulveriza otro poco de aceite en spray y programa a 200 °C durante otros 5 minutos.",
-      "min": 5
      },
      {
       "icono": "cortar",
-      "texto": "Mientras tanto, pela las 3 zanahorias con un pelador de verduras y cortalas en bastones alargados y delgados.",
+      "texto": "Sobre una tabla de cortar, retira las semillas de los pimientos y pica la cebolla, el pimiento rojo, el pimiento verde y el calabacín en dados pequeñitos de medio centímetro.",
       "usa": [
-       "3 zanahorias (250 g)"
+       "1 cebolla mediana (150 g)",
+       "1 pimiento rojo (150 g)",
+       "1 pimiento verde (150 g)",
+       "1 calabacín mediano (200 g)"
       ]
      },
      {
-      "icono": "emplatar",
-      "texto": "Sirve las varitas de merluza doradas junto a los bastones de zanahoria y el bol pequeño de salsa de yogur natural y limón para mojar.",
+      "icono": "sarten",
+      "texto": "Vierte 3 cucharadas de aceite de oliva en una sartén grande y ponla a fuego suave. Añade la cebolla y los pimientos cortados con 1 pizca de sal y pocha (cocinar a fuego suave removiendo hasta que estén blandos y transparentes) durante 10 minutos.",
       "usa": [
-       "3 zanahorias (250 g)",
-       "1 yogur natural no edulcorado (125 g)"
+       "1 cebolla mediana (150 g)",
+       "1 pimiento rojo (150 g)",
+       "1 pimiento verde (150 g)",
+       "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+       "1 pizca de sal (2 g)"
+      ],
+      "fuego": "suave",
+      "min": 10
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añade el calabacín picado a la sartén y sigue cocinando todo a fuego suave durante 5 minutos más, removiendo con una cuchara de madera.",
+      "usa": [
+       "1 calabacín mediano (200 g)"
+      ],
+      "fuego": "suave",
+      "min": 5
+     },
+     {
+      "icono": "sarten",
+      "texto": "Incorpora los 400 g de tomate triturado, mezcla bien con las verduras y cocina a fuego suave durante 10 minutos hasta que la salsa espese y reduzca el agua del tomate.",
+      "usa": [
+       "400 g de tomate triturado en conserva"
+      ],
+      "fuego": "suave",
+      "min": 10,
+      "consejo": "Sabrás que está en su punto cuando el tomate haya cambiado a un color rojo más intenso y no esté líquido."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Con la cuchara de madera, abre 4 huecos separados entre la verdura en la sartén y casca cuidadosamente un huevo dentro de cada hueco.",
+      "usa": [
+       "4 huevos grandes"
+      ],
+      "fuego": "suave"
+     },
+     {
+      "icono": "sarten",
+      "texto": "Coloca una tapa a la sartén y deja cocinar a fuego suave durante 4 minutos hasta que la clara del huevo quede totalmente blanca y cuajada. Para el niño, asegúrate de que su yema quede bien cocinada y firme.",
+      "fuego": "suave",
+      "min": 4,
+      "consejo": "Si la yema de algún huevo sigue demasiado líquida para el peque, déjala tapada 1-2 minutos extra hasta que endurezca por completo."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve las raciones en platos llanos con las rebanadas de pan. Para el niño de 4 años, tritura su ración de pisto con la batidora para crear una salsa cremosa y desmenuza su huevo cuajado para que disfrute mojando el pan de forma segura.",
+      "usa": [
+       "3 rebanadas de pan (90 g)"
       ]
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@laarkstudio?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "sepia-plancha-verduritas-ajo-perejil",
-    "titulo": "Sepia a la plancha con verduritas",
-    "subtitulo": "Con ajo, perejil y calabacín salteado",
-    "cocina": "Mediterránea",
-    "imagen": "pescado",
-    "peques": false,
-    "healthy": true,
+    "id": "crema-guisantes-puerro-quesito",
+    "titulo": "Crema de guisantes y puerro con quesito",
+    "subtitulo": "Con daditos de jamón cocido",
+    "cocina": "Casera",
+    "imagen": "crema",
+    "peques": true,
+    "healthy": false,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
@@ -136,106 +146,187 @@ window.MENU_DATA = {
     "raciones": 3,
     "plato": {
      "verdura": 55,
-     "proteina": 40,
-     "hidratos": 5
+     "proteina": 25,
+     "hidratos": 20
     },
-    "porque": "Proteína magra y verdura, sin hidrato, para compensar los macarrones.",
-    "truco": "Córtale la sepia en tiras finitas y sírvela con un chorrito de limón para que la moje como si fueran 'patatas'.",
+    "porque": "Suma legumbre de forma suave y le encanta al peque.",
+    "truco": "Ponle los daditos de jamón por encima para que los 'pesque' con la cuchara, y la crema bien fina y tibia.",
     "etiquetas": [
-     "Pescado",
-     "Sartén"
+     "Legumbre",
+     "Olla"
     ],
-    "foto": "https://images.unsplash.com/photo-1560953617-d40293abb3d2?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8Z3JpbGxlZCUyMGN1dHRsZWZpc2glMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTU3Mjc2Nzd8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Sergei Piunninen / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBwZWElMjBzb3VwfGVufDF8MHx8fDE3OTU3Mjc2Nzd8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Farhad Ibrahimzade / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "600 g de sepia limpia",
-     "1 calabacín mediano (200 g)",
-     "1 pimiento rojo pequeño (150 g)",
-     "1 cebolla mediana (150 g)",
-     "2 dientes de ajo",
-     "4 ramitas de perejil fresco",
-     "3 cucharadas de aceite de oliva",
-     "1 pizca suave de sal",
-     "1 limón"
+     "400 g de guisantes congelados",
+     "1 puerro grande (150 g)",
+     "1 zanahoria mediana (100 g)",
+     "500 ml de caldo de verduras bajo en sal",
+     "2 quesitos en porciones",
+     "100 g de jamón cocido en taco",
+     "2 cucharadas de aceite de oliva",
+     "1 pizca suave de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Retirar la parte verde y las raíces del puerro, lavarlo bien para retirar la tierra y cortarlo en rodajas. Pelar la zanahoria y cortarla en rodajas finas. Cortar el taco de jamón cocido en daditos pequeños de medio centímetro.",
+      "usa": [
+       "1 puerro grande (150 g)",
+       "1 zanahoria mediana (100 g)",
+       "100 g de jamón cocido en taco"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "Calentar una olla a fuego medio con 1.5 cucharadas de aceite de oliva. Añadir el puerro y la zanahoria y pochar (cocinar a fuego suave hasta que la verdura esté blanda) durante 5 minutos.",
+      "usa": [
+       "1.5 cucharadas de aceite de oliva",
+       "1 puerro grande (150 g)",
+       "1 zanahoria mediana (100 g)"
+      ],
+      "fuego": "medio",
+      "min": 5
+     },
+     {
+      "icono": "olla",
+      "texto": "Añadir a la olla los 400 g de guisantes congelados, 500 ml de caldo de verduras bajo en sal y una pizca suave de sal.",
+      "usa": [
+       "400 g de guisantes congelados",
+       "500 ml de caldo de verduras bajo en sal",
+       "1 pizca suave de sal"
+      ],
+      "fuego": "medio"
+     },
+     {
+      "icono": "olla",
+      "texto": "Subir el fuego hasta que comience a hervir y después bajar a fuego medio para cocer durante 12 minutos con la olla tapada.",
+      "fuego": "medio",
+      "min": 12,
+      "consejo": "Pincha un trozo de zanahoria con la punta del cuchillo; si entra fácilmente y sin resistencia, las verduras están listas."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Apartar la olla del fuego, incorporar los 2 quesitos en porciones y triturar todo con la batidora de mano a máxima potencia durante 2 minutos hasta lograr una crema fina y suave.",
+      "usa": [
+       "2 quesitos en porciones"
+      ],
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén pequeña con 0.5 cucharadas de aceite de oliva a fuego medio, saltear los daditos de jamón cocido durante 2 minutos hasta que estén ligeramente dorados.",
+      "usa": [
+       "0.5 cucharadas de aceite de oliva",
+       "100 g de jamón cocido en taco"
+      ],
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir la crema tibia en tres cuencos o platos hondos y repartir por encima los daditos de jamón cocido salteados para que el niño pueda ir pescándolos con la cuchara."
+     }
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@ferhadd?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+   },
+   {
+    "id": "garbanzos-tomate-espinacas-huevo-sarten-rapido",
+    "titulo": "Huevos sobre garbanzos con tomate y espinacas",
+    "subtitulo": "Todo en una sartén en 15 minutos",
+    "cocina": "Mediterránea",
+    "imagen": "garbanzos",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": true,
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 40,
+     "proteina": 40,
+     "hidratos": 20
+    },
+    "porque": "Legumbre y huevo, las dos cosas que menos lleva la semana, listos en un momento para un viernes cansado.",
+    "truco": "Sírvele su huevo con la yema bien cuajada y que moje trocitos de pan en el tomate.",
+    "etiquetas": [
+     "Legumbre",
+     "Huevo",
+     "Sartén",
+     "Súper rápida"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "400 g de garbanzos cocidos de bote (escurridos)",
+     "400 g de tomate triturado en conserva",
+     "80 g de espinacas baby limpias",
+     "3 huevos medianos",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de comino molido",
+     "1 pizca de sal",
+     "3 rebanadas de pan (unos 60 g)"
     ],
     "pasos": [
      {
       "icono": "lavar",
-      "texto": "Lavar el calabacín y el pimiento rojo bajo el grifo. Pelar la cebolla eliminando la capa exterior dura.",
+      "texto": "Poner los garbanzos en un colador bajo el grifo de agua fría, enjuagar bien para quitar el líquido del bote y dejar escurrir un momento.",
       "usa": [
-       "1 calabacín mediano (200 g)",
-       "1 pimiento rojo pequeño (150 g)",
-       "1 cebolla mediana (150 g)"
-      ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Cortar el calabacín, el pimiento rojo y la cebolla en dados muy pequeños, de medio centímetro aproximadamente.",
-      "usa": [
-       "1 calabacín mediano (200 g)",
-       "1 pimiento rojo pequeño (150 g)",
-       "1 cebolla mediana (150 g)"
+       "400 g de garbanzos cocidos de bote (escurridos)"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "Poner una sartén a fuego medio con 1.5 cucharadas de aceite de oliva. Añadir la cebolla, el pimiento y el calabacín con una pizca suave de sal y pochar (cocinar a fuego suave hasta que esté blandita y transparente) durante 10 minutos.",
+      "texto": "En una sartén grande, poner el aceite de oliva a fuego medio y verter el tomate triturado con una pizca suave de comino molido y una pizca de sal. Dejar cocinar 3 minutos removiendo de vez en cuando.",
       "usa": [
-       "1.5 cucharadas de aceite de oliva",
-       "1 cebolla mediana (150 g)",
-       "1 pimiento rojo pequeño (150 g)",
-       "1 calabacín mediano (200 g)",
-       "1 pizca suave de sal"
+       "2 cucharadas de aceite de oliva virgen extra",
+       "400 g de tomate triturado en conserva",
+       "1 pizca de comino molido",
+       "1 pizca de sal"
       ],
       "fuego": "medio",
-      "min": 10
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pelar los dientes de ajo. En un mortero o picadora, picar muy fino los dientes de ajo y las ramitas de perejil lavadas junto con 1 cucharada de aceite de oliva hasta formar un majado ligero.",
-      "usa": [
-       "2 dientes de ajo",
-       "4 ramitas de perejil fresco",
-       "1 cucharada de aceite de oliva"
-      ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Lavar la sepia con agua fría y secarla completamente con papel de cocina. Cortarla con un cuchillo afilado en tiras finas de 1 cm de ancho.",
-      "usa": [
-       "600 g de sepia limpia"
-      ]
+      "min": 3
      },
      {
       "icono": "sarten",
-      "texto": "Calentar una sartén o plancha a fuego fuerte con 0.5 cucharadas de aceite de oliva. Cuando esté muy caliente, echar las tiras de sepia y cocinar 3 minutos moviendo continuamente; añadir el majado de ajo y perejil en el último minuto.",
+      "texto": "Añadir los garbanzos escurridos y las espinacas baby a la sartén; remover con una cuchara de madera durante 2 minutos hasta que las hojas se ablanden y se mezclen con el tomate.",
       "usa": [
-       "600 g de sepia limpia",
-       "0.5 cucharadas de aceite de oliva"
+       "80 g de espinacas baby limpias"
       ],
-      "fuego": "fuerte",
-      "min": 3,
-      "consejo": "Secar bien la sepia con papel antes de echarla a la sartén evita que salpique aceite o que se cueza en lugar de dorarse."
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Hacer 3 pequeños huecos entre los garbanzos con la cuchara y cascar un huevo dentro de cada hueco. Tapar la sartén y cocinar a fuego suave durante 4 a 5 minutos, hasta que las claras se vuelvan blancas y estén cuajadas.",
+      "usa": [
+       "3 huevos medianos"
+      ],
+      "fuego": "suave",
+      "min": 5,
+      "consejo": "Para el niño, deja su ración un par de minutos más tapada si prefieres que la yema quede totalmente cuajada y firme."
      },
      {
       "icono": "emplatar",
-      "texto": "Repartir el salteado de verduritas en los platos y colocar encima las tiras de sepia. Para el niño de 4 años, cortar las tiras de sepia en pedacitos aún más finos y servir con gajos de limón para que los exprima por encima.",
+      "texto": "Servir con una espátula un huevo con su ración de garbanzos y salsa en cada plato, acompañado de una rebanada de pan para que el peque pueda mojar en el tomate.",
       "usa": [
-       "1 limón"
+       "3 rebanadas de pan (unos 60 g)"
       ]
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@linchk?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "tortilla-coliflor-queso-horno-bandeja",
-    "titulo": "Tortilla de coliflor y queso al horno",
-    "subtitulo": "En bandeja, cortada en cuadraditos",
+    "id": "pollo-salsa-zanahoria-naranja-judias",
+    "titulo": "Pollo en salsa suave de zanahoria y naranja",
+    "subtitulo": "Con judías verdes salteadas",
     "cocina": "Casera",
-    "imagen": "tortilla",
-    "peques": true,
+    "imagen": "pollo-horno",
+    "peques": false,
     "healthy": true,
     "gourmet": false,
     "airfryer": false,
@@ -248,416 +339,326 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 10
     },
-    "porque": "Huevo y verdura con muy poco hidrato después de un mediodía de pasta.",
-    "truco": "Córtala en cuadraditos como si fueran galletas y que él la moje en tomate natural rallado.",
+    "porque": "Carne blanca y mucha verdura para compensar el arroz del mediodía.",
+    "truco": "La salsa va triturada, así la zanahoria no se ve; córtale el pollo en tiras para mojar.",
     "etiquetas": [
-     "Huevo",
-     "Horno",
+     "Pollo",
+     "Sartén",
      "Verdura"
     ],
-    "foto": "https://images.pexels.com/photos/14302150/pexels-photo-14302150.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "https://images.unsplash.com/photo-1756652242315-a700af040e0e?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMGNhcnJvdCUyMHNhdWNlJTIwZ3JlZW4lMjBiZWFuc3xlbnwxfDB8fHwxNzk2OTY0ODM3fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Joceline Painho / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "400 g de coliflor fresca o congelada",
-     "1 cebolla pequeña (100 g)",
-     "2 cucharadas de aceite de oliva (20 ml)",
-     "5 huevos medianos",
-     "80 g de queso rallado suave tipo gouda o mozzarella",
-     "1 pizca de sal (opcional y muy suave)",
-     "2 tomates maduros medianos (300 g)"
+     "450 g de pechuga de pollo limpia y sin grasa",
+     "3 zanahorias medianas (unos 250 g)",
+     "1 cebolla dulce mediana (unos 150 g)",
+     "1 naranja (unos 100 ml de zumo)",
+     "200 ml de caldo suave de pollo o verduras bajo en sal",
+     "250 g de judías verdes planas",
+     "3 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Precalienta el horno a 190 °C con calor arriba y abajo. Forra una bandeja pequeña apta para horno (de unos 20x20 cm) con papel vegetal para que no se pegue la tortilla."
+      "icono": "cortar",
+      "texto": "Pelar las zanahorias y cortarlas en rodajas finas con un cuchillo; pelar la cebolla y picarla en trocitos pequeños.",
+      "usa": [
+       "3 zanahorias medianas (unos 250 g)",
+       "1 cebolla dulce mediana (unos 150 g)"
+      ]
+     },
+     {
+      "icono": "cortar",
+      "texto": "Lavar las judías verdes, cortarles las puntas y partirlas en trozos de unos 4 centímetros. Cortar la pechuga de pollo en tiras o dados medianos para que no queden partes duras.",
+      "usa": [
+       "250 g de judías verdes planas",
+       "450 g de pechuga de pollo limpia y sin grasa"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "Poner una olla con agua a hervir a fuego medio con una pizca de sal, echar las judías verdes y cocer durante 10 minutos hasta que estén tiernas; después escurrirlas y guardarlas.",
+      "usa": [
+       "1 pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 10,
+      "consejo": "Pínchalas con la punta de un tenedor: si entra fácil y no ofrecen resistencia, ya están bien cocidas."
      },
      {
       "icono": "sarten",
-      "texto": "Pela la cebolla y pícala en trocitos muy pequeños. Pon una sartén al fuego con las 2 cucharadas de aceite de oliva y pocha la cebolla (cocínala a fuego suave hasta que quede transparente y tierna, sin que se dore mucho). Luego apaga el fuego.",
+      "texto": "Calentar una sartén a fuego medio con 1 cucharada de aceite de oliva y dorar los trozos de pollo durante 5 minutos dándoles la vuelta para que tomen color por fuera. Sacar el pollo a un plato y reservar.",
       "usa": [
-       "1 cebolla pequeña (100 g)",
-       "2 cucharadas de aceite de oliva (20 ml)"
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "medio",
+      "min": 5
+     },
+     {
+      "icono": "sarten",
+      "texto": "En la misma sartén, poner otra cucharada de aceite y pochar la cebolla y la zanahoria a fuego suave durante 8 minutos. Pochar significa cocinar despacio hasta que la cebolla esté transparente y la verdura blanda.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra"
       ],
       "fuego": "suave",
-      "min": 8,
-      "consejo": "Si ves que se dora demasiado rápido, baja un punto el fuego y añade una cucharadita de agua."
-     },
-     {
-      "icono": "micro",
-      "texto": "Corta la coliflor en arbolitos pequeños, lávalos y ponlos en un bol apto para microondas con dos cucharadas de agua. Tápalo con una tapa de microondas o plato y cocina a máxima potencia durante 6 minutos hasta que esté muy blanda.",
-      "usa": [
-       "400 g de coliflor fresca o congelada"
-      ],
-      "min": 6,
-      "consejo": "Pincha un tallo con el tenedor; tiene que entrar sin ninguna resistencia."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Escurre con cuidado el agua que haya quedado en el bol y chafa la coliflor con un tenedor hasta que queden trocitos muy deshechos, como si fuera cuscús grueso."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un bol grande, bate los 5 huevos con una pizca suave de sal. Añade la coliflor chafada, la cebolla pochada y el queso rallado suave. Remueve bien para que quede todo integrado.",
-      "usa": [
-       "5 huevos medianos",
-       "1 pizca de sal (opcional y muy suave)",
-       "80 g de queso rallado suave tipo gouda o mozzarella"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Vierte la mezcla en la bandeja que preparaste con papel vegetal y hornea a 190 °C durante 20 minutos, hasta que el huevo haya cuajado por completo.",
-      "min": 20,
-      "consejo": "Pincha el centro con un palillo o la punta de un cuchillo; si sale limpio y seco, la tortilla ya está lista."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Mientras se hornea, pela los tomates maduros retirando completamente la piel dura. Ralla uno de ellos finamente en un cuenquito para el peque y corta el otro en daditos para los adultos con unas gotitas de aceite.",
-      "usa": [
-       "2 tomates maduros medianos (300 g)"
-      ]
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Saca la tortilla del horno, deja templar 3 minutos y córtala en cuadraditos pequeños. Para el niño, sírvele los cuadraditos como si fueran 'galletas' para que los moje en su cuenquito de tomate rallado."
-     }
-    ]
-   },
-   {
-    "id": "tofu-salteado-brocoli-zanahoria-soja-suave",
-    "titulo": "Tofu salteado con brócoli y zanahoria",
-    "subtitulo": "Con salsa de soja suave y sésamo",
-    "cocina": "Japonesa",
-    "imagen": "generico",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 25,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 55,
-     "proteina": 35,
-     "hidratos": 10
-    },
-    "porque": "Proteína vegetal ligera y mucha verdura, sin pasta ni arroz.",
-    "truco": "Dora bien sus dados de tofu para que queden crujientes como 'nuggets' y sírvele la salsa aparte.",
-    "etiquetas": [
-     "Tofu",
-     "Sartén",
-     "Japonés"
-    ],
-    "foto": "https://images.pexels.com/photos/32036920/pexels-photo-32036920.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
-    "fotosUrl": "",
-    "ingredientes": [
-     "350 g de tofu firme",
-     "1 cucharada colmada de maicena (15 g)",
-     "3 cucharadas de aceite de oliva (30 ml)",
-     "250 g de brócoli (solo los arbolitos pequeños)",
-     "1 zanahoria grande (120 g)",
-     "2 cucharadas de salsa de soja baja en sal (30 ml)",
-     "1 cucharadita de miel (7 g)",
-     "4 cucharadas de agua (40 ml)",
-     "1 cucharadita de semillas de sésamo tostado (5 g)"
-    ],
-    "pasos": [
-     {
-      "icono": "cortar",
-      "texto": "Saca el tofu de su envase, escúrrelo bien y envuélvelo en papel de cocina presionando suavemente para quitarle el exceso de agua. Luego córtalo en dados de bocado (de unos 2 cm).",
-      "usa": [
-       "350 g de tofu firme"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pon los dados de tofu en un plato hondo, espolvorea la cucharada de maicena por encima y remueve suavemente con las manos para que todos los dados queden cubiertos por una capita fina.",
-      "usa": [
-       "1 cucharada colmada de maicena (15 g)"
-      ],
-      "consejo": "La maicena hace que el tofu quede crujiente por fuera y tierno por dentro."
+      "min": 8
      },
      {
       "icono": "sarten",
-      "texto": "Pon 2 cucharadas de aceite en una sartén amplia a fuego medio-fuerte. Añade los dados de tofu y dóralos durante unos 7 minutos, dándoles la vuelta con una espátula para que queden tostados por todos lados. Sácalos a un plato y resérvalos.",
+      "texto": "Exprimir la naranja y verter su zumo en la sartén junto con el caldo de pollo; subir a fuego medio y cocinar todo junto durante 5 minutos para que la zanahoria termine de ponerse muy tierna.",
       "usa": [
-       "2 cucharadas de aceite de oliva (30 ml)"
+       "1 naranja (unos 100 ml de zumo)",
+       "200 ml de caldo suave de pollo o verduras bajo en sal"
       ],
       "fuego": "medio",
-      "min": 7,
-      "consejo": "Deja que los dados del peque queden bien doraditos como si fueran nuggets."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Pela la zanahoria y córtala en tiras finas (como bastoncitos delgados). Corta el brócoli separando arbolitos muy pequeños para que se cocinen rápido y lávalos bajo el grifo.",
-      "usa": [
-       "1 zanahoria grande (120 g)",
-       "250 g de brócoli (solo los arbolitos pequeños)"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén, añade 1 cucharada de aceite y echa la zanahoria y el brócoli. Saltea a fuego medio durante 5 minutos removiendo seguido. Añade 2 cucharadas de agua y tapa 3 minutos para que se ablanden con el vapor.",
-      "usa": [
-       "1 cucharada de aceite de oliva (30 ml)",
-       "2 cucharadas de agua (40 ml)"
-      ],
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Comprueba con la punta del cuchillo que el tallo del brócoli esté tierno para que el peque lo mastique fácilmente."
+      "min": 5
      },
      {
       "icono": "mezclar",
-      "texto": "En un vasito mezcla las otras 2 cucharadas de agua, la salsa de soja baja en sal y la cucharadita de miel con una cuchara hasta disolver la miel.",
-      "usa": [
-       "2 cucharadas de agua (40 ml)",
-       "2 cucharadas de salsa de soja baja en sal (30 ml)",
-       "1 cucharadita de miel (7 g)"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "Aparta en el plato del niño unos cuantos dados de tofu crujiente y verduritas tiernas antes de bañar todo. Al resto de la sartén, vuelve a añadir el resto del tofu, vierte la salsa y remueve a fuego medio 1 minuto hasta que espese y cubra todo.",
-      "fuego": "medio",
+      "texto": "Pasar todo el contenido de la sartén al vaso de la batidora y triturar a máxima velocidad durante 1 minuto hasta que quede una salsa fina, brillante y sin trozos de verdura a la vista.",
       "min": 1
      },
      {
-      "icono": "emplatar",
-      "texto": "Sirve las verduras y el tofu en los platos. Espolvorea con semillas de sésamo tostado por encima y ponle al niño su ración de tofu crujiente con la salsita en un cuenco pequeño aparte para que moje si quiere.",
+      "icono": "sarten",
+      "texto": "Devolver la salsa a la sartén a fuego suave, añadir el pollo dorado y dejar cocinar todo junto 3 minutos para que se mezclen los sabores. En una sartén pequeña, saltear las judías cocidas con la última cucharada de aceite durante 2 minutos.",
       "usa": [
-       "1 cucharadita de semillas de sésamo tostado (5 g)"
-      ]
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "suave",
+      "min": 3
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir en cada plato una ración de pollo con abundante salsa de zanahoria y naranja, acompañado de las judías verdes; para el niño, córtale el pollo en tiras finas para que las moje directamente en la salsa."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@jpainho?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "crema-alubias-blancas-calabaza-quesito",
-    "titulo": "Crema de alubias blancas y calabaza",
-    "subtitulo": "Con quesito y unos picatostes",
-    "cocina": "Casera",
-    "imagen": "crema",
+    "id": "taquitos-pollo-calabacin-queso-airfryer",
+    "titulo": "Taquitos crujientes de pollo y calabacín",
+    "subtitulo": "Enrollados y dorados en la air fryer",
+    "cocina": "Mexicana",
+    "imagen": "quesadilla",
     "peques": true,
     "healthy": false,
     "gourmet": false,
-    "airfryer": false,
+    "airfryer": true,
     "rapida": false,
     "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
+     "verdura": 30,
      "proteina": 35,
-     "hidratos": 20
+     "hidratos": 35
     },
-    "porque": "Legumbre suave para sumar a la semana, con verdura escondida.",
-    "truco": "Que él eche los picatostes 'como barquitos' en su cuenco y le ponga el quesito él mismo.",
+    "porque": "Un formato divertido para el peque con pollo y verdura escondida.",
+    "truco": "Que él ayude a enrollar los taquitos y los moje en yogur con un poco de aguacate chafado.",
     "etiquetas": [
-     "Legumbre",
-     "Olla",
-     "Crema"
+     "Pollo",
+     "Air fryer",
+     "Peques"
     ],
-    "foto": "https://images.unsplash.com/photo-1666083580269-6f409e1765d8?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8cHVtcGtpbiUyMGJlYW4lMjBzb3VwfGVufDF8MHx8fDE3OTY4NzgxNzh8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Elena Leya / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1796000877007-88437d06bbcc?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHRhcXVpdG9zfGVufDF8MHx8fDE3OTY5NjQ4Mzh8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Kris Tian / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "1 puerro mediano (la parte blanca, 120 g)",
-     "1 zanahoria mediana (100 g)",
-     "350 g de calabaza pelada y limpia de semillas",
-     "1 bote de alubias blancas cocidas (400 g escurridas)",
-     "500 ml de caldo de verduras bajo en sal",
-     "2 cucharadas de aceite de oliva (20 ml)",
-     "2 quesitos en porciones suaves (30 g)",
-     "2 rebanadas de pan del día anterior (40 g)"
+     "300 g de pechuga de pollo cocida y desmenuzada sin piel ni huesos",
+     "1 calabacín mediano (unos 200 g)",
+     "100 g de queso rallado suave tipo mozzarella",
+     "6 tortillas de trigo pequeñas",
+     "1 cucharada de aceite de oliva virgen extra",
+     "1 cucharadita de aceite de oliva virgen extra (o spray para pincelar)",
+     "1 aguacate maduro mediano",
+     "1 yogur natural sin azúcar (125 g)",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
       "icono": "cortar",
-      "texto": "Lava bien el puerro para quitar restos de tierra y córtalo en rodajas finas. Pela la zanahoria y córtala en rodajas. Corta la calabaza pelada en dados medianos de unos 2 o 3 cm.",
+      "texto": "Lavar el calabacín, secarlo bien con un paño y rallarlo entero con la parte gruesa de un rallador de cocina. Asegurarse de que el pollo cocido esté bien desmenuzado en hebras finas.",
       "usa": [
-       "1 puerro mediano (la parte blanca, 120 g)",
-       "1 zanahoria mediana (100 g)",
-       "350 g de calabaza pelada y limpia de semillas"
-      ]
-     },
-     {
-      "icono": "lavar",
-      "texto": "Pon las alubias de bote en un colador y enjuágalas bajo el chorro de agua fría del grifo hasta que deje de salir espuma blanca. Deja escurrir bien.",
-      "usa": [
-       "1 bote de alubias blancas cocidas (400 g escurridas)"
-      ]
-     },
-     {
-      "icono": "olla",
-      "texto": "En una olla mediana, pon 1 cucharada y media de aceite de oliva a calentar a fuego medio. Añade el puerro y la zanahoria y póchalos durante 5 minutos hasta que estén tiernos y blanditos.",
-      "usa": [
-       "1 cucharada y media de aceite de oliva (20 ml)"
-      ],
-      "fuego": "medio",
-      "min": 5
-     },
-     {
-      "icono": "olla",
-      "texto": "Añade a la olla la calabaza troceada, las alubias bien escurridas y los 500 ml de caldo de verduras bajo en sal. Sube el fuego hasta que rompa a hervir, baja a fuego suave, tapa la olla y deja cocer durante 15 minutos.",
-      "usa": [
-       "500 ml de caldo de verduras bajo en sal"
-      ],
-      "fuego": "suave",
-      "min": 15,
-      "consejo": "Pincha la calabaza con un tenedor: debe estar tan blanda que se deshaga casi sola."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Mientras cuece la verdura, corta las 2 rebanadas de pan en daditos pequeños (picatostes). En una sartén con media cucharada de aceite, tuéstalos a fuego medio removiendo hasta que estén crujientes y dorados. Reserva en un plato.",
-      "usa": [
-       "2 rebanadas de pan del día anterior (40 g)",
-       "media cucharada de aceite de oliva (20 ml)"
-      ],
-      "fuego": "medio",
-      "min": 5
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Retira la olla del fuego. Abre los 2 quesitos y añádelos dentro de la olla. Tritura todo con la batidora de brazo durante 2 minutos hasta conseguir una crema muy fina y sin ningún grumo.",
-      "usa": [
-       "2 quesitos en porciones suaves (30 g)"
-      ],
-      "consejo": "Si la notas muy espesa, añade un chorrito más de caldo tibio o agua y vuelve a batir unos segundos."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Sirve la crema tibia en cuencos. Deja que el peque eche sus propios picatostes en su cuenco jugando a que son 'barquitos' navegando en la crema."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@foodistika?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "vieiras-langostinos-gratinados-crema-puerro",
-    "titulo": "Vieiras y langostinos gratinados",
-    "subtitulo": "Sobre crema de puerro y un toque de parmesano",
-    "cocina": "Mediterránea",
-    "imagen": "pescado",
-    "peques": false,
-    "healthy": false,
-    "gourmet": true,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 40,
-    "dificultad": "Media",
-    "raciones": 3,
-    "plato": {
-     "verdura": 40,
-     "proteina": 45,
-     "hidratos": 15
-    },
-    "porque": "Marisco ligero y especial para una noche con ganas de cocinar, sin repetir carne.",
-    "truco": "A él sírvele los langostinos pelados y cortados en trocitos sobre un poco de crema de puerro, sin gratinar.",
-    "etiquetas": [
-     "Marisco",
-     "Horno",
-     "Capricho"
-    ],
-    "foto": "",
-    "fotoCredito": "",
-    "fotosUrl": "",
-    "ingredientes": [
-     "2 puerros medianos (la parte blanca, unos 200 g)",
-     "2 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "1 cucharada de mantequilla (15 g)",
-     "1 pizca de sal",
-     "50 ml de vino blanco",
-     "100 ml de nata ligera (15% M.G.)",
-     "6 vieiras limpias sin concha (unos 200 g)",
-     "12 langostinos crudos pelados y sin tripa (unos 180 g)",
-     "2 cucharadas de pan rallado (20 g)",
-     "3 cucharadas de queso parmesano rallado (30 g)",
-     "1 cucharada de perejil fresco picado",
-     "80 g de canónigos limpios",
-     "1 cucharada de aceite de oliva virgen extra para el aliño (15 ml)",
-     "1 cucharadita de vinagre de manzana (5 ml)"
-    ],
-    "pasos": [
-     {
-      "icono": "horno",
-      "texto": "Precalienta el horno a 220 °C con la función grill (o calor arriba y abajo fuerte). Prepara dos cazuelitas de barro o conchas aptas para horno para los adultos, y un platito o cuenco para el niño."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta la parte verde y las raíces de los puerros, lávalos bien con agua para eliminar cualquier resto de tierra y pícalos en rodajitas muy finas.",
-      "usa": [
-       "2 puerros medianos (la parte blanca, unos 200 g)"
+       "1 calabacín mediano (unos 200 g)",
+       "300 g de pechuga de pollo cocida y desmenuzada sin piel ni huesos"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "Pon una sartén a fuego suave con las dos cucharadas de aceite y la mantequilla. Añade el puerro picado y una pizca de sal, y deja pochar (cocinar despacio hasta que esté muy tierno y transparente, sin dorarse) durante unos 10 minutos.",
+      "texto": "Poner una sartén a fuego medio con 1 cucharada de aceite de oliva, añadir el calabacín rallado con una pizca de sal y saltear durante 4 minutos hasta que suelte su agua y quede blandito.",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (30 ml)",
-       "1 cucharada de mantequilla (15 g)",
+       "1 cucharada de aceite de oliva virgen extra",
        "1 pizca de sal"
-      ],
-      "fuego": "suave",
-      "min": 10,
-      "consejo": "Si notas que el puerro empieza a tomar color tostado, baja el fuego al mínimo para que quede dulce y jugoso."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Sube a fuego medio, añade el vino blanco y deja que hierva 2 minutos para que se evapore por completo el alcohol. Luego baja a fuego suave, vierte la nata ligera y mezcla bien durante 2 minutos hasta conseguir una crema suave.",
-      "usa": [
-       "50 ml de vino blanco",
-       "100 ml de nata ligera (15% M.G.)"
       ],
       "fuego": "medio",
       "min": 4
      },
      {
-      "icono": "sarten",
-      "texto": "Incorpora a la sartén las vieiras y los langostinos pelados. Cocínalos dentro de la crema caliente durante solo 2 minutos para que queden jugosos.",
-      "usa": [
-       "6 vieiras limpias sin concha (unos 200 g)",
-       "12 langostinos crudos pelados y sin tripa (unos 180 g)"
-      ],
-      "fuego": "medio",
-      "min": 2,
-      "consejo": "No los cocines de más en este paso, ya que los mariscos se endurecen rápido y luego terminarán de hacerse en el horno."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Aparta en el platito del niño 4 langostinos junto con 2 cucharadas de crema de puerro. Córtale los langostinos en trocitos pequeños y seguros para él, y resérvaselo templado sin meter al horno."
-     },
-     {
       "icono": "mezclar",
-      "texto": "Reparte las vieiras, el resto de los langostinos y toda la crema restante de la sartén entre las dos cazuelitas para los adultos."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un bol pequeño combina el pan rallado, el queso parmesano y el perejil fresco picado. Espolvorea esta mezcla por encima de las cazuelitas de los adultos hasta cubrirlas bien.",
+      "texto": "Apartar la sartén del fuego y mezclar bien en un cuenco el calabacín salteado con el pollo desmenuzado y el queso rallado suave.",
       "usa": [
-       "2 cucharadas de pan rallado (20 g)",
-       "3 cucharadas de queso parmesano rallado (30 g)",
-       "1 cucharada de perejil fresco picado"
+       "100 g de queso rallado suave tipo mozzarella"
       ]
      },
      {
-      "icono": "horno",
-      "texto": "Mete las cazuelitas en la parte alta del horno a 220 °C con grill durante 6 a 8 minutos, hasta que la superficie esté doradita y crujiente.",
-      "min": 7,
-      "consejo": "Vigila el grill a partir del minuto 5 porque el pan rallado y el queso se doran muy rápido."
+      "icono": "envolver",
+      "texto": "Extender las tortillas sobre la encimera, colocar una porción del relleno en el centro de cada una y enrollarlas apretando bien para formar cilindros cerrados.",
+      "usa": [
+       "6 tortillas de trigo pequeñas"
+      ],
+      "consejo": "Pide al niño que te ayude a enrollar con sus dedos; deja el pliegue hacia abajo para que no se desenrollen."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos. Con una brocha de cocina o spray, pincelar la superficie de los 6 taquitos con la cucharadita de aceite de oliva.",
+      "usa": [
+       "1 cucharadita de aceite de oliva virgen extra (o spray para pincelar)"
+      ],
+      "min": 3
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Colocar los taquitos en la cesta de la freidora con la unión hacia abajo, sin amontonarlos para que el aire circule bien, y cocinar a 190 °C durante 5 minutos.",
+      "min": 5,
+      "consejo": "Si tu freidora de aire es pequeña, hazlos en dos tandas de 3 unidades para que queden bien crujientes."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Abrir la cesta, dar la vuelta a cada taquito con unas pinzas de cocina con cuidado de no quemarse y cocinar a 190 °C durante 4 minutos más.",
+      "min": 4,
+      "consejo": "Estarán listos cuando los veas bien dorados y al tocarlos con la pinza se noten crujientes."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Mientras se doran los taquitos, abrir el aguacate, retirar el hueso con una cuchara, poner la pulpa en un bol y chafarla con un tenedor junto con el yogur natural hasta tener una crema suave y homogénea.",
+      "usa": [
+       "1 aguacate maduro mediano",
+       "1 yogur natural sin azúcar (125 g)"
+      ],
+      "min": 2
      },
      {
       "icono": "emplatar",
-      "texto": "En un cuenco, aliña los canónigos con la cucharada de aceite y la de vinagre de manzana. Sirve las cazuelitas gratinadas recién sacadas del horno para los adultos con la ensalada al lado, y acompaña con el plato tibio de langostinos en crema de puerro del niño.",
-      "usa": [
-       "80 g de canónigos limpios",
-       "1 cucharada de aceite de oliva virgen extra para el aliño (15 ml)",
-       "1 cucharadita de vinagre de manzana (5 ml)"
-      ],
-      "consejo": "Avisa en la mesa que las cazuelitas queman mucho y asegúrate de que el plato del peque esté a temperatura templada."
+      "texto": "Servir dos taquitos por plato junto con un cuenco pequeño de la salsa de yogur y aguacate para que toda la familia y el peque puedan mojar los taquitos a su gusto."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@kris_tian?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+   },
+   {
+    "id": "entrecot-ternera-pedro-ximenez-calabaza",
+    "titulo": "Entrecot de ternera con salsa de Pedro Ximénez",
+    "subtitulo": "Con calabaza asada y champiñones",
+    "cocina": "Española",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": false,
+    "gourmet": true,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 45,
+    "dificultad": "Media",
+    "raciones": 3,
+    "plato": {
+     "verdura": 45,
+     "proteina": 40,
+     "hidratos": 15
+    },
+    "porque": "La única carne roja de la semana, para un viernes con ganas de cocinar algo especial.",
+    "truco": "Sírvele la carne bien hecha en tiras finas, con la calabaza y la salsa aparte por si quiere mojar.",
+    "etiquetas": [
+     "Ternera",
+     "Sartén",
+     "Horno",
+     "Capricho"
+    ],
+    "foto": "https://images.unsplash.com/photo-1585903211716-c5633c87554d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c2xpY2VkJTIwc3RlYWslMjByb2FzdGVkJTIwcHVtcGtpbnxlbnwxfDB8fHwxNzk2OTY0ODM5fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "amirali mirhashemian / Unsplash",
+    "fotosUrl": "",
+    "ingredientes": [
+     "2 entrecots de ternera (aprox. 500 g en total)",
+     "400 g de calabaza (sin piel ni semillas)",
+     "200 g de champiñones limpios",
+     "2 chalotas (aprox. 60 g)",
+     "150 ml de vino Pedro Ximénez",
+     "100 ml de caldo de carne bajo en sal",
+     "1 cucharadita de tomillo seco",
+     "4 cucharadas de aceite de oliva virgen extra",
+     "10 g de mantequilla",
+     "1 pizca de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Pela la calabaza con un pelador o cuchillo y córtala en dados pequeños de unos 2 centímetros.",
+      "usa": [
+       "400 g de calabaza (sin piel ni semillas)"
+      ],
+      "consejo": "Corta los dados de tamaño parecido para que se cocinen todos al mismo tiempo."
+     },
+     {
+      "icono": "horno",
+      "texto": "Coloca los dados de calabaza en una bandeja de horno cubierta con papel vegetal. Añade 2 cucharadas de aceite de oliva virgen extra, el tomillo y una pizca suave de sal, mezcla con las manos para impregnar todo y hornea a 200 °C durante 25 minutos.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 cucharadita de tomillo seco",
+       "1 pizca de sal"
+      ],
+      "min": 25,
+      "consejo": "Sabrás que está lista si al pincharla con un tenedor entra suave como mantequilla."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Limpia los champiñones pasándoles un paño húmedo para quitarles la tierra y córtalos en láminas o cuartos. Pela las chalotas y pícalas muy finitas a cuchillo.",
+      "usa": [
+       "200 g de champiñones limpios",
+       "2 chalotas (aprox. 60 g)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén a fuego medio, añade 1 cucharada de aceite de oliva y saltea los champiñones durante unos 6 minutos hasta que se doren y no suelten más agua. Retíralos a un plato y resérvalos.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "medio",
+      "min": 6
+     },
+     {
+      "icono": "sarten",
+      "texto": "En la misma sartén a fuego suave, echa las chalotas picadas y póchalas (cocínalas despacio hasta que queden transparentes y blandas) durante 4 minutos. Añade el vino Pedro Ximénez y el caldo, sube a fuego medio y deja hervir 8 minutos para que el alcohol se evapore por completo y el líquido reduzca a la mitad; apaga el fuego e incorpora la mantequilla removiendo para que quede brillante.",
+      "usa": [
+       "150 ml de vino Pedro Ximénez",
+       "100 ml de caldo de carne bajo en sal",
+       "10 g de mantequilla"
+      ],
+      "fuego": "medio",
+      "min": 12,
+      "consejo": "El hervor vigoroso garantiza que no quede nada de alcohol en la salsa, haciéndola totalmente segura para el niño."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Calienta una plancha o sartén amplia a fuego fuerte con 1 cucharada de aceite. Cuando esté bien caliente, cocina los entrecots 2 minutos por cada lado para los adultos; para la ración del niño, déjala 2 minutos más por lado para que quede bien cocinada por dentro. Pasa la carne a una tabla y déjala reposar 2 minutos para que no pierda sus jugos al cortarla.",
+      "usa": [
+       "2 entrecots de ternera (aprox. 500 g en total)",
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "fuerte",
+      "min": 6
+     },
+     {
+      "icono": "cortar",
+      "texto": "Corta la carne de los mayores en filetes diagonales finos. La porción bien hecha del peque córtala en tiritas muy finas y transversales para que le resulten tiernas y fáciles de masticar sin atragantarse."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Emplata colocando la carne en abanico en los platos de los adultos con los dados de calabaza y los champiñones al lado, regando la ternera con la salsa de Pedro Ximénez. Para el niño, sirve su carne bien hecha con la guarnición y ponle la salsa en un cuenco pequeño aparte por si le apetece mojar."
+     }
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@amir_v_ali?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    }
   ]
  },
