@@ -259,8 +259,8 @@ window.MENU_DATA = {
      "Sartén",
      "Súper rápida"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/6275165/pexels-photo-6275165.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Nataliya Vaitkevich / Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "400 g de garbanzos cocidos de bote (escurridos)",
