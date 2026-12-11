@@ -1,0 +1,55 @@
+{
+  "fecha": "2026-12-11",
+  "hoy": {
+    "cole": {
+      "platos": ["Arròs tres delícies (amb pèsols, blat de moro i pastanaga)", "Filet de rap a la bilbaïna", "Tomàquet amanit", "Iogurt"]
+    },
+    "consejo": "Al mediodía ha comido arroz tres delicias y rape: esta noche mejor huevo, legumbre o carne blanca, con mucha verdura y poco hidrato.",
+    "explicacion": "Esta semana solo tengo el menú de 3 días (lunes y martes fueron festivos): en el cole lleva 1 de legumbre, 1 de pescado y nada de huevo. Como hoy ya hubo arroz y pescado, las cenas tiran de huevo y legumbre, con algo de pollo y verdura en todas, y poco hidrato.",
+    "cenas": [
+      { "reutilizar": "huevos-pisto-suave-sarten", "porque": "Huevo con mucha verdura y sin hidrato, justo lo que falta esta semana." },
+      { "reutilizar": "crema-guisantes-puerro-quesito", "porque": "Suma legumbre de forma suave y le encanta al peque." },
+      {
+        "id": "garbanzos-tomate-espinacas-huevo-sarten-rapido", "titulo": "Huevos sobre garbanzos con tomate y espinacas", "subtitulo": "Todo en una sartén en 15 minutos", "cocina": "Mediterránea", "imagen": "garbanzos",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 15, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Legumbre y huevo, las dos cosas que menos lleva la semana, listos en un momento para un viernes cansado.",
+        "truco": "Sírvele su huevo con la yema bien cuajada y que moje trocitos de pan en el tomate.",
+        "etiquetas": ["Legumbre", "Huevo", "Sartén", "Súper rápida"],
+        "guia": "Súper rápida (máx. 5 pasos): 1 bote de garbanzos cocidos escurridos, tomate triturado de bote con una pizca de comino suave, 2 puñados de espinacas baby que se ablandan en la salsa y 3 huevos cuajados encima con la sartén tapada. Sin picante.",
+        "busqueda_foto": "eggs chickpeas tomato skillet"
+      },
+      {
+        "id": "pollo-salsa-zanahoria-naranja-judias", "titulo": "Pollo en salsa suave de zanahoria y naranja", "subtitulo": "Con judías verdes salteadas", "cocina": "Casera", "imagen": "pollo-horno",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Carne blanca y mucha verdura para compensar el arroz del mediodía.",
+        "truco": "La salsa va triturada, así la zanahoria no se ve; córtale el pollo en tiras para mojar.",
+        "etiquetas": ["Pollo", "Sartén", "Verdura"],
+        "guia": "Pechugas de pollo en dados dorados en sartén; salsa de cebolla y 3 zanahorias pochadas con zumo de 1 naranja y un poco de caldo, triturada fina; judías verdes cocidas y salteadas con un hilo de aceite como guarnición. Sin nata.",
+        "busqueda_foto": "chicken carrot sauce green beans"
+      },
+      {
+        "id": "taquitos-pollo-calabacin-queso-airfryer", "titulo": "Taquitos crujientes de pollo y calabacín", "subtitulo": "Enrollados y dorados en la air fryer", "cocina": "Mexicana", "imagen": "quesadilla",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 35, "hidratos": 35 },
+        "porque": "Un formato divertido para el peque con pollo y verdura escondida.",
+        "truco": "Que él ayude a enrollar los taquitos y los moje en yogur con un poco de aguacate chafado.",
+        "etiquetas": ["Pollo", "Air fryer", "Peques"],
+        "guia": "Relleno de pollo cocido desmenuzado (o pechuga a la plancha picada) con calabacín rallado salteado y queso rallado; enrollar en 6 tortillas de trigo pequeñas, pincelar con aceite y air fryer a 190 °C unos 8-10 min, girando a mitad. Salsa de yogur y aguacate suave aparte, sin picante.",
+        "busqueda_foto": "chicken taquitos"
+      },
+      {
+        "id": "entrecot-ternera-pedro-ximenez-calabaza", "titulo": "Entrecot de ternera con salsa de Pedro Ximénez", "subtitulo": "Con calabaza asada y champiñones", "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 45, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "La única carne roja de la semana, para un viernes con ganas de cocinar algo especial.",
+        "truco": "Sírvele la carne bien hecha en tiras finas, con la calabaza y la salsa aparte por si quiere mojar.",
+        "etiquetas": ["Ternera", "Sartén", "Horno", "Capricho"],
+        "guia": "2 entrecots de ternera a la plancha muy caliente, reposados y fileteados; salsa reduciendo vino Pedro Ximénez con chalota y un poco de caldo hasta que el alcohol se evapore del todo y quede brillante; calabaza en dados asada al horno a 200 °C con tomillo y champiñones salteados. Emplatado con la carne en abanico.",
+        "busqueda_foto": "sliced steak roasted pumpkin"
+      }
+    ]
+  },
+  "finde": null
+}
