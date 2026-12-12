@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T05:55:39+01:00",
+ "actualizado": "2026-12-12T05:54:58+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -18112,6 +18112,439 @@
     {
      "fecha": "2026-12-11",
      "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "brochetas-salmon-calabacin-horno-yogur",
+   "titulo": "Brochetas de salmón y calabacín al horno",
+   "subtitulo": "Con salsa suave de yogur y limón",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado azul ligero con mucha verdura y casi nada de hidrato, ideal después de una comida de arroz.",
+   "truco": "Sácale los dados de su brocheta al plato y que los moje en la salsa de yogur con un tenedor de colores.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de lomo de salmón fresco sin piel ni espinas",
+    "1 calabacín mediano (250 g)",
+    "1 pimiento rojo mediano (180 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca pequeña de sal",
+    "1 cucharadita de orégano seco",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 cucharada de zumo de limón recién exprimido (15 ml)",
+    "1 cucharadita de eneldo seco"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Enciende el horno a 200 ºC con calor arriba y abajo. Coloca una hoja de papel vegetal sobre la bandeja de horno para que no se pegue nada."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Lava bien el calabacín y el pimiento rojo bajo el grifo con agua fría. Sécalos con papel de cocina.",
+     "usa": [
+      "1 calabacín mediano (250 g)",
+      "1 pimiento rojo mediano (180 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta el calabacín en rodajas de 1 cm. Quita las semillas al pimiento y córtalo en cuadrados de unos 3 cm. Corta el salmón en dados del mismo tamaño (3 cm), revisando al tacto que no quede ninguna espina.",
+     "usa": [
+      "500 g de lomo de salmón fresco sin piel ni espinas",
+      "1 calabacín mediano (250 g)",
+      "1 pimiento rojo mediano (180 g)"
+     ],
+     "consejo": "Pasa los dedos con suavidad por el salmón para confirmar que está 100 % limpio de espinas para el niño."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Monta las brochetas ensartando alternativamente un dado de salmón, una rodaja de calabacín doblada o entera y un trozo de pimiento, hasta llenar 6 brochetas.",
+     "usa": [
+      "500 g de lomo de salmón fresco sin piel ni espinas",
+      "1 calabacín mediano (250 g)",
+      "1 pimiento rojo mediano (180 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Coloca las brochetas sobre la bandeja del horno. Riégalas con el aceite de oliva y espolvorea por encima la pizca de sal y el orégano seco.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 pizca pequeña de sal",
+      "1 cucharadita de orégano seco"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la bandeja a media altura en el horno precalentado a 200 ºC y hornea durante 13 minutos, hasta que las verduras estén tiernas y el salmón haya cambiado de color a un rosa claro.",
+     "min": 13,
+     "consejo": "El salmón se cocina rápido; si lo dejas más tiempo quedará seco."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras se hornea, prepara la salsa en un cuenco pequeño: echa el yogur natural, el zumo de limón y el eneldo, y remueve con una cuchara hasta que quede suave y homogénea.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "1 cucharada de zumo de limón recién exprimido (15 ml)",
+      "1 cucharadita de eneldo seco"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca las brochetas del horno. Para los adultos, sírvelas enteras en el plato con la salsa al lado. Para el niño de 4 años, retira los dados de salmón y verdura de la brocheta para evitar accidentes con el palo y sírvele un cuenco con salsa para mojar."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-12",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "habitas-salteadas-jamon-huevo-cebolleta",
+   "titulo": "Habitas salteadas con jamón y huevo",
+   "subtitulo": "Con cebolleta tierna",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 35,
+    "hidratos": 15
+   },
+   "porque": "Legumbre tierna y huevo en un plato de sartén muy ligero, con mucha verdura.",
+   "truco": "Que él rompa la yema sobre las habitas y lo mezcle todo; el jamón en taquitos muy pequeños.",
+   "etiquetas": [
+    "Legumbre",
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de habitas baby tiernas (en conserva escurridas o congeladas)",
+    "1 cebolleta fresca mediana (120 g)",
+    "80 g de jamón serrano en taquitos muy pequeños",
+    "3 huevos camperos",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca muy pequeña de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela la capa exterior de la cebolleta, lávala bajo el grifo y córtala en trocitos muy pequeños (brunoise: picado fino de unos pocos milímetros). Si usas habitas de conserva, escúrrelas del líquido con un colador.",
+     "usa": [
+      "1 cebolleta fresca mediana (120 g)",
+      "400 g de habitas baby tiernas (en conserva escurridas o congeladas)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén grande al fuego con el aceite de oliva a fuego suave.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+     ],
+     "fuego": "suave",
+     "min": 1
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade la cebolleta picada con una pizca diminuta de sal y póchala (cocinar despacio sin que tome color oscuro) durante 6 minutos, removiendo de vez en cuando hasta que esté muy blanda y transparente.",
+     "usa": [
+      "1 cebolleta fresca mediana (120 g)",
+      "1 pizca muy pequeña de sal"
+     ],
+     "fuego": "suave",
+     "min": 6
+    },
+    {
+     "icono": "sarten",
+     "texto": "Sube el fuego a medio e incorpora los taquitos pequeños de jamón serrano. Saltea durante 1 minuto para que suelten su sabor sin que se queden duros.",
+     "usa": [
+      "80 g de jamón serrano en taquitos muy pequeños"
+     ],
+     "fuego": "medio",
+     "min": 1,
+     "consejo": "No dejes que el jamón se fría en exceso para que no quede chicloso ni demasiado salado."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Agrega las habitas baby a la sartén y remueve con una cuchara de madera durante 4 minutos para que se impregnen de todos los jugos y cojan temperatura.",
+     "usa": [
+      "400 g de habitas baby tiernas (en conserva escurridas o congeladas)"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Haz tres huecos entre las habitas, baja el fuego a suave y casca los 3 huevos directamente dentro de cada hueco.",
+     "usa": [
+      "3 huevos camperos"
+     ],
+     "fuego": "suave"
+    },
+    {
+     "icono": "sarten",
+     "texto": "Tapa la sartén y deja cuajar a fuego suave durante 3 minutos, hasta que las claras estén blancas y cocinadas pero las yemas sigan blanditas.",
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Si prefieres que sea tipo revuelto, remueve suavemente todo con una espátula durante 2 minutos hasta que el huevo esté jugoso pero cuajado."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte en tres platos llanos asegurando un huevo para cada uno. Anima al peque a romper su yema con el tenedor sobre las habitas para que todo quede cremoso y delicioso."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-12",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "lomo-cerdo-plancha-pimientos-asados",
+   "titulo": "Lomo de cerdo a la plancha con pimientos asados",
+   "subtitulo": "Con cebolla dulce al horno",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 35,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Carne magra a la plancha con pimientos rojos asados, muy de casa y nada pesada.",
+   "truco": "Córtale el lomo en tiras finas como 'patatas' y sírvele los pimientos blanditos al lado para mojar pan.",
+   "etiquetas": [
+    "Cerdo",
+    "Plancha",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 filetes finos de lomo de cerdo sin grasa visible (450 g)",
+    "2 pimientos rojos medianos (400 g)",
+    "1 cebolla dulce grande (200 g)",
+    "3 cucharadas de aceite de oliva virgen extra (45 ml)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 200 ºC con calor arriba y abajo. Prepara una bandeja de horno."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lava los pimientos rojos, ábrelos para retirar el tallo y las semillas interiores, y córtalos en tiras longitudinales de 1 cm de grosor. Pela la cebolla y córtala en juliana (tiras finas).",
+     "usa": [
+      "2 pimientos rojos medianos (400 g)",
+      "1 cebolla dulce grande (200 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Coloca las tiras de pimiento y cebolla en la bandeja de horno, riega con 2 cucharadas de aceite de oliva virgen extra y espolvorea la mitad de la sal. Mezcla con las manos limpias para que todo quede impregnado.",
+     "usa": [
+      "2 pimientos rojos medianos (400 g)",
+      "1 cebolla dulce grande (200 g)",
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la bandeja al horno a 200 ºC durante 25 minutos, removiendo a mitad de tiempo, hasta que los pimientos y la cebolla estén tiernos, ligeramente dorados y jugosos.",
+     "min": 25,
+     "consejo": "Sabrás que están listos cuando al pincharlos con un tenedor no ofrezcan resistencia y hayan soltado su propio jugo dulce."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Cuando falten 5 minutos para que termine el horno, pon una sartén o plancha grande al fuego fuerte con la cucharada restante de aceite de oliva virgen extra.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (15 ml)"
+     ],
+     "fuego": "fuerte",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Coloca los filetes de lomo en la sartén bien caliente sin amontonarlos y cocínalos a fuego fuerte durante 2 minutos por el primer lado. Dales la vuelta y cocínalos 1 o 2 minutos más por el otro lado.",
+     "usa": [
+      "6 filetes finos de lomo de cerdo sin grasa visible (450 g)"
+     ],
+     "fuego": "fuerte",
+     "min": 4,
+     "consejo": "El lomo fino se hace muy rápido; retíralo en cuanto cambie de color para que quede jugoso y no seco."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca la verdura asada del horno y distribúyela en tres platos junto con sus jugos naturales."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Coloca dos filetes de lomo sobre la cama de pimientos en los platos de los adultos. Para el plato del niño, corta su lomo en tiritas alargadas fáciles de masticar y colócale las tiras de pimiento al lado con un trocito de pan."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-12",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "flamenquines-pollo-queso-airfryer-ensalada",
+   "titulo": "Flamenquines de pollo y queso en air fryer",
+   "subtitulo": "Con ensalada de lechuga y zanahoria",
+   "cocina": "Española",
+   "imagen": "pollo-horno",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 40,
+    "hidratos": 20
+   },
+   "porque": "Rollitos crujientes sin freír, un formato que encanta a los niños, con ensalada al lado.",
+   "truco": "Córtale los rollitos en rodajas para que vea la espiral de queso, y que pique la zanahoria rallada con los dedos.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1655617966990-58a48e7493bd?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8YnJlYWRlZCUyMGNoaWNrZW4lMjByb2xsc3xlbnwxfDB8fHwxNzk3MDUxMjM1fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Amrut Roul / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 filetes finos de pechuga de pollo (300 g)",
+    "3 lonchas de jamón cocido (60 g)",
+    "3 lonchas de queso tierno en lonchas (60 g)",
+    "1 huevo grande (L)",
+    "80 g de pan rallado",
+    "1 cucharadita de aceite de oliva en spray",
+    "150 g de lechuga limpia",
+    "1 zanahoria mediana (80 g)",
+    "60 g de maíz dulce cocido en lata",
+    "1 cucharada de aceite de oliva virgen extra",
+    "2 pizcas de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "airfryer",
+     "texto": "Enciende y precalienta la freidora de aire a 190 ºC durante 3 minutos.",
+     "min": 3
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extiende los filetes de pechuga de pollo bien planos sobre una tabla y añade una pizca muy pequeña de sal. Coloca encima de cada filete una loncha de jamón cocido y una de queso, sin que sobresalgan mucho por los bordes.",
+     "usa": [
+      "3 filetes finos de pechuga de pollo (300 g)",
+      "3 lonchas de jamón cocido (60 g)",
+      "3 lonchas de queso tierno en lonchas (60 g)",
+      "1 pizca de sal"
+     ],
+     "consejo": "Si los filetes de pollo son un poco gruesos, golpéalos suavemente con el fondo de un vaso o un rodillo para dejarlos bien finitos y fáciles de enrollar."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Enrolla cada filete sobre sí mismo apretando con suavidad pero con firmeza, formando un cilindro para que el relleno quede bien encerrado dentro."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un plato hondo bate el huevo con un tenedor y en otro plato vierte el pan rallado. Pasa cada rollito primero por el huevo batido para que se empape bien y luego por el pan rallado, presionando ligeramente con las manos para que quede totalmente cubierto.",
+     "usa": [
+      "1 huevo grande (L)",
+      "80 g de pan rallado"
+     ],
+     "consejo": "Asegúrate de cubrir bien los extremos del rollito con pan rallado para ayudar a que el queso no se escape al fundirse."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca los flamenquines en la cesta de la freidora de aire dejando espacio entre ellos para que circule el aire y pulveriza la superficie con un poco de aceite de oliva en spray. Cocina a 190 ºC durante 7 minutos.",
+     "usa": [
+      "1 cucharadita de aceite de oliva en spray"
+     ],
+     "min": 7
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abre la cesta, dales la vuelta a los flamenquines con la ayuda de unas pinzas de cocina, pulveriza otro poquito de aceite por el otro lado y programa 6 minutos más a 190 ºC.",
+     "min": 6,
+     "consejo": "Estarán listos cuando el empanado se vea dorado y crujiente al tacto."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se cocinan, corta la lechuga en tiras finas con un cuchillo, pela la zanahoria y rállala con un rallador. En un bol mezcla la lechuga, la zanahoria rallada, el maíz escurrido, la cucharada de aceite de oliva virgen extra y una pizca suave de sal.",
+     "usa": [
+      "150 g de lechuga limpia",
+      "1 zanahoria mediana (80 g)",
+      "60 g de maíz dulce cocido en lata",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en cada plato un flamenquín caliente acompañado de una porción de ensalada. Para el niño de 4 años, corta su flamenquín en rodajas de un dedo de grosor para que se enfríe antes, aprecie la espiral de jamón y queso, y pueda comer la zanahoria rallada con los dedos."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@amrutroul?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-12",
+     "dia": "Sábado",
      "momento": "Cena"
     }
    ]
