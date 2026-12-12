@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-12",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es sábado y no hay cole: si a mediodía ha caído arroz o pasta del plan del fin de semana, por la noche mejor algo más ligero, con mucha verdura y una proteína distinta.",
+    "explicacion": "Es sábado, así que hoy no aplicamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (la pizza margarita con verduras y la hamburguesa gourmet de capricho) y cuatro nuevas más ligeras para compensar una comida de arroz: brochetas de salmón al horno, habitas con jamón y huevo, lomo con pimientos asados y unos flamenquines de pollo en air fryer para el peque.",
+    "cenas": [
+      {
+        "id": "brochetas-salmon-calabacin-horno-yogur", "titulo": "Brochetas de salmón y calabacín al horno", "subtitulo": "Con salsa suave de yogur y limón", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Pescado azul ligero con mucha verdura y casi nada de hidrato, ideal después de una comida de arroz.",
+        "truco": "Sácale los dados de su brocheta al plato y que los moje en la salsa de yogur con un tenedor de colores.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Unos 500 g de lomo de salmón sin piel ni espinas en dados de 3 cm, ensartados en brochetas alternando con rodajas de calabacín y trozos de pimiento rojo; al horno a 200 ºC arriba y abajo 12-15 min con aceite, sal y orégano. Salsa aparte de yogur natural con unas gotas de limón y eneldo. Sin picante.",
+        "busqueda_foto": "salmon skewers zucchini"
+      },
+      {
+        "id": "habitas-salteadas-jamon-huevo-cebolleta", "titulo": "Habitas salteadas con jamón y huevo", "subtitulo": "Con cebolleta tierna", "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 35, "hidratos": 15 },
+        "porque": "Legumbre tierna y huevo en un plato de sartén muy ligero, con mucha verdura.",
+        "truco": "Que él rompa la yema sobre las habitas y lo mezcle todo; el jamón en taquitos muy pequeños.",
+        "etiquetas": ["Legumbre", "Huevo", "Sartén"],
+        "guia": "400 g de habitas baby (congeladas o en conserva escurridas) salteadas en sartén con 1 cebolleta picada fina pochada a fuego suave y 80 g de taquitos de jamón serrano; al final se cuajan encima 3 huevos (o se hace revuelto suave). Poca sal porque el jamón ya sala.",
+        "busqueda_foto": "broad beans ham egg"
+      },
+      {
+        "id": "lomo-cerdo-plancha-pimientos-asados", "titulo": "Lomo de cerdo a la plancha con pimientos asados", "subtitulo": "Con cebolla dulce al horno", "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 35, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Carne magra a la plancha con pimientos rojos asados, muy de casa y nada pesada.",
+        "truco": "Córtale el lomo en tiras finas como 'patatas' y sírvele los pimientos blanditos al lado para mojar pan.",
+        "etiquetas": ["Cerdo", "Plancha", "Horno"],
+        "guia": "2 pimientos rojos y 1 cebolla en tiras asados al horno a 200 ºC unos 25 min con aceite y sal hasta que estén blanditos; mientras, 6 filetes finos de lomo de cerdo (unos 450 g) a la plancha a fuego fuerte 2 min por lado. Servir el lomo sobre los pimientos con su jugo.",
+        "busqueda_foto": "pork loin roasted peppers"
+      },
+      {
+        "id": "flamenquines-pollo-queso-airfryer-ensalada", "titulo": "Flamenquines de pollo y queso en air fryer", "subtitulo": "Con ensalada de lechuga y zanahoria", "cocina": "Española", "imagen": "pollo-horno",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Rollitos crujientes sin freír, un formato que encanta a los niños, con ensalada al lado.",
+        "truco": "Córtale los rollitos en rodajas para que vea la espiral de queso, y que pique la zanahoria rallada con los dedos.",
+        "etiquetas": ["Pollo", "Air fryer"],
+        "guia": "3 filetes finos de pechuga de pollo aplanados, rellenos de 1 loncha de jamón cocido y 1 de queso cada uno, enrollados, pasados por huevo batido y pan rallado, pulverizados con aceite; en la air fryer a 190 ºC unos 12-14 min, dándoles la vuelta a mitad. Ensalada de lechuga, zanahoria rallada y maíz.",
+        "busqueda_foto": "breaded chicken rolls"
+      },
+      { "reutilizar": "pizza-margarita-verduras", "porque": "Es la cena de sábado del plan del fin de semana; una de las seguras para el peque." },
+      { "reutilizar": "hamburguesa-ternera-cebolla-caramelizada-cabra", "porque": "El capricho previsto para esta noche en el plan del fin de semana." }
+    ]
+  },
+  "finde": null
+}
