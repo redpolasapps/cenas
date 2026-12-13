@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T05:54:58+01:00",
+ "actualizado": "2026-12-13T05:55:16+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -18545,6 +18545,462 @@
     {
      "fecha": "2026-12-12",
      "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "trucha-horno-limon-calabacin-zanahoria",
+   "titulo": "Trucha al horno con limón",
+   "subtitulo": "Con calabacín y zanahoria asados",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Pescado ligero y sin apenas hidrato para compensar la comida de domingo.",
+   "truco": "Sírvele su trucha desmigada sobre las verduras, comprobando que no quede ninguna espina, con un chorrito de limón.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "https://images.unsplash.com/photo-1773417461034-75e751de40ba?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8YmFrZWQlMjB0cm91dCUyMGxlbW9uJTIwdmVnZXRhYmxlc3xlbnwxfDB8fHwxNzk3MTM3NjE0fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Neil Marshall / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 filetes de trucha limpios y sin espinas (unos 450 g)",
+    "1 calabacín mediano (unos 250 g)",
+    "2 zanahorias medianas (unos 150 g)",
+    "1 limón entero (unos 120 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca de sal (1 g)",
+    "1 cucharada de perejil fresco picado"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Colocar una hoja de papel de horno sobre la bandeja para que no se pegue la verdura."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar el calabacín bajo el grifo y pelar las zanahorias. Cortar ambas verduras en rodajas muy finas (de unos 2 o 3 milímetros) para que se asen rápido y queden tiernas.",
+     "usa": [
+      "1 calabacín mediano (unos 250 g)",
+      "2 zanahorias medianas (unos 150 g)"
+     ],
+     "consejo": "Si tienes una mandolina de cocina, puedes usarla con cuidado para que todas las rodajas salgan del mismo grosor."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Repartir las rodajas de calabacín y zanahoria sobre la bandeja de horno en una sola capa. Rociar por encima con 1 cucharada de aceite de oliva y añadir una pizca de sal.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (15 ml)",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Meter la bandeja al horno a media altura y hornear a 200 °C durante 15 minutos, hasta que las verduras empiecen a ablandarse.",
+     "min": 15
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras tanto, lavar el limón y cortarlo en rodajas finas. Picar finamente las hojas de perejil fresco. Pasar los dedos por los filetes de trucha para cerciorarse de que no quede ninguna espina suelta.",
+     "usa": [
+      "1 limón entero (unos 120 g)",
+      "1 cucharada de perejil fresco picado",
+      "3 filetes de trucha limpios y sin espinas (unos 450 g)"
+     ],
+     "consejo": "Si notas alguna espina al tacto, retírala fácilmente tirando de ella con unas pinzas limpias de depilar o de cocina."
+    },
+    {
+     "icono": "horno",
+     "texto": "Sacar la bandeja del horno con cuidado de no quemarte. Colocar los 3 filetes de trucha encima del lecho de verduras con la piel hacia abajo, poner rodajas de limón sobre el pescado y regar todo con la otra cucharada de aceite.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (15 ml)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Volver a meter la bandeja al horno y cocinar a 200 °C durante 12 minutos.",
+     "min": 12,
+     "consejo": "Sabrás que la trucha está en su punto cuando la carne se vea opaca y rosada y las lascas se separen fácilmente al tocarlas con la punta de un tenedor."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Espolvorear el perejil picado por encima de la bandeja. Para el niño, desmigar su filete de trucha sobre una ración de verduras comprobando minuciosamente que no haya espinas y añadir un chorrito del jugo de limón asado."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@smuggrin?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-13",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "hamburguesitas-pollo-espinacas-pure-coliflor",
+   "titulo": "Hamburguesitas de pollo y espinacas",
+   "subtitulo": "Con puré suave de coliflor",
+   "cocina": "Casera",
+   "imagen": "hamburguesa",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Carne blanca con la verdura escondida y un puré de coliflor en lugar de patata: ligera y saciante.",
+   "truco": "Hazle las hamburguesitas pequeñas, del tamaño de una galleta, y que él las moje en el puré.",
+   "etiquetas": [
+    "Pollo",
+    "Sartén",
+    "Verdura escondida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de pechuga de pollo picada limpia",
+    "80 g de espinacas frescas",
+    "1 huevo mediano",
+    "30 g de queso rallado suave (mozzarella o emmental)",
+    "30 g de pan rallado (unas 3 cucharadas colmadas)",
+    "400 g de coliflor limpia (media coliflor en ramilletes)",
+    "50 ml de leche entera o semidesnatada",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lavar la coliflor bajo el grifo y cortarla en arbolitos pequeños desechando la parte más gruesa del tronco. Poner una olla mediana con agua a hervir a fuego fuerte.",
+     "usa": [
+      "400 g de coliflor limpia (media coliflor en ramilletes)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Cuando el agua rompa a hervir, añadir la coliflor y cocer a fuego medio durante 12 minutos, hasta que al pincharla con un tenedor esté muy tierna.",
+     "fuego": "medio",
+     "min": 12
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar y secar muy bien las espinacas frescas con papel de cocina. Picarlas con el cuchillo en trozos muy pequeñitos para que se integren fácilmente en la carne sin hacer hebras.",
+     "usa": [
+      "80 g de espinacas frescas"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, poner la pechuga de pollo picada, las espinacas, el huevo, el queso rallado, el pan rallado y una pizca de sal. Mezclar todo con un tenedor o con las manos limpias hasta formar una masa compacta.",
+     "usa": [
+      "400 g de pechuga de pollo picada limpia",
+      "1 huevo mediano",
+      "30 g de queso rallado suave (mozzarella o emmental)",
+      "30 g de pan rallado (unas 3 cucharadas colmadas)",
+      "1 pizca de sal (1 g)"
+     ],
+     "consejo": "Si notas la masa demasiado pegajosa para darle forma, añade una cucharadita extra de pan rallado."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Dividir la masa y formar hamburguesitas pequeñas y aplastadas, de unos 5 cm de diámetro (tamaño galleta), saldrán unas 6 o 8 unidades."
+    },
+    {
+     "icono": "olla",
+     "texto": "Escurrir la coliflor con un colador quitando toda el agua posible. Pasarla al vaso de la batidora o a la misma olla vacía, añadir 50 ml de leche y 1 cucharada de aceite de oliva, y triturar hasta que quede un puré fino y sin grumos.",
+     "usa": [
+      "50 ml de leche entera o semidesnatada",
+      "1 cucharada de aceite de oliva virgen extra (15 ml)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner 1 cucharada de aceite en una sartén amplia a fuego medio. Cuando esté caliente, colocar las hamburguesitas y dorar durante 4 minutos por cada lado hasta que estén cocinadas por dentro.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (15 ml)"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Para asegurarte de que el pollo está bien hecho, presiona el centro con una espátula; el jugo que suelte debe ser totalmente transparente, nunca rosado."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir en los platos una buena base de puré suave de coliflor templado y colocar las hamburguesitas al lado para que el niño pueda agarrarlas con las manos y mojarlas en el puré."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-13",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "rollitos-primavera-pollo-verduras-airfryer",
+   "titulo": "Rollitos de primavera de pollo",
+   "subtitulo": "En air fryer, con verduritas",
+   "cocina": "Asiática",
+   "imagen": "generico",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 30,
+    "hidratos": 25
+   },
+   "porque": "Un toque exótico y fácil para el domingo, crujiente sin freír y con mucha verdura dentro.",
+   "truco": "Que él ayude a enrollarlos, y sírvele los suyos cortados por la mitad con salsa de tomate o yogur para mojar (sin salsa picante).",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer",
+    "Verdura"
+   ],
+   "foto": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3ByaW5nJTIwcm9sbHN8ZW58MXwwfHx8MTc5NzEzNzYxNHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Budi Puspa Wijaya / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "250 g de pechuga de pollo cortada en tiras muy finas",
+    "1 zanahoria mediana (unos 100 g)",
+    "150 g de col blanca o repollo",
+    "1 cebolleta mediana (unos 80 g)",
+    "2 cucharadas de salsa de soja baja en sal (30 ml)",
+    "6 obleas de pasta brick o masa para rollitos",
+    "1 cucharada de aceite de oliva virgen extra para cocinar el relleno (15 ml)",
+    "1 cucharada de aceite de oliva virgen extra (o spray) para pincelar (15 ml)",
+    "3 cucharadas de yogur natural sin azúcar o tomate frito suave para mojar"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pelar la zanahoria y rallarla con un rallador grueso. Cortar la col en tiras muy finitas (juliana) y la cebolleta en cubitos pequeños. Cortar el pollo en tiras finas como cerillas.",
+     "usa": [
+      "1 zanahoria mediana (unos 100 g)",
+      "150 g de col blanca o repollo",
+      "1 cebolleta mediana (unos 80 g)",
+      "250 g de pechuga de pollo cortada en tiras muy finas"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner 1 cucharada de aceite en una sartén grande a fuego medio. Añadir la cebolleta, la zanahoria y la col, y pochar (cocinar removiendo) durante 4 minutos hasta que la verdura se ablande.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra para cocinar el relleno (15 ml)"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir las tiras de pollo a la sartén y saltear a fuego medio 3 minutos hasta que cambie de color. Incorporar las 2 cucharadas de salsa de soja, remover 1 minuto más para que tome sabor y retirar del fuego para que se temple.",
+     "usa": [
+      "2 cucharadas de salsa de soja baja en sal (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 4,
+     "consejo": "Es importante dejar templar el relleno unos minutos antes de rellenar para que el vapor caliente no rompa las obleas."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos.",
+     "min": 3
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extender una oblea sobre la encimera. Colocar 2 cucharadas de relleno en la parte inferior. Doblar el borde inferior sobre el relleno, meter los dos laterales hacia adentro para cerrar los lados y enrollar apretando suavemente hasta el final.",
+     "usa": [
+      "6 obleas de pasta brick o masa para rollitos"
+     ],
+     "consejo": "Invita al niño a ayudarte a cerrar los rollitos como si fueran pequeños paquetes de regalo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pincelar los 6 rollitos por todos lados con la cucharada de aceite restante (o pulverizar con aceite en spray) para que queden bien dorados.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (o spray) para pincelar (15 ml)"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar los rollitos en la cesta de la freidora de aire con el pliegue hacia abajo y sin amontonar, dejando algo de espacio entre ellos para que circule el aire caliente. Cocinar a 190 °C durante 5 minutos.",
+     "min": 5
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abrir la cesta, dar la vuelta a cada rollito con unas pinzas de cocina y cocinar de nuevo a 190 °C durante 4 minutos más, hasta que se vean bien dorados y crujientes.",
+     "min": 4,
+     "consejo": "Si tu freidora de aire es pequeña, cocínalos en dos tandas para evitar que se toquen y queden blandos."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Dejar templar 3 minutos para no quemarse. Cortar los rollitos del niño por la mitad en diagonal y servirlos acompañados de unos cuencos con yogur natural o tomate frito suave para mojar.",
+     "usa": [
+      "3 cucharadas de yogur natural sin azúcar o tomate frito suave para mojar"
+     ]
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@budi_puspa_wijaya?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-13",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "sopa-pescado-merluza-gambas-verduras",
+   "titulo": "Sopa suave de pescado",
+   "subtitulo": "Con merluza, gambas y verduritas",
+   "cocina": "Mediterránea",
+   "imagen": "sopa",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Una cena caliente y reconfortante para el domingo de diciembre, ligera y con pescado.",
+   "truco": "Sírvele su plato con la merluza desmigada y las gambas cortadas en trocitos, y que eche él los fideos o picatostes.",
+   "etiquetas": [
+    "Pescado",
+    "Olla",
+    "Sopa"
+   ],
+   "foto": "https://images.unsplash.com/photo-1621174438159-6a9a82405498?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8ZmlzaCUyMHNvdXB8ZW58MXwwfHx8MTc5NzEzNzYxNXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "henry perks / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "300 g de lomos de merluza sin espinas",
+    "120 g de gambas peladas",
+    "1 cebolla pequeña (aprox. 100 g)",
+    "1 puerro pequeño (la parte blanca, aprox. 80 g)",
+    "1 zanahoria mediana (aprox. 80 g)",
+    "1 tomate maduro mediano (aprox. 120 g)",
+    "750 ml de caldo de pescado suave envasado",
+    "60 g de fideos finos (tipo cabello de ángel)",
+    "2 cucharadas (30 ml) de aceite de oliva virgen extra",
+    "1 pizca de sal (aprox. 1 g)",
+    "1 cucharada de perejil fresco picado (aprox. 3 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Lava bien el puerro para eliminar cualquier resto de tierra, y pela la cebolla y la zanahoria. Ralla el tomate con un rallador fino y reserva su pulpa en un bol pequeño.",
+     "usa": [
+      "1 puerro pequeño (la parte blanca, aprox. 80 g)",
+      "1 cebolla pequeña (aprox. 100 g)",
+      "1 zanahoria mediana (aprox. 80 g)",
+      "1 tomate maduro mediano (aprox. 120 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica la cebolla, el puerro y la zanahoria sobre una tabla en dados muy pequeñitos (de menos de medio centímetro) para que queden tiernos enseguida y el peque los coma sin dificultad.",
+     "consejo": "Cortar las verduras muy finas ayuda a que prácticamente se fundan en el caldo y no se noten tropezones duros."
+    },
+    {
+     "icono": "olla",
+     "texto": "Coloca una olla a fuego medio y añade 2 cucharadas de aceite de oliva. Incorpora la cebolla, el puerro, la zanahoria picados y una pizca de sal, y deja cocinar durante 8 minutos removiendo con frecuencia hasta que la verdura esté blanda y transparente (pochar).",
+     "usa": [
+      "2 cucharadas (30 ml) de aceite de oliva virgen extra",
+      "1 pizca de sal (aprox. 1 g)"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Si notas que los bordes de la cebolla se doran demasiado rápido, baja un punto el fuego para que no amargue."
+    },
+    {
+     "icono": "olla",
+     "texto": "Añade el tomate rallado a la olla y remueve bien con la cuchara. Cocina a fuego medio durante 4 minutos para que el tomate reduzca y pierda el exceso de agua.",
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "olla",
+     "texto": "Vierte los 750 ml de caldo de pescado en la olla y sube a fuego fuerte hasta que rompa a hervir y veas burbujas continuas en la superficie.",
+     "usa": [
+      "750 ml de caldo de pescado suave envasado"
+     ],
+     "fuego": "fuerte",
+     "min": 4
+    },
+    {
+     "icono": "olla",
+     "texto": "Cuando hierva, baja a fuego medio, incorpora los 60 g de fideos finos y remueve suavemente para que no se peguen al fondo. Cocina durante 3 minutos.",
+     "usa": [
+      "60 g de fideos finos (tipo cabello de ángel)"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras hierven los fideos, pasa los dedos con cuidado por los lomos de merluza para verificar que no quede ninguna espina y córtalos en dados de 2 cm. Si las gambas son grandes, córtalas por la mitad.",
+     "usa": [
+      "300 g de lomos de merluza sin espinas",
+      "120 g de gambas peladas"
+     ],
+     "consejo": "Tocar bien el pescado crudo con la yema de los dedos es la forma más segura de detectar cualquier espina oculta."
+    },
+    {
+     "icono": "olla",
+     "texto": "Baja el fuego al mínimo y añade los dados de merluza, las gambas y 1 cucharada de perejil picado a la olla. Deja cocer a fuego suave durante 4 minutos para que el pescado quede tierno y jugoso sin secarse.",
+     "usa": [
+      "1 cucharada de perejil fresco picado (aprox. 3 g)"
+     ],
+     "fuego": "suave",
+     "min": 4,
+     "consejo": "Sabrás que el pescado está en su punto cuando los dados de merluza cambien de aspecto brillante a un blanco mate y opaco."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Retira la olla del fuego y sirve la sopa en platos hondos. Para el niño, sirve su ración templada en un cuenco, desmiga la merluza con un tenedor y corta las gambitas en trozos muy pequeños, animándole a que él mismo añada un puñadito de fideos o picatostes a su plato."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@hjkp?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-13",
+     "dia": "Domingo",
      "momento": "Cena"
     }
    ]
