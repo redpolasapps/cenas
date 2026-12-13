@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-13",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es domingo y no hay cole: después de una comida de domingo contundente, mejor una cena ligera con pescado o pollo y mucha verdura.",
+    "explicacion": "Es domingo, así que no aplicamos el equilibrio del cole. Están las mini quiches y la brandada de bacalao del plan del fin de semana, y cuatro cenas nuevas más ligeras para cerrar la semana: trucha al horno con verduras, hamburguesitas de pollo y espinacas con puré de coliflor, rollitos de primavera en la air fryer y una sopa suave de pescado.",
+    "cenas": [
+      {
+        "id": "trucha-horno-limon-calabacin-zanahoria", "titulo": "Trucha al horno con limón", "subtitulo": "Con calabacín y zanahoria asados", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Pescado ligero y sin apenas hidrato para compensar la comida de domingo.",
+        "truco": "Sírvele su trucha desmigada sobre las verduras, comprobando que no quede ninguna espina, con un chorrito de limón.",
+        "etiquetas": ["Pescado", "Horno"],
+        "guia": "Trucha en filetes (pedir a la pescadería que la limpie y quite las espinas) al horno a 200 °C unos 12 minutos, sobre una bandeja de calabacín y zanahoria en rodajas finas asados antes unos 15 minutos con aceite y una pizca de sal; rodajas de limón y perejil picado por encima.",
+        "busqueda_foto": "baked trout lemon vegetables"
+      },
+      {
+        "id": "hamburguesitas-pollo-espinacas-pure-coliflor", "titulo": "Hamburguesitas de pollo y espinacas", "subtitulo": "Con puré suave de coliflor", "cocina": "Casera", "imagen": "hamburguesa",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Carne blanca con la verdura escondida y un puré de coliflor en lugar de patata: ligera y saciante.",
+        "truco": "Hazle las hamburguesitas pequeñas, del tamaño de una galleta, y que él las moje en el puré.",
+        "etiquetas": ["Pollo", "Sartén", "Verdura escondida"],
+        "guia": "Pechuga de pollo picada mezclada con espinacas frescas muy picadas, un huevo, un poco de queso rallado y pan rallado; hamburguesitas pequeñas a la plancha a fuego medio unos 4 minutos por lado. Puré de coliflor cocida con un chorrito de leche, un poco de aceite y una pizca de sal.",
+        "busqueda_foto": "chicken patties cauliflower mash"
+      },
+      {
+        "id": "rollitos-primavera-pollo-verduras-airfryer", "titulo": "Rollitos de primavera de pollo", "subtitulo": "En air fryer, con verduritas", "cocina": "Asiática", "imagen": "generico",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 30, "hidratos": 25 },
+        "porque": "Un toque exótico y fácil para el domingo, crujiente sin freír y con mucha verdura dentro.",
+        "truco": "Que él ayude a enrollarlos, y sírvele los suyos cortados por la mitad con salsa de tomate o yogur para mojar (sin salsa picante).",
+        "etiquetas": ["Pollo", "Air fryer", "Verdura"],
+        "guia": "Relleno de pechuga de pollo en tiras finas salteada con zanahoria rallada, col en juliana fina, cebolleta y un chorrito de salsa de soja baja en sal; enrollado en obleas de pasta brick o de rollito de primavera, pincelados con aceite y a la air fryer a 190 °C unos 8-10 minutos dándoles la vuelta a la mitad. Sin picante.",
+        "busqueda_foto": "spring rolls"
+      },
+      {
+        "id": "sopa-pescado-merluza-gambas-verduras", "titulo": "Sopa suave de pescado", "subtitulo": "Con merluza, gambas y verduritas", "cocina": "Mediterránea", "imagen": "sopa",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Una cena caliente y reconfortante para el domingo de diciembre, ligera y con pescado.",
+        "truco": "Sírvele su plato con la merluza desmigada y las gambas cortadas en trocitos, y que eche él los fideos o picatostes.",
+        "etiquetas": ["Pescado", "Olla", "Sopa"],
+        "guia": "Sofrito suave de cebolla, puerro, zanahoria en dados pequeños y tomate rallado; caldo de pescado envasado y un puñado pequeño de fideos finos; al final, lomos de merluza sin espinas en dados y gambas peladas, solo 3-4 minutos. Perejil picado. Sin picante.",
+        "busqueda_foto": "fish soup"
+      },
+      { "reutilizar": "mini-quiches-jamon-queso-espinacas", "porque": "Es la cena de domingo para el peque del plan del fin de semana." },
+      { "reutilizar": "brandada-bacalao-gratinada-tostas", "porque": "El capricho previsto para este domingo en el plan del fin de semana." }
+    ]
+  },
+  "finde": null
+}
