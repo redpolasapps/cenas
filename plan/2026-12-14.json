@@ -1,0 +1,441 @@
+{
+  "fecha": "2026-12-14",
+  "hoy": {
+    "cole": {
+      "platos": [
+        "Crema de carbassó",
+        "Secret de porc al forn",
+        "Enciam, tomàquet i olives",
+        "Fruita de temporada"
+      ]
+    },
+    "consejo": "Al mediodía ha comido crema de calabacín y secreto de cerdo al horno (carne roja): esta noche mejor pescado o huevo, con verdura y poco hidrato.",
+    "explicacion": "Hoy en el cole ha tocado carne roja (secreto de cerdo), así que las cenas tiran de pescado y huevo y dejan fuera la carne roja. Esta semana el cole pone legumbre y huevo el martes y pescado el miércoles, así que en casa conviene sumar pescado y huevo: merluza exprés, croquetas de atún, tortilla de champiñones y, de capricho, rodaballo. Como mañana hay legumbre en el cole, hoy no hace falta.",
+    "cenas": [
+      {
+        "reutilizar": "croquetas-atun-patata-airfryer",
+        "porque": "Pescado en formato que le encanta al peque, hecho en la air fryer."
+      },
+      {
+        "id": "merluza-microondas-verduras-bolsa-rapida",
+        "titulo": "Merluza exprés al microondas",
+        "subtitulo": "Con verduras de bolsa y limón",
+        "cocina": "Casera",
+        "imagen": "pescado",
+        "peques": false,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": true,
+        "tiempo": 12,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 50,
+          "proteina": 40,
+          "hidratos": 10
+        },
+        "porque": "Lunes de cansancio: pescado blanco y verdura en 12 minutos, ligero tras la carne del mediodía.",
+        "truco": "Desmígale la merluza sobre las verduras y que él exprima el limón.",
+        "etiquetas": [
+          "Pescado",
+          "Microondas",
+          "Súper rápida"
+        ],
+        "guia": "Lomos de merluza congelados sin piel ni espinas (ya descongelados) en un recipiente apto para microondas sobre una bolsa de verduras para microondas (brócoli, zanahoria y judía verde), con un chorrito de aceite, una pizca de sal y rodajas de limón; tapado, 4-5 minutos a potencia máxima. Como mucho 5 pasos.",
+        "busqueda_foto": "hake fillet steamed vegetables"
+      },
+      {
+        "id": "tortilla-champinones-queso-fresco-ensalada",
+        "titulo": "Tortilla de champiñones y queso fresco",
+        "subtitulo": "Con ensalada de tomate y lechuga",
+        "cocina": "Española",
+        "imagen": "tortilla",
+        "peques": true,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 20,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 45,
+          "proteina": 45,
+          "hidratos": 10
+        },
+        "porque": "Huevo y verdura sin apenas hidrato para compensar un mediodía de carne roja.",
+        "truco": "Pica los champiñones muy menudos para que no los encuentre y córtale la tortilla en triángulos.",
+        "etiquetas": [
+          "Huevo",
+          "Sartén"
+        ],
+        "guia": "Tortilla de 5 huevos con champiñones laminados finos y salteados antes con un poco de cebolla, y dados de queso fresco tipo Burgos añadidos al final para que se fundan un poco. Ensalada de tomate en dados y lechuga con aceite y sal.",
+        "busqueda_foto": "mushroom omelette"
+      },
+      {
+        "id": "noquis-gratinados-salsa-calabaza-queso",
+        "titulo": "Ñoquis gratinados con salsa de calabaza",
+        "subtitulo": "Con queso fundido por encima",
+        "cocina": "Italiana",
+        "imagen": "pasta",
+        "peques": true,
+        "healthy": false,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 25,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 35,
+          "proteina": 20,
+          "hidratos": 45
+        },
+        "porque": "Un plato que el peque se come seguro, con la verdura escondida en una salsa naranja y suave.",
+        "truco": "Dile que es la salsa 'naranja' de queso, y que él espolvoree el queso antes de gratinar.",
+        "etiquetas": [
+          "Pasta",
+          "Horno",
+          "Verdura escondida"
+        ],
+        "guia": "Ñoquis de patata comprados cocidos 2-3 minutos; salsa de calabaza asada o cocida triturada con un poco de cebolla pochada, un chorrito de leche y queso crema; todo en una fuente, mozzarella rallada por encima y gratinado a 220 °C unos 8 minutos.",
+        "busqueda_foto": "gnocchi pumpkin sauce baked"
+      },
+      {
+        "reutilizar": "oyakodon-pollo-huevo-suave",
+        "porque": "El toque japonés del día: pollo tierno con huevo, suave y casero."
+      },
+      {
+        "id": "rodaballo-horno-crema-puerros-alcachofas",
+        "titulo": "Lomos de rodaballo al horno",
+        "subtitulo": "Sobre crema de puerros y alcachofas doradas",
+        "cocina": "Mediterránea",
+        "imagen": "pescado",
+        "peques": false,
+        "healthy": false,
+        "gourmet": true,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 45,
+        "dificultad": "Media",
+        "raciones": 3,
+        "plato": {
+          "verdura": 45,
+          "proteina": 40,
+          "hidratos": 15
+        },
+        "porque": "Un pescado fino para una noche con más ganas de cocinar, con verdura en la crema y en la guarnición.",
+        "truco": "Sírvele el rodaballo desmigado sin piel, con la crema de puerros como salsa para mojar.",
+        "etiquetas": [
+          "Pescado",
+          "Horno",
+          "Capricho"
+        ],
+        "guia": "Lomos de rodaballo sin espinas (pedirlos en la pescadería) al horno a 200 °C unos 10-12 minutos con aceite y sal; crema de puerros pochados con una patata pequeña y caldo, triturada fina y con un chorrito de nata ligera; corazones de alcachofa (de bote o congelados) en cuartos dorados en sartén. Emplatar la crema en la base, el lomo encima y las alcachofas alrededor con un hilo de aceite de perejil.",
+        "busqueda_foto": "baked turbot fillet"
+      }
+    ]
+  },
+  "finde": {
+    "fechas": "Sábado 19 y domingo 20 de diciembre",
+    "hasta": "2026-12-20",
+    "comidas": [
+      {
+        "dia": "Sábado",
+        "momento": "Comida",
+        "fecha": "2026-12-19",
+        "opciones": [
+          {
+            "reutilizar": "macarrones-gratinados-bolonesa"
+          },
+          {
+            "id": "dorada-horno-patatas-panaderas-limon",
+            "titulo": "Dorada al horno con patatas panaderas",
+            "subtitulo": "Con cebolla, pimiento y limón",
+            "cocina": "Mediterránea",
+            "imagen": "pescado",
+            "peques": false,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 50,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 35,
+              "proteina": 35,
+              "hidratos": 30
+            },
+            "porque": "Un clásico de comida de sábado, al horno y sin complicaciones.",
+            "truco": "Sírvele la dorada desmigada y sin espinas encima de las patatas, que están blanditas.",
+            "etiquetas": [
+              "Pescado",
+              "Horno"
+            ],
+            "guia": "Dorada entera limpia (o 3 lomos) sobre una cama de patatas en rodajas finas, cebolla y pimiento rojo en tiras, horneada antes 25 minutos a 190 °C con aceite y un chorrito de agua; luego la dorada encima con rodajas de limón, 15-20 minutos más.",
+            "busqueda_foto": "baked sea bream potatoes"
+          },
+          {
+            "id": "arroz-meloso-bogavante",
+            "titulo": "Arroz meloso de bogavante",
+            "subtitulo": "Con sofrito suave y fumet",
+            "cocina": "Española",
+            "imagen": "arroz",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 25,
+              "proteina": 35,
+              "hidratos": 40
+            },
+            "porque": "El arroz de capricho del fin de semana, con un marisco especial.",
+            "truco": "Sírvele su arroz con la carne del bogavante ya sacada y cortada en trocitos.",
+            "etiquetas": [
+              "Marisco",
+              "Arroz",
+              "Capricho"
+            ],
+            "guia": "Bogavante cortado en trozos (o congelado ya partido) marcado en la cazuela y reservado; sofrito suave de cebolla, pimiento rojo, ajo y tomate rallado; arroz bomba nacarado, fumet caliente poco a poco, unos 18 minutos removiendo de vez en cuando para que quede meloso; el bogavante vuelve los últimos 5 minutos. Sin picante.",
+            "busqueda_foto": "lobster rice"
+          }
+        ]
+      },
+      {
+        "dia": "Sábado",
+        "momento": "Cena",
+        "fecha": "2026-12-19",
+        "opciones": [
+          {
+            "reutilizar": "hamburguesa-ternera-queso-patatas-horno"
+          },
+          {
+            "id": "empanada-gallega-atun-pimientos",
+            "titulo": "Empanada gallega de atún",
+            "subtitulo": "Con pimiento y cebolla pochados",
+            "cocina": "Española",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 50,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 30,
+              "hidratos": 40
+            },
+            "porque": "Una cena de sábado para picar en familia, que además se puede dejar hecha.",
+            "truco": "Córtale un cuadradito pequeño y que lo coma con las manos, con tomate aliñado al lado.",
+            "etiquetas": [
+              "Pescado",
+              "Horno"
+            ],
+            "guia": "Dos láminas de masa de empanada o quebrada compradas; relleno de cebolla y pimiento rojo pochados despacio con un poco de tomate frito, atún en aceite escurrido y huevo duro picado; cerrar, pintar con huevo batido y hornear a 190 °C unos 30 minutos hasta dorada.",
+            "busqueda_foto": "tuna empanada"
+          },
+          {
+            "id": "magret-pato-salsa-naranja-pure-boniato",
+            "titulo": "Magret de pato con salsa de naranja",
+            "subtitulo": "Con puré de boniato",
+            "cocina": "Casera",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 40,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 40,
+              "hidratos": 30
+            },
+            "porque": "Una cena especial de sábado prenavideño, con un punto dulce que gusta a todos.",
+            "truco": "Sírvele el pato bien hecho y en tiras finas, con el puré de boniato y la salsa aparte.",
+            "etiquetas": [
+              "Pato",
+              "Sartén",
+              "Capricho"
+            ],
+            "guia": "Magret con la grasa marcada en rombos, empezando en sartén fría por el lado de la grasa a fuego medio unos 8 minutos, vuelta 4 minutos y reposo; salsa de zumo de naranja reducido con un poco de miel y caldo; puré de boniato asado o cocido con un poco de mantequilla. Filetear y emplatar. Bien hecho para el niño.",
+            "busqueda_foto": "duck breast orange sauce"
+          }
+        ]
+      },
+      {
+        "dia": "Domingo",
+        "momento": "Comida",
+        "fecha": "2026-12-20",
+        "opciones": [
+          {
+            "reutilizar": "pollo-asado-patatas-panaderas"
+          },
+          {
+            "id": "ternera-guisada-guisantes-zanahoria",
+            "titulo": "Ternera guisada con guisantes y zanahoria",
+            "subtitulo": "Guiso casero de domingo",
+            "cocina": "Casera",
+            "imagen": "generico",
+            "peques": true,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 35,
+              "proteina": 40,
+              "hidratos": 25
+            },
+            "porque": "Un guiso de cuchara de domingo de invierno, con la carne muy tierna.",
+            "truco": "Desmígale la ternera, que queda blandita, y que moje pan en la salsa.",
+            "etiquetas": [
+              "Carne",
+              "Olla",
+              "Guiso"
+            ],
+            "guia": "Ternera para guisar (morcillo o aguja) en dados pequeños, dorada en olla; sofrito de cebolla, zanahoria y ajo; un chorrito de vino blanco y caldo; en olla rápida 25 minutos o en olla normal 1 hora; guisantes los últimos 10 minutos y patata en dados opcional. Sin picante.",
+            "busqueda_foto": "beef stew peas carrots"
+          },
+          {
+            "id": "lomo-cerdo-relleno-ciruelas-manzana",
+            "titulo": "Lomo de cerdo relleno de ciruelas",
+            "subtitulo": "Al horno con manzana asada",
+            "cocina": "Española",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 45,
+              "hidratos": 25
+            },
+            "porque": "La comida de capricho del domingo antes de Navidad, con relleno dulce y salsa del asado.",
+            "truco": "Sírvele una loncha fina con la salsa aparte y una manzana asada de postre-guarnición.",
+            "etiquetas": [
+              "Cerdo",
+              "Horno",
+              "Capricho"
+            ],
+            "guia": "Cinta de lomo de cerdo abierta en libro (pedirlo al carnicero), rellena de ciruelas pasas sin hueso picadas y un poco de manzana, enrollada y atada; dorada en sartén y al horno a 180 °C unos 40 minutos con cebolla, manzanas en cuartos y un chorro de vino rancio o caldo; la salsa del fondo triturada.",
+            "busqueda_foto": "stuffed pork loin prunes"
+          }
+        ]
+      },
+      {
+        "dia": "Domingo",
+        "momento": "Cena",
+        "fecha": "2026-12-20",
+        "opciones": [
+          {
+            "id": "mini-pizzas-pita-jamon-verduritas",
+            "titulo": "Mini pizzas de pan de pita",
+            "subtitulo": "Con jamón, tomate y verduritas",
+            "cocina": "Italiana",
+            "imagen": "pizza",
+            "peques": true,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 20,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 30,
+              "hidratos": 40
+            },
+            "porque": "Cena fácil de domingo que hacen juntos en un momento.",
+            "truco": "Que él monte su propia pizza con los ingredientes en cuencos.",
+            "etiquetas": [
+              "Pizza",
+              "Horno"
+            ],
+            "guia": "Panes de pita pequeños como base, tomate triturado, mozzarella rallada, jamón cocido en tiras y verduritas muy picadas (pimiento, champiñón, calabacín); horno a 200 °C unos 8-10 minutos. Ensalada al lado.",
+            "busqueda_foto": "mini pita pizzas"
+          },
+          {
+            "id": "crema-setas-picatostes-huevo-poche",
+            "titulo": "Crema de setas con huevo poché",
+            "subtitulo": "Con picatostes crujientes",
+            "cocina": "Casera",
+            "imagen": "crema",
+            "peques": false,
+            "healthy": true,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 30,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 50,
+              "proteina": 35,
+              "hidratos": 15
+            },
+            "porque": "Una cena caliente y ligera para acabar el fin de semana.",
+            "truco": "Ponle los picatostes por encima para que los 'pesque' con la cuchara y el huevo bien cuajado.",
+            "etiquetas": [
+              "Huevo",
+              "Olla",
+              "Crema"
+            ],
+            "guia": "Champiñones y setas variadas salteados con cebolla y puerro, cocidos con caldo de verduras y una patata pequeña, triturados finos con un chorrito de leche; huevo escalfado en agua con un chorrito de vinagre 3-4 minutos (más cuajado para el niño); picatostes de pan en dados tostados en sartén.",
+            "busqueda_foto": "mushroom soup poached egg"
+          },
+          {
+            "id": "risotto-esparragos-verdes-langostinos",
+            "titulo": "Risotto de espárragos verdes y langostinos",
+            "subtitulo": "Cremoso, con parmesano",
+            "cocina": "Italiana",
+            "imagen": "arroz",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 40,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 30,
+              "hidratos": 40
+            },
+            "porque": "Cierre de capricho del fin de semana: arroz cremoso con marisco y verdura.",
+            "truco": "Sírvele su risotto con los langostinos troceados pequeñitos y las puntas de espárrago.",
+            "etiquetas": [
+              "Marisco",
+              "Arroz",
+              "Capricho"
+            ],
+            "guia": "Arroz arborio nacarado con cebolla pochada, un chorrito de vino blanco, caldo caliente poco a poco 18 minutos removiendo; espárragos verdes en trocitos (puntas aparte) añadidos a media cocción; langostinos pelados salteados aparte 2 minutos; al final mantequilla y parmesano rallado.",
+            "busqueda_foto": "asparagus shrimp risotto"
+          }
+        ]
+      }
+    ]
+  }
+}
