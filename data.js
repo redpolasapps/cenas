@@ -1227,8 +1227,8 @@ window.MENU_DATA = {
        "Sartén",
        "Capricho"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/34629958/pexels-photo-34629958.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1 magret de pato grande (400 g)",
@@ -1448,8 +1448,8 @@ window.MENU_DATA = {
        "Olla",
        "Guiso"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/37065023/pexels-photo-37065023.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "500 g de carne de ternera para guisar (morcillo o aguja), limpia y cortada en dados de 2 cm",
@@ -1761,8 +1761,8 @@ window.MENU_DATA = {
        "Olla",
        "Crema"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/39441314/pexels-photo-39441314.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "250 g de champiñones limpios",
@@ -1873,8 +1873,8 @@ window.MENU_DATA = {
        "Arroz",
        "Capricho"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/37045068/pexels-photo-37045068.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "240 g de arroz arborio",
