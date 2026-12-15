@@ -1,0 +1,62 @@
+{
+ "fecha": "2026-12-15",
+ "hoy": {
+  "cole": { "platos": ["Mongetes seques amb arròs integral", "Truita de patates", "Enciam i espàrrecs", "Iogurt"] },
+  "consejo": "Al mediodía ha comido alubias con arroz integral y tortilla de patatas (legumbre, huevo y bastante hidrato): esta noche mejor pescado o carne blanca, con mucha verdura y poco hidrato.",
+  "explicacion": "Hoy en el cole ya ha tomado legumbre, huevo, arroz y patata, así que las cenas van de pescado, marisco y carne blanca, con mucha verdura y casi sin hidratos. Esta semana el cole solo pone pescado el miércoles, por eso hay varias opciones de mar para ir sumando. La carne roja ya salió el lunes, así que hoy la dejamos descansar.",
+  "cenas": [
+   {
+    "id": "pastel-merluza-pure-coliflor-gratinado", "titulo": "Pastel de merluza gratinado", "subtitulo": "Con puré de coliflor y verduritas escondidas", "cocina": "Casera", "imagen": "pescado",
+    "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+    "porque": "Pescado blanco y mucha verdura, sin más arroz ni patata, que ya los ha comido al mediodía.",
+    "truco": "Sírvelo en un cuenco pequeño y que él ponga el queso por encima antes de gratinar.",
+    "etiquetas": ["Pescado", "Horno", "Verdura escondida"],
+    "guia": "Merluza en lomos sin piel ni espinas, desmigada y cocinada 3-4 minutos con un sofrito suave de puerro y zanahoria rallada y un poco de tomate triturado; se cubre con puré de coliflor hervida (con un quesito, sin patata) y queso rallado, y se gratina al horno hasta dorar. Revisar que no queden espinas.",
+    "busqueda_foto": "fish pie gratin"
+   },
+   {
+    "id": "salmon-airfryer-brocoli-salsa-yogur", "titulo": "Salmón en air fryer con brócoli", "subtitulo": "Con salsa suave de yogur y limón", "cocina": "Mediterránea", "imagen": "pescado",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+    "porque": "Pescado azul y verdura verde, para equilibrar un mediodía de legumbre, arroz y patata.",
+    "truco": "Llama \"arbolitos\" al brócoli y dale la salsa en un cuenquito para mojar.",
+    "etiquetas": ["Pescado", "Air fryer"],
+    "guia": "Lomos de salmón sin espinas y brócoli en ramilletes pequeños con aceite y poca sal. En la air fryer: primero el brócoli a 180 °C 8-10 minutos, se aparta; después el salmón a 190 °C 8-10 minutos según grosor, hasta que se separe en lascas. Salsa en frío de yogur natural, limón y aceite, aparte.",
+    "busqueda_foto": "salmon with broccoli"
+   },
+   {
+    "id": "albondiguitas-pollo-crema-calabaza", "titulo": "Albondiguitas de pollo en crema de calabaza", "subtitulo": "Con calabacín escondido", "cocina": "Casera", "imagen": "generico",
+    "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 50, "proteina": 35, "hidratos": 15 },
+    "porque": "Carne blanca tierna y verdura triturada en la salsa, sin repetir la legumbre ni el huevo del cole.",
+    "truco": "Hazlas pequeñas, ábrelas por la mitad y que él te ayude a darles forma de bolita; después, lavaos bien las manos.",
+    "etiquetas": ["Carne blanca", "Olla", "Verdura escondida"],
+    "guia": "Carne picada de pollo con calabacín rallado bien escurrido y un poco de pan rallado, sin huevo, en albóndigas pequeñas. Se doran a fuego medio y terminan de hacerse 8-10 minutos en una salsa triturada de calabaza, cebolla y caldo suave. Bien hechas por dentro, sin parte rosada.",
+    "busqueda_foto": "chicken meatballs creamy sauce"
+   },
+   { "reutilizar": "gambas-salteadas-judias-verdes-ajo-suave", "porque": "Marisco y verdura en la sartén: una cena ligera después de las alubias y la tortilla del cole." },
+   {
+    "id": "fajitas-pavo-pimientos-suaves", "titulo": "Fajitas suaves de pavo y pimientos", "subtitulo": "Sin picante, para montar en la mesa", "cocina": "Mexicana", "imagen": "quesadilla",
+    "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+    "porque": "Pavo magro con pimiento y cebolla, y una tortilla pequeña para no pasarse de hidratos.",
+    "truco": "Pon cada ingrediente en un cuenco y que él monte y enrolle la suya.",
+    "etiquetas": ["Carne blanca", "Sartén"],
+    "guia": "Pechuga de pavo en tiras finas con pimentón dulce, comino suave y limón, sin nada picante; pimiento rojo y amarillo y cebolla en tiras finas muy blanditas. Una o dos tortillas de trigo pequeñas por persona, con tomate picado y yogur natural. Al niño, el pavo en trocitos muy pequeños.",
+    "busqueda_foto": "turkey fajitas peppers"
+   },
+   {
+    "id": "calamares-rellenos-setas-jamon-cebolla", "titulo": "Calamares rellenos de setas y jamón", "subtitulo": "En salsa melosa de cebolla", "cocina": "Española", "imagen": "generico",
+    "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 60, "dificultad": "Media", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 45, "hidratos": 10 },
+    "porque": "Un capricho de mar con salsa de cebolla, para una noche con ganas de cocinar y sin cargar de hidratos.",
+    "truco": "Para él, comprueba que el calamar esté muy tierno, córtalo en trocitos muy pequeños y sirve el relleno y la salsa aparte.",
+    "etiquetas": ["Marisco", "Cazuela", "Capricho"],
+    "guia": "6 calamares medianos limpios, rellenos a dos tercios con un sofrito de champiñones, sus patitas picadas y un poco de jamón serrano picado; cerrados con palillos. Se doran y se guisan tapados a fuego suave unos 30 minutos en salsa de cebolla muy pochada, un poco de tomate y caldo de pescado, sin vino, hasta que estén muy tiernos. Triturar la salsa, retirar todos los palillos antes de servir y poca sal por el jamón.",
+    "busqueda_foto": "stuffed squid sauce"
+   }
+  ]
+ },
+ "finde": null
+}
