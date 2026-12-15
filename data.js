@@ -157,8 +157,8 @@ window.MENU_DATA = {
      "Pescado",
      "Air fryer"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/19120340/pexels-photo-19120340.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "3 lomos de salmón limpios y sin espinas (350 g en total)",
@@ -247,8 +247,8 @@ window.MENU_DATA = {
      "Olla",
      "Verdura escondida"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/17989471/pexels-photo-17989471.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "350 g de carne picada de pechuga de pollo",
