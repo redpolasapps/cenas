@@ -1,338 +1,43 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-14T06:01:28+01:00",
- "plan": "2026-12-14.json",
+ "actualizado": "2026-12-15T06:01:56+01:00",
+ "plan": "2026-12-15.json",
  "hoy": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "cole": {
    "platos": [
-    "Crema de carbassó",
-    "Secret de porc al forn",
-    "Enciam, tomàquet i olives",
-    "Fruita de temporada"
+    "Mongetes seques amb arròs integral",
+    "Truita de patates",
+    "Enciam i espàrrecs",
+    "Iogurt"
    ]
   },
-  "consejo": "Al mediodía ha comido crema de calabacín y secreto de cerdo al horno (carne roja): esta noche mejor pescado o huevo, con verdura y poco hidrato.",
-  "explicacion": "Hoy en el cole ha tocado carne roja (secreto de cerdo), así que las cenas tiran de pescado y huevo y dejan fuera la carne roja. Esta semana el cole pone legumbre y huevo el martes y pescado el miércoles, así que en casa conviene sumar pescado y huevo: merluza exprés, croquetas de atún, tortilla de champiñones y, de capricho, rodaballo. Como mañana hay legumbre en el cole, hoy no hace falta.",
+  "consejo": "Al mediodía ha comido alubias con arroz integral y tortilla de patatas (legumbre, huevo y bastante hidrato): esta noche mejor pescado o carne blanca, con mucha verdura y poco hidrato.",
+  "explicacion": "Hoy en el cole ya ha tomado legumbre, huevo, arroz y patata, así que las cenas van de pescado, marisco y carne blanca, con mucha verdura y casi sin hidratos. Esta semana el cole solo pone pescado el miércoles, por eso hay varias opciones de mar para ir sumando. La carne roja ya salió el lunes, así que hoy la dejamos descansar.",
   "cenas": [
    {
-    "id": "croquetas-atun-patata-airfryer",
-    "titulo": "Croquetas de atún y patata en air fryer",
-    "subtitulo": "Crujientes por fuera, con ensalada de lechuga y zanahoria",
+    "id": "pastel-merluza-pure-coliflor-gratinado",
+    "titulo": "Pastel de merluza gratinado",
+    "subtitulo": "Con puré de coliflor y verduritas escondidas",
     "cocina": "Casera",
-    "imagen": "generico",
+    "imagen": "pescado",
     "peques": true,
-    "healthy": false,
+    "healthy": true,
     "gourmet": false,
-    "airfryer": true,
+    "airfryer": false,
     "rapida": false,
     "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 30,
-     "proteina": 35,
-     "hidratos": 35
-    },
-    "porque": "Pescado en formato que le encanta al peque, hecho en la air fryer.",
-    "truco": "Hazle las suyas en forma de bolitas pequeñas y que las moje en un poco de tomate natural triturado.",
-    "etiquetas": [
-     "Pescado",
-     "Air fryer"
-    ],
-    "foto": "https://images.pexels.com/photos/7986612/pexels-photo-7986612.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
-    "fotosUrl": "",
-    "ingredientes": [
-     "400 g de patatas (2 patatas medianas)",
-     "160 g de atún al natural en conserva (2 latas escurridas)",
-     "1 huevo mediano",
-     "1 zanahoria mediana (unos 80 g, para la masa)",
-     "1 zanahoria pequeña (unos 50 g, para la ensalada)",
-     "100 g de lechuga romana o batavia",
-     "2 ramas de perejil fresco",
-     "60 g de pan rallado",
-     "1 pizca pequeña de sal",
-     "2 cucharadas de aceite de oliva virgen extra (en spray o para pulverizar y aliñar)",
-     "1 cucharadita de vinagre de manzana o zumo de limón",
-     "2 cucharadas de tomate natural triturado (para el peque)"
-    ],
-    "pasos": [
-     {
-      "icono": "micro",
-      "texto": "Lava las patatas bajo el grifo, pínchalas varias veces con un tenedor por todas partes y colócalas en un plato apto para microondas. Cocínalas a máxima potencia (800 W) durante 7 u 8 minutos hasta que al clavar un cuchillo entre suave hasta el centro. Pélalas en caliente con cuidado de no quemarte.",
-      "usa": [
-       "400 g de patatas (2 patatas medianas)"
-      ],
-      "min": 8,
-      "consejo": "Si al clavar el cuchillo notas el centro duro, ponlas 1 o 2 minutos más."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Pela y ralla muy fina la primera zanahoria. Lava el perejil y pica las hojitas bien finas con un cuchillo. Escurre muy bien el atún de las latas apretando con una cuchara contra el colador para que no quede nada de líquido.",
-      "usa": [
-       "1 zanahoria mediana (unos 80 g, para la masa)",
-       "2 ramas de perejil fresco",
-       "160 g de atún al natural en conserva (2 latas escurridas)"
-      ],
-      "min": 4
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un bol grande, chafa las patatas cocidas con un tenedor hasta tener un puré espeso. Añade el atún bien desmigado, la zanahoria rallada, el perejil picado, el huevo entero y una pizca muy pequeña de sal. Mezcla todo con una cuchara hasta formar una masa homogénea.",
-      "usa": [
-       "1 huevo mediano",
-       "1 pizca pequeña de sal"
-      ],
-      "min": 3,
-      "consejo": "Deja reposar la masa 5 minutos para que temple y no esté pegajosa al tacto."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pon el pan rallado en un plato hondo. Con las manos limpias, forma las croquetas para los adultos y unas bolitas más pequeñas del tamaño de una nuez para el niño. Pasa cada una por el pan rallado rodándola suavemente para que quede bien cubierta por todos lados.",
-      "usa": [
-       "60 g de pan rallado"
-      ],
-      "min": 5
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Precalienta la freidora de aire a 190 ºC durante 3 minutos. Coloca las croquetas en la cesta en una sola capa, sin amontonar y dejando espacio entre ellas para que circule el aire. Pulveriza por encima con aceite de oliva.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (en spray o para pulverizar y aliñar)"
-      ],
-      "min": 3
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Cocina a 190 ºC durante 10 a 12 minutos en total. A los 6 minutos, abre la cesta, dales la vuelta con cuidado usando unas pinzas suaves de silicona para no romperlas, pulveriza otro toque ligero de aceite y cocina los 5 o 6 minutos restantes hasta que se vean doradas y crujientes.",
-      "min": 12,
-      "consejo": "Sabrás que están listas cuando la superficie esté crujiente al tacto y de un color dorado uniforme."
-     },
-     {
-      "icono": "lavar",
-      "texto": "Mientras se doran las croquetas, lava y escurre la lechuga, córtala en tiras finas y ralla la otra zanahoria. Alíñala en un bol con una cucharada de aceite de oliva, el vinagre suave y una pizca de sal.",
-      "usa": [
-       "100 g de lechuga romana o batavia",
-       "1 zanahoria pequeña (unos 50 g, para la ensalada)",
-       "1 cucharada de aceite de oliva virgen extra (en spray o para pulverizar y aliñar)",
-       "1 cucharadita de vinagre de manzana o zumo de limón"
-      ],
-      "min": 3
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Sirve las croquetas calientes acompañadas de la ensalada fresca. Para el peque, ponle sus bolitas doradas templadas (vigila que no quemen) junto a 2 cucharadas de tomate natural triturado en un cuenquito para que las moje como un juego divertido.",
-      "usa": [
-       "2 cucharadas de tomate natural triturado (para el peque)"
-      ],
-      "min": 2
-     }
-    ]
-   },
-   {
-    "id": "merluza-microondas-verduras-bolsa-rapida",
-    "titulo": "Merluza exprés al microondas",
-    "subtitulo": "Con verduras de bolsa y limón",
-    "cocina": "Casera",
-    "imagen": "pescado",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": true,
-    "tiempo": 12,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 50,
+     "verdura": 55,
      "proteina": 40,
-     "hidratos": 10
+     "hidratos": 5
     },
-    "porque": "Lunes de cansancio: pescado blanco y verdura en 12 minutos, ligero tras la carne del mediodía.",
-    "truco": "Desmígale la merluza sobre las verduras y que él exprima el limón.",
+    "porque": "Pescado blanco y mucha verdura, sin más arroz ni patata, que ya los ha comido al mediodía.",
+    "truco": "Sírvelo en un cuenco pequeño y que él ponga el queso por encima antes de gratinar.",
     "etiquetas": [
      "Pescado",
-     "Microondas",
-     "Súper rápida"
-    ],
-    "foto": "https://images.unsplash.com/photo-1598577103844-cdba3b2bf259?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8aGFrZSUyMGZpbGxldCUyMHN0ZWFtZWQlMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTcyMjQzMjB8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Hanxiao Xu / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "3 lomos de merluza sin piel ni espinas (400 g en total, descongelados)",
-     "1 bolsa de verduras para microondas con brócoli, zanahoria y judía verde (300 g)",
-     "1 limón",
-     "2 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal"
-    ],
-    "pasos": [
-     {
-      "icono": "micro",
-      "texto": "Abre la bolsa de verduras variadas y repártelas de manera uniforme en el fondo de una fuente o plato hondo apto para microondas.",
-      "usa": [
-       "1 bolsa de verduras para microondas con brócoli, zanahoria y judía verde (300 g)"
-      ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta el limón a la mitad y saca 3 o 4 rodajas finas de una de las mitades. Pasa la yema de los dedos por los lomos de merluza descongelados para asegurar que no tengan espinas, sécalos con papel de cocina y colócalos encima de la cama de verduras con una rodaja de limón sobre cada uno.",
-      "usa": [
-       "3 lomos de merluza sin piel ni espinas (400 g en total, descongelados)",
-       "1 limón"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Riega el pescado y las verduras con el aceite de oliva virgen extra y espolvorea una pizca muy ligera de sal por encima.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra",
-       "1 pizca de sal"
-      ]
-     },
-     {
-      "icono": "micro",
-      "texto": "Cubre la fuente con una tapa especial para microondas (o film transparente apto pinchado un par de veces) y cocina a máxima potencia (800 W) durante 4 o 5 minutos.",
-      "min": 5,
-      "consejo": "Sabrás que el pescado está en su punto cuando esté blanco opaco hasta el centro y se separe fácilmente en lascas con la punta de un tenedor. Ten mucho cuidado al retirar la tapa para no quemarte con el vapor acumulado."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Reparte las verduras y la merluza en los platos. Para el plato del niño, desmiga su lomo de merluza sobre las verduras troceaditas para asegurarte de que come cómodo y sin riesgo, retira la rodaja de limón caliente y deja que él mismo exprima unas gotitas de limón fresco por encima para divertirse."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@hanxiaoyaaaaa?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "tortilla-champinones-queso-fresco-ensalada",
-    "titulo": "Tortilla de champiñones y queso fresco",
-    "subtitulo": "Con ensalada de tomate y lechuga",
-    "cocina": "Española",
-    "imagen": "tortilla",
-    "peques": true,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 20,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 45,
-     "proteina": 45,
-     "hidratos": 10
-    },
-    "porque": "Huevo y verdura sin apenas hidrato para compensar un mediodía de carne roja.",
-    "truco": "Pica los champiñones muy menudos para que no los encuentre y córtale la tortilla en triángulos.",
-    "etiquetas": [
-     "Huevo",
-     "Sartén"
-    ],
-    "foto": "https://images.unsplash.com/photo-1766146431872-a4472ccd3889?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8bXVzaHJvb20lMjBvbWVsZXR0ZXxlbnwxfDB8fHwxNzk3MjI0MzIwfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Amin Zabardast / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "5 huevos medianos",
-     "150 g de champiñones limpios",
-     "1/2 cebolla pequeña (60 g)",
-     "120 g de queso fresco tipo Burgos",
-     "1 tomate maduro grande (180 g)",
-     "100 g de lechuga romana",
-     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "1/2 cucharadita de sal (2 g)"
-    ],
-    "pasos": [
-     {
-      "icono": "lavar",
-      "texto": "Lavar la lechuga, el tomate y los champiñones bajo el grifo de agua fría y secar bien con papel absorbente.",
-      "usa": [
-       "100 g de lechuga romana",
-       "1 tomate maduro grande (180 g)",
-       "150 g de champiñones limpios"
-      ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Picar la media cebolla muy finita. Cortar los champiñones en trocitos muy pequeños para que se integren bien y no se noten trozos grandes. Cortar el queso fresco en dados pequeños de 1 cm.",
-      "usa": [
-       "1/2 cebolla pequeña (60 g)",
-       "150 g de champiñones limpios",
-       "120 g de queso fresco tipo Burgos"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "Poner una sartén mediana a fuego medio con 1 cucharada de aceite de oliva. Añadir la cebolla picada y cocinar hasta que esté transparente (unos 3 minutos). Añadir los champiñones picados y saltear durante 4 minutos hasta que hayan soltado el agua y estén tiernos.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
-       "1/2 cebolla picada",
-       "150 g de champiñones picados"
-      ],
-      "fuego": "medio",
-      "min": 7
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un bol grande, cascar los 5 huevos, añadir la mitad de la sal (1 g) y batir con un tenedor durante 1 minuto hasta que hagan un poco de espuma. Incorporar a los huevos los champiñones con cebolla templados y los dados de queso fresco, mezclando con suavidad.",
-      "usa": [
-       "5 huevos medianos",
-       "1 g de sal",
-       "120 g de queso fresco tipo Burgos"
-      ],
-      "min": 1
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén, añadir 1 cucharada de aceite y calentar a fuego medio. Verter la mezcla de huevos, champiñones y queso. Cocinar 3 minutos a fuego medio despegando los bordes con una espátula; dar la vuelta con la ayuda de un plato llano y cocinar 2 minutos más por el otro lado.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
-      ],
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Para darle la vuelta con seguridad, apoya un plato llano más grande que la sartén sobre ella, gira con decisión sosteniendo sartén y plato juntos, y desliza la tortilla de vuelta a la sartén."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Cortar la lechuga en tiras finas y el tomate en cubitos de bocado para el niño. Poner en una ensaladera y aliñar con 1 cucharada de aceite de oliva y el resto de la sal (1 g).",
-      "usa": [
-       "100 g de lechuga romana cortada",
-       "1 tomate maduro cortado (180 g)",
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
-       "1 g de sal"
-      ]
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Cortar la tortilla en porciones, reservando una porción cortada en triángulos fáciles de coger para el niño, y servir acompañada de la ensalada fresca de tomate y lechuga."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@aminzabardast?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "noquis-gratinados-salsa-calabaza-queso",
-    "titulo": "Ñoquis gratinados con salsa de calabaza",
-    "subtitulo": "Con queso fundido por encima",
-    "cocina": "Italiana",
-    "imagen": "pasta",
-    "peques": true,
-    "healthy": false,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 25,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 35,
-     "proteina": 20,
-     "hidratos": 45
-    },
-    "porque": "Un plato que el peque se come seguro, con la verdura escondida en una salsa naranja y suave.",
-    "truco": "Dile que es la salsa 'naranja' de queso, y que él espolvoree el queso antes de gratinar.",
-    "etiquetas": [
-     "Pasta",
      "Horno",
      "Verdura escondida"
     ],
@@ -340,87 +45,402 @@ window.MENU_DATA = {
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "500 g de ñoquis de patata",
-     "350 g de calabaza cocida o asada",
-     "1/2 cebolla mediana (75 g)",
+     "400 g de lomos de merluza sin piel ni espinas",
+     "400 g de coliflor limpia en ramilletes",
+     "1 puerro mediano (100 g, solo la parte blanca)",
+     "1 zanahoria mediana (80 g)",
+     "4 cucharadas de tomate natural triturado (80 g)",
+     "1 quesito en porciones (15 g)",
+     "50 g de queso rallado suave tipo mozzarella",
      "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-     "80 ml de leche entera",
-     "60 g de queso crema",
-     "80 g de queso mozzarella rallado",
-     "1/2 cucharadita de sal (2 g)"
+     "1 pizca de sal (1 g)"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Precalentar el horno a 220 °C con calor arriba y abajo (o función gratinar). Poner a calentar una olla con abundante agua (unos 2 litros) a fuego fuerte para cocer los ñoquis."
+      "icono": "olla",
+      "texto": "Pon a hervir abundante agua en una olla con media pizca de sal. Corta la coliflor en ramilletes pequeños para que se cocine rápido.",
+      "usa": [
+       "400 g de coliflor limpia en ramilletes",
+       "media pizca de sal"
+      ],
+      "fuego": "fuerte"
+     },
+     {
+      "icono": "olla",
+      "texto": "Echa la coliflor al agua hirviendo y cuécela hasta que al pincharla con un tenedor esté muy blandita. Luego escúrrela muy bien en un colador.",
+      "fuego": "medio",
+      "min": 10,
+      "consejo": "Es importante escurrirla bien apretando un poco con una cuchara para que el puré no quede aguado."
      },
      {
       "icono": "cortar",
-      "texto": "Picar la media cebolla en dados muy pequeños con ayuda de una tabla y un cuchillo.",
+      "texto": "Lava y pica el puerro en trocitos muy pequeños. Pela la zanahoria y rállala fina con un rallador de cocina.",
       "usa": [
-       "1/2 cebolla mediana (75 g)"
+       "1 puerro mediano (100 g, solo la parte blanca)",
+       "1 zanahoria mediana (80 g)"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "En una sartén, calentar las 2 cucharadas de aceite de oliva a fuego suave. Añadir la cebolla picada y pochar (cocinar despacio sin que se dore hasta que quede blandita y transparente) durante unos 5 minutos.",
+      "texto": "Pon una sartén con el aceite a fuego suave y añade el puerro y la zanahoria rallada. Deja pochar (cocinar despacio hasta que la verdura esté tierna y transparente).",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-       "1/2 cebolla picada"
+       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
       ],
       "fuego": "suave",
       "min": 5
      },
      {
-      "icono": "mezclar",
-      "texto": "En el vaso de la batidora, poner la calabaza cocida, la cebolla pochada con su aceite, la leche, el queso crema y la sal. Triturar todo a potencia alta durante 1 minuto hasta conseguir una salsa naranja muy fina y sin grumos.",
+      "icono": "sarten",
+      "texto": "Pasa los dedos por la merluza para asegurarte de que no tiene ninguna espina y desmígala con las manos. Añádela a la sartén junto con el tomate triturado y la otra media pizca de sal, removiendo todo durante 3 o 4 minutos.",
       "usa": [
-       "350 g de calabaza cocida o asada",
-       "80 ml de leche entera",
-       "60 g de queso crema",
-       "1/2 cucharadita de sal (2 g)"
+       "400 g de lomos de merluza sin piel ni espinas",
+       "4 cucharadas de tomate natural triturado (80 g)",
+       "media pizca de sal"
       ],
-      "min": 1
-     },
-     {
-      "icono": "olla",
-      "texto": "Cuando el agua de la olla hierva a borbotones, echar los ñoquis con cuidado. Cocinar durante 2-3 minutos; sabrás que están listos porque flotan en la superficie. Sacarlos enseguida con una espumadera para escurrirlos bien.",
-      "usa": [
-       "500 g de ñoquis de patata"
-      ],
-      "fuego": "fuerte",
-      "min": 3,
-      "consejo": "No los dejes cocer de más en el agua hirviendo para que no se deshagan ni pierdan su textura suave."
+      "fuego": "medio",
+      "min": 4,
+      "consejo": "La merluza se cocina muy rápido; en cuanto cambie de color translúcido a blanco opaco, retira la sartén del fuego."
      },
      {
       "icono": "mezclar",
-      "texto": "Colocar los ñoquis cocidos en una fuente apta para horno y verter la salsa naranja de calabaza por encima, removiendo con una cuchara para que todos queden bien cubiertos."
-     },
-     {
-      "icono": "envolver",
-      "texto": "Espolvorear el queso mozzarella rallado por encima cubriendo toda la salsa; pide al peque que te ayude a repartir el queso con sus manos limpias.",
+      "texto": "Pon la coliflor cocida caliente en un bol junto con el quesito y aplástala con un tenedor o con la batidora hasta conseguir un puré cremoso y sin grumos.",
       "usa": [
-       "80 g de queso mozzarella rallado"
+       "1 quesito en porciones (15 g)"
       ]
      },
      {
       "icono": "horno",
-      "texto": "Introducir la fuente en la parte alta del horno a 220 °C durante unos 8 minutos, hasta que el queso esté derretido, burbujee y tenga un color dorado apetecible.",
-      "min": 8,
-      "consejo": "Échale un ojo en el minuto 6 para evitar que la mozzarella se tueste demasiado."
+      "texto": "Enciende el horno a 200 °C con la función de gratinar (calor solo arriba). Coloca la mezcla de pescado y verduras en el fondo de una fuente pequeña para horno o en cuencos individuales aptos para horno."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Cubre el pescado con el puré de coliflor extendiéndolo bien con una cuchara y espolvorea el queso rallado por toda la superficie.",
+      "usa": [
+       "50 g de queso rallado suave tipo mozzarella"
+      ],
+      "consejo": "Pídele al niño que reparta él mismo el queso rallado por encima de su propio cuenco con las manos limpias."
+     },
+     {
+      "icono": "horno",
+      "texto": "Mete la fuente en la parte alta del horno a 200 °C y gratina hasta que el queso esté derretido y ligeramente dorado.",
+      "min": 6,
+      "consejo": "Vigila de cerca el horno a partir del minuto 4, ya que el queso puede pasar de dorado a quemado con rapidez."
      },
      {
       "icono": "emplatar",
-      "texto": "Sacar la fuente del horno con manoplas protectoras y dejar reposar 3 minutos para que no queme. Servir en platos hondos anunciándole al niño su plato de pasta con 'salsa naranja' y queso fundido."
+      "texto": "Saca del horno y deja templar unos minutos antes de servir para no quemarse la boca, especialmente la ración del peque."
      }
     ]
    },
    {
-    "id": "oyakodon-pollo-huevo-suave",
-    "titulo": "Oyakodon suave",
-    "subtitulo": "Pollo y huevo sobre arroz, a la japonesa",
-    "cocina": "Japonesa",
-    "imagen": "arroz",
+    "id": "salmon-airfryer-brocoli-salsa-yogur",
+    "titulo": "Salmón en air fryer con brócoli",
+    "subtitulo": "Con salsa suave de yogur y limón",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": true,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 55,
+     "proteina": 40,
+     "hidratos": 5
+    },
+    "porque": "Pescado azul y verdura verde, para equilibrar un mediodía de legumbre, arroz y patata.",
+    "truco": "Llama \"arbolitos\" al brócoli y dale la salsa en un cuenquito para mojar.",
+    "etiquetas": [
+     "Pescado",
+     "Air fryer"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "3 lomos de salmón limpios y sin espinas (350 g en total)",
+     "300 g de brócoli limpio",
+     "1 yogur natural sin azúcar (125 g)",
+     "1 cucharadita de zumo de limón (5 ml)",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 pizca de sal (1 g)"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Lava el brócoli bajo el grifo y córtalo separando los ramilletes en arbolitos pequeños de tamaño bocado.",
+      "usa": [
+       "300 g de brócoli limpio"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Coloca los ramilletes de brócoli en un bol, añade 1 cucharada de aceite de oliva y media pizca de sal, y mezcla bien con las manos para que queden impregnados.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra (10 ml)",
+       "media pizca de sal"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalienta la freidora de aire a 180 °C durante 3 minutos. Pon el brócoli en la cesta sin amontonarlo demasiado y cocina a 180 °C durante 9 minutos, sacudiendo la cesta a mitad de tiempo.",
+      "min": 9,
+      "consejo": "Al sacudir la cesta a los 4 o 5 minutos conseguirás que las puntitas se tuesten de forma uniforme sin quemarse."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Saca el brócoli a un plato y resérvalo tapado. Revisa con la yema de los dedos que los lomos de salmón no tengan espinas y píntalos con media cucharada de aceite de oliva.",
+      "usa": [
+       "3 lomos de salmón limpios y sin espinas (350 g en total)",
+       "media cucharada de aceite de oliva virgen extra (5 ml)"
+      ],
+      "consejo": "Si notas alguna espina dura al tacto, extráela tirando de ella con unas pinzas limpias."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Coloca los lomos de salmón con la piel hacia abajo en la cesta de la freidora de aire y cocina a 190 °C durante 8 a 10 minutos según su grosor.",
+      "min": 9,
+      "consejo": "Sabrás que el salmón está perfecto cuando la carne se abra fácilmente en láminas al presionarlo suavemente con un tenedor."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un cuenco pequeño, vierte el yogur natural, el zumo de limón, media cucharada de aceite y la media pizca de sal restante. Remueve con una cuchara hasta lograr una salsita suave.",
+      "usa": [
+       "1 yogur natural sin azúcar (125 g)",
+       "1 cucharadita de zumo de limón (5 ml)",
+       "media cucharada de aceite de oliva virgen extra (5 ml)",
+       "media pizca de sal"
+      ]
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve en cada plato un lomo de salmón desmenuzado en lascas sin piel para el niño, acompaña con los 'arbolitos' de brócoli y coloca la salsa de yogur en un cuenquito aparte para mojar."
+     }
+    ]
+   },
+   {
+    "id": "albondiguitas-pollo-crema-calabaza",
+    "titulo": "Albondiguitas de pollo en crema de calabaza",
+    "subtitulo": "Con calabacín escondido",
+    "cocina": "Casera",
+    "imagen": "generico",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 35,
+     "hidratos": 15
+    },
+    "porque": "Carne blanca tierna y verdura triturada en la salsa, sin repetir la legumbre ni el huevo del cole.",
+    "truco": "Hazlas pequeñas, ábrelas por la mitad y que él te ayude a darles forma de bolita; después, lavaos bien las manos.",
+    "etiquetas": [
+     "Carne blanca",
+     "Olla",
+     "Verdura escondida"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "350 g de carne picada de pechuga de pollo",
+     "1 calabacín pequeño (150 g)",
+     "30 g de pan rallado",
+     "300 g de calabaza pelada y limpia de pepitas",
+     "1 cebolla pequeña (100 g)",
+     "300 ml de caldo suave de pollo o verduras bajo en sal",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 pizca de sal (1 g)"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Pela la cebolla y córtala en trozos medianos. Corta la calabaza pelada en dados de unos 2 centímetros.",
+      "usa": [
+       "1 cebolla pequeña (100 g)",
+       "300 g de calabaza pelada y limpia de pepitas"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla mediana, pon 1 cucharada de aceite a fuego medio y añade la cebolla y la calabaza. Rehoga durante 4 minutos removiendo con una cuchara de madera.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ],
+      "fuego": "medio",
+      "min": 4
+     },
+     {
+      "icono": "olla",
+      "texto": "Vierte el caldo en la olla, tapa y deja cocer a fuego suave hasta que la calabaza esté muy blanda al pincharla.",
+      "usa": [
+       "300 ml de caldo suave de pollo o verduras bajo en sal"
+      ],
+      "fuego": "suave",
+      "min": 12
+     },
+     {
+      "icono": "cortar",
+      "texto": "Mientras cuece la verdura, ralla el calabacín con un rallador. Colócalo sobre papel de cocina o un paño limpio y aprieta con fuerza con las manos para sacarle todo el agua posible.",
+      "usa": [
+       "1 calabacín pequeño (150 g)"
+      ],
+      "consejo": "Escurrir bien el calabacín es el secreto para que las albóndigas no se deshagan al no llevar huevo."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol hondo, mezcla la carne picada de pollo, el calabacín bien seco, el pan rallado y la pizca de sal usando un tenedor o las manos hasta tener una masa unida.",
+      "usa": [
+       "350 g de carne picada de pechuga de pollo",
+       "30 g de pan rallado",
+       "1 pizca de sal (1 g)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Forma bolitas pequeñas del tamaño de una nuez con las manos. Al terminar de bolear, lavaos muy bien las manos con agua y jabón.",
+      "consejo": "Pide al niño que te ayude a rodar las bolitas entre las palmas. Asegúrate de lavarle bien las manos al acabar de manipular carne cruda."
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén con 1 cucharada de aceite a fuego medio, dora las albóndigas durante 3 minutos dándoles vueltas para sellarlas por fuera.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ],
+      "fuego": "medio",
+      "min": 3
+     },
+     {
+      "icono": "olla",
+      "texto": "Tritura la calabaza cocida con su caldo en la misma olla con la batidora de mano hasta lograr una crema lisa, fina y sin tropezones."
+     },
+     {
+      "icono": "olla",
+      "texto": "Introduce las albondiguitas doradas dentro de la crema de calabaza caliente y deja cocer todo junto a fuego suave para que se terminen de hacer por dentro.",
+      "fuego": "suave",
+      "min": 8,
+      "consejo": "Corta una albóndiga por el centro para comprobar que la carne esté completamente blanca y nunca rosada."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve la crema de calabaza en platos hondos con las albóndigas por encima. Para el niño, parte sus albondiguitas por la mitad para que se enfríen rápido y no haya riesgo de atragantamiento."
+     }
+    ]
+   },
+   {
+    "id": "gambas-salteadas-judias-verdes-ajo-suave",
+    "titulo": "Gambas salteadas con judías verdes",
+    "subtitulo": "Al ajo suave con perejil",
+    "cocina": "Española",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 55,
+     "proteina": 35,
+     "hidratos": 10
+    },
+    "porque": "Marisco y verdura en la sartén: una cena ligera después de las alubias y la tortilla del cole.",
+    "truco": "A él dale las gambas troceadas mezcladas con las judías cortadas pequeñitas y un poco de pan para mojar.",
+    "etiquetas": [
+     "Marisco",
+     "Sartén"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "400 g de judías verdes planas frescas",
+     "250 g de gambas peladas",
+     "2 dientes de ajo (10 g)",
+     "30 ml de aceite de oliva (3 cucharadas)",
+     "1 g de sal",
+     "2 ramitas de perejil fresco (5 g)",
+     "90 g de pan integral (3 rebanadas)"
+    ],
+    "pasos": [
+     {
+      "icono": "lavar",
+      "texto": "Lavar 400 g de judías verdes planas con agua del grifo. Cortar las puntas con un cuchillo y trocearlas en tramos de unos 3 cm. Lavar y picar muy fino 5 g de perejil fresco.",
+      "usa": [
+       "400 g de judías verdes planas frescas",
+       "2 ramitas de perejil fresco (5 g)"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla grande con 1,5 litros de agua hirviendo y 1 g de sal, cocer las judías verdes a fuego medio durante 12 minutos hasta que estén tiernas pero firmes. Escurrir y reservar.",
+      "usa": [
+       "1 g de sal"
+      ],
+      "fuego": "medio",
+      "min": 12
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pelar 2 dientes de ajo (10 g) y cortarlos en láminas muy finitas sobre una tabla.",
+      "usa": [
+       "2 dientes de ajo (10 g)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Calentar 30 ml de aceite de oliva (3 cucharadas) en una sartén amplia a fuego suave. Añadir las láminas de ajo y cocinar durante 2 minutos a fuego suave, sin que lleguen a dorarse para evitar que picos o amarguen.",
+      "usa": [
+       "30 ml de aceite de oliva (3 cucharadas)",
+       "2 dientes de ajo (10 g)"
+      ],
+      "fuego": "suave",
+      "min": 2,
+      "consejo": "Mantén el fuego bajo para que el ajo suelte aroma sin quemarse."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añadir 250 g de gambas peladas a la sartén y saltear a fuego medio durante 2 minutos hasta que cambien de color grisáceo a un tono rosado.",
+      "usa": [
+       "250 g de gambas peladas"
+      ],
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Agregar las judías verdes cocidas reservadas a la sartén y remover todo suavemente durante 3 minutos a fuego medio. Espolvorear las 2 ramitas de perejil fresco (5 g) picado al final.",
+      "usa": [
+       "2 ramitas de perejil fresco (5 g)"
+      ],
+      "fuego": "medio",
+      "min": 3
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir el salteado en los platos junto con 90 g de pan integral (3 rebanadas). Para el niño de 4 años, trocea las gambas y las judías en trozos muy pequeños e integra bien con un poquito de pan para mojar.",
+      "usa": [
+       "90 g de pan integral (3 rebanadas)"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fajitas-pavo-pimientos-suaves",
+    "titulo": "Fajitas suaves de pavo y pimientos",
+    "subtitulo": "Sin picante, para montar en la mesa",
+    "cocina": "Mexicana",
+    "imagen": "quesadilla",
     "peques": false,
     "healthy": false,
     "gourmet": false,
@@ -430,216 +450,240 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 30,
-     "proteina": 40,
-     "hidratos": 30
+     "verdura": 45,
+     "proteina": 35,
+     "hidratos": 20
     },
-    "porque": "El toque japonés del día: pollo tierno con huevo, suave y casero.",
-    "truco": "Pon su ración en un bol pequeño con los guisantes alrededor como un dibujo.",
+    "porque": "Pavo magro con pimiento y cebolla, y una tortilla pequeña para no pasarse de hidratos.",
+    "truco": "Pon cada ingrediente en un cuenco y que él monte y enrolle la suya.",
     "etiquetas": [
      "Carne blanca",
-     "Huevo",
      "Sartén"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.unsplash.com/photo-1689773976415-293dd893f77e?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8dHVya2V5JTIwZmFqaXRhcyUyMHBlcHBlcnN8ZW58MXwwfHx8MTc5NzMxMDU1Mnww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Thomas Park / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "350 g de contramuslo de pollo deshuesado y sin piel",
-     "1 cebolla mediana (150 g)",
-     "150 ml de caldo de pollo bajo en sal",
-     "2 cucharadas de salsa de soja baja en sal (30 ml)",
-     "1 cucharadita de azúcar (5 g)",
-     "3 huevos grandes",
-     "80 g de guisantes cocidos",
-     "200 g de arroz blanco de grano redondo",
-     "500 ml de agua",
-     "1 pizca de sal"
+     "400 g de pechuga de pavo",
+     "1 pimiento rojo mediano (150 g)",
+     "1 pimiento amarillo mediano (150 g)",
+     "1 cebolla dulce mediana (150 g)",
+     "2 tomates maduros medianos (200 g)",
+     "1 cucharadita de pimentón dulce",
+     "1/2 cucharadita de comino molido",
+     "1/2 limón (15 ml de zumo)",
+     "3 cucharadas de aceite de oliva virgen extra",
+     "1 pizca pequeña de sal",
+     "6 tortillas pequeñas de trigo",
+     "1 yogur natural sin azúcar (125 g)"
     ],
     "pasos": [
      {
-      "icono": "olla",
-      "texto": "Poner el arroz blanco con el agua y una pizca de sal en una olla a fuego medio y cocer durante 15 minutos hasta que el agua se consuma y el arroz esté tierno.",
+      "icono": "cortar",
+      "texto": "Lava bien los pimientos y pélalos si quieres que queden extra suaves. Córtalos, junto con la cebolla, en tiras muy finitas de medio centímetro de grosor para que se cocinen rápido y queden muy blandas.",
       "usa": [
-       "200 g de arroz blanco de grano redondo",
-       "500 ml de agua",
-       "1 pizca de sal"
-      ],
-      "fuego": "medio",
-      "min": 15
+       "1 pimiento rojo mediano (150 g)",
+       "1 pimiento amarillo mediano (150 g)",
+       "1 cebolla dulce mediana (150 g)"
+      ]
      },
      {
       "icono": "cortar",
-      "texto": "Pelar y cortar la cebolla en juliana fina (tiras alargadas y delgadas). Cortar el contramuslo de pollo deshuesado en dados pequeñitos de tamaño bocado.",
+      "texto": "Corta la pechuga de pavo sobre una tabla limpia en tiras finas de tamaño bocado (unos 4 cm de largo por 1 cm de ancho).",
       "usa": [
-       "1 cebolla mediana (150 g)",
-       "350 g de contramuslo de pollo deshuesado y sin piel"
-      ],
-      "consejo": "Asegurarse de que el pollo no contenga ningún trozo de hueso o cartílago pensando en el niño."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén grande, poner el caldo de pollo bajo en sal, la salsa de soja baja en sal y la cucharadita de azúcar. Llevar a fuego medio hasta que comience a romper a hervir.",
-      "usa": [
-       "150 ml de caldo de pollo bajo en sal",
-       "2 cucharadas de salsa de soja baja en sal (30 ml)",
-       "1 cucharadita de azúcar (5 g)"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir la cebolla en juliana fina y los dados de pollo a la sartén. Cocinar a fuego medio durante 8 minutos removiendo ocasionalmente hasta que el pollo esté bien hecho por dentro.",
-      "usa": [
-       "1 cebolla mediana (150 g)",
-       "350 g de contramuslo de pollo deshuesado y sin piel"
-      ],
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Para comprobar que el pollo está listo, cortar un dado por la mitad y verificar que no quede parte rosada."
+       "400 g de pechuga de pavo"
+      ]
      },
      {
       "icono": "mezclar",
-      "texto": "Batir los 3 huevos en un bol solo lo justo para romper las yemas, sin mezclar del todo. Incorporar los guisantes cocidos a la sartén con el pollo.",
+      "texto": "Coloca las tiras de pavo en un cuenco hondo y añade el pimentón dulce, el comino molido, el zumo de medio limón, 1 cucharada de aceite de oliva y una pizca muy pequeña de sal. Remueve bien para que la carne se impregne de los aromas.",
       "usa": [
-       "3 huevos grandes",
-       "80 g de guisantes cocidos"
+       "400 g de pechuga de pavo",
+       "1 cucharadita de pimentón dulce",
+       "1/2 cucharadita de comino molido",
+       "1/2 limón (15 ml de zumo)",
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 pizca pequeña de sal"
+      ],
+      "consejo": "El limón y las especias sin picante darán sabor suave y ayudarán a que el pavo quede más jugoso."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Lava los tomates y córtalos en daditos muy pequeños de medio centímetro retirando las partes duras del centro. Ponlos en un bol pequeño y vierte el yogur natural en otro bol.",
+      "usa": [
+       "2 tomates maduros medianos (200 g)",
+       "1 yogur natural sin azúcar (125 g)"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "Verter el huevo batido en forma de hilo sobre el pollo y la cebolla. Tapar la sartén y cocinar a fuego suave durante 2 minutos hasta que el huevo se cuaje de forma jugosa.",
+      "texto": "Pon una sartén grande a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla y los pimientos y póchalos (cocinar despacio tapado o removiendo) durante 10 minutos hasta que estén totalmente tiernos y sin resistencia al pincharlos.",
       "usa": [
-       "3 huevos grandes"
+       "1 pimiento rojo mediano (150 g)",
+       "1 pimiento amarillo mediano (150 g)",
+       "1 cebolla dulce mediana (150 g)",
+       "2 cucharadas de aceite de oliva virgen extra"
       ],
-      "fuego": "suave",
+      "fuego": "medio",
+      "min": 10,
+      "consejo": "Para que los niños coman bien el pimiento, debe estar muy blando y casi deshecho, nunca crujiente."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Sube un poco la potencia a fuego medio-fuerte, añade a la sartén las tiras de pavo marinadas junto con las verduras pochadas y saltea todo junto durante 5 minutos removiendo con frecuencia hasta que el pavo no esté rosa por dentro.",
+      "usa": [
+       "400 g de pechuga de pavo"
+      ],
+      "fuego": "medio",
+      "min": 5,
+      "consejo": "Corta un trozo por la mitad para comprobar que esté completamente cocinado en el centro."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Calienta las tortillas de trigo en una sartén limpia sin aceite durante 15-20 segundos por cada lado a fuego medio hasta que estén calientes y flexibles, o 20 segundos en el microondas dentro de un plato tapado.",
+      "usa": [
+       "6 tortillas pequeñas de trigo"
+      ],
+      "fuego": "medio",
       "min": 2
      },
      {
       "icono": "emplatar",
-      "texto": "Repartir el arroz cocido en bols individuales. Colocar encima el guiso de pollo y huevo jugoso. Para la ración del niño de 4 años, servir en un bol pequeño colocando los guisantes alrededor haciendo una forma divertida."
+      "texto": "Lleva a la mesa la sartén con el pavo y las verduras, y coloca alrededor los cuencos con el tomate picado, el yogur y las tortillas calientes. Para el niño de 4 años, corta 3 o 4 tiras de pavo en pedacitos menudos de 1 cm y déjale que monte su fajita untando yogur, un poco de pavo y tomate.",
+      "consejo": "Hacerlo divertido sirviendo los ingredientes por separado le motiva a probar y comer a su ritmo de forma segura."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@thomascpark?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "rodaballo-horno-crema-puerros-alcachofas",
-    "titulo": "Lomos de rodaballo al horno",
-    "subtitulo": "Sobre crema de puerros y alcachofas doradas",
-    "cocina": "Mediterránea",
-    "imagen": "pescado",
+    "id": "calamares-rellenos-setas-jamon-cebolla",
+    "titulo": "Calamares rellenos de setas y jamón",
+    "subtitulo": "En salsa melosa de cebolla",
+    "cocina": "Española",
+    "imagen": "generico",
     "peques": false,
     "healthy": false,
     "gourmet": true,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 45,
+    "tiempo": 60,
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
      "verdura": 45,
-     "proteina": 40,
-     "hidratos": 15
+     "proteina": 45,
+     "hidratos": 10
     },
-    "porque": "Un pescado fino para una noche con más ganas de cocinar, con verdura en la crema y en la guarnición.",
-    "truco": "Sírvele el rodaballo desmigado sin piel, con la crema de puerros como salsa para mojar.",
+    "porque": "Un capricho de mar con salsa de cebolla, para una noche con ganas de cocinar y sin cargar de hidratos.",
+    "truco": "Para él, comprueba que el calamar esté muy tierno, córtalo en trocitos muy pequeños y sirve el relleno y la salsa aparte.",
     "etiquetas": [
-     "Pescado",
-     "Horno",
+     "Marisco",
+     "Cazuela",
      "Capricho"
     ],
-    "foto": "https://images.unsplash.com/photo-1794867884841-6bb1429fdb29?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8YmFrZWQlMjB0dXJib3QlMjBmaWxsZXR8ZW58MXwwfHx8MTc5NzIyNDMyMXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Inc inductgroup / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de rodaballo limpios y sin espinas (aprox. 500 g)",
-     "2 puerros medianos (solo la parte blanca, aprox. 200 g)",
-     "1 patata pequeña (aprox. 120 g)",
-     "400 ml de caldo de pescado suave o verduras",
-     "50 ml de nata ligera para cocinar",
-     "6 corazones de alcachofa cocidos en conserva (aprox. 180 g)",
-     "4 cucharadas (60 ml) de aceite de oliva virgen extra",
-     "1 ramita de perejil fresco picado (aprox. 5 g)",
-     "1 pizca de sal (aprox. 2 g)"
+     "6 calamares medianos limpios (aprox. 600 g)",
+     "150 g de champiñones frescos limpios",
+     "60 g de jamón serrano en taquitos muy pequeños",
+     "2 cebollas medianas (300 g)",
+     "1 diente de ajo",
+     "2 tomates maduros rallados (150 g)",
+     "350 ml de caldo de pescado bajo en sal",
+     "4 cucharadas de aceite de oliva virgen extra",
+     "1 pizca minúscula de sal"
     ],
     "pasos": [
      {
-      "icono": "lavar",
-      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava bien la parte blanca de los puerros bajo el grifo para quitar restos de tierra y pela la patata."
-     },
-     {
       "icono": "cortar",
-      "texto": "Corta los puerros en rodajas de un dedo de grosor y la patata pelada en dados pequeños de unos dos centímetros.",
+      "texto": "Separa las aletas y los tentáculos de los tubos de calamar limpios. Con un cuchillo afilado, pica las aletas y los tentáculos en trozos diminutos. Lava los champiñones, sécalos y córtalos también en cubitos muy pequeños.",
       "usa": [
-       "2 puerros medianos (solo la parte blanca, aprox. 200 g)",
-       "1 patata pequeña (aprox. 120 g)"
+       "6 calamares medianos limpios (aprox. 600 g)",
+       "150 g de champiñones frescos limpios"
       ]
      },
      {
-      "icono": "olla",
-      "texto": "En una olla mediana, añade 1 cucharada de aceite de oliva virgen extra y ponla a fuego suave. Incorpora el puerro y la patata, y póchalos (cocinar despacio sin que tomen color) durante 8 minutos.",
-      "usa": [
-       "1 cucharada (15 ml) de aceite de oliva virgen extra"
-      ],
-      "fuego": "suave",
-      "min": 8,
-      "consejo": "Remueve de vez en cuando con cuchara de madera para que no se pegue al fondo."
-     },
-     {
-      "icono": "olla",
-      "texto": "Vierte los 400 ml de caldo y media pizca de sal en la olla. Sube el fuego a medio y deja cocer tapado durante 15 minutos, hasta que pinches la patata y esté totalmente blanda.",
-      "usa": [
-       "400 ml de caldo de pescado suave o verduras",
-       "Media pizca de sal"
-      ],
-      "fuego": "medio",
-      "min": 15
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Añade los 50 ml de nata ligera a la olla y tritura todo con la batidora de mano hasta que quede una crema suave, brillante y sin trozos.",
-      "usa": [
-       "50 ml de nata ligera para cocinar"
-      ],
-      "min": 2,
-      "consejo": "Si la notas muy espesa para el gusto de la familia, puedes añadir un par de cucharadas más de caldo tibio."
-     },
-     {
       "icono": "sarten",
-      "texto": "Escurre bien los 6 corazones de alcachofa con papel de cocina y córtalos por la mitad o en cuartos. En una sartén con 1 cucharada de aceite a fuego medio, dóralos durante 5 minutos dándoles la vuelta a mitad de tiempo.",
+      "texto": "Pela y pica muy fino el diente de ajo. Pon una sartén a fuego medio con 1 cucharada de aceite de oliva, añade el ajo, los champiñones picados y las patitas y aletas de calamar, y rehoga durante 5 minutos hasta que pierdan el agua.",
       "usa": [
-       "6 corazones de alcachofa cocidos en conserva (aprox. 180 g)",
-       "1 cucharada (15 ml) de aceite de oliva virgen extra"
+       "1 diente de ajo",
+       "1 cucharada de aceite de oliva virgen extra"
       ],
       "fuego": "medio",
       "min": 5
      },
      {
-      "icono": "horno",
-      "texto": "Coloca los 3 lomos de rodaballo en una bandeja apta para horno con la piel hacia abajo. Riégalos con 1 cucharada de aceite de oliva y el resto de la pizca de sal, y hornea a 200 °C durante 11 minutos.",
+      "icono": "sarten",
+      "texto": "Añade a la sartén los taquitos de jamón, remueve durante 1 minuto a fuego suave para integrar los sabores y apaga el fuego. Deja templar unos minutos.",
       "usa": [
-       "3 lomos de rodaballo limpios y sin espinas (aprox. 500 g)",
-       "1 cucharada (15 ml) de aceite de oliva virgen extra",
-       "Media pizca de sal"
+       "60 g de jamón serrano en taquitos muy pequeños"
       ],
-      "min": 11,
-      "consejo": "Sabrás que el pescado está listo cuando la carne se vuelva completamente blanca opaca y las lascas se separen fácilmente."
+      "fuego": "suave",
+      "min": 1,
+      "consejo": "No pongas nada de sal al relleno: el jamón ya aporta todo el punto salino necesario."
+     },
+     {
+      "icono": "envolver",
+      "texto": "Rellena los tubos de calamar con una cucharilla usando la mezcla de setas y jamón, llenando solo hasta dos tercios (no los llenes del todo porque encogen al cocinarse). Cierra el extremo abierto de cada calamar atravesándolo con un palillo de madera como si fuera una aguja.",
+      "usa": [
+       "6 calamares medianos limpios (aprox. 600 g)"
+      ],
+      "consejo": "Cuenta los 6 palillos para asegurarte de retirar exactamente la misma cantidad al final."
+     },
+     {
+      "icono": "olla",
+      "texto": "En una cazuela u olla ancha, pon 1 cucharada de aceite de oliva a fuego medio-fuerte y dora los calamares rellenos durante 2 minutos por cada lado solo para sellarlos. Sácalos a un plato y resérvalos.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "medio",
+      "min": 4
+     },
+     {
+      "icono": "olla",
+      "texto": "Pela las 2 cebollas y córtalas en juliana (tiras finas). En la misma cazuela, añade 2 cucharadas de aceite y cocina la cebolla a fuego suave durante 15 minutos con una pizca minúscula de sal, removiendo de vez en cuando hasta que esté muy blanda, transparente y dorada.",
+      "usa": [
+       "2 cebollas medianas (300 g)",
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 pizca minúscula de sal"
+      ],
+      "fuego": "suave",
+      "min": 15,
+      "consejo": "Pochar la cebolla despacio es la clave para conseguir una salsa dulce y untuosa sin necesidad de harinas ni vinos."
+     },
+     {
+      "icono": "olla",
+      "texto": "Ralla los tomates, añádelos a la cebolla pochada y cocina a fuego medio durante 5 minutos para que se concentre el sofrito.",
+      "usa": [
+       "2 tomates maduros rallados (150 g)"
+      ],
+      "fuego": "medio",
+      "min": 5
+     },
+     {
+      "icono": "olla",
+      "texto": "Coloca los calamares rellenos dentro de la cazuela sobre el sofrito y vierte el caldo de pescado. Tapa la cazuela, baja el fuego a suave y deja guisar despacito durante 30 minutos.",
+      "usa": [
+       "350 ml de caldo de pescado bajo en sal"
+      ],
+      "fuego": "suave",
+      "min": 30,
+      "consejo": "Para saber si están listos, pínchalos con la punta de un cuchillo: debe entrar suavemente como en mantequilla."
      },
      {
       "icono": "mezclar",
-      "texto": "En un vasito pequeño, mezcla la última cucharada de aceite con el perejil fresco picado batiendo con una cuchara para hacer un aliño verde.",
-      "usa": [
-       "1 cucharada (15 ml) de aceite de oliva virgen extra",
-       "1 ramita de perejil fresco picado (aprox. 5 g)"
-      ]
+      "texto": "Pasa los calamares a un plato con cuidado. Vierte la salsa de cebolla y caldo en el vaso de la batidora y tritura durante 1 minuto hasta conseguir una textura fina, brillante y melosa. Vuelve a verter la salsa en la cazuela.",
+      "min": 2
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve en los platos una base de crema de puerros caliente, encima un lomo de rodaballo, las alcachofas doradas a los lados y unas gotas de aceite de perejil. Para el niño de 4 años, retira la piel del rodaballo, desmígalo repasando con los dedos que no tenga ninguna espina y déjale la crema al lado para que moje como si fuera una salsa."
+      "texto": "RETIRA ABSOLUTAMENTE TODOS LOS PALILLOS de los calamares (cuenta 6 palillos antes de servir). Para el adulto sirve los calamares bañados en salsa; para el niño de 4 años, corta un calamar en rodajas y trocitos muy menudos que mastique fácil, y sirve un poco de relleno y salsa en un lado del plato para que moje a su gusto.",
+      "consejo": "Revisa dos veces con las manos limpias que no quede ningún fragmento de palillo de madera."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@sofia_induct?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    }
   ]
  },
