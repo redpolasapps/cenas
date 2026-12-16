@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-16",
+ "hoy": {
+  "cole": { "platos": ["Arròs a la cassola amb verdures", "Abadejo a la llauna", "Enciam i pebrot vermell", "Fruita de temporada"] },
+  "consejo": "Al mediodía ha comido arroz con verduras y abadejo (pescado blanco y bastante hidrato): esta noche mejor huevo, legumbre o carne blanca, con mucha verdura y poco hidrato.",
+  "explicacion": "Hoy en el cole ya ha tomado arroz y pescado, así que las cenas van de huevo, legumbre y carne blanca, con mucha verdura y casi sin hidratos. Esta semana el menú del cole lleva, hasta hoy, un día de pescado, uno de legumbre y uno de huevo, y por eso hay una opción de lentejas y otra de huevo para ir sumando. La carne roja ya salió el lunes, así que hoy no la repetimos.",
+  "cenas": [
+   {
+    "id": "rollo-tortilla-horno-espinacas-queso-crema", "titulo": "Rollo de tortilla al horno con espinacas", "subtitulo": "Relleno de queso crema y zanahoria", "cocina": "Casera", "imagen": "tortilla",
+    "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 50, "proteina": 45, "hidratos": 5 },
+    "porque": "Huevo y verdura, sin más arroz: justo lo que falta después del pescado del mediodía.",
+    "truco": "Córtalo en rodajas para que vea la espiral y dile que son caracoles.",
+    "etiquetas": ["Huevo", "Horno", "Verdura escondida"],
+    "guia": "6 huevos batidos con espinacas cocidas, muy bien escurridas y picadas finas, en una bandeja de unos 30 x 25 cm con papel de horno, a 180 °C arriba y abajo unos 12 minutos, hasta que el huevo esté bien cuajado. Se unta con queso crema y zanahoria rallada fina, se enrolla en templado con ayuda del papel y se corta en rodajas. Ensalada de tomate en trocitos al lado.",
+    "busqueda_foto": "spinach omelette roll"
+   },
+   {
+    "id": "lentejas-bote-menestra-pavo-rapidas", "titulo": "Lentejas rápidas con menestra", "subtitulo": "Con taquitos de pavo, en 12 minutos", "cocina": "Española", "imagen": "garbanzos",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 12, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 50, "proteina": 30, "hidratos": 20 },
+    "porque": "Suma legumbre a la semana y está lista en un momento con cosas de la despensa.",
+    "truco": "Aplástale un poco las lentejas con el tenedor y ponle las verduras en trocitos muy pequeños.",
+    "etiquetas": ["Legumbre", "Sartén", "Súper rápida"],
+    "guia": "Un bote de 400 g de lentejas cocidas, enjuagadas y escurridas; menestra congelada en bolsa al microondas con un poco de agua y tapada hasta que esté tierna; todo salteado con 100 g de taquitos de pechuga de pavo cocida, 3 cucharadas de tomate frito y pimentón dulce. Como mucho 5 pasos y 12 minutos, sin sal añadida.",
+    "busqueda_foto": "lentils with vegetables"
+   },
+   {
+    "id": "champinones-rellenos-york-mozzarella-airfryer", "titulo": "Champiñones rellenos en air fryer", "subtitulo": "Con jamón cocido, pimiento y mozzarella", "cocina": "Mediterránea", "imagen": "generico",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 60, "proteina": 35, "hidratos": 5 },
+    "porque": "Una cena ligera de verdura y proteína, sin hidratos, para compensar el arroz del mediodía.",
+    "truco": "Que él rellene los champiñones con una cucharita; después, córtale los suyos en trocitos y deja que se templen.",
+    "etiquetas": ["Verdura", "Jamón cocido", "Air fryer"],
+    "guia": "12-15 champiñones grandes sin pie, rellenos con sus pies picados, pimiento rojo y cebolla picados muy finos (salteados 5 minutos), 150 g de jamón cocido picado y 125 g de mozzarella rallada. En la air fryer a 180 °C 10-12 minutos, en una sola capa y por tandas si hace falta, hasta que estén tiernos y el queso dorado. Con ensalada de lechuga cortada fina y tomate en trocitos.",
+    "busqueda_foto": "stuffed mushrooms cheese"
+   },
+   {
+    "id": "curry-suave-pavo-coco-coliflor", "titulo": "Curry muy suave de pavo y coco", "subtitulo": "Con coliflor y judías verdes", "cocina": "Asiática", "imagen": "generico",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+    "porque": "Carne blanca con mucha verdura en una salsa cremosa, sin arroz porque ya lo ha comido en el cole.",
+    "truco": "Sírvele la salsa aparte para mojar y el pavo en trocitos pequeños.",
+    "etiquetas": ["Carne blanca", "Olla"],
+    "guia": "400 g de pechuga de pavo en dados pequeños, coliflor en ramilletes pequeños y judías verdes planas en trocitos, guisados en 200 ml de leche de coco con cebolla pochada y 1 cucharadita rasa de curry suave que no pique (o cúrcuma con una pizca de comino). Nada de picante ni de frutos secos. La verdura, muy tierna, y el pavo bien hecho por dentro. Sin arroz.",
+    "busqueda_foto": "turkey coconut curry cauliflower"
+   },
+   {
+    "id": "berenjenas-parmesana-suave-tomate-mozzarella", "titulo": "Berenjenas a la parmesana", "subtitulo": "Sin freír, con tomate y mozzarella", "cocina": "Italiana", "imagen": "pizza",
+    "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 60, "proteina": 30, "hidratos": 10 },
+    "porque": "Verdura con sabor a pizza y proteína del queso, sin pasta ni más arroz.",
+    "truco": "Dile que es una pizza de capas y que él reparta la mozzarella por encima.",
+    "etiquetas": ["Verdura", "Queso", "Horno"],
+    "guia": "2 berenjenas peladas en rodajas de medio centímetro, hechas primero al microondas tapadas 8-10 minutos hasta que estén muy blandas, y secadas con papel. Capas en una fuente pequeña con tomate triturado cocinado 8 minutos con zanahoria rallada fina y orégano, 200 g de mozzarella y un poco de parmesano rallado. Horno a 200 °C arriba y abajo 15 minutos, hasta dorar. Dejar templar antes de servir al niño.",
+    "busqueda_foto": "eggplant parmesan"
+   },
+   {
+    "id": "pollo-relleno-castanas-pera-salsa-puerro", "titulo": "Rollo de pollo relleno de castañas y pera", "subtitulo": "Con salsa fina de puerro y zanahorias asadas", "cocina": "Mediterránea", "imagen": "pollo-horno",
+    "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 60, "dificultad": "Media", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+    "porque": "Un capricho de temporada con carne blanca, para una noche con ganas de cocinar y con aire de Navidad.",
+    "truco": "Para él, una rodaja sin hilo cortada en trocitos pequeños, con la salsa aparte y zanahoria asada muy blandita.",
+    "etiquetas": ["Pollo", "Horno", "Capricho"],
+    "guia": "2 pechugas de pollo grandes abiertas en libro y aplanadas, rellenas de cebolla pochada, 80 g de castañas ya cocidas desmenuzadas muy finas (sin trozos enteros) y media pera en daditos. Se enrollan y atan con hilo de cocina, se doran en sartén y se hornean a 180 °C arriba y abajo unos 25-30 minutos, hasta 74 °C en el centro o sin parte rosada, junto a bastones de zanahoria que ya llevan 15 minutos en el horno. Reposo de 5 minutos y quitar todo el hilo antes de cortar. Salsa triturada de puerro pochado, caldo de pollo y un chorrito de nata, sin alcohol.",
+    "busqueda_foto": "stuffed chicken roulade"
+   }
+  ]
+ },
+ "finde": null
+}
