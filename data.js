@@ -144,8 +144,8 @@ window.MENU_DATA = {
      "Sartén",
      "Súper rápida"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/35763746/pexels-photo-35763746.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "1 bote de lentejas cocidas (400 g)",
