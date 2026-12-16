@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T06:01:56+01:00",
+ "actualizado": "2026-12-16T05:53:56+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -21092,6 +21092,662 @@
    "usos": [
     {
      "fecha": "2026-12-15",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "rollo-tortilla-horno-espinacas-queso-crema",
+   "titulo": "Rollo de tortilla al horno con espinacas",
+   "subtitulo": "Relleno de queso crema y zanahoria",
+   "cocina": "Casera",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 45,
+    "hidratos": 5
+   },
+   "porque": "Huevo y verdura, sin más arroz: justo lo que falta después del pescado del mediodía.",
+   "truco": "Córtalo en rodajas para que vea la espiral y dile que son caracoles.",
+   "etiquetas": [
+    "Huevo",
+    "Horno",
+    "Verdura escondida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 huevos medianos",
+    "150 g de espinacas cocidas",
+    "1 pizca de sal (1 g)",
+    "1 cucharada de aceite de oliva (10 ml)",
+    "100 g de queso crema",
+    "1 zanahoria mediana (aprox. 80 g)",
+    "2 tomates medianos (aprox. 300 g)",
+    "1 cucharada de aceite de oliva virgen extra (10 ml)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Forra una bandeja de horno de unos 30 x 25 cm con papel vegetal y úntalo con 1 cucharada de aceite de oliva para que la tortilla no se pegue.",
+     "usa": [
+      "1 cucharada de aceite de oliva (10 ml)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Escurre muy bien las espinacas cocidas apretándolas con las manos o con un colador para quitarles todo el agua. Pícalas muy finitas sobre una tabla con un cuchillo.",
+     "usa": [
+      "150 g de espinacas cocidas"
+     ],
+     "consejo": "Cuanto más secas queden las espinacas, mejor cuajará y más firme quedará la tortilla."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la zanahoria y rállala con la parte fina del rallador para que quede suave y fácil de masticar para el peque.",
+     "usa": [
+      "1 zanahoria mediana (aprox. 80 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Casca los 6 huevos en un bol grande, añade una pizca suave de sal y bátelos con un tenedor o varilla. Agrega las espinacas picadas y remueve bien hasta que queden bien repartidas.",
+     "usa": [
+      "6 huevos medianos",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Vierte la mezcla de huevo y espinacas en la bandeja preparada, repartiéndola con cuidado para que quede una capa uniforme. Hornea a 180 °C durante 12 minutos.",
+     "min": 12,
+     "consejo": "Sabrás que está lista si al tocar el centro con un dedo se nota firme y seco, no líquido."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Saca la bandeja del horno y deja reposar la tortilla 3 minutos para no quemarte. Unta los 100 g de queso crema por toda la superficie y esparce por encima la zanahoria rallada.",
+     "usa": [
+      "100 g de queso crema"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "envolver",
+     "texto": "Estando todavía templada, enrolla la tortilla sobre sí misma por el lado más ancho, ayudándote levantando el papel de horno poco a poco para guiarla y apretar suavemente.",
+     "consejo": "Hacerlo en templado evita que la tortilla se rompa al curvarse."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lava los tomates y córtalos en daditos muy pequeños de tamaño seguro para el niño. Ponlos en un bol y alíñalos con 1 cucharada de aceite de oliva virgen extra.",
+     "usa": [
+      "2 tomates medianos (aprox. 300 g)",
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Corta el rollo en rodajas de unos 2 centímetros para que se vea la espiral. Sirve dos o tres rodajas por plato acompañadas de los trocitos de tomate, explicándole al peque que son divertidos 'caracoles'."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-16",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "lentejas-bote-menestra-pavo-rapidas",
+   "titulo": "Lentejas rápidas con menestra",
+   "subtitulo": "Con taquitos de pavo, en 12 minutos",
+   "cocina": "Española",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": true,
+   "tiempo": 12,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 30,
+    "hidratos": 20
+   },
+   "porque": "Suma legumbre a la semana y está lista en un momento con cosas de la despensa.",
+   "truco": "Aplástale un poco las lentejas con el tenedor y ponle las verduras en trocitos muy pequeños.",
+   "etiquetas": [
+    "Legumbre",
+    "Sartén",
+    "Súper rápida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 bote de lentejas cocidas (400 g)",
+    "250 g de menestra de verduras congelada",
+    "2 cucharadas de agua (30 ml)",
+    "1 cucharada de aceite de oliva virgen extra (15 ml)",
+    "100 g de pechuga de pavo cocida en taquitos",
+    "3 cucharadas de tomate frito (45 g)",
+    "1/2 cucharadita de pimentón dulce (2 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "micro",
+     "texto": "Coloca la menestra congelada en un bol hondo apto para microondas con 2 cucharadas de agua, tápalo con un plato y calienta a máxima potencia durante 5 minutos hasta que las verduras queden tiernas.",
+     "usa": [
+      "250 g de menestra de verduras congelada",
+      "2 cucharadas de agua (30 ml)"
+     ],
+     "min": 5,
+     "consejo": "Pincha un trozo de zanahoria con la punta del tenedor: debe entrar suave sin resistencia."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Vuelca el bote de lentejas en un colador y enjuágalas bajo el chorro de agua fría del grifo hasta que dejen de soltar espuma. Deja que escurran bien el exceso de agua.",
+     "usa": [
+      "1 bote de lentejas cocidas (400 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio con 1 cucharada de aceite de oliva virgen extra y saltea los taquitos de pechuga de pavo durante 2 minutos hasta que tomen un toque dorado.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (15 ml)",
+      "100 g de pechuga de pavo cocida en taquitos"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade a la sartén la menestra escurrida, las lentejas lavadas, las 3 cucharadas de tomate frito y la 1/2 cucharadita de pimentón dulce. Remueve suavemente con una cuchara a fuego medio durante 3 minutos para que se mezclen todos los sabores sin que se rompan las lentejas.",
+     "usa": [
+      "3 cucharadas de tomate frito (45 g)",
+      "1/2 cucharadita de pimentón dulce (2 g)"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte en los platos. Para el peque, aplasta un poquito las lentejas con el tenedor y corta las piezas de verdura más grandes en bocaditos minúsculos para que coma cómodo y seguro."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-16",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "champinones-rellenos-york-mozzarella-airfryer",
+   "titulo": "Champiñones rellenos en air fryer",
+   "subtitulo": "Con jamón cocido, pimiento y mozzarella",
+   "cocina": "Mediterránea",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 60,
+    "proteina": 35,
+    "hidratos": 5
+   },
+   "porque": "Una cena ligera de verdura y proteína, sin hidratos, para compensar el arroz del mediodía.",
+   "truco": "Que él rellene los champiñones con una cucharita; después, córtale los suyos en trocitos y deja que se templen.",
+   "etiquetas": [
+    "Verdura",
+    "Jamón cocido",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1640456604089-cc18763be2b5?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3R1ZmZlZCUyMG11c2hyb29tcyUyMGNoZWVzZXxlbnwxfDB8fHwxNzk3Mzk2NzYzfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Nick Nice / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "12 champiñones grandes (aprox. 450 g)",
+    "1/2 cebolla pequeña (aprox. 60 g)",
+    "1/2 pimiento rojo (aprox. 70 g)",
+    "1 cucharada de aceite de oliva virgen extra (15 ml)",
+    "150 g de jamón cocido picado",
+    "125 g de queso mozzarella rallado",
+    "1 cucharadita de aceite de oliva (5 ml)",
+    "100 g de lechuga",
+    "1 tomate mediano (aprox. 150 g)",
+    "1 cucharada de aceite de oliva virgen extra (15 ml) para la ensalada"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Limpia los champiñones pasándoles un papel de cocina húmedo para quitarles la tierra. Retira con los dedos el pie de cada champiñón moviéndolo hacia un lado y pícalos muy finos con un cuchillo; reserva los sombreros enteros.",
+     "usa": [
+      "12 champiñones grandes (aprox. 450 g)"
+     ],
+     "consejo": "No sumerjas los champiñones en agua porque la absorben como esponjas y luego sueltan mucho líquido."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica la media cebolla y el medio pimiento rojo en trocitos muy pequeños, de unos pocos milímetros.",
+     "usa": [
+      "1/2 cebolla pequeña (aprox. 60 g)",
+      "1/2 pimiento rojo (aprox. 70 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta 1 cucharada de aceite de oliva virgen extra en una sartén a fuego medio. Añade la cebolla, el pimiento y los pies de champiñón picados, y sofríelos durante 5 minutos removiendo hasta que estén tiernos y pochados.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (15 ml)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Aparta la sartén del fuego y echa en ella los 150 g de jamón cocido picado y la mitad de la mozzarella (unos 60 g). Mezcla bien con una cuchara para integrar el relleno.",
+     "usa": [
+      "150 g de jamón cocido picado",
+      "60 g de queso mozzarella rallado"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 180 °C durante 3 minutos. Pincela o rocía la base de la cesta con 1 cucharadita de aceite de oliva.",
+     "usa": [
+      "1 cucharadita de aceite de oliva (5 ml)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Rellena los sombreros de champiñón con la mezcla usando una cucharita pequeña y coloca encima de cada uno un montoncito con el resto del queso mozzarella (65 g).",
+     "usa": [
+      "65 g de queso mozzarella rallado"
+     ],
+     "consejo": "¡Aquí puede ayudarte el niño con la cuchara! Es una tarea muy divertida y segura para él."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca los champiñones en la cesta de la freidora de aire en una sola capa sin amontonar (haz dos tandas si tu cesta es pequeña). Cocina a 180 °C durante 10 a 12 minutos hasta que el champiñón esté tierno y el queso gratinado y fundido.",
+     "min": 11,
+     "consejo": "Para comprobar que están listos, clava un palillo en el lateral del champiñón: debe entrar con suavidad."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se cocinan, lava bien la lechuga y el tomate. Corta la lechuga en tiritas muy finas y el tomate en cubitos pequeños seguros para el peque. Alíñalos en un bol con 1 cucharada de aceite de oliva.",
+     "usa": [
+      "100 g de lechuga",
+      "1 tomate mediano (aprox. 150 g)",
+      "1 cucharada de aceite de oliva virgen extra (15 ml) para la ensalada"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve los champiñones calientes acompañados de la ensalada fresca. Para el plato del niño, córtale los champiñones en trozos pequeños y espera 2 minutos a que el queso pierda calor para evitar quemaduras."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@nicknice?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-16",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "curry-suave-pavo-coco-coliflor",
+   "titulo": "Curry muy suave de pavo y coco",
+   "subtitulo": "Con coliflor y judías verdes",
+   "cocina": "Asiática",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 40,
+    "hidratos": 5
+   },
+   "porque": "Carne blanca con mucha verdura en una salsa cremosa, sin arroz porque ya lo ha comido en el cole.",
+   "truco": "Sírvele la salsa aparte para mojar y el pavo en trocitos pequeños.",
+   "etiquetas": [
+    "Carne blanca",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de pechuga de pavo cortada en dados pequeños",
+    "150 g de coliflor en ramilletes pequeños",
+    "100 g de judías verdes planas limpias y troceadas",
+    "1 cebolla pequeña (100 g) picada fina",
+    "200 ml de leche de coco",
+    "1 cucharadita rasa de curry suave (sin picante)",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Lava la coliflor y las judías verdes bajo el grifo. Corta la coliflor en ramilletes pequeños del tamaño de un bocado y las judías verdes en trocitos de unos 2 centímetros.",
+     "usa": [
+      "150 g de coliflor en ramilletes pequeños",
+      "100 g de judías verdes planas limpias y troceadas"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla y pícala en trocitos muy pequeños. Si la pechuga de pavo no viene cortada, córtala con un cuchillo en dados pequeños de unos 2 centímetros.",
+     "usa": [
+      "1 cebolla pequeña (100 g) picada fina",
+      "400 g de pechuga de pavo cortada en dados pequeños"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon una cazuela u olla a fuego medio con el aceite de oliva. Añade la cebolla picada y pocha (cocina removiendo de vez en cuando hasta que quede transparente y blandita, sin quemarse) durante 5 minutos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 cebolla pequeña (100 g) picada fina"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Si ves que la cebolla coge color tostado demasiado rápido, baja un punto el fuego."
+    },
+    {
+     "icono": "olla",
+     "texto": "Incorpora los dados de pavo a la cazuela y remueve durante 3 minutos hasta que la carne cambie de color y se vea blanquecina por fuera.",
+     "usa": [
+      "400 g de pechuga de pavo cortada en dados pequeños"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Añade la coliflor, las judías verdes, la cucharadita rasa de curry suave y una pizca suave de sal. Remueve todo junto durante 1 minuto para que los sabores se mezclen bien.",
+     "usa": [
+      "150 g de coliflor en ramilletes pequeños",
+      "100 g de judías verdes planas limpias y troceadas",
+      "1 cucharadita rasa de curry suave (sin picante)",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 1,
+     "consejo": "Asegúrate de que el curry es una mezcla suave para niños que no contenga cayena ni pimienta picante."
+    },
+    {
+     "icono": "olla",
+     "texto": "Vierte la leche de coco sobre la cazuela, tapa con una tapadera y baja el fuego a suave. Deja cocinar a fuego lento durante 15 minutos.",
+     "usa": [
+      "200 ml de leche de coco"
+     ],
+     "fuego": "suave",
+     "min": 15,
+     "consejo": "Pincha la coliflor con un tenedor; sabrás que está lista si entra con total facilidad y la verdura está muy blanda."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los adultos, sirve en platos hondos con abundante salsa de coco. Para el niño de 4 años, sirve los dados de pavo cortados en trozos menudos junto a las verduras tiernas y pon un poco de salsa en un cuenco pequeño aparte para que moje si le apetece.",
+     "consejo": "Deja templar unos minutos el plato del niño antes de servirlo para evitar que se queme."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-16",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "berenjenas-parmesana-suave-tomate-mozzarella",
+   "titulo": "Berenjenas a la parmesana",
+   "subtitulo": "Sin freír, con tomate y mozzarella",
+   "cocina": "Italiana",
+   "imagen": "pizza",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 60,
+    "proteina": 30,
+    "hidratos": 10
+   },
+   "porque": "Verdura con sabor a pizza y proteína del queso, sin pasta ni más arroz.",
+   "truco": "Dile que es una pizza de capas y que él reparta la mozzarella por encima.",
+   "etiquetas": [
+    "Verdura",
+    "Queso",
+    "Horno"
+   ],
+   "foto": "https://images.unsplash.com/photo-1562785620-d85f43a50f83?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8ZWdncGxhbnQlMjBwYXJtZXNhbnxlbnwxfDB8fHwxNzk3Mzk2NzY0fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "jordi pujadas / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 berenjenas medianas (aprox. 500 g en total)",
+    "400 g de tomate triturado",
+    "1 zanahoria mediana (aprox. 80 g) pelada y rallada fina",
+    "200 g de queso mozzarella rallado",
+    "30 g de queso parmesano rallado",
+    "1 cucharada de aceite de oliva virgen extra",
+    "1/2 cucharadita de orégano seco",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que vaya calentándose. Pela las berenjenas por completo con un pelador de verduras y córtalas con un cuchillo en rodajas de medio centímetro de grosor.",
+     "usa": [
+      "2 berenjenas medianas (aprox. 500 g en total)"
+     ]
+    },
+    {
+     "icono": "micro",
+     "texto": "Coloca las rodajas de berenjena en un plato o fuente apta para microondas, tápalas con una tapa especial de microondas (o film apto) y cocínalas a máxima potencia durante 8 a 10 minutos hasta que queden completamente tiernas.",
+     "usa": [
+      "2 berenjenas medianas (aprox. 500 g en total)"
+     ],
+     "min": 9,
+     "consejo": "Al sacarlas del microondas ten cuidado con el vapor acumulado para no quemarte."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras tanto, pon una sartén a fuego medio con la cucharada de aceite de oliva. Añade la zanahoria rallada fina y cocina 2 minutos; después agrega el tomate triturado, el orégano seco y una pizca de sal, y deja hacer chup-chup suave durante 8 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 zanahoria mediana (aprox. 80 g) pelada y rallada fina",
+      "400 g de tomate triturado",
+      "1/2 cucharadita de orégano seco",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "La zanahoria rallada ayuda a quitarle la acidez natural al tomate sin necesidad de añadir azúcar."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Saca las berenjenas cocinadas del microondas y colócalas sobre varias hojas de papel de cocina. Presiona con suavidad con más papel por encima para retirar todo el exceso de agua que hayan soltado."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En una fuente pequeña apta para horno, pon dos cucharadas de la salsa de tomate en el fondo. Coloca encima una capa de rodajas de berenjena, cubre con un poco de salsa y reparte una parte de la mozzarella. Repite las capas terminando con tomate, toda la mozzarella restante y el parmesano espolvoreado.",
+     "usa": [
+      "200 g de queso mozzarella rallado",
+      "30 g de queso parmesano rallado"
+     ],
+     "consejo": "Pídele al niño que te ayude a poner la mozzarella por encima diciéndole que estáis montando una pizza de capas."
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la fuente en la rejilla central del horno y hornea a 200 °C (arriba y abajo) durante 15 minutos, hasta que el queso esté completamente fundido y con un bonito tono dorado.",
+     "min": 15
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca la fuente del horno y déjala reposar unos 5 a 10 minutos para que pierda el calor fuerte y se asiente. Corta en porciones con una paleta y sirve asegurándote de que la ración del peque esté templada.",
+     "min": 5,
+     "consejo": "Comprueba siempre la temperatura en el centro de la porción del niño antes de que empiece a comer."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@jordipbu?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-16",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pollo-relleno-castanas-pera-salsa-puerro",
+   "titulo": "Rollo de pollo relleno de castañas y pera",
+   "subtitulo": "Con salsa fina de puerro y zanahorias asadas",
+   "cocina": "Mediterránea",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 60,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Un capricho de temporada con carne blanca, para una noche con ganas de cocinar y con aire de Navidad.",
+   "truco": "Para él, una rodaja sin hilo cortada en trocitos pequeños, con la salsa aparte y zanahoria asada muy blandita.",
+   "etiquetas": [
+    "Pollo",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "https://images.unsplash.com/photo-1762631383447-ba79bc51d349?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3R1ZmZlZCUyMGNoaWNrZW4lMjByb3VsYWRlfGVufDF8MHx8fDE3OTczOTY3NjR8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "joe boshra / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 pechugas de pollo grandes (aprox. 500 g en total) abiertas en libro y aplanadas",
+    "80 g de castañas ya cocidas desmenuzadas muy finas",
+    "1/2 pera mediana (aprox. 70 g) pelada y en daditos muy pequeños",
+    "1 cebolla pequeña (100 g) picada fina",
+    "3 zanahorias medianas (aprox. 250 g) peladas y en bastones",
+    "1 puerro grande (150 g, solo la parte blanca) lavado y en rodajas",
+    "200 ml de caldo de pollo",
+    "50 ml de nata líquida para cocinar",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Pela las zanahorias, córtalas en bastones finos como patatas fritas, ponlas en una bandeja de horno con 1 cucharada de aceite y una pizca de sal, y mételas al horno durante 15 minutos.",
+     "usa": [
+      "3 zanahorias medianas (aprox. 250 g) peladas y en bastones",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "min": 15
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén con 1 cucharada de aceite a fuego suave, cocina la cebolla picada durante 5 minutos hasta que esté blandita. Añade los daditos de pera y las castañas desmenuzadas muy menudas (sin ningún trozo entero), remueve 2 minutos y retira del fuego.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 cebolla pequeña (100 g) picada fina",
+      "1/2 pera mediana (aprox. 70 g) pelada y en daditos muy pequeños",
+      "80 g de castañas ya cocidas desmenuzadas muy finas"
+     ],
+     "fuego": "suave",
+     "min": 7
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extiende las pechugas abiertas sobre una tabla limpia con una pizca de sal. Reparte la mezcla de castaña y pera en el centro de cada una, enrolla la carne con las manos apretando bien y átala firmemente con hilo de cocina para que no se abra.",
+     "usa": [
+      "2 pechugas de pollo grandes (aprox. 500 g en total) abiertas en libro y aplanadas"
+     ],
+     "consejo": "Da varias vueltas con el hilo a lo largo y ancho del rollo apretando como si fuera un paquete de regalo."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén con 1 cucharada de aceite a fuego medio, dora los dos rollos de pollo durante 4 minutos dándoles la vuelta para que cojan color dorado por todos los lados.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "horno",
+     "texto": "Pasa los rollos de pollo a la bandeja del horno donde ya se están asando las zanahorias. Hornea todo junto a 180 °C durante 25 minutos, hasta que el pollo esté completamente cocinado por dentro y no quede nada rosado.",
+     "min": 25,
+     "consejo": "Si tienes termómetro de cocina, el centro del pollo debe alcanzar los 74 °C."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras el pollo se hornea, prepara la salsa: en la sartén donde doraste el pollo a fuego suave, pocha las rodajas de puerro durante 5 minutos. Añade el caldo de pollo, deja cocer 5 minutos más, vierte la nata, retira del fuego y tritura todo con la batidora hasta lograr una crema muy suave.",
+     "usa": [
+      "1 puerro grande (150 g, solo la parte blanca) lavado y en rodajas",
+      "200 ml de caldo de pollo",
+      "50 ml de nata líquida para cocinar"
+     ],
+     "fuego": "suave",
+     "min": 10
+    },
+    {
+     "icono": "cortar",
+     "texto": "Saca el pollo del horno y déjalo reposar 5 minutos sobre una tabla. Con unas tijeras de cocina, corta y retira absolutamente todo el hilo de cocina con mucho cuidado, comprobando que no quede ningún cabo.",
+     "min": 5,
+     "consejo": "Revisa bien las puntas del rollo para asegurarte de que no quede ningún pedazo de hilo enganchado a la carne."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Corta los rollos en rodajas. Para los adultos, sírvelas bañadas con la salsa de puerro y acompañadas de los bastones de zanahoria asada. Para el niño de 4 años, corta su rodaja en dados pequeñitos, acompaña con la zanahoria bien blanda y ponle la salsa al lado en un cuenco pequeño."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@joestudios?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-16",
      "dia": "Entre semana",
      "momento": "Cena"
     }
