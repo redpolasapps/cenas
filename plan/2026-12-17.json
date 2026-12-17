@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-17",
+ "hoy": {
+  "cole": { "platos": ["Escudella amb fideu integral", "Hamburguesa de gall dindi amb ceba caramel·litzada", "Fruita de temporada"] },
+  "consejo": "Al mediodía ha comido escudella con fideos y hamburguesa de pavo (carne blanca e hidrato): esta noche mejor pescado, huevo o legumbre, con bastante verdura.",
+  "explicacion": "Hoy en el cole ha comido sopa con fideos y hamburguesa de pavo, con poca verdura, así que todas las cenas llevan una buena ración. En el menú del cole de esta semana hay un día de pescado, uno de legumbre y uno de huevo, y mañana no toca ninguno de los tres. Por eso hoy proponemos merluza, bacalao, tortilla y alubias para ir completando la semana.",
+  "cenas": [
+   {
+    "id": "merluza-salsa-tomate-calabacin-cazuela", "titulo": "Merluza en salsa de tomate y calabacín", "subtitulo": "Todo en una sola cazuela", "cocina": "Mediterránea", "imagen": "pescado",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+    "porque": "Suma pescado a la semana y añade la verdura que ha faltado al mediodía.",
+    "truco": "Tritura su parte de la salsa y sírvele la merluza desmigada, revisada para que no quede ninguna espina.",
+    "etiquetas": ["Pescado", "Cazuela"],
+    "guia": "500 g de lomos de merluza sin piel ni espinas, cocinados tapados a fuego suave unos 6-8 minutos sobre una salsa de cebolla, 2 calabacines en daditos y 400 g de tomate triturado, hecha antes unos 15 minutos. El pescado tiene que quedar opaco y separarse en lascas. Poca sal, sin vino, sin picante y sin patata ni pan.",
+    "busqueda_foto": "fish fillet tomato sauce"
+   },
+   {
+    "id": "tortilla-guisantes-puerro-queso", "titulo": "Tortilla de guisantes y puerro", "subtitulo": "Con queso suave y bastoncitos de zanahoria cocida", "cocina": "Española", "imagen": "tortilla",
+    "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 50, "proteina": 45, "hidratos": 5 },
+    "porque": "Huevo y verdura en un formato conocido, sin repetir la carne del mediodía.",
+    "truco": "Córtala en cubitos y que busque él los guisantes escondidos.",
+    "etiquetas": ["Huevo", "Sartén"],
+    "guia": "6 huevos, 1 puerro muy picado y cocinado a fuego suave hasta que esté blandito, 200 g de guisantes congelados cocidos hasta que estén tiernos y ligeramente chafados, y 50 g de queso suave rallado. Tortilla redonda en sartén antiadherente, bien cuajada por dentro. Al lado, 3 zanahorias en bastoncitos cocidas hasta que se chafen con el tenedor. Sin patata.",
+    "busqueda_foto": "pea omelette"
+   },
+   {
+    "id": "bolitas-alubias-blancas-calabacin-airfryer", "titulo": "Bolitas de alubias y calabacín", "subtitulo": "En air fryer, con salsa de tomate para mojar", "cocina": "Casera", "imagen": "generico",
+    "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 25, "hidratos": 30 },
+    "porque": "Una forma fácil de sumar legumbre a la semana, con la verdura escondida.",
+    "truco": "Que forme él las bolitas con las manos mojadas y luego las moje en el tomate.",
+    "etiquetas": ["Legumbre", "Air fryer", "Verdura escondida"],
+    "guia": "400 g de alubias blancas cocidas de bote, enjuagadas, bien secas y chafadas con tenedor; 1 calabacín rallado y muy escurrido; 1 huevo, 50 g de queso rallado y unos 60 g de pan rallado. Formar bolitas, aplastarlas un poco, untarlas con una cucharada de aceite y hacerlas en la air fryer precalentada a 190 °C unos 12-14 minutos, dándoles la vuelta a la mitad, en una sola capa, hasta que estén doradas y cuajadas por dentro. Servir con salsa de tomate templada y ensalada de pepino y tomate en trocitos pequeños.",
+    "busqueda_foto": "baked vegetable balls"
+   },
+   {
+    "id": "pollo-chilindron-suave-pimientos", "titulo": "Pollo al chilindrón suave", "subtitulo": "Con pimiento rojo, cebolla y tomate", "cocina": "Española", "imagen": "generico",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+    "porque": "Si apetece algo de cuchara y tenedor, es carne magra con mucha verdura y casi sin hidratos.",
+    "truco": "Corta su pollo en trocitos muy pequeños y tritúrale la salsa si no quiere ver el pimiento.",
+    "etiquetas": ["Pollo", "Olla"],
+    "guia": "450 g de contramuslos de pollo deshuesados y sin piel, en dados, dorados en una cazuela y terminados con 1 cebolla, 2 pimientos rojos en tiras finas, 50 g de jamón cocido en taquitos y 300 g de tomate triturado, unos 20 minutos a fuego suave, hasta que el pollo no esté rosado por dentro y el pimiento quede blando. Pimentón dulce, nada de picante, sin vino y poca sal.",
+    "busqueda_foto": "chicken pepper stew"
+   },
+   {
+    "id": "coliflor-gratinada-bechamel-ligera-queso", "titulo": "Coliflor gratinada con bechamel ligera", "subtitulo": "Crujiente de queso por encima", "cocina": "Casera", "imagen": "generico",
+    "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 60, "proteina": 25, "hidratos": 15 },
+    "porque": "La verdura es la protagonista, justo lo que menos ha comido al mediodía.",
+    "truco": "Hazle su propia cazuelita y que ponga él el queso por encima.",
+    "etiquetas": ["Verdura", "Queso", "Horno"],
+    "guia": "1 coliflor de unos 800 g en ramilletes pequeños, cocida 8-10 minutos hasta que esté tierna y muy bien escurrida. Bechamel ligera con 25 g de mantequilla, 25 g de harina y 400 ml de leche, sin grumos y con una pizca de nuez moscada. Cubrir con 100 g de queso rallado y gratinar en el horno a 220 °C unos 8-10 minutos, hasta dorar. Dejar templar antes de servir al niño.",
+    "busqueda_foto": "cauliflower gratin"
+   },
+   {
+    "id": "piquillos-rellenos-bacalao-gambas-salsa", "titulo": "Piquillos rellenos de bacalao y gambas", "subtitulo": "Con salsa cremosa de piquillo", "cocina": "Española", "imagen": "pescado",
+    "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+    "porque": "Un capricho de pescado y marisco que también ayuda a completar la semana.",
+    "truco": "Guárdale un poco de relleno sin pimiento, en forma de croqueta blandita, y ponle la salsa aparte.",
+    "etiquetas": ["Pescado", "Marisco", "Horno", "Capricho"],
+    "guia": "12 pimientos del piquillo enteros de bote (9 para rellenar y 3 para la salsa), 300 g de bacalao desalado sin piel ni espinas, desmigado y bien revisado, y 120 g de gambas peladas en trocitos. Relleno: cebolla cocinada a fuego suave, bacalao y gambas hechos del todo, y bechamel espesa de 30 g de mantequilla, 30 g de harina y 300 ml de leche; dejar enfriar antes de rellenar. Salsa: 3 piquillos triturados con cebolla cocinada y 100 ml de nata para cocinar, calentada 5 minutos. Hornear a 180 °C unos 10 minutos. Sin picante y sin añadir sal, porque el bacalao ya lleva. Ensalada verde al lado.",
+    "busqueda_foto": "stuffed red peppers"
+   }
+  ]
+ },
+ "finde": null
+}
