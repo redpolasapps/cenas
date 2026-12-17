@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:53:56+01:00",
+ "actualizado": "2026-12-17T05:53:31+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -21748,6 +21748,681 @@
    "usos": [
     {
      "fecha": "2026-12-16",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "merluza-salsa-tomate-calabacin-cazuela",
+   "titulo": "Merluza en salsa de tomate y calabacín",
+   "subtitulo": "Todo en una sola cazuela",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 40,
+    "hidratos": 5
+   },
+   "porque": "Suma pescado a la semana y añade la verdura que ha faltado al mediodía.",
+   "truco": "Tritura su parte de la salsa y sírvele la merluza desmigada, revisada para que no quede ninguna espina.",
+   "etiquetas": [
+    "Pescado",
+    "Cazuela"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de lomos de merluza sin piel ni espinas",
+    "1 cebolla mediana (150 g)",
+    "2 calabacines medianos (400 g)",
+    "400 g de tomate natural triturado",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pelar la cebolla y picarla en trocitos muy pequeños (brunoise). Lavar los calabacines, despuntar los extremos y cortarlos en daditos pequeños de medio centímetro, dejando la piel bien lavada.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "2 calabacines medianos (400 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una cazuela ancha y baja, calentar las 2 cucharadas de aceite de oliva virgen extra a fuego medio. Añadir la cebolla picada con una pizca de sal y pochar (cocinar a fuego suave removiendo a menudo) hasta que esté tierna y transparente, sin que tome color tostado.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "suave",
+     "min": 5,
+     "consejo": "Si la cebolla empieza a dorarse por las esquinas, baja el fuego al mínimo y añade una cucharadita de agua."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorporar los daditos de calabacín a la cazuela y mezclar bien con la cebolla. Rehogar a fuego medio durante 4 minutos para que empiece a perder firmeza.",
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Verter los 400 g de tomate natural triturado sobre las verduras. Remover bien todo el conjunto, tapar la cazuela y dejar cocer a fuego suave durante 10 minutos para que el tomate reduzca y espese ligeramente.",
+     "usa": [
+      "400 g de tomate natural triturado"
+     ],
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Cocina con la tapa puesta pero ligeramente ladeada para evitar que el tomate salpique la cocina mientras espesa."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Revisar los 500 g de lomos de merluza pasando con cuidado los dedos por la superficie para comprobar que no queda ninguna espina. Cortar cada lomo en porciones medianas y cómodas de servir.",
+     "usa": [
+      "500 g de lomos de merluza sin piel ni espinas"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Colocar las porciones de merluza dentro de la cazuela sobre la cama de salsa caliente. Tapar por completo y cocinar a fuego suave durante 7 minutos sin remover para no romper el pescado.",
+     "fuego": "suave",
+     "min": 7,
+     "consejo": "Sabrás que la merluza está en su punto cuando su carne pase de translúcida a blanco opaco y al presionar suavemente con un tenedor se separe fácilmente en lascas."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir en platos hondos los lomos de merluza acompañados de abundante salsa de verduras. Para el niño de 4 años, triturar su ración de salsa con la batidora para que quede finísima y desmigar su porción de pescado comprobando una vez más que no haya espinas."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-17",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tortilla-guisantes-puerro-queso",
+   "titulo": "Tortilla de guisantes y puerro",
+   "subtitulo": "Con queso suave y bastoncitos de zanahoria cocida",
+   "cocina": "Española",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 45,
+    "hidratos": 5
+   },
+   "porque": "Huevo y verdura en un formato conocido, sin repetir la carne del mediodía.",
+   "truco": "Córtala en cubitos y que busque él los guisantes escondidos.",
+   "etiquetas": [
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 huevos medianos",
+    "1 puerro grande (120 g, solo la parte blanca)",
+    "200 g de guisantes congelados",
+    "50 g de queso suave rallado",
+    "3 zanahorias medianas (250 g)",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "500 ml de agua",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pelar las zanahorias y cortarlas en bastoncitos de unos 5 cm de largo y 1 cm de grosor. Limpiar el puerro retirando las capas exteriores y la parte verde oscura, lavarlo bien bajo el grifo para eliminar la tierra y picarlo muy fino.",
+     "usa": [
+      "3 zanahorias medianas (250 g)",
+      "1 puerro grande (120 g, solo la parte blanca)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Poner los 500 ml de agua a calentar en una olla pequeña a fuego fuerte hasta que hierva. Añadir los bastoncitos de zanahoria y los 200 g de guisantes congelados, bajando a fuego medio y cociendo durante 8 minutos.",
+     "usa": [
+      "500 ml de agua",
+      "200 g de guisantes congelados"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "Comprueba que las zanahorias están listas pinchándolas con un tenedor; deben chafarse sin ofrecer resistencia."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras cuecen las verduras, calentar 1 cucharada de aceite de oliva virgen extra en una sartén antiadherente de unos 20-22 cm a fuego suave. Añadir el puerro picado y pocharlo despacio hasta que quede muy blandito y translúcido.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ],
+     "fuego": "suave",
+     "min": 6
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Escurrir el agua de la olla y separar los bastoncitos de zanahoria en un plato aparte. En un cuenco, chafar ligeramente los guisantes cocidos con la ayuda de un tenedor para aplastarlos un poco y añadirlos a la sartén con el puerro pochado, mezclando todo durante 1 minuto a fuego suave.",
+     "fuego": "suave",
+     "min": 1
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, cascar y batir los 6 huevos con una pizca de sal. Agregar los 50 g de queso rallado y el salteado tibio de puerro y guisantes, mezclando con una cuchara para integrar todo.",
+     "usa": [
+      "6 huevos medianos",
+      "50 g de queso suave rallado",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calentar la otra cucharada de aceite en la misma sartén a fuego medio. Verter la mezcla de huevos y mover la sartén en vaivén suave los primeros 30 segundos; después bajar a fuego suave y dejar cuajar la base durante 4 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ],
+     "fuego": "suave",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Colocar un plato llano más grande que la sartén sobre ella, dar la vuelta con un movimiento firme y deslizar con cuidado la tortilla de nuevo a la sartén. Cocinar a fuego suave otros 3 minutos metiendo los bordes con una espátula de silicona para que quede bien redonda y completamente cuajada por dentro.",
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Para garantizar la seguridad alimentaria de los peques, la tortilla debe quedar cuajada en su totalidad y sin huevo crudo líquido en el centro."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Pasar la tortilla a una tabla o plato llano y colocar los bastoncitos de zanahoria tiernos al lado. Para el niño de 4 años, cortar su porción de tortilla en pequeños cubitos del tamaño de un bocado para que pueda comerlos cómodamente mientras busca los guisantes escondidos."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-17",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bolitas-alubias-blancas-calabacin-airfryer",
+   "titulo": "Bolitas de alubias y calabacín",
+   "subtitulo": "En air fryer, con salsa de tomate para mojar",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 25,
+    "hidratos": 30
+   },
+   "porque": "Una forma fácil de sumar legumbre a la semana, con la verdura escondida.",
+   "truco": "Que forme él las bolitas con las manos mojadas y luego las moje en el tomate.",
+   "etiquetas": [
+    "Legumbre",
+    "Air fryer",
+    "Verdura escondida"
+   ],
+   "foto": "https://images.unsplash.com/photo-1611515857351-7dbdfd08e1a1?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8YmFrZWQlMjB2ZWdldGFibGUlMjBiYWxsc3xlbnwxfDB8fHwxNzk3NDgzMTY5fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "gamze türker / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de alubias blancas cocidas en conserva",
+    "1 calabacín mediano (200 g)",
+    "1 huevo mediano",
+    "50 g de queso suave rallado",
+    "60 g de pan rallado",
+    "1 cucharada de aceite de oliva virgen extra (10 ml)",
+    "150 g de salsa de tomate",
+    "1 tomate mediano (150 g)",
+    "1 pepino pequeño (100 g)",
+    "1 cucharadita de aceite de oliva virgen extra (5 ml)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "airfryer",
+     "texto": "Lavar el calabacín y rallarlo por la parte fina de un rallador. Colocarlo en el centro de un paño de cocina limpio, envolverlo y apretar con fuerza con las manos sobre el fregadero para escurrir todo su jugo. Precalentar la freidora de aire a 190 °C durante 3 minutos.",
+     "usa": [
+      "1 calabacín mediano (200 g)"
+     ],
+     "min": 3,
+     "consejo": "Escurrir a fondo el agua del calabacín es el secreto para que las bolitas mantengan su forma y no queden aguadas por dentro."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Verter las alubias cocidas en un colador, enjuagarlas con agua fría para quitar el líquido de conserva y secarlas muy bien con papel de cocina. Pasarlas a un bol grande y aplastarlas a conciencia con un tenedor hasta formar una pasta espesa.",
+     "usa": [
+      "400 g de alubias blancas cocidas en conserva"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Añadir al bol de las alubias el calabacín bien seco, 1 huevo batido, 50 g de queso suave rallado, 60 g de pan rallado y una pizca de sal. Amasar con las manos o con un tenedor hasta obtener una masa uniforme y fácil de moldear.",
+     "usa": [
+      "1 huevo mediano",
+      "50 g de queso suave rallado",
+      "60 g de pan rallado",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Humedecerse ligeramente las manos y formar bolitas del tamaño de una nuez con toda la masa, aplastándolas suavemente entre las palmas para que queden con forma de pequeñas hamburguesitas planas. Pincelar la superficie de cada una con la cucharada de aceite de oliva.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ],
+     "consejo": "Involucra al niño en este paso con las manos mojadas para que le resulte divertido moldear las bolitas sin que se le peguen."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Disponer las bolitas en la cesta de la freidora de aire en una sola capa sin montarlas unas sobre otras, dejando espacio libre para que el aire circule bien. Cocinar a 190 °C durante 6 minutos.",
+     "min": 6
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abrir la freidora de aire y voltear cada bolita con cuidado usando unas pinzas de cocina para no romperlas. Continuar cocinando a 190 °C durante 7 minutos más hasta que la superficie esté dorada y crujiente.",
+     "min": 7,
+     "consejo": "Estarán listas cuando adquieran un color tostado uniforme y se sientan firmes al tacto."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar el tomate y pelar el pepino; cortarlos ambos en daditos diminutos (de menos de 1 cm, seguros para niños pequeños) y aliñarlos en un cuenco con una cucharadita de aceite de oliva virgen extra. Calentar los 150 g de salsa de tomate en el microondas durante 30 segundos para que quede templada.",
+     "usa": [
+      "1 tomate mediano (150 g)",
+      "1 pepino pequeño (100 g)",
+      "1 cucharadita de aceite de oliva virgen extra (5 ml)",
+      "150 g de salsa de tomate"
+     ],
+     "min": 1
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Emplatar las bolitas crujientes en una bandeja junto a la ensaladita de tomate y pepino bien picada. Colocar la salsa de tomate templada en un cuenco pequeño para que el peque pueda mojar sus bolitas directamente antes de cada bocado."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@gamzeturkerrr?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-17",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pollo-chilindron-suave-pimientos",
+   "titulo": "Pollo al chilindrón suave",
+   "subtitulo": "Con pimiento rojo, cebolla y tomate",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 40,
+    "hidratos": 5
+   },
+   "porque": "Si apetece algo de cuchara y tenedor, es carne magra con mucha verdura y casi sin hidratos.",
+   "truco": "Corta su pollo en trocitos muy pequeños y tritúrale la salsa si no quiere ver el pimiento.",
+   "etiquetas": [
+    "Pollo",
+    "Olla"
+   ],
+   "foto": "https://images.unsplash.com/photo-1612547945552-8782fa60a8e8?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8Y2hpY2tlbiUyMHBlcHBlciUyMHN0ZXd8ZW58MXwwfHx8MTc5NzQ4MzE2OXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "logan jeffrey / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de contramuslos de pollo deshuesados y sin piel",
+    "1 cebolla mediana (150 g)",
+    "2 pimientos rojos medianos (300 g)",
+    "50 g de jamón cocido en taquitos",
+    "300 g de tomate triturado",
+    "1 cucharadita de pimentón dulce (5 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca pequeña de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla y córtala en trocitos muy pequeños. Lava los pimientos rojos, quítales el tallo y las semillas blancas de dentro, y córtalos en tiras finas.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "2 pimientos rojos medianos (300 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta los contramuslos de pollo en dados de unos 2 o 3 centímetros. Pasa los dedos por la carne para comprobar que no quede ningún resto de hueso o cartílago.",
+     "usa": [
+      "450 g de contramuslos de pollo deshuesados y sin piel"
+     ],
+     "consejo": "Los contramuslos quedan mucho más jugosos y tiernos para los niños que la pechuga."
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon una cazuela ancha a fuego medio con 2 cucharadas de aceite de oliva. Cuando esté caliente, echa el pollo y dóralo durante 4 o 5 minutos removiendo de vez en cuando, hasta que cambie de color por fuera.",
+     "usa": [
+      "450 g de contramuslos de pollo deshuesados y sin piel",
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "olla",
+     "texto": "Añade a la cazuela la cebolla picada y las tiras de pimiento rojo. Remueve bien y cocina a fuego medio durante 5 minutos para que la verdura empiece a ablandarse.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "2 pimientos rojos medianos (300 g)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Incorpora los taquitos de jamón cocido, la pizca de sal y la cucharadita de pimentón dulce. Remueve todo junto inmediatamente durante 30 segundos para que el pimentón no se queme.",
+     "usa": [
+      "50 g de jamón cocido en taquitos",
+      "1 cucharadita de pimentón dulce (5 g)",
+      "1 pizca pequeña de sal (1 g)"
+     ],
+     "fuego": "suave",
+     "min": 1,
+     "consejo": "Si el pimentón se tuesta demasiado puede amargar, por eso hay que echar el tomate enseguida."
+    },
+    {
+     "icono": "olla",
+     "texto": "Vierte el tomate triturado y mezcla con una cuchara de madera. Tapa la cazuela, baja el fuego a suave y deja cocinar durante 20 minutos.",
+     "usa": [
+      "300 g de tomate triturado"
+     ],
+     "fuego": "suave",
+     "min": 20,
+     "consejo": "Sabrás que está listo cuando el pimiento esté totalmente tierno y al cortar un trozo de pollo veas que está blanco por dentro, nada rosado."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en los platos. Para el niño de 4 años, corta sus trocitos de pollo bien pequeñitos y, si rechaza las tiras de pimiento, separa su ración de salsa con verduras y pásala por la batidora hasta dejarla fina y sin tropezones."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@foodjetsexpress?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-17",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "coliflor-gratinada-bechamel-ligera-queso",
+   "titulo": "Coliflor gratinada con bechamel ligera",
+   "subtitulo": "Crujiente de queso por encima",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 60,
+    "proteina": 25,
+    "hidratos": 15
+   },
+   "porque": "La verdura es la protagonista, justo lo que menos ha comido al mediodía.",
+   "truco": "Hazle su propia cazuelita y que ponga él el queso por encima.",
+   "etiquetas": [
+    "Verdura",
+    "Queso",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 coliflor mediana (800 g)",
+    "25 g de mantequilla",
+    "25 g de harina de trigo",
+    "400 ml de leche entera",
+    "1 pizca de nuez moscada",
+    "1 pizca de sal (1 g)",
+    "100 g de queso rallado suave",
+    "1 litro de agua (para cocer)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Retira las hojas verdes y el tronco grueso de la coliflor. Separa el resto en ramilletes pequeños, del tamaño de una nuez, y lávalos bajo el grifo de agua fría.",
+     "usa": [
+      "1 coliflor mediana (800 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon a calentar 1 litro de agua en una olla grande a fuego fuerte. Mientras tanto, enciende el horno a 220 °C con calor arriba y abajo (o función gratinar).",
+     "usa": [
+      "1 litro de agua (para cocer)"
+     ],
+     "fuego": "fuerte"
+    },
+    {
+     "icono": "olla",
+     "texto": "Cuando el agua rompa a hervir, añade la coliflor y cuécela a fuego medio durante 8 a 10 minutos. Vuélcala en un escurridor y déjala escurrir muy bien para que no agüe la salsa.",
+     "usa": [
+      "1 coliflor mediana (800 g)"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Pincha un ramillete con la punta de un cuchillo: debe entrar suavemente sin deshacer la coliflor."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén o cazo a fuego suave, derrite la mantequilla. Añade la harina de trigo y remueve con una varilla o cuchara durante 1 minuto para que se cocine y pierda el sabor a crudo.",
+     "usa": [
+      "25 g de mantequilla",
+      "25 g de harina de trigo"
+     ],
+     "fuego": "suave",
+     "min": 1
+    },
+    {
+     "icono": "sarten",
+     "texto": "Vierte la leche poco a poco (en un chorrito constante) sin dejar de remover con las varillas para evitar grumos. Añade la nuez moscada y una pizca de sal, y cocina a fuego medio 4 o 5 minutos hasta que espese ligeramente.",
+     "usa": [
+      "400 ml de leche entera",
+      "1 pizca de nuez moscada",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Si te sale algún grumo, retira del fuego y pasa la batidora de mano unos segundos; quedará totalmente lisa."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Reparte la coliflor bien escurrida en una fuente apta para horno y separa una pequeña porción en una cazuelita individual para el niño. Cubre ambas con la bechamel y pide al peque que te ayude espolvoreando el queso rallado por encima.",
+     "usa": [
+      "100 g de queso rallado suave"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la fuente y la cazuelita en la parte media-alta del horno precalentado a 220 °C durante 8 a 10 minutos, hasta que el queso se haya fundido y tenga manchas doraditas.",
+     "min": 10
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca del horno y deja templar unos 5 minutos en la mesa antes de comer, asegurándote de que la cazuelita del peque no queme antes de darle el primer bocado."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-17",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "piquillos-rellenos-bacalao-gambas-salsa",
+   "titulo": "Piquillos rellenos de bacalao y gambas",
+   "subtitulo": "Con salsa cremosa de piquillo",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 50,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Un capricho de pescado y marisco que también ayuda a completar la semana.",
+   "truco": "Guárdale un poco de relleno sin pimiento, en forma de croqueta blandita, y ponle la salsa aparte.",
+   "etiquetas": [
+    "Pescado",
+    "Marisco",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "12 pimientos del piquillo enteros en conserva",
+    "300 g de bacalao desalado sin piel ni espinas",
+    "120 g de gambas peladas",
+    "1 cebolla mediana (150 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "30 g de mantequilla",
+    "30 g de harina de trigo",
+    "300 ml de leche entera",
+    "100 ml de nata para cocinar",
+    "1 pizca de nuez moscada",
+    "100 g de hojas verdes de ensalada (lechuga, canónigos)",
+    "1 cucharada de aceite de oliva para la ensalada (15 ml)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela y pica la cebolla muy finita. Pasa los dedos con mucho cuidado por el bacalao para revisar que no quede ni una espina y desmígalo en trozos pequeños. Pica también las gambas peladas en dados pequeños.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "300 g de bacalao desalado sin piel ni espinas",
+      "120 g de gambas peladas"
+     ],
+     "consejo": "Revisa a conciencia el pescado al tacto: la seguridad del peque frente a las espinas es primordial."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta 2 cucharadas de aceite de oliva en una sartén a fuego suave y añade la cebolla picada. Pocha (cocina lentamente hasta que quede transparente y blandita) durante unos 8 minutos. Saca 2 cucharadas soperas de esta cebolla y resérvalas en un cuenco.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+     ],
+     "fuego": "suave",
+     "min": 8
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade a la sartén el bacalao desmigado y las gambas picadas junto con el resto de la cebolla. Cocina a fuego medio durante 3 minutos hasta que las gambas se vuelvan rosadas y el pescado esté totalmente hecho.",
+     "usa": [
+      "300 g de bacalao desalado sin piel ni espinas",
+      "120 g de gambas peladas"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade la mantequilla a la sartén hasta que se funda. Agrega la harina y remueve 1 minuto a fuego suave. Vierte la leche poco a poco y la nuez moscada sin dejar de remover durante 4 minutos, hasta lograr una bechamel espesa que se despegue del fondo. No añadas sal, el bacalao ya aporta la necesaria.",
+     "usa": [
+      "30 g de mantequilla",
+      "30 g de harina de trigo",
+      "300 ml de leche entera",
+      "1 pizca de nuez moscada"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasa el relleno a un plato para que se enfríe y sea fácil de manejar. Separa 2 cucharadas colmadas de este relleno en un platito aparte para el niño y déjalo templar.",
+     "min": 10
+    },
+    {
+     "icono": "olla",
+     "texto": "Prepara la salsa: pon en el vaso de la batidora 3 pimientos del piquillo, las 2 cucharadas de cebolla pochada reservadas y los 100 ml de nata. Tritura hasta que quede suave, pasa a un cazo y calienta a fuego suave durante 5 minutos.",
+     "usa": [
+      "12 pimientos del piquillo enteros en conserva",
+      "100 ml de nata para cocinar"
+     ],
+     "fuego": "suave",
+     "min": 5
+    },
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 180 °C (calor arriba y abajo). Con una cucharilla, rellena con cuidado los 9 pimientos del piquillo restantes con la masa ya templada y colócalos en una fuente de horno. Hornéalos a 180 °C durante 10 minutos.",
+     "usa": [
+      "12 pimientos del piquillo enteros en conserva"
+     ],
+     "min": 10
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve 3 pimientos por plato para los adultos con la salsa cremosa por encima y acompaña con las hojas verdes aliñadas con aceite. Para el peque, dale forma de croqueta suave a su relleno tibio (sin pimiento) y ponle un poquito de salsa al lado para que moje.",
+     "usa": [
+      "100 g de hojas verdes de ensalada (lechuga, canónigos)",
+      "1 cucharada de aceite de oliva para la ensalada (15 ml)"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-17",
      "dia": "Entre semana",
      "momento": "Cena"
     }
