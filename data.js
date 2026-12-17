@@ -448,8 +448,8 @@ window.MENU_DATA = {
      "Queso",
      "Horno"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/40303588/pexels-photo-40303588.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "1 coliflor mediana (800 g)",
