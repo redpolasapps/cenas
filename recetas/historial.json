@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:53:31+01:00",
+ "actualizado": "2026-12-18T05:56:32+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -3105,6 +3105,11 @@
     {
      "fecha": "2026-11-21",
      "dia": "Sábado",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-18",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ]
@@ -7861,6 +7866,11 @@
    "usos": [
     {
      "fecha": "2026-11-26",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-18",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -22423,6 +22433,455 @@
    "usos": [
     {
      "fecha": "2026-12-17",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "salteado-lentejas-calabacin-atun-rapido",
+   "titulo": "Salteado rápido de lentejas con calabacín y atún",
+   "subtitulo": "Lentejas de bote, listo en 10 minutos",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": true,
+   "tiempo": 12,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Suma legumbre a la semana sin cocinar casi nada, perfecto para un viernes cansado.",
+   "truco": "Sírvele su parte en un cuenco con un chorrito de tomate frito y que la mezcle él.",
+   "etiquetas": [
+    "Legumbre",
+    "Pescado",
+    "Sartén",
+    "Súper rápida"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 bote de lentejas cocidas (400 g escurridas)",
+    "1 calabacín mediano (aprox. 200 g)",
+    "1/2 cebolla dulce o tierna (aprox. 75 g)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca de sal (aprox. 1 g)",
+    "2 cucharadas de tomate triturado (30 g)",
+    "2 latas de atún al natural (aprox. 120 g peso escurrido en total)",
+    "1 cucharada de tomate frito suave (15 g, para el niño)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lavar el calabacín y picarlo en daditos muy pequeños, de medio centímetro. Picar también la media cebolla fina y enjuagar las lentejas cocidas en un colador bajo el grifo hasta que no salga espuma, dejándolas escurrir bien.",
+     "usa": [
+      "1 calabacín mediano (aprox. 200 g)",
+      "1/2 cebolla dulce o tierna (aprox. 75 g)",
+      "1 bote de lentejas cocidas (400 g escurridas)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner una sartén amplia al fuego con 2 cucharadas de aceite de oliva a fuego medio. Añadir la cebolla y el calabacín con una pizca de sal y saltear (cocinar removiendo) durante 5 minutos hasta que la verdura esté tierna.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 pizca de sal (aprox. 1 g)"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Cortar la verdura en trozos chiquititos ayuda a que se cocine rapidísimo y sea agradable para el peque."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorporar a la sartén las lentejas bien escurridas y las 2 cucharadas de tomate triturado. Remover todo junto durante 2 minutos a fuego medio para que coja calor y los sabores se mezclen.",
+     "usa": [
+      "2 cucharadas de tomate triturado (30 g)"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Apagar el fuego, añadir las 2 latas de atún al natural bien escurridas y desmigadas con un tenedor, y mezclar bien.",
+     "usa": [
+      "2 latas de atún al natural (aprox. 120 g peso escurrido en total)"
+     ],
+     "min": 1,
+     "consejo": "Añadir el atún con el fuego ya apagado evita que se reseque con el calor."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir las raciones de los adultos y poner la ración del peque en un cuenco con una cucharada de tomate frito por encima para que él mismo lo mezcle antes de comer.",
+     "usa": [
+      "1 cucharada de tomate frito suave (15 g, para el niño)"
+     ],
+     "min": 1,
+     "consejo": "Comprueba que no esté demasiado caliente antes de que el niño empiece a comer."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-18",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bunuelos-merluza-calabacin-airfryer",
+   "titulo": "Buñuelos de merluza y calabacín en air fryer",
+   "subtitulo": "Con mayonesa de yogur y zanahoria rallada",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 40,
+    "hidratos": 20
+   },
+   "porque": "Pescado en un formato de picoteo que gusta a los niños, sin freír.",
+   "truco": "Llámalos 'bolitas de mar' y que los moje en la salsa de yogur.",
+   "etiquetas": [
+    "Pescado",
+    "Air fryer"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de merluza sin piel ni espinas (fresca o descongelada)",
+    "1 calabacín mediano (aprox. 200 g)",
+    "2 huevos medianos",
+    "1 pizca de sal (aprox. 1 g)",
+    "4 cucharadas de pan rallado (aprox. 40 g)",
+    "40 g de queso rallado suave (tipo gouda o emmental)",
+    "1 cucharada de aceite de oliva en spray (o 10 ml)",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 cucharadita de mayonesa (10 g)",
+    "1 cucharadita de zumo de limón (5 ml)",
+    "2 zanahorias medianas (aprox. 150 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Poner una olla pequeña con agua a calentar a fuego medio. Cuando hierva con burbujas suaves, añadir los lomos de merluza y cocer durante 5 minutos; sacar a un plato y dejar enfriar unos minutos.",
+     "usa": [
+      "400 g de merluza sin piel ni espinas (fresca o descongelada)"
+     ],
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Revisa bien la merluza con las manos limpias al desmigarla para asegurar al 100% que no queda ninguna espina."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar y rallar el calabacín con la parte gruesa del rallador. Colocarlo en un colador o sobre un trapo limpio y apretar con fuerza con las manos para escurrir y sacar toda el agua que suelte.",
+     "usa": [
+      "1 calabacín mediano (aprox. 200 g)"
+     ],
+     "min": 3,
+     "consejo": "Escurrir muy bien el calabacín es fundamental para que la masa no quede blanda ni aguada."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, batir los 2 huevos con una pizca de sal. Desmigar la merluza cocida con un tenedor y añadirla al bol junto con el calabacín escurrido, las 4 cucharadas de pan rallado y los 40 g de queso rallado, mezclando todo hasta formar una masa compacta.",
+     "usa": [
+      "2 huevos medianos",
+      "1 pizca de sal (aprox. 1 g)",
+      "4 cucharadas de pan rallado (aprox. 40 g)",
+      "40 g de queso rallado suave (tipo gouda o emmental)"
+     ],
+     "min": 4
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos. Mientras tanto, coger porciones de masa con las manos y formar unas 12 o 15 bolitas del tamaño de una nuez.",
+     "min": 3
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Pulverizar la cesta de la freidora con un poco de aceite de oliva y colocar las bolitas dejando espacio entre ellas sin que se toquen ni se amontonen. Pulverizar otro poco de aceite por encima y cocinar a 190 °C durante 11 minutos, abriendo a los 6 minutos para darles la vuelta con una espátula o pinzas.",
+     "usa": [
+      "1 cucharada de aceite de oliva en spray (o 10 ml)"
+     ],
+     "min": 11,
+     "consejo": "Estarán listas cuando tengan un color dorado suave y se sientan firmes por fuera."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Preparar la salsa en un cuenco pequeño mezclando el yogur natural, la cucharadita de mayonesa y la cucharadita de zumo de limón hasta que quede homogénea.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "1 cucharadita de mayonesa (10 g)",
+      "1 cucharadita de zumo de limón (5 ml)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pelar las 2 zanahorias y rallarlas finas con el rallador para tener una guarnición fresca y crujiente.",
+     "usa": [
+      "2 zanahorias medianas (aprox. 150 g)"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir las bolitas de merluza recién hechas acompañadas de la zanahoria rallada y la salsa de yogur al lado.",
+     "consejo": "Preséntalas al niño como 'bolitas de mar' y parte una por la mitad para que pierda calor antes de que la moje en la salsa."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-18",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "rollitos-tortilla-espinacas-queso",
+   "titulo": "Rollitos de tortilla con espinacas y queso",
+   "subtitulo": "Con tomate aliñado en daditos",
+   "cocina": "Casera",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 45,
+    "hidratos": 10
+   },
+   "porque": "Huevo y verdura, ligero y sin hidrato después de la pizza del cole.",
+   "truco": "Córtalos en rodajitas como si fueran 'caracoles' y que él elija cuántos quiere.",
+   "etiquetas": [
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "150 g de espinacas frescas limpias",
+    "25 ml de aceite de oliva virgen extra",
+    "1 pizca de sal (aprox. 1 g)",
+    "2 tomates maduros medianos (unos 300 g)",
+    "6 huevos medianos",
+    "6 lonchas de queso tierno o havarti (unos 120 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "sarten",
+     "texto": "Poner una sartén al fuego con una cucharadita de aceite de oliva a fuego medio, añadir las espinacas frescas con una pizca mínima de sal y saltear durante 2 minutos hasta que encojan. Retirarlas a una tabla y picarlas muy finas con un cuchillo.",
+     "usa": [
+      "150 g de espinacas frescas limpias",
+      "1 pizca de sal (aprox. 1 g)",
+      "5 ml de aceite de oliva virgen extra (1 cucharadita)"
+     ],
+     "fuego": "medio",
+     "min": 3,
+     "consejo": "Picar las espinacas muy chiquititas hace que el niño las coma cómodamente y no note hebras."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pelar los 2 tomates maduros con un cuchillo o pelador para retirar la piel, cortarlos en daditos pequeños y colocarlos en un cuenco aliñados con una cucharadita de aceite de oliva.",
+     "usa": [
+      "2 tomates maduros medianos (unos 300 g)",
+      "5 ml de aceite de oliva virgen extra (1 cucharadita)"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Batir 2 huevos en un plato con un tenedor. Untar una sartén antiadherente mediana con una cucharadita de aceite a fuego medio, verter los huevos batidos extendiéndolos bien para hacer una tortilla francesa redonda y fina, y dejar cuajar 1 o 2 minutos.",
+     "usa": [
+      "2 huevos medianos",
+      "5 ml de aceite de oliva virgen extra (1 cucharadita)"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "envolver",
+     "texto": "Sin apagar el fuego, colocar sobre la tortilla caliente 2 lonchas de queso tierno y un tercio de las espinacas picadas. Con ayuda de una espátula de cocina, enrollar la tortilla sobre sí misma formando un cilindro apretado para que el queso se funda por dentro, y retirar a un plato.",
+     "usa": [
+      "2 lonchas de queso tierno o havarti (unos 40 g)"
+     ],
+     "min": 1
+    },
+    {
+     "icono": "sarten",
+     "texto": "Repetir el mismo proceso para hacer las otras dos tortillas: batir 2 huevos cada vez, cuajarlas en la sartén con un poquito de aceite, rellenar cada una con 2 lonchas de queso y espinacas picadas, y enrollarlas.",
+     "usa": [
+      "4 huevos medianos",
+      "4 lonchas de queso tierno o havarti (unos 80 g)",
+      "10 ml de aceite de oliva virgen extra (2 cucharaditas)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Colocar los 3 rollos de tortilla templados sobre una tabla y cortarlos con un cuchillo de sierra en rodajitas de unos 2 centímetros de grosor para que queden como espirales o caracoles.",
+     "min": 2,
+     "consejo": "Dejar reposar los rollos 1 minuto antes de cortarlos ayuda a que mantengan la forma redonda sin abrirse."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Distribuir las rodajas de tortilla en los platos llamándolas 'caracoles' para que el peque elija cuántos quiere, y acompañar con los daditos de tomate aliñado.",
+     "consejo": "Asegúrate de que el queso del interior de las rodajas no queme antes de servírselo al niño."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-18",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "mero-horno-veloute-puerro-crujiente-jamon",
+   "titulo": "Lomos de mero al horno con crema de puerro",
+   "subtitulo": "Con crujiente de jamón y espárragos trigueros",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 45,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 45,
+    "hidratos": 10
+   },
+   "porque": "Un pescado especial para cerrar la semana con algo de capricho, sin hidrato.",
+   "truco": "Sírvele el mero desmigado sin la piel, con la crema de puerro en un cuenquito para mojar y sin el jamón.",
+   "etiquetas": [
+    "Pescado",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de mero sin espinas (aprox. 160 g cada uno)",
+    "2 puerros medianos (aprox. 250 g, solo la parte blanca)",
+    "1 manojo de espárragos trigueros (200 g)",
+    "2 lonchas de jamón serrano",
+    "100 ml de caldo de pescado",
+    "100 ml de nata ligera para cocinar",
+    "1/2 limón",
+    "3 cucharadas y media de aceite de oliva virgen extra",
+    "1 pizca pequeña de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava los puerros, retira la parte verde y las raíces exteriores, y corta la parte blanca en rodajitas finas de medio centímetro.",
+     "usa": [
+      "2 puerros medianos (aprox. 250 g, solo la parte blanca)"
+     ],
+     "consejo": "Asegúrate de lavar bien el puerro entre sus capas para retirar cualquier resto de tierra."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una cazuela pequeña o sartén, calienta una cucharada y media de aceite a fuego suave. Añade las rodajas de puerro con una pizca suave de sal y deja pochar (cocinar despacio hasta que quede tierno y translúcido sin que se dore) durante 12 minutos.",
+     "usa": [
+      "2 puerros medianos (aprox. 250 g, solo la parte blanca)",
+      "1 cucharada y media de aceite de oliva virgen extra",
+      "1 pizca pequeña de sal"
+     ],
+     "fuego": "suave",
+     "min": 12,
+     "consejo": "Si ves que el puerro toma color tostado, baja un poco más el fuego y añade una cucharadita de agua."
+    },
+    {
+     "icono": "olla",
+     "texto": "Vierte el caldo de pescado y la nata ligera sobre el puerro pochado. Mezcla con una cuchara y deja cocinar a fuego suave durante 4 minutos para que se integren los sabores.",
+     "usa": [
+      "100 ml de caldo de pescado",
+      "100 ml de nata ligera para cocinar"
+     ],
+     "fuego": "suave",
+     "min": 4
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasa la mezcla de puerro, caldo y nata a un vaso de batidora y tritura a máxima potencia hasta conseguir una crema homogénea. Pásala por un colador fino apretando con una cuchara para retirar posibles hebras y resérvala caliente.",
+     "consejo": "Colarla es clave para que quede sedosa y muy agradable para los más pequeños."
+    },
+    {
+     "icono": "micro",
+     "texto": "Coloca las lonchas de jamón bien estiradas entre dos hojas de papel de cocina en un plato apto para microondas. Cocina a máxima potencia durante 1 minuto o minuto y medio hasta que queden rígidas y secas. Deja enfriar y desmenuza con las manos.",
+     "usa": [
+      "2 lonchas de jamón serrano"
+     ],
+     "min": 2,
+     "consejo": "Al sacarlas parecerán algo blandas, pero al enfriarse un par de minutos se vuelven totalmente crujientes."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lava los espárragos trigueros y retira la parte baja más leñosa doblando cada tallo con las manos: se partirá de forma natural justo por donde empieza la parte tierna.",
+     "usa": [
+      "1 manojo de espárragos trigueros (200 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Coloca los lomos de mero en una bandeja de horno, riégalos con una cucharada de aceite y añade unas gotas de zumo de limón por encima. Hornea a 200 °C con calor arriba y abajo durante 10 a 12 minutos.",
+     "usa": [
+      "3 lomos de mero sin espinas (aprox. 160 g cada uno)",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/2 limón"
+     ],
+     "min": 11,
+     "consejo": "Sabrás que el mero está listo cuando la carne se vea blanca opaca y se separe fácilmente en lascas con la punta de un tenedor."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras se hornea el pescado, pon una cucharada de aceite en una sartén amplia a fuego medio. Añade los espárragos y cocínalos durante unos 6 minutos dándoles la vuelta de vez en cuando hasta que estén tiernos y ligeramente dorados.",
+     "usa": [
+      "1 manojo de espárragos trigueros (200 g)",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 6
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los adultos, sirve un fondo de crema de puerro en el plato, coloca encima el lomo de mero con los trigueros al lado y reparte el jamón crujiente por encima. Para el niño de 4 años, retira la piel del mero, desmígalo repasando bien con los dedos que no quede ninguna espina, y sírveselo con la crema en un cuenco pequeño para que pueda mojar y sin el jamón crujiente."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-18",
      "dia": "Entre semana",
      "momento": "Cena"
     }
