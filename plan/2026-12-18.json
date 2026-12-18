@@ -1,0 +1,53 @@
+{
+ "fecha": "2026-12-18",
+ "hoy": {
+  "cole": { "platos": ["Mongeta tendra amb patates", "Pizza de pernil, tomàquet i formatge", "Fruita de temporada"] },
+  "consejo": "Al mediodía ha comido judía verde con patata y pizza de jamón y queso (mucho hidrato y algo de embutido): esta noche, cena ligera con pescado, huevo o legumbre y mucha verdura.",
+  "explicacion": "Hoy en el cole ha habido judías con patata y pizza, así que las cenas van con poco hidrato y mucha verdura. Esta semana el cole ha puesto un día de pescado, uno de legumbre, uno de huevo y uno de cerdo, así que hoy proponemos merluza, mero, gambas, lentejas y huevo para cerrar la semana equilibrada. Como es viernes, hay una súper rápida de 10 minutos.",
+  "cenas": [
+   { "reutilizar": "revuelto-setas-trigueros-gambas", "porque": "Huevo y marisco con verdura, ligero después de la pizza del mediodía." },
+   {
+    "id": "salteado-lentejas-calabacin-atun-rapido", "titulo": "Salteado rápido de lentejas con calabacín y atún", "subtitulo": "Lentejas de bote, listo en 10 minutos", "cocina": "Mediterránea", "imagen": "garbanzos",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 12, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+    "porque": "Suma legumbre a la semana sin cocinar casi nada, perfecto para un viernes cansado.",
+    "truco": "Sírvele su parte en un cuenco con un chorrito de tomate frito y que la mezcle él.",
+    "etiquetas": ["Legumbre", "Pescado", "Sartén", "Súper rápida"],
+    "guia": "1 bote de lentejas cocidas (400 g) bien escurridas y enjuagadas, salteadas en sartén con 1 calabacín en daditos pequeños y media cebolla picada (5 min a fuego medio), y al final 2 latas de atún al natural escurridas y 2 cucharadas de tomate triturado. Máximo 5 pasos, sin picante, poca sal.",
+    "busqueda_foto": "lentil salad tuna"
+   },
+   {
+    "id": "bunuelos-merluza-calabacin-airfryer", "titulo": "Buñuelos de merluza y calabacín en air fryer", "subtitulo": "Con mayonesa de yogur y zanahoria rallada", "cocina": "Española", "imagen": "pescado",
+    "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+    "porque": "Pescado en un formato de picoteo que gusta a los niños, sin freír.",
+    "truco": "Llámalos 'bolitas de mar' y que los moje en la salsa de yogur.",
+    "etiquetas": ["Pescado", "Air fryer"],
+    "guia": "400 g de merluza sin piel ni espinas cocida 5 min y desmigada, mezclada con 1 calabacín rallado y bien escurrido, 2 huevos, 4 cucharadas de pan rallado y un poco de queso rallado; bolitas pulverizadas con aceite en la air fryer a 190 °C 10-12 min, dándoles la vuelta a mitad. Salsa: yogur natural con una cucharadita de mayonesa y unas gotas de limón. Acompañar con zanahoria rallada.",
+    "busqueda_foto": "fish balls zucchini"
+   },
+   { "reutilizar": "pollo-teriyaki-brocoli-sesamo", "porque": "Carne blanca con mucho brócoli; es el toque japonés de hoy y es healthy." },
+   {
+    "id": "rollitos-tortilla-espinacas-queso", "titulo": "Rollitos de tortilla con espinacas y queso", "subtitulo": "Con tomate aliñado en daditos", "cocina": "Casera", "imagen": "tortilla",
+    "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 45, "hidratos": 10 },
+    "porque": "Huevo y verdura, ligero y sin hidrato después de la pizza del cole.",
+    "truco": "Córtalos en rodajitas como si fueran 'caracoles' y que él elija cuántos quiere.",
+    "etiquetas": ["Huevo", "Sartén"],
+    "guia": "Tortillas francesas finas de 2 huevos cada una (3 en total) hechas en sartén antiadherente; encima, 150 g de espinacas frescas salteadas 2 min y muy picadas y queso en lonchas que se funda; se enrollan y se cortan en rodajas. Acompañar con tomate pelado en daditos con aceite. Poca sal.",
+    "busqueda_foto": "omelette roll spinach"
+   },
+   {
+    "id": "mero-horno-veloute-puerro-crujiente-jamon", "titulo": "Lomos de mero al horno con crema de puerro", "subtitulo": "Con crujiente de jamón y espárragos trigueros", "cocina": "Mediterránea", "imagen": "pescado",
+    "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 45, "dificultad": "Media", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 45, "hidratos": 10 },
+    "porque": "Un pescado especial para cerrar la semana con algo de capricho, sin hidrato.",
+    "truco": "Sírvele el mero desmigado sin la piel, con la crema de puerro en un cuenquito para mojar y sin el jamón.",
+    "etiquetas": ["Pescado", "Horno", "Capricho"],
+    "guia": "3 lomos de mero (unos 160 g cada uno) sin espinas, al horno a 200 °C arriba y abajo 10-12 min con aceite y limón; crema de puerro: 2 puerros pochados 15 min a fuego suave con un chorrito de caldo de pescado y 100 ml de nata ligera, triturada y colada; 2 lonchas de jamón serrano secadas en el horno o microondas hasta quedar crujientes y desmenuzadas por encima; trigueros a la plancha. Emplatar la crema en la base, el mero encima y el crujiente al final.",
+    "busqueda_foto": "baked fish leek sauce"
+   }
+  ]
+ },
+ "finde": null
+}
