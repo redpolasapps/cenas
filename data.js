@@ -449,8 +449,8 @@ window.MENU_DATA = {
      "Huevo",
      "Sartén"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/6294359/pexels-photo-6294359.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "150 g de espinacas frescas limpias",
