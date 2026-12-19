@@ -1,0 +1,53 @@
+{
+ "fecha": "2026-12-19",
+ "hoy": {
+  "cole": {},
+  "consejo": "Hoy es sábado y no hay cole: si a mediodía ha caído pasta o arroz del plan del fin de semana, por la noche mejor algo con proteína distinta y mucha verdura.",
+  "explicacion": "Es sábado, así que hoy no aplicamos el equilibrio del cole. Están dos cenas del plan del fin de semana (la hamburguesa de ternera con queso y el magret de pato de capricho) y cuatro nuevas: salmón en papillote y una tortilla paisana para quien quiera cenar ligero, san jacobos de pavo en air fryer para el peque y merluza a la gallega, muy de casa.",
+  "cenas": [
+   {
+    "id": "salmon-papillote-calabacin-zanahoria-limon", "titulo": "Salmón en papillote con calabacín y zanahoria", "subtitulo": "Al horno, con limón y eneldo", "cocina": "Mediterránea", "imagen": "pescado",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+    "porque": "Pescado azul con verdura y casi sin hidrato, ligero después de una comida de fin de semana.",
+    "truco": "Que él abra su paquetito en la mesa: el vapor y el 'regalo' le encantan.",
+    "etiquetas": ["Pescado", "Horno"],
+    "guia": "3 lomos de salmón sin piel ni espinas sobre tiras finas de calabacín y zanahoria (cortadas en bastoncitos o con pelador), con rodajas de limón, un chorrito de aceite, poca sal y un poco de eneldo; cerrados en papel de horno y al horno a 200 °C arriba y abajo 15 min. Sin espinas, comprobarlo antes de servir al niño.",
+    "busqueda_foto": "salmon parchment vegetables"
+   },
+   {
+    "id": "tortilla-paisana-verduras-jamon-york", "titulo": "Tortilla paisana con verduras y jamón", "subtitulo": "Con guisantes, pimiento y un poco de patata", "cocina": "Española", "imagen": "tortilla",
+    "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+    "porque": "Huevo con mucha verdura en trocitos pequeños, un formato que el peque conoce y acepta.",
+    "truco": "Córtala en cuadraditos y búscale 'tesoros': los guisantes y los trocitos de jamón.",
+    "etiquetas": ["Huevo", "Sartén"],
+    "guia": "Tortilla gruesa de 6 huevos con 1 patata pequeña en dados muy pequeños, ½ pimiento rojo, ½ cebolla, 1 calabacín pequeño en daditos y 80 g de guisantes, todo pochado a fuego suave en sartén con poco aceite, más 80 g de jamón york en taquitos. Cuajar por los dos lados, que quede jugosa pero hecha. Acompañar con tomate aliñado.",
+    "busqueda_foto": "vegetable omelette spanish"
+   },
+   {
+    "id": "san-jacobos-pavo-queso-airfryer-ensalada", "titulo": "San jacobos de pavo y queso en air fryer", "subtitulo": "Con ensalada de lechuga, zanahoria y maíz", "cocina": "Española", "imagen": "pollo-horno",
+    "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
+    "porque": "Un clásico rebozado que gusta a todos los niños, hecho sin freír.",
+    "truco": "Córtale el suyo en tiras para que vea el queso fundido y que moje en tomate.",
+    "etiquetas": ["Pavo", "Air fryer"],
+    "guia": "6 filetes finos de pechuga de pavo; cada san jacobo con 2 filetes y en medio una loncha de jamón york y una de queso tierno, cerrados apretando los bordes. Pasar por huevo batido y pan rallado, pulverizar con aceite y a la air fryer a 190 °C 10-12 min, dándoles la vuelta a mitad. Ensalada de lechuga, zanahoria rallada y maíz.",
+    "busqueda_foto": "breaded chicken cordon bleu"
+   },
+   {
+    "id": "merluza-gallega-patata-pimenton-suave", "titulo": "Merluza a la gallega", "subtitulo": "Con patata cocida y ajada suave", "cocina": "Española", "imagen": "pescado",
+    "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 30, "proteina": 40, "hidratos": 30 },
+    "porque": "Pescado blanco muy suave y un plato de toda la vida, con judías verdes para sumar verdura.",
+    "truco": "Su merluza sin ajada, con un hilo de aceite, y la patata chafada con un tenedor.",
+    "etiquetas": ["Pescado", "Olla"],
+    "guia": "En una olla, cocer 2 patatas en rodajas gruesas con 1 hoja de laurel y 200 g de judías verdes 15 min; añadir 3 lomos de merluza sin piel ni espinas los últimos 5-6 min. Ajada suave: 2 dientes de ajo laminados dorados a fuego suave en aceite, fuera del fuego una cucharadita de pimentón dulce (nada de picante). Servir la merluza sobre la patata y las judías con la ajada por encima (la del niño sin ajada).",
+    "busqueda_foto": "hake potatoes paprika"
+   },
+   { "reutilizar": "hamburguesa-ternera-queso-patatas-horno", "porque": "Es la cena de sábado del plan del fin de semana; el niño se la come bien." },
+   { "reutilizar": "magret-pato-salsa-naranja-pure-boniato", "porque": "El capricho previsto para esta noche en el plan del fin de semana." }
+  ]
+ },
+ "finde": null
+}
