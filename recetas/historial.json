@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:56:32+01:00",
+ "actualizado": "2026-12-19T05:58:20+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -22883,6 +22883,462 @@
     {
      "fecha": "2026-12-18",
      "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "salmon-papillote-calabacin-zanahoria-limon",
+   "titulo": "Salmón en papillote con calabacín y zanahoria",
+   "subtitulo": "Al horno, con limón y eneldo",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado azul con verdura y casi sin hidrato, ligero después de una comida de fin de semana.",
+   "truco": "Que él abra su paquetito en la mesa: el vapor y el 'regalo' le encantan.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de salmón fresco sin piel ni espinas (380 g en total)",
+    "1 calabacín mediano (200 g)",
+    "1 zanahoria mediana (100 g)",
+    "1 limón mediano",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "1 cucharadita de eneldo seco (2 g)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Cortar 3 trozos grandes de papel de horno (de unos 35x35 cm) y extenderlos sobre la encimera.",
+     "consejo": "El papel de horno debe ser amplio para poder doblar los bordes con holgura y que no escape el vapor."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar el calabacín y pelar la zanahoria. Cortar ambos en bastoncitos muy finos, de unos 4 o 5 cm de largo y el grosor de una cerilla (corte en juliana).",
+     "usa": [
+      "1 calabacín mediano (200 g)",
+      "1 zanahoria mediana (100 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Repartir los bastoncitos de calabacín y zanahoria en el centro de cada hoja de papel formando una camita. Añadir la mitad del aceite de oliva (1 cucharada) y una pizca muy suave de sal sobre las verduras.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pasar la yema del dedo por cada lomo de salmón para asegurarse al 100 % de que no queda ninguna espina suelta. Colocar un lomo sobre cada camita de verdura.",
+     "usa": [
+      "3 lomos de salmón fresco sin piel ni espinas (380 g en total)"
+     ],
+     "consejo": "Para los niños es vital revisar bien el pescado al tacto, especialmente en la parte central del lomo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Lavar el limón y cortarlo en 6 rodajas finas. Poner 2 rodajas sobre cada lomo de salmón, espolvorear el eneldo por encima y rociar con la otra cucharada de aceite de oliva.",
+     "usa": [
+      "1 limón mediano",
+      "1 cucharadita de eneldo seco (2 g)",
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ]
+    },
+    {
+     "icono": "envolver",
+     "texto": "Cerrar cada paquete doblando los extremos del papel hacia adentro y sellando los bordes con pliegues firmes y sucesivos, como si fuera una empanadilla, dejando un poco de aire dentro.",
+     "consejo": "Si el papel se abre, puedes doblar bien las esquinas hacia abajo o ayudarte doblando los picos con fuerza."
+    },
+    {
+     "icono": "horno",
+     "texto": "Colocar los 3 paquetes en una bandeja de horno a media altura y hornear a 200 °C durante 15 minutos exactos.",
+     "min": 15,
+     "consejo": "Sabrás que están listos porque los paquetes se hinchan como un globo debido al vapor generado."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Emplatar colocando un paquete en cada plato. Llevar a la mesa y abrir con cuidado el paquetito del niño con unas tijeras o dejar que lo abra él suavemente para que disfrute de su 'regalo' con aroma a limón.",
+     "consejo": "Cuidado con el vapor inicial al abrir el paquete, sopla antes de que el peque acerque las manos."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-19",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "tortilla-paisana-verduras-jamon-york",
+   "titulo": "Tortilla paisana con verduras y jamón",
+   "subtitulo": "Con guisantes, pimiento y un poco de patata",
+   "cocina": "Española",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Huevo con mucha verdura en trocitos pequeños, un formato que el peque conoce y acepta.",
+   "truco": "Córtala en cuadraditos y búscale 'tesoros': los guisantes y los trocitos de jamón.",
+   "etiquetas": [
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 huevos medianos",
+    "1 patata pequeña (100 g)",
+    "1/2 cebolla mediana (75 g)",
+    "1/2 pimiento rojo dulce (70 g)",
+    "1/2 calabacín pequeño (100 g)",
+    "80 g de guisantes congelados",
+    "80 g de jamón cocido en taquitos",
+    "4 cucharadas de aceite de oliva virgen extra (40 ml)",
+    "1 pizca de sal (1 g)",
+    "2 tomates medianos maduros (250 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pelar la patata y la cebolla. Lavar el calabacín y el trozo de pimiento rojo. Cortar la patata, la cebolla, el calabacín y el pimiento en dados muy pequeñitos, de medio centímetro de lado.",
+     "usa": [
+      "1 patata pequeña (100 g)",
+      "1/2 cebolla mediana (75 g)",
+      "1/2 pimiento rojo dulce (70 g)",
+      "1/2 calabacín pequeño (100 g)"
+     ],
+     "consejo": "Cortar la verdura pequeña ayuda a que se cocine rápido y a que al niño le resulte agradable al masticar."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner una sartén mediana antiadherente a calentar con 2 cucharadas de aceite a fuego medio. Añadir la patata, la cebolla y el pimiento.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+     ],
+     "fuego": "medio"
+    },
+    {
+     "icono": "sarten",
+     "texto": "Bajar a fuego suave, tapar la sartén y pochar (cocinar lentamente hasta que estén blanditas y transparentes) durante 8 minutos, removiendo con cuchara de madera de vez en cuando.",
+     "fuego": "suave",
+     "min": 8
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir los guisantes y los dados de calabacín a la sartén. Mantener a fuego suave durante 5 minutos más, hasta que toda la verdura esté bien tierna al pincharla con un tenedor.",
+     "usa": [
+      "80 g de guisantes congelados"
+     ],
+     "fuego": "suave",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Cascar los 6 huevos en un bol grande, añadir una pizca de sal y batir con un tenedor durante 1 minuto. Añadir los taquitos de jamón cocido y las verduras tiernas escurridas del aceite de la sartén. Mezclar todo bien.",
+     "usa": [
+      "6 huevos medianos",
+      "80 g de jamón cocido en taquitos",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén, añadir 1 cucharada de aceite y calentar a fuego medio. Verter toda la mezcla de huevo y verdura, remover 20 segundos con una espátula y dejar cuajar a fuego suave durante 3 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ],
+     "fuego": "suave",
+     "min": 3
+    },
+    {
+     "icono": "sarten",
+     "texto": "Poner un plato llano más grande que la sartén sobre ella, sujetar con firmeza y dar la vuelta a la tortilla con un movimiento decidido. Deslizarla de nuevo a la sartén para cuajar el otro lado a fuego suave durante 2 o 3 minutos.",
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Quedará completamente cuajada por fuera y suave y jugosa por dentro, ideal para que los huevos sean seguros para el peque."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar los 2 tomates, pelarlos si al niño no le gusta la piel dura, cortarlos en medias lunas o dados y aliñarlos con la última cucharada de aceite de oliva virgen extra.",
+     "usa": [
+      "2 tomates medianos maduros (250 g)",
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Emplatar la tortilla cortada en triángulos para los mayores y en daditos pequeños tipo bocado para el niño, animándole a descubrir los 'tesoros' verdes (guisantes) y rosas (jamón), con el tomate al lado."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-19",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "san-jacobos-pavo-queso-airfryer-ensalada",
+   "titulo": "San jacobos de pavo y queso en air fryer",
+   "subtitulo": "Con ensalada de lechuga, zanahoria y maíz",
+   "cocina": "Española",
+   "imagen": "pollo-horno",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 35,
+    "hidratos": 25
+   },
+   "porque": "Un clásico rebozado que gusta a todos los niños, hecho sin freír.",
+   "truco": "Córtale el suyo en tiras para que vea el queso fundido y que moje en tomate.",
+   "etiquetas": [
+    "Pavo",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1655617966990-58a48e7493bd?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YnJlYWRlZCUyMGNoaWNrZW4lMjBjb3Jkb24lMjBibGV1fGVufDF8MHx8fDE3OTc2NTYxMjB8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Amrut Roul / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 filetes finos de pechuga de pavo limpios y sin nervios (300 g)",
+    "3 lonchas de jamón cocido (60 g)",
+    "3 lonchas de queso tierno o gouda suave (60 g)",
+    "1 huevo mediano",
+    "60 g de pan rallado",
+    "1 cucharada de aceite de oliva en spray o líquido (10 ml)",
+    "150 g de lechuga limpia en hojas",
+    "1 zanahoria mediana (80 g)",
+    "60 g de maíz dulce en grano cocido",
+    "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la air fryer a 190 °C durante 3 minutos con la cesta vacía para que esté bien caliente al meter la comida.",
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Extender 3 filetes de pavo sobre una tabla de cortar. Colocar encima de cada filete una loncha de jamón y una de queso dobladas para que no sobresalgan de los bordes. Tapar con los otros 3 filetes de pavo y aplastar bien los bordes con los dedos para sellar.",
+     "usa": [
+      "6 filetes finos de pechuga de pavo limpios y sin nervios (300 g)",
+      "3 lonchas de jamón cocido (60 g)",
+      "3 lonchas de queso tierno o gouda suave (60 g)"
+     ],
+     "consejo": "Asegúrate de que el queso quede bien dentro para evitar que se escape todo al fundirse con el calor."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Batir el huevo con una pizca suave de sal en un plato hondo. Poner el pan rallado en un plato llano al lado.",
+     "usa": [
+      "1 huevo mediano",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasar cada san jacobo con cuidado primero por el huevo batido asegurando que se impregne bien por ambas caras y bordes, y después por el pan rallado, presionando suavemente con la palma para que quede bien cubierto.",
+     "usa": [
+      "60 g de pan rallado"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar los 3 san jacobos en la cesta de la freidora de aire en una sola capa sin que se monten unos sobre otros. Pulverizar o pincelar por encima con media cucharada de aceite de oliva.",
+     "usa": [
+      "1/2 cucharada de aceite de oliva en spray o líquido (5 ml)"
+     ],
+     "consejo": "El toque de aceite es el secreto para que el pan rallado quede dorado y crujiente como frito tradicional."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Cocinar en la air fryer a 190 °C durante 6 minutos. Pasado ese tiempo, abrir la cesta, darles la vuelta con una espátula o pinzas, pulverizar la otra media cucharada de aceite y programar 5 minutos más.",
+     "usa": [
+      "1/2 cucharada de aceite de oliva en spray o líquido (5 ml)"
+     ],
+     "min": 11,
+     "consejo": "Estarán listos cuando la superficie se vea bien dorada y crujiente al tacto."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras se doran, cortar la lechuga en tiras finas, pelar y rallar la zanahoria y escurrir el maíz dulce. Mezclar todo en un bol y aliñar con 1 cucharada de aceite de oliva.",
+     "usa": [
+      "150 g de lechuga limpia en hojas",
+      "1 zanahoria mediana (80 g)",
+      "60 g de maíz dulce en grano cocido",
+      "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Emplatar sirviendo un san jacobo por ración junto a la ensalada fresca de colores. Para el niño de 4 años, cortar su san jacobo en bastones o tiritas para que vea cómo cae el queso derretido y pueda comerlo fácilmente con la mano o tenedor."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@amrutroul?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-19",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "merluza-gallega-patata-pimenton-suave",
+   "titulo": "Merluza a la gallega",
+   "subtitulo": "Con patata cocida y ajada suave",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 40,
+    "hidratos": 30
+   },
+   "porque": "Pescado blanco muy suave y un plato de toda la vida, con judías verdes para sumar verdura.",
+   "truco": "Su merluza sin ajada, con un hilo de aceite, y la patata chafada con un tenedor.",
+   "etiquetas": [
+    "Pescado",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 lomos de merluza sin piel ni espinas (aprox. 450 g)",
+    "2 patatas medianas (aprox. 400 g)",
+    "200 g de judías verdes",
+    "1 hoja de laurel",
+    "2 dientes de ajo",
+    "5 cucharadas de aceite de oliva virgen extra",
+    "1 cucharadita de pimentón dulce",
+    "1 pizca de sal (media cucharadita)",
+    "1 litro de agua"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela las patatas y córtalas en rodajas gruesas de un dedo de grosor (1,5 cm). Lava las judías verdes, corta las puntas con un cuchillo y trocéalas en 2 o 3 partes cada una.",
+     "usa": [
+      "2 patatas medianas (aprox. 400 g)",
+      "200 g de judías verdes"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "En una olla amplia, pon a calentar el agua a fuego fuerte junto con la hoja de laurel y una pizca suave de sal hasta que empiece a hervir con burbujas grandes.",
+     "usa": [
+      "1 litro de agua",
+      "1 hoja de laurel",
+      "1 pizca de sal (media cucharadita)"
+     ],
+     "fuego": "fuerte"
+    },
+    {
+     "icono": "olla",
+     "texto": "Cuando el agua hierva, añade las patatas en rodajas y las judías verdes. Baja a fuego medio y deja cocer tapado durante 15 minutos.",
+     "fuego": "medio",
+     "min": 15,
+     "consejo": "Para saber si la patata está casi lista, pínchala con la punta de un cuchillo; debe entrar fácil pero no deshacerse por completo."
+    },
+    {
+     "icono": "olla",
+     "texto": "Coloca los lomos de merluza con cuidado en la misma olla sobre las verduras, asegurándote de que queden cubiertos por el agua, y baja a fuego suave.",
+     "usa": [
+      "3 lomos de merluza sin piel ni espinas (aprox. 450 g)"
+     ],
+     "fuego": "suave",
+     "min": 5,
+     "consejo": "El pescado se cocina muy rápido. Cuando la carne pase de ser transparente a verse blanca y firme al tacto suave, ya estará en su punto."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras el pescado termina de cocerse, pela los dientes de ajo y córtalos en láminas finitas.",
+     "usa": [
+      "2 dientes de ajo"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén pequeña, calienta cuatro cucharadas de aceite de oliva a fuego suave y añade el ajo laminado. Deja que se cocine lentamente hasta que empiece a tomar un color dorado claro.",
+     "usa": [
+      "4 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Cuidado con no tostar demasiado el ajo: si se oscurece mucho adquiere un sabor amargo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Aparta la sartén totalmente del fuego y espera medio minuto para que el aceite baje de temperatura. Agrega el pimentón dulce y remueve enseguida con una cuchara para que se disuelva sin quemarse.",
+     "usa": [
+      "1 cucharadita de pimentón dulce"
+     ],
+     "consejo": "El calor residual es suficiente para cocinar el pimentón y evitar que se ponga negro y amargue."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca la ración del niño con una espumadera: un lomo de merluza (palpando por seguridad que no quede ninguna espina) y parte de las patatas y judías. Chafa su patata con un tenedor y aderézalo todo solo con la cucharada restante de aceite en crudo.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los adultos, reparte el resto de patatas y judías en los platos como base, coloca encima los lomos de merluza escurridos y vierte por encima la ajada templada con los ajitos."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-19",
+     "dia": "Sábado",
      "momento": "Cena"
     }
    ]
