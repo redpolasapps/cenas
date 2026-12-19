@@ -33,8 +33,8 @@ window.MENU_DATA = {
      "Pescado",
      "Horno"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/1516415/pexels-photo-1516415.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "3 lomos de salmón fresco sin piel ni espinas (380 g en total)",
@@ -127,8 +127,8 @@ window.MENU_DATA = {
      "Huevo",
      "Sartén"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/6605198/pexels-photo-6605198.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "6 huevos medianos",
