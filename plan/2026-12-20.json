@@ -3,50 +3,130 @@
  "hoy": {
   "cole": {},
   "consejo": "Hoy es domingo y no hay cole: si a mediodía ha caído el asado o el guiso del plan del fin de semana, por la noche mejor algo ligero, con pescado o huevo y mucha verdura.",
-  "explicacion": "Es domingo, así que no aplicamos el equilibrio del cole. Repiten dos cenas del plan del fin de semana (las mini pizzas de pita para el peque y el risotto de espárragos y langostinos de capricho), y hay cuatro nuevas: abadejo al horno y rollitos de tortilla para cenar ligero después de la comida de domingo, rollitos de primavera en air fryer y una sopa de picadillo bien calentita.",
+  "explicacion": "Es domingo, así que no aplicamos el equilibrio del cole. Repiten dos cenas del plan del fin de semana (las mini pizzas de pita para el peque y el risotto de espárragos y langostinos de capricho), y hay cuatro nuevas: pescadilla al horno con pimientos y calabacines rellenos de atún para cenar ligero después de la comida de domingo, arancini en air fryer para el peque y una sopa de picadillo bien calentita.",
   "cenas": [
    {
-    "id": "abadejo-horno-tomate-oregano-judias", "titulo": "Abadejo al horno con tomate y orégano", "subtitulo": "Sobre judías verdes y cebolla tierna", "cocina": "Mediterránea", "imagen": "pescado",
-    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
-    "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+    "id": "pescadilla-horno-pimientos-asados-cebolla",
+    "titulo": "Pescadilla al horno con pimientos asados",
+    "subtitulo": "Con cebolla tierna y un toque de limón",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
+    },
     "porque": "Pescado blanco suave con mucha verdura y casi sin hidrato, para compensar una comida de domingo contundente.",
-    "truco": "Desmenúzale el pescado delante de él para que vea que no tiene espinas y que moje en el tomate.",
-    "etiquetas": ["Pescado", "Horno"],
-    "guia": "3 lomos de abadejo sin piel ni espinas sobre una cama de 300 g de judías verdes redondas (hervidas 6 min antes) y ½ cebolla en juliana fina; por encima 2 tomates maduros rallados con un chorrito de aceite, orégano y poca sal. Al horno a 200 °C arriba y abajo 12-15 min. Comprobar espinas antes de servir al niño.",
-    "busqueda_foto": "baked cod tomato green beans"
+    "truco": "Desmenúzale el pescado delante de él para que vea que no tiene espinas y mézclalo con un poco del jugo de los pimientos.",
+    "etiquetas": [
+     "Pescado",
+     "Horno"
+    ],
+    "guia": "3 filetes de pescadilla (o merluza) sin piel ni espinas. Asar antes 2 pimientos rojos en tiras y 1 cebolla en juliana con 2 cucharadas de aceite a 200 °C arriba y abajo 15 min; poner encima el pescado con un chorrito de aceite, unas gotas de limón, perejil y poca sal, y hornear 10-12 min más. Comprobar espinas antes de servir al niño.",
+    "busqueda_foto": "baked white fish peppers"
    },
    {
-    "id": "rollitos-tortilla-espinacas-pavo-queso", "titulo": "Rollitos de tortilla con espinacas y pavo", "subtitulo": "Rellenos de pavo y queso tierno, con tomate aliñado", "cocina": "Casera", "imagen": "tortilla",
-    "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
-    "plato": { "verdura": 45, "proteina": 45, "hidratos": 10 },
-    "porque": "Huevo con espinacas escondidas en un formato divertido, ligero y sin hidrato.",
-    "truco": "Córtalos en rodajitas como si fueran caracoles y que él elija cuál se come primero.",
-    "etiquetas": ["Huevo", "Sartén"],
-    "guia": "6 huevos batidos con 100 g de espinacas baby muy picadas (o salteadas y escurridas) y una pizca de sal; hacer 3 tortillas finas en sartén antiadherente de 24 cm a fuego medio, cuajadas por los dos lados. Sobre cada una, lonchas de pechuga de pavo y de queso tierno; enrollar apretando y cortar en rodajas de 3 cm. Acompañar con tomate en daditos aliñado con aceite.",
-    "busqueda_foto": "omelette roll spinach"
+    "id": "calabacin-relleno-atun-tomate-gratinado",
+    "titulo": "Calabacines rellenos de atún y tomate",
+    "subtitulo": "Gratinados con un poco de queso",
+    "cocina": "Mediterránea",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 55,
+     "proteina": 35,
+     "hidratos": 10
+    },
+    "porque": "Verdura protagonista con la proteína suave del atún, ligero y sin hidrato.",
+    "truco": "Que él ponga el queso por encima antes de gratinar y sírvele su barquita cortada en trocitos.",
+    "etiquetas": [
+     "Atún",
+     "Horno",
+     "Verdura"
+    ],
+    "guia": "3 calabacines medianos partidos a lo largo y vaciados con una cuchara (dejando 1 cm); la pulpa picada pochada en sartén con ½ cebolla muy picada, 150 g de tomate triturado y 2 latas de atún escurrido, poca sal. Rellenar las barquitas, cubrir con 60 g de queso rallado suave y hornear a 200 °C arriba y abajo 20 min, los últimos 3 con gratinador.",
+    "busqueda_foto": "stuffed zucchini tuna"
    },
    {
-    "id": "rollitos-primavera-pollo-verduras-airfryer", "titulo": "Rollitos de primavera de pollo en air fryer", "subtitulo": "Crujientes, con zanahoria, col y salsa de soja suave", "cocina": "Asiática", "imagen": "generico",
-    "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
-    "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
-    "porque": "Algo distinto y crujiente sin freír, con la verdura escondida dentro del rollito.",
-    "truco": "Que él ayude a enrollar los suyos y los moje en un poquito de soja baja en sal o en tomate.",
-    "etiquetas": ["Pollo", "Air fryer", "Asiático"],
-    "guia": "Relleno: 250 g de pechuga de pollo picada fina salteada en sartén con 2 zanahorias ralladas, 150 g de col en tiras muy finas y 2 cebolletas, más 1 cucharada de salsa de soja baja en sal (nada de picante). Enrollar en 12 hojas de pasta brick o de rollito de primavera, pincelar con aceite y a la air fryer a 190 °C 8-10 min, dándoles la vuelta a mitad. Servir con pepino en bastoncitos.",
-    "busqueda_foto": "spring rolls chicken"
+    "id": "arancini-queso-guisantes-airfryer",
+    "titulo": "Arancini de queso y guisantes en air fryer",
+    "subtitulo": "Bolitas de arroz crujientes con salsa de tomate",
+    "cocina": "Italiana",
+    "imagen": "arroz",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": true,
+    "rapida": false,
+    "tiempo": 35,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 30,
+     "proteina": 25,
+     "hidratos": 45
+    },
+    "porque": "Unas bolitas crujientes sin freír que encantan a los niños, con guisantes y zanahoria dentro.",
+    "truco": "Dile que cada bolita esconde un tesoro de queso fundido y que la moje en tomate.",
+    "etiquetas": [
+     "Arroz",
+     "Queso",
+     "Air fryer"
+    ],
+    "guia": "Cocer 200 g de arroz redondo en 600 ml de caldo de verduras suave con 1 zanahoria en daditos muy pequeños y 80 g de guisantes, hasta que quede meloso y pegajoso (18 min); mezclar con 40 g de parmesano y dejar templar. Hacer 12 bolitas con un dado de mozzarella dentro, pasarlas por huevo batido y pan rallado, pulverizar con aceite y a la air fryer a 190 °C 10-12 min, girándolas a mitad. Servir con salsa de tomate suave y ensalada de lechuga.",
+    "busqueda_foto": "arancini rice balls"
    },
    {
-    "id": "sopa-picadillo-huevo-jamon-hierbabuena", "titulo": "Sopa de picadillo", "subtitulo": "Caldo de pollo con huevo duro, jamón y fideos finos", "cocina": "Española", "imagen": "sopa",
-    "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
-    "plato": { "verdura": 30, "proteina": 35, "hidratos": 35 },
+    "id": "sopa-picadillo-huevo-jamon-hierbabuena",
+    "titulo": "Sopa de picadillo",
+    "subtitulo": "Caldo de pollo con huevo duro, jamón y fideos finos",
+    "cocina": "Española",
+    "imagen": "sopa",
+    "peques": false,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 30,
+     "proteina": 35,
+     "hidratos": 35
+    },
     "porque": "Una sopa de toda la vida, calentita y suave para una noche de domingo de diciembre.",
     "truco": "Sírvele la suya templada, con el huevo picado muy fino y una cucharada de fideos de más.",
-    "etiquetas": ["Huevo", "Olla"],
+    "etiquetas": [
+     "Huevo",
+     "Olla"
+    ],
     "guia": "En una olla, 1,2 l de caldo de pollo (casero o envasado bajo en sal) con 1 puerro y 1 zanahoria en daditos pequeños, 10 min. Añadir 60 g de fideos finos y cocer 4-5 min. Fuera del fuego, 2 huevos duros picados finos, 60 g de jamón serrano en taquitos muy pequeños (sin tiras duras) y unas hojas de hierbabuena para los adultos.",
     "busqueda_foto": "chicken noodle soup egg"
    },
-   { "reutilizar": "mini-pizzas-pita-jamon-verduritas", "porque": "Es la cena de domingo del plan del fin de semana; la opción segura para el peque." },
-   { "reutilizar": "risotto-esparragos-verdes-langostinos", "porque": "El capricho previsto para esta noche en el plan del fin de semana." }
+   {
+    "reutilizar": "mini-pizzas-pita-jamon-verduritas",
+    "porque": "Es la cena de domingo del plan del fin de semana; la opción segura para el peque."
+   },
+   {
+    "reutilizar": "risotto-esparragos-verdes-langostinos",
+    "porque": "El capricho previsto para esta noche en el plan del fin de semana."
+   }
   ]
  },
  "finde": null
