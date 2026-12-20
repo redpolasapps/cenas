@@ -1,17 +1,17 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-19T05:58:20+01:00",
- "plan": "2026-12-19.json",
+ "actualizado": "2026-12-20T05:58:47+01:00",
+ "plan": "2026-12-20.json",
  "hoy": {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "cole": {},
-  "consejo": "Hoy es sábado y no hay cole: si a mediodía ha caído pasta o arroz del plan del fin de semana, por la noche mejor algo con proteína distinta y mucha verdura.",
-  "explicacion": "Es sábado, así que hoy no aplicamos el equilibrio del cole. Están dos cenas del plan del fin de semana (la hamburguesa de ternera con queso y el magret de pato de capricho) y cuatro nuevas: salmón en papillote y una tortilla paisana para quien quiera cenar ligero, san jacobos de pavo en air fryer para el peque y merluza a la gallega, muy de casa.",
+  "consejo": "Hoy es domingo y no hay cole: si a mediodía ha caído el asado o el guiso del plan del fin de semana, por la noche mejor algo ligero, con pescado o huevo y mucha verdura.",
+  "explicacion": "Es domingo, así que no aplicamos el equilibrio del cole. Repiten dos cenas del plan del fin de semana (las mini pizzas de pita para el peque y el risotto de espárragos y langostinos de capricho), y hay cuatro nuevas: pescadilla al horno con pimientos y calabacines rellenos de atún para cenar ligero después de la comida de domingo, arancini en air fryer para el peque y una sopa de picadillo bien calentita.",
   "cenas": [
    {
-    "id": "salmon-papillote-calabacin-zanahoria-limon",
-    "titulo": "Salmón en papillote con calabacín y zanahoria",
-    "subtitulo": "Al horno, con limón y eneldo",
+    "id": "pescadilla-horno-pimientos-asados-cebolla",
+    "titulo": "Pescadilla al horno con pimientos asados",
+    "subtitulo": "Con cebolla tierna y un toque de limón",
     "cocina": "Mediterránea",
     "imagen": "pescado",
     "peques": false,
@@ -19,7 +19,7 @@ window.MENU_DATA = {
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 25,
+    "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
@@ -27,308 +27,306 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 10
     },
-    "porque": "Pescado azul con verdura y casi sin hidrato, ligero después de una comida de fin de semana.",
-    "truco": "Que él abra su paquetito en la mesa: el vapor y el 'regalo' le encantan.",
+    "porque": "Pescado blanco suave con mucha verdura y casi sin hidrato, para compensar una comida de domingo contundente.",
+    "truco": "Desmenúzale el pescado delante de él para que vea que no tiene espinas y mézclalo con un poco del jugo de los pimientos.",
     "etiquetas": [
      "Pescado",
      "Horno"
     ],
-    "foto": "https://images.pexels.com/photos/1516415/pexels-photo-1516415.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de salmón fresco sin piel ni espinas (380 g en total)",
-     "1 calabacín mediano (200 g)",
-     "1 zanahoria mediana (100 g)",
-     "1 limón mediano",
-     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-     "1 cucharadita de eneldo seco (2 g)",
-     "1 pizca de sal (1 g)"
+     "3 filetes de pescadilla sin piel ni espinas (unos 450 g en total)",
+     "2 pimientos rojos medianos (unos 350 g)",
+     "1 cebolla mediana (unos 150 g)",
+     "3 cucharadas de aceite de oliva virgen extra",
+     "1 cucharada de zumo de limón recién exprimido",
+     "1 cucharadita de perejil fresco picado",
+     "1 pizca de sal (menos de media cucharadita)"
     ],
     "pasos": [
      {
       "icono": "horno",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Cortar 3 trozos grandes de papel de horno (de unos 35x35 cm) y extenderlos sobre la encimera.",
-      "consejo": "El papel de horno debe ser amplio para poder doblar los bordes con holgura y que no escape el vapor."
+      "texto": "Enciende el horno a 200 °C con calor arriba y abajo. Saca una bandeja de horno y fórrala con papel vegetal para que no se pegue nada."
      },
      {
       "icono": "cortar",
-      "texto": "Lavar el calabacín y pelar la zanahoria. Cortar ambos en bastoncitos muy finos, de unos 4 o 5 cm de largo y el grosor de una cerilla (corte en juliana).",
+      "texto": "Lava los pimientos, quítales el tallo y las semillas interiores, y córtalos en tiras finas de 1 cm. Pela la cebolla y córtala en juliana (tiras finas alargadas).",
       "usa": [
-       "1 calabacín mediano (200 g)",
-       "1 zanahoria mediana (100 g)"
+       "2 pimientos rojos medianos (unos 350 g)",
+       "1 cebolla mediana (unos 150 g)"
       ]
      },
      {
       "icono": "mezclar",
-      "texto": "Repartir los bastoncitos de calabacín y zanahoria en el centro de cada hoja de papel formando una camita. Añadir la mitad del aceite de oliva (1 cucharada) y una pizca muy suave de sal sobre las verduras.",
+      "texto": "Pon las tiras de pimiento y cebolla repartidas en la bandeja de horno. Riégalas con 2 cucharadas de aceite de oliva y una pizca muy pequeña de sal, y mezcla con las manos para que se impregnen bien.",
       "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)",
-       "1 pizca de sal (1 g)"
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 pizca de sal (menos de media cucharadita)"
       ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Pasar la yema del dedo por cada lomo de salmón para asegurarse al 100 % de que no queda ninguna espina suelta. Colocar un lomo sobre cada camita de verdura.",
-      "usa": [
-       "3 lomos de salmón fresco sin piel ni espinas (380 g en total)"
-      ],
-      "consejo": "Para los niños es vital revisar bien el pescado al tacto, especialmente en la parte central del lomo."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Lavar el limón y cortarlo en 6 rodajas finas. Poner 2 rodajas sobre cada lomo de salmón, espolvorear el eneldo por encima y rociar con la otra cucharada de aceite de oliva.",
-      "usa": [
-       "1 limón mediano",
-       "1 cucharadita de eneldo seco (2 g)",
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Cerrar cada paquete doblando los extremos del papel hacia adentro y sellando los bordes con pliegues firmes y sucesivos, como si fuera una empanadilla, dejando un poco de aire dentro.",
-      "consejo": "Si el papel se abre, puedes doblar bien las esquinas hacia abajo o ayudarte doblando los picos con fuerza."
      },
      {
       "icono": "horno",
-      "texto": "Colocar los 3 paquetes en una bandeja de horno a media altura y hornear a 200 °C durante 15 minutos exactos.",
+      "texto": "Mete la bandeja al horno a media altura a 200 °C y deja que se asen las verduras durante 15 minutos, hasta que empiecen a ablandarse.",
       "min": 15,
-      "consejo": "Sabrás que están listos porque los paquetes se hinchan como un globo debido al vapor generado."
+      "consejo": "Tienen que quedar tiernas pero no quemadas; si tu horno calienta mucho, baja a 190 °C."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Saca con cuidado la bandeja del horno. Revisa con los dedos los filetes de pescadilla para asegurar que no tengan ninguna espina y colócalos encima de la cama de pimientos y cebolla.",
+      "usa": [
+       "3 filetes de pescadilla sin piel ni espinas (unos 450 g en total)"
+      ],
+      "consejo": "Pasa la yema de los dedos por el centro del lomo; si notas algo duro, sácalo con una pinza o con la punta del cuchillo."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Riega el pescado con la cucharada restante de aceite de oliva, unas gotas de zumo de limón por encima y espolvorea el perejil fresco picado.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 cucharada de zumo de limón recién exprimido",
+       "1 cucharadita de perejil fresco picado"
+      ]
+     },
+     {
+      "icono": "horno",
+      "texto": "Vuelve a meter la bandeja al horno a 200 °C arriba y abajo y hornea durante 10 o 12 minutos, hasta que el pescado esté blanco y opaco por dentro.",
+      "min": 11,
+      "consejo": "Sabrás que está en su punto si al pinchar con un tenedor las lascas del pescado se separan con facilidad."
      },
      {
       "icono": "emplatar",
-      "texto": "Emplatar colocando un paquete en cada plato. Llevar a la mesa y abrir con cuidado el paquetito del niño con unas tijeras o dejar que lo abra él suavemente para que disfrute de su 'regalo' con aroma a limón.",
-      "consejo": "Cuidado con el vapor inicial al abrir el paquete, sopla antes de que el peque acerque las manos."
+      "texto": "Sirve en los platos las verduras y el pescado. Para el niño, desmenuza su filete con un tenedor delante de él para comprobar que no queda ninguna espina y mézclalo con un poquito del jugo sabroso de los pimientos."
      }
     ]
    },
    {
-    "id": "tortilla-paisana-verduras-jamon-york",
-    "titulo": "Tortilla paisana con verduras y jamón",
-    "subtitulo": "Con guisantes, pimiento y un poco de patata",
-    "cocina": "Española",
-    "imagen": "tortilla",
-    "peques": true,
+    "id": "calabacin-relleno-atun-tomate-gratinado",
+    "titulo": "Calabacines rellenos de atún y tomate",
+    "subtitulo": "Gratinados con un poco de queso",
+    "cocina": "Mediterránea",
+    "imagen": "generico",
+    "peques": false,
     "healthy": true,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 25,
+    "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 40,
-     "hidratos": 15
+     "verdura": 55,
+     "proteina": 35,
+     "hidratos": 10
     },
-    "porque": "Huevo con mucha verdura en trocitos pequeños, un formato que el peque conoce y acepta.",
-    "truco": "Córtala en cuadraditos y búscale 'tesoros': los guisantes y los trocitos de jamón.",
+    "porque": "Verdura protagonista con la proteína suave del atún, ligero y sin hidrato.",
+    "truco": "Que él ponga el queso por encima antes de gratinar y sírvele su barquita cortada en trocitos.",
     "etiquetas": [
-     "Huevo",
-     "Sartén"
+     "Atún",
+     "Horno",
+     "Verdura"
     ],
-    "foto": "https://images.pexels.com/photos/6605198/pexels-photo-6605198.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "https://images.unsplash.com/photo-1649434150059-13fee33e1de4?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3R1ZmZlZCUyMHp1Y2NoaW5pJTIwdHVuYXxlbnwxfDB8fHwxNzk3NzQyNTc4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Joachim Lesne / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "6 huevos medianos",
-     "1 patata pequeña (100 g)",
-     "1/2 cebolla mediana (75 g)",
-     "1/2 pimiento rojo dulce (70 g)",
-     "1/2 calabacín pequeño (100 g)",
-     "80 g de guisantes congelados",
-     "80 g de jamón cocido en taquitos",
-     "4 cucharadas de aceite de oliva virgen extra (40 ml)",
-     "1 pizca de sal (1 g)",
-     "2 tomates medianos maduros (250 g)"
+     "3 calabacines medianos (unos 750 g en total)",
+     "2 latas de atún en aceite de oliva o al natural (120 g escurridos)",
+     "150 g de tomate triturado",
+     "½ cebolla mediana (unos 70 g)",
+     "60 g de queso rallado suave tipo mozzarella o gouda",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
+      "icono": "lavar",
+      "texto": "Enciende el horno a 200 °C con calor arriba y abajo. Lava bien los calabacines bajo el grifo y sécalos con un paño limpio.",
+      "usa": [
+       "3 calabacines medianos (unos 750 g en total)"
+      ]
+     },
+     {
       "icono": "cortar",
-      "texto": "Pelar la patata y la cebolla. Lavar el calabacín y el trozo de pimiento rojo. Cortar la patata, la cebolla, el calabacín y el pimiento en dados muy pequeñitos, de medio centímetro de lado.",
+      "texto": "Corta los extremos de los calabacines y córtalos por la mitad a lo largo. Con una cuchara sopera, raspa el centro para sacar la pulpa dejando un borde de 1 cm para formar unas barquitas firmes. Pica toda la pulpa extraída en trocitos muy pequeños.",
+      "consejo": "No apures demasiado la piel para que las barquitas no se rompan al rellenarlas."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pela y pica la media cebolla en cuadraditos lo más diminutos posible.",
       "usa": [
-       "1 patata pequeña (100 g)",
-       "1/2 cebolla mediana (75 g)",
-       "1/2 pimiento rojo dulce (70 g)",
-       "1/2 calabacín pequeño (100 g)"
-      ],
-      "consejo": "Cortar la verdura pequeña ayuda a que se cocine rápido y a que al niño le resulte agradable al masticar."
+       "½ cebolla mediana (unos 70 g)"
+      ]
      },
      {
       "icono": "sarten",
-      "texto": "Poner una sartén mediana antiadherente a calentar con 2 cucharadas de aceite a fuego medio. Añadir la patata, la cebolla y el pimiento.",
+      "texto": "Pon una sartén grande a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla y la pulpa picada del calabacín con una pizca suave de sal, y sofríe durante 7 minutos hasta que estén muy tiernos (pochados).",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 pizca de sal"
       ],
-      "fuego": "medio"
+      "fuego": "medio",
+      "min": 7,
+      "consejo": "Pochar es cocinar lentamente removiendo de vez en cuando hasta que la verdura pierda el agua y quede transparente y blanda."
      },
      {
       "icono": "sarten",
-      "texto": "Bajar a fuego suave, tapar la sartén y pochar (cocinar lentamente hasta que estén blanditas y transparentes) durante 8 minutos, removiendo con cuchara de madera de vez en cuando.",
+      "texto": "Escurre bien el aceite o líquido de las latas de atún. Añade a la sartén el atún desmigado y los 150 g de tomate triturado. Remueve todo junto a fuego suave durante 4 minutos para que los sabores se mezclen bien.",
+      "usa": [
+       "2 latas de atún en aceite de oliva o al natural (120 g escurridos)",
+       "150 g de tomate triturado"
+      ],
       "fuego": "suave",
-      "min": 8
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir los guisantes y los dados de calabacín a la sartén. Mantener a fuego suave durante 5 minutos más, hasta que toda la verdura esté bien tierna al pincharla con un tenedor.",
-      "usa": [
-       "80 g de guisantes congelados"
-      ],
-      "fuego": "suave",
-      "min": 5
+      "min": 4
      },
      {
       "icono": "mezclar",
-      "texto": "Cascar los 6 huevos en un bol grande, añadir una pizca de sal y batir con un tenedor durante 1 minuto. Añadir los taquitos de jamón cocido y las verduras tiernas escurridas del aceite de la sartén. Mezclar todo bien.",
+      "texto": "Coloca las barquitas de calabacín en una fuente para horno. Con una cuchara, rellena generosamente cada barquita con la mezcla de la sartén."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Reparte los 60 g de queso rallado por encima de cada calabacín. Puedes pedirle al peque que te ayude a poner el queso con sus manitas limpias.",
       "usa": [
-       "6 huevos medianos",
-       "80 g de jamón cocido en taquitos",
-       "1 pizca de sal (1 g)"
+       "60 g de queso rallado suave tipo mozzarella o gouda"
       ]
      },
      {
-      "icono": "sarten",
-      "texto": "En la misma sartén, añadir 1 cucharada de aceite y calentar a fuego medio. Verter toda la mezcla de huevo y verdura, remover 20 segundos con una espátula y dejar cuajar a fuego suave durante 3 minutos.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
-      ],
-      "fuego": "suave",
-      "min": 3
-     },
-     {
-      "icono": "sarten",
-      "texto": "Poner un plato llano más grande que la sartén sobre ella, sujetar con firmeza y dar la vuelta a la tortilla con un movimiento decidido. Deslizarla de nuevo a la sartén para cuajar el otro lado a fuego suave durante 2 o 3 minutos.",
-      "fuego": "suave",
-      "min": 3,
-      "consejo": "Quedará completamente cuajada por fuera y suave y jugosa por dentro, ideal para que los huevos sean seguros para el peque."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Lavar los 2 tomates, pelarlos si al niño no le gusta la piel dura, cortarlos en medias lunas o dados y aliñarlos con la última cucharada de aceite de oliva virgen extra.",
-      "usa": [
-       "2 tomates medianos maduros (250 g)",
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
-      ]
+      "icono": "horno",
+      "texto": "Mete la fuente al horno a 200 °C durante 17 minutos. Después, activa la función gratinador (grill) a máxima potencia durante los últimos 3 minutos hasta que el queso esté dorado y burbujeante.",
+      "min": 20,
+      "consejo": "Vigila el grill bien de cerca para que el queso no se queme."
      },
      {
       "icono": "emplatar",
-      "texto": "Emplatar la tortilla cortada en triángulos para los mayores y en daditos pequeños tipo bocado para el niño, animándole a descubrir los 'tesoros' verdes (guisantes) y rosas (jamón), con el tomate al lado."
+      "texto": "Saca del horno y deja templar 3 minutos para no quemarse. Para el niño, corta su barquita en rodajitas o dados fáciles de pinchar con el tenedor."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@joaching?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "san-jacobos-pavo-queso-airfryer-ensalada",
-    "titulo": "San jacobos de pavo y queso en air fryer",
-    "subtitulo": "Con ensalada de lechuga, zanahoria y maíz",
-    "cocina": "Española",
-    "imagen": "pollo-horno",
+    "id": "arancini-queso-guisantes-airfryer",
+    "titulo": "Arancini de queso y guisantes en air fryer",
+    "subtitulo": "Bolitas de arroz crujientes con salsa de tomate",
+    "cocina": "Italiana",
+    "imagen": "arroz",
     "peques": true,
     "healthy": false,
     "gourmet": false,
     "airfryer": true,
     "rapida": false,
-    "tiempo": 25,
+    "tiempo": 35,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 40,
-     "proteina": 35,
-     "hidratos": 25
+     "verdura": 30,
+     "proteina": 25,
+     "hidratos": 45
     },
-    "porque": "Un clásico rebozado que gusta a todos los niños, hecho sin freír.",
-    "truco": "Córtale el suyo en tiras para que vea el queso fundido y que moje en tomate.",
+    "porque": "Unas bolitas crujientes sin freír que encantan a los niños, con guisantes y zanahoria dentro.",
+    "truco": "Dile que cada bolita esconde un tesoro de queso fundido y que la moje en tomate.",
     "etiquetas": [
-     "Pavo",
+     "Arroz",
+     "Queso",
      "Air fryer"
     ],
-    "foto": "https://images.unsplash.com/photo-1655617966990-58a48e7493bd?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YnJlYWRlZCUyMGNoaWNrZW4lMjBjb3Jkb24lMjBibGV1fGVufDF8MHx8fDE3OTc2NTYxMjB8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Amrut Roul / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1751199393301-1fcbd21bd34d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YXJhbmNpbmklMjByaWNlJTIwYmFsbHN8ZW58MXwwfHx8MTc5Nzc0MjU3OXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Zoshua Colah / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "6 filetes finos de pechuga de pavo limpios y sin nervios (300 g)",
-     "3 lonchas de jamón cocido (60 g)",
-     "3 lonchas de queso tierno o gouda suave (60 g)",
+     "200 g de arroz redondo",
+     "600 ml de caldo de verduras suave bajo en sal",
+     "1 zanahoria mediana (unos 80 g)",
+     "80 g de guisantes finos (frescos o congelados)",
+     "40 g de queso parmesano o grana padano rallado",
+     "80 g de queso mozzarella firme cortado en 12 daditos",
      "1 huevo mediano",
-     "60 g de pan rallado",
-     "1 cucharada de aceite de oliva en spray o líquido (10 ml)",
-     "150 g de lechuga limpia en hojas",
-     "1 zanahoria mediana (80 g)",
-     "60 g de maíz dulce en grano cocido",
-     "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)",
-     "1 pizca de sal (1 g)"
+     "70 g de pan rallado",
+     "1 cucharadita de aceite de oliva en spray (o para pincelar)",
+     "120 g de salsa de tomate frito casera o suave",
+     "100 g de lechuga limpia cortada"
     ],
     "pasos": [
      {
-      "icono": "airfryer",
-      "texto": "Precalentar la air fryer a 190 °C durante 3 minutos con la cesta vacía para que esté bien caliente al meter la comida.",
-      "min": 3
+      "icono": "cortar",
+      "texto": "Pela la zanahoria y córtala en daditos diminutos, casi del tamaño de un guisante.",
+      "usa": [
+       "1 zanahoria mediana (unos 80 g)"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla mediana, pon a calentar a fuego medio el caldo de verduras con el arroz redondo, los daditos de zanahoria y los guisantes. Deja cocer durante unos 18 minutos removiendo a menudo, hasta que el arroz absorba todo el caldo y quede muy meloso y pegajoso.",
+      "usa": [
+       "200 g de arroz redondo",
+       "600 ml de caldo de verduras suave bajo en sal",
+       "80 g de guisantes finos (frescos o congelados)"
+      ],
+      "fuego": "medio",
+      "min": 18,
+      "consejo": "Buscamos un arroz pasado y espeso para que las bolitas no se desarmen al formarlas."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Aparta la olla del fuego, añade los 40 g de queso parmesano rallado y mezcla bien. Vierte el arroz en un plato amplio y déjalo enfriar unos 15 minutos hasta que esté tibio y se pueda manipular sin quemarte.",
+      "usa": [
+       "40 g de queso parmesano o grana padano rallado"
+      ],
+      "min": 15
      },
      {
       "icono": "cortar",
-      "texto": "Extender 3 filetes de pavo sobre una tabla de cortar. Colocar encima de cada filete una loncha de jamón y una de queso dobladas para que no sobresalgan de los bordes. Tapar con los otros 3 filetes de pavo y aplastar bien los bordes con los dedos para sellar.",
+      "texto": "Corta la mozzarella en 12 daditos de 1 cm. Bate el huevo en un plato hondo y pon el pan rallado en otro plato llano.",
       "usa": [
-       "6 filetes finos de pechuga de pavo limpios y sin nervios (300 g)",
-       "3 lonchas de jamón cocido (60 g)",
-       "3 lonchas de queso tierno o gouda suave (60 g)"
-      ],
-      "consejo": "Asegúrate de que el queso quede bien dentro para evitar que se escape todo al fundirse con el calor."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Batir el huevo con una pizca suave de sal en un plato hondo. Poner el pan rallado en un plato llano al lado.",
-      "usa": [
+       "80 g de queso mozzarella firme cortado en 12 daditos",
        "1 huevo mediano",
-       "1 pizca de sal (1 g)"
+       "70 g de pan rallado"
       ]
      },
      {
       "icono": "mezclar",
-      "texto": "Pasar cada san jacobo con cuidado primero por el huevo batido asegurando que se impregne bien por ambas caras y bordes, y después por el pan rallado, presionando suavemente con la palma para que quede bien cubierto.",
-      "usa": [
-       "60 g de pan rallado"
-      ]
+      "texto": "Con las manos humedecidas, coge una porción de arroz (tamaño pelota de golf), aplástala en la palma, coloca un dado de mozzarella en el centro y ciérrala formando una bola bien compacta. Repite hasta tener 12 bolitas.",
+      "consejo": "Moja tus manos con unas gotas de agua entre bolita y bolita para que el arroz no se te pegue a los dedos."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pasa cada bolita primero por el huevo batido asegurando que quede cubierta y luego por el pan rallado, apretando ligeramente con suavidad."
      },
      {
       "icono": "airfryer",
-      "texto": "Colocar los 3 san jacobos en la cesta de la freidora de aire en una sola capa sin que se monten unos sobre otros. Pulverizar o pincelar por encima con media cucharada de aceite de oliva.",
+      "texto": "Precalienta la freidora de aire a 190 °C durante 3 minutos. Coloca las 12 bolitas en la cesta en una sola capa sin amontonar y pulverízalas con una cucharadita de aceite de oliva en spray.",
       "usa": [
-       "1/2 cucharada de aceite de oliva en spray o líquido (5 ml)"
+       "1 cucharadita de aceite de oliva en spray (o para pincelar)"
       ],
-      "consejo": "El toque de aceite es el secreto para que el pan rallado quede dorado y crujiente como frito tradicional."
+      "min": 3,
+      "consejo": "Si tu air fryer es pequeña, hazlas en dos tandas de 6 para que el aire circule bien y queden crujientes."
      },
      {
       "icono": "airfryer",
-      "texto": "Cocinar en la air fryer a 190 °C durante 6 minutos. Pasado ese tiempo, abrir la cesta, darles la vuelta con una espátula o pinzas, pulverizar la otra media cucharada de aceite y programar 5 minutos más.",
-      "usa": [
-       "1/2 cucharada de aceite de oliva en spray o líquido (5 ml)"
-      ],
+      "texto": "Cocina a 190 °C durante 10 a 12 minutos. A mitad de cocción (en el minuto 6), abre la cesta y dales la vuelta con cuidado con unas pinzas para que se doren de forma pareja.",
       "min": 11,
-      "consejo": "Estarán listos cuando la superficie se vea bien dorada y crujiente al tacto."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Mientras se doran, cortar la lechuga en tiras finas, pelar y rallar la zanahoria y escurrir el maíz dulce. Mezclar todo en un bol y aliñar con 1 cucharada de aceite de oliva.",
-      "usa": [
-       "150 g de lechuga limpia en hojas",
-       "1 zanahoria mediana (80 g)",
-       "60 g de maíz dulce en grano cocido",
-       "1 cucharada de aceite de oliva virgen extra para la ensalada (10 ml)"
-      ]
+      "consejo": "Estarán listas cuando tengan un color dorado claro y la corteza se sienta crujiente al tocarlas con la pinza."
      },
      {
       "icono": "emplatar",
-      "texto": "Emplatar sirviendo un san jacobo por ración junto a la ensalada fresca de colores. Para el niño de 4 años, cortar su san jacobo en bastones o tiritas para que vea cómo cae el queso derretido y pueda comerlo fácilmente con la mano o tenedor."
+      "texto": "Sirve 4 bolitas por plato acompañadas de una base de lechuga limpia y un cuenco pequeño con salsa de tomate suave. Dile al niño que dentro hay un tesoro escondido de queso derretido y anímale a mojar su bolita en el tomate.",
+      "usa": [
+       "120 g de salsa de tomate frito casera o suave",
+       "100 g de lechuga limpia cortada"
+      ],
+      "consejo": "Abre una bolita por la mitad antes de dársela al niño para comprobar que el queso fundido no esté demasiado caliente."
      }
     ],
-    "fotoAutorUrl": "https://unsplash.com/@amrutroul?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoAutorUrl": "https://unsplash.com/@zoshuacolah?utm_source=cenas_en_casa&utm_medium=referral",
     "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "merluza-gallega-patata-pimenton-suave",
-    "titulo": "Merluza a la gallega",
-    "subtitulo": "Con patata cocida y ajada suave",
+    "id": "sopa-picadillo-huevo-jamon-hierbabuena",
+    "titulo": "Sopa de picadillo",
+    "subtitulo": "Caldo de pollo con huevo duro, jamón y fideos finos",
     "cocina": "Española",
-    "imagen": "pescado",
+    "imagen": "sopa",
     "peques": false,
     "healthy": false,
     "gourmet": false,
@@ -339,217 +337,191 @@ window.MENU_DATA = {
     "raciones": 3,
     "plato": {
      "verdura": 30,
-     "proteina": 40,
-     "hidratos": 30
+     "proteina": 35,
+     "hidratos": 35
     },
-    "porque": "Pescado blanco muy suave y un plato de toda la vida, con judías verdes para sumar verdura.",
-    "truco": "Su merluza sin ajada, con un hilo de aceite, y la patata chafada con un tenedor.",
+    "porque": "Una sopa de toda la vida, calentita y suave para una noche de domingo de diciembre.",
+    "truco": "Sírvele la suya templada, con el huevo picado muy fino y una cucharada de fideos de más.",
     "etiquetas": [
-     "Pescado",
+     "Huevo",
      "Olla"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de merluza sin piel ni espinas (aprox. 450 g)",
-     "2 patatas medianas (aprox. 400 g)",
-     "200 g de judías verdes",
-     "1 hoja de laurel",
-     "2 dientes de ajo",
-     "5 cucharadas de aceite de oliva virgen extra",
-     "1 cucharadita de pimentón dulce",
-     "1 pizca de sal (media cucharadita)",
-     "1 litro de agua"
+     "1,2 l de caldo de pollo bajo en sal",
+     "1 puerro mediano (unos 100 g)",
+     "1 zanahoria mediana (unos 80 g)",
+     "60 g de fideos finos (tipo cabello de ángel)",
+     "2 huevos medianos",
+     "60 g de jamón serrano en taquitos muy pequeños (sin ternillas ni grasa dura)",
+     "4-5 hojas de hierbabuena fresca"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Pela las patatas y córtalas en rodajas gruesas de un dedo de grosor (1,5 cm). Lava las judías verdes, corta las puntas con un cuchillo y trocéalas en 2 o 3 partes cada una.",
-      "usa": [
-       "2 patatas medianas (aprox. 400 g)",
-       "200 g de judías verdes"
-      ]
-     },
-     {
       "icono": "olla",
-      "texto": "En una olla amplia, pon a calentar el agua a fuego fuerte junto con la hoja de laurel y una pizca suave de sal hasta que empiece a hervir con burbujas grandes.",
+      "texto": "Pon los huevos en un cazo pequeño cubiertos con agua fría. Lleva a ebullición a fuego fuerte y, cuando empiece a hervir con fuerza, baja a fuego medio y cuenta 10 minutos. Pásalos después por agua muy fría para frenar la cocción y pélalos.",
       "usa": [
-       "1 litro de agua",
-       "1 hoja de laurel",
-       "1 pizca de sal (media cucharadita)"
+       "2 huevos medianos"
       ],
-      "fuego": "fuerte"
-     },
-     {
-      "icono": "olla",
-      "texto": "Cuando el agua hierva, añade las patatas en rodajas y las judías verdes. Baja a fuego medio y deja cocer tapado durante 15 minutos.",
       "fuego": "medio",
-      "min": 15,
-      "consejo": "Para saber si la patata está casi lista, pínchala con la punta de un cuchillo; debe entrar fácil pero no deshacerse por completo."
+      "min": 10,
+      "consejo": "Enfriarlos de golpe con agua con hielo o bajo el grifo ayuda a que la cáscara se despegue de una sola pieza."
      },
      {
-      "icono": "olla",
-      "texto": "Coloca los lomos de merluza con cuidado en la misma olla sobre las verduras, asegurándote de que queden cubiertos por el agua, y baja a fuego suave.",
+      "icono": "lavar",
+      "texto": "Lava bien el puerro bajo el grifo, retirando la parte verde más oscura y la raíz, asegurándote de que no quede tierra entre sus capas. Pela la zanahoria con un pelador de verduras.",
       "usa": [
-       "3 lomos de merluza sin piel ni espinas (aprox. 450 g)"
-      ],
-      "fuego": "suave",
-      "min": 5,
-      "consejo": "El pescado se cocina muy rápido. Cuando la carne pase de ser transparente a verse blanca y firme al tacto suave, ya estará en su punto."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Mientras el pescado termina de cocerse, pela los dientes de ajo y córtalos en láminas finitas.",
-      "usa": [
-       "2 dientes de ajo"
+       "1 puerro mediano (unos 100 g)",
+       "1 zanahoria mediana (unos 80 g)"
       ]
      },
      {
-      "icono": "sarten",
-      "texto": "En una sartén pequeña, calienta cuatro cucharadas de aceite de oliva a fuego suave y añade el ajo laminado. Deja que se cocine lentamente hasta que empiece a tomar un color dorado claro.",
+      "icono": "cortar",
+      "texto": "Corta la parte blanca del puerro y la zanahoria pelada en dados muy pequeñitos (de unos 3 milímetros), para que se cocinen rápido y el niño los coma sin dificultad.",
+      "consejo": "Cuanto más diminutos sean los cubitos, más agradables resultarán en la cuchara junto al caldo."
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla mediana, vierte el caldo de pollo y añade los daditos de puerro y zanahoria. Pon la olla a fuego medio y deja hervir suavemente durante 10 minutos con la tapa medio puesta.",
       "usa": [
-       "4 cucharadas de aceite de oliva virgen extra"
+       "1,2 l de caldo de pollo bajo en sal"
       ],
-      "fuego": "suave",
-      "min": 3,
-      "consejo": "Cuidado con no tostar demasiado el ajo: si se oscurece mucho adquiere un sabor amargo."
+      "fuego": "medio",
+      "min": 10,
+      "consejo": "Sabrás que están listas si pinchas un trocito de zanahoria con la punta del cuchillo y entra sin resistencia."
+     },
+     {
+      "icono": "olla",
+      "texto": "Agrega los fideos finos al caldo hirviendo y remueve con una cuchara para que queden sueltos. Deja cocer a fuego medio durante 4 minutos.",
+      "usa": [
+       "60 g de fideos finos (tipo cabello de ángel)"
+      ],
+      "fuego": "medio",
+      "min": 4
+     },
+     {
+      "icono": "cortar",
+      "texto": "Mientras se hacen los fideos, pica los huevos duros muy finitos sobre una tabla. Revisa que los taquitos de jamón sean muy pequeños y no tengan trozos duros o nervios que puedan atragantar al niño.",
+      "usa": [
+       "60 g de jamón serrano en taquitos muy pequeños (sin ternillas ni grasa dura)"
+      ]
      },
      {
       "icono": "mezclar",
-      "texto": "Aparta la sartén totalmente del fuego y espera medio minuto para que el aceite baje de temperatura. Agrega el pimentón dulce y remueve enseguida con una cuchara para que se disuelva sin quemarse.",
+      "texto": "Retira la olla del fuego, echa la mitad del huevo picado y la mitad del jamón serrano, y remueve para que se integren y aporten su sabor al caldo."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve primero el plato del niño: ponle una ración templada, con una cucharada extra de fideos, abundante huevo picado fino y unos poquitos taquitos de jamón, sin hierbabuena. En los platos de los adultos, reparte el resto del huevo, el jamón y añade unas hojas de hierbabuena fresca lavadas.",
       "usa": [
-       "1 cucharadita de pimentón dulce"
+       "4-5 hojas de hierbabuena fresca"
       ],
-      "consejo": "El calor residual es suficiente para cocinar el pimentón y evitar que se ponga negro y amargue."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Saca la ración del niño con una espumadera: un lomo de merluza (palpando por seguridad que no quede ninguna espina) y parte de las patatas y judías. Chafa su patata con un tenedor y aderézalo todo solo con la cucharada restante de aceite en crudo.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra"
-      ]
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Para los adultos, reparte el resto de patatas y judías en los platos como base, coloca encima los lomos de merluza escurridos y vierte por encima la ajada templada con los ajitos."
+      "consejo": "Para que el niño no se queme, puedes enfriar su ración añadiendo un chorrito pequeño de agua fría o soplando unos minutos antes de llevarlo a la mesa."
      }
     ]
    },
    {
-    "id": "hamburguesa-ternera-queso-patatas-horno",
-    "titulo": "Hamburguesa de ternera con queso",
-    "subtitulo": "Con patatas gajo al horno y ensalada",
-    "cocina": "Americana",
-    "imagen": "hamburguesa",
-    "peques": false,
+    "id": "mini-pizzas-pita-jamon-verduritas",
+    "titulo": "Mini pizzas de pan de pita",
+    "subtitulo": "Con jamón, tomate y verduritas",
+    "cocina": "Italiana",
+    "imagen": "pizza",
+    "peques": true,
     "healthy": false,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 40,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 25,
-     "proteina": 40,
-     "hidratos": 35
+     "verdura": 30,
+     "proteina": 30,
+     "hidratos": 40
     },
-    "porque": "Es la cena de sábado del plan del fin de semana; el niño se la come bien.",
-    "truco": "Hazle una hamburguesa pequeña en pan de mini brioche, con el queso fundido y el kétchup aparte.",
+    "porque": "Es la cena de domingo del plan del fin de semana; la opción segura para el peque.",
+    "truco": "Que él monte su propia pizza con los ingredientes en cuencos.",
     "etiquetas": [
-     "Carne",
-     "Horno",
-     "Americana"
+     "Pizza",
+     "Horno"
     ],
-    "foto": "https://images.pexels.com/photos/14014041/pexels-photo-14014041.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "450 g de carne picada de ternera 100% limpia",
-     "1 cucharadita rasa de sal",
-     "1 pizca suave de pimienta negra",
-     "3 patatas medianas (aprox. 500 g)",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "1 cucharadita de pimentón dulce",
-     "3 lonchas de queso cheddar suave",
-     "2 panes brioche de hamburguesa normales y 1 mini brioche para el niño",
-     "1 tomate maduro grande (150 g)",
-     "4 hojas de lechuga fresca limpia",
-     "2 cucharadas de kétchup suave"
+     "3 panes de pita pequeños",
+     "6 cucharadas de tomate triturado natural (90 g)",
+     "90 g de queso mozzarella rallado",
+     "90 g de jamón cocido en lonchas",
+     "50 g de calabacín",
+     "50 g de champiñones limpios",
+     "50 g de pimiento rojo dulce",
+     "1 cucharada de aceite de oliva (15 ml)",
+     "1 pizca de orégano seco",
+     "150 g de hojas de lechuga variada y lavada para la ensalada"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Precalienta el horno a 210 °C con calor arriba y abajo. Lava bien las patatas con piel y sécalas con un paño limpio.",
-      "usa": [
-       "3 patatas medianas (aprox. 500 g)"
-      ],
-      "min": 5
-     },
-     {
       "icono": "cortar",
-      "texto": "Corta las patatas a lo largo por la mitad y luego cada mitad en gajos gruesos. Ponlas en un bol con 2 cucharadas de aceite de oliva, media cucharadita de sal y el pimentón dulce; remueve con las manos para impregnarlas.",
+      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava el calabacín y el pimiento, limpia los champiñones con un paño húmedo y pícalos todos en daditos muy pequeños. Corta el jamón cocido en tiras o cuadraditos.",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra",
-       "1 cucharadita de pimentón dulce"
+       "50 g de calabacín",
+       "50 g de champiñones limpios",
+       "50 g de pimiento rojo dulce",
+       "90 g de jamón cocido en lonchas"
       ],
-      "min": 5
+      "min": 5,
+      "consejo": "Picar las verduras muy pequeñitas ayuda a que se cocinen rápido en el horno y sean agradables para los niños."
      },
      {
       "icono": "horno",
-      "texto": "Extiende los gajos de patata en una bandeja de horno con papel vegetal sin que se monten. Hornea a 210 °C durante 30 minutos hasta que estén tiernos por dentro y doraditos por fuera.",
-      "min": 30,
-      "consejo": "Pincha con un tenedor el gajo más grueso: si entra suave sin resistencia, ya están listas."
+      "texto": "Coloca los tres panes de pita sobre una bandeja de horno cubierta con papel de hornear. Reparte dos cucharadas de tomate triturado sobre cada pan de pita y extiéndelo bien con el dorso de la cuchara dejando un pequeño borde libre.",
+      "usa": [
+       "3 panes de pita pequeños",
+       "6 cucharadas de tomate triturado natural (90 g)"
+      ],
+      "min": 2
      },
      {
       "icono": "mezclar",
-      "texto": "Sazona la carne con media cucharadita de sal y una pizca suave de pimienta. Divide la carne formando 2 hamburguesas grandes de unos 170 g y una hamburguesa pequeña de unos 100 g para el niño.",
+      "texto": "Espolvorea un tercio de la mozzarella rallada sobre cada base de tomate y añade una pizca muy suave de orégano.",
       "usa": [
-       "450 g de carne picada de ternera 100% limpia",
-       "1 cucharadita rasa de sal",
-       "1 pizca suave de pimienta negra"
+       "90 g de queso mozzarella rallado",
+       "1 pizca de orégano seco"
       ],
-      "min": 4
+      "min": 2,
+      "consejo": "Pon los ingredientes en cuencos sobre la mesa para que el niño participe y monte su propia pita pizza."
      },
      {
-      "icono": "sarten",
-      "texto": "Pon una sartén grande a fuego medio-fuerte con 1 cucharada de aceite. Cocina las hamburguesas 3-4 minutos por un lado; dales la vuelta, coloca una loncha de cheddar sobre cada una y cocina otros 3-4 minutos tapando la sartén para fundir el queso.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra",
-       "3 lonchas de queso cheddar suave"
-      ],
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Para el niño de 4 años, asegúrate de que su hamburguesa pequeña quede totalmente cocinada por dentro, sin partes rosas."
+      "icono": "mezclar",
+      "texto": "Reparte por encima de cada mini pizza el jamón cocido y las verduritas picadas (calabacín, champiñones y pimiento rojo).",
+      "min": 2
      },
      {
-      "icono": "cortar",
-      "texto": "Lava y corta el tomate en rodajas finas y corta la lechuga en trozos limpios del tamaño del pan.",
-      "usa": [
-       "1 tomate maduro grande (150 g)",
-       "4 hojas de lechuga fresca limpia"
-      ],
-      "min": 3
+      "icono": "horno",
+      "texto": "Mete la bandeja al horno a 200 °C durante 8 a 10 minutos, hasta que el queso esté completamente derretido y los bordes del pan de pita se vean dorados y crujientes.",
+      "min": 9,
+      "consejo": "Vigílalas a partir del minuto 7 para evitar que los bordes del pan se tuesten en exceso."
      },
      {
       "icono": "emplatar",
-      "texto": "Monta las hamburguesas grandes en pan brioche con lechuga, tomate y la carne con queso fundido. Para el peque, monta su mini brioche con la carne y el queso fundido, y pon las patatas y el kétchup en un cuenco pequeño aparte.",
+      "texto": "Mientras se hornean, aliña las hojas de lechuga con la cucharada de aceite de oliva en un cuenco pequeño. Sirve una mini pizza templada por persona con un puñadito de ensalada fresca al lado; para el niño, corta la mini pizza en triángulos para que la coma fácilmente con las manos.",
       "usa": [
-       "2 panes brioche de hamburguesa normales y 1 mini brioche para el niño",
-       "2 cucharadas de kétchup suave"
+       "150 g de hojas de lechuga variada y lavada para la ensalada",
+       "1 cucharada de aceite de oliva (15 ml)"
       ],
-      "min": 4,
-      "consejo": "Servir las salsas en un cuenco aparte evita que el pan del niño se ablande demasiado y le divierte mojar las patatas."
+      "min": 2
      }
     ]
    },
    {
-    "id": "magret-pato-salsa-naranja-pure-boniato",
-    "titulo": "Magret de pato con salsa de naranja",
-    "subtitulo": "Con puré de boniato",
-    "cocina": "Casera",
-    "imagen": "generico",
+    "id": "risotto-esparragos-verdes-langostinos",
+    "titulo": "Risotto de espárragos verdes y langostinos",
+    "subtitulo": "Cremoso, con parmesano",
+    "cocina": "Italiana",
+    "imagen": "arroz",
     "peques": false,
     "healthy": false,
     "gourmet": true,
@@ -560,85 +532,112 @@ window.MENU_DATA = {
     "raciones": 3,
     "plato": {
      "verdura": 30,
-     "proteina": 40,
-     "hidratos": 30
+     "proteina": 30,
+     "hidratos": 40
     },
     "porque": "El capricho previsto para esta noche en el plan del fin de semana.",
-    "truco": "Sírvele el pato bien hecho y en tiras finas, con el puré de boniato y la salsa aparte.",
+    "truco": "Sírvele su risotto con los langostinos troceados pequeñitos y las puntas de espárrago.",
     "etiquetas": [
-     "Pato",
-     "Sartén",
+     "Marisco",
+     "Arroz",
      "Capricho"
     ],
-    "foto": "https://images.pexels.com/photos/34629958/pexels-photo-34629958.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "foto": "https://images.pexels.com/photos/37045068/pexels-photo-37045068.jpeg?auto=compress&cs=tinysrgb&w=600",
     "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
-     "1 magret de pato grande (400 g)",
-     "2 boniatos medianos (500 g)",
-     "20 g de mantequilla",
-     "2 naranjas de zumo (150 ml de zumo)",
-     "1 cucharadita de miel (7 g)",
-     "100 ml de caldo de pollo suave",
-     "1 pizca de sal (1 g)"
+     "240 g de arroz arborio",
+     "200 g de langostinos crudos pelados",
+     "250 g de espárragos verdes",
+     "1 cebolla pequeña (100 g)",
+     "900 ml de caldo suave de verduras o pescado",
+     "50 ml de vino blanco",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "25 g de mantequilla",
+     "40 g de queso parmesano rallado",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
       "icono": "olla",
-      "texto": "Pelar los 2 boniatos y cortarlos en dados de unos 2 cm. Ponerlos en una olla cubiertos con abundante agua y una pizca de sal a fuego medio durante 15 minutos, hasta que al pincharlos con un tenedor estén totalmente tiernos.",
+      "texto": "Pon el caldo en un cazo pequeño a fuego medio para que se caliente despacio. Déjalo a fuego muy bajo para mantenerlo caliente durante toda la receta.",
       "usa": [
-       "2 boniatos medianos (500 g)",
-       "1 pizca de sal (1 g)"
+       "900 ml de caldo suave de verduras o pescado"
       ],
       "fuego": "medio",
-      "min": 15
+      "min": 5,
+      "consejo": "Tener el caldo caliente es imprescindible para no cortar la cocción del arroz al ir añadiéndolo poco a poco."
      },
      {
-      "icono": "mezclar",
-      "texto": "Escurrir bien los boniatos cocidos, devolverlos a la olla tibia, añadir los 20 g de mantequilla y aplastar enérgicamente con un tenedor o pasapurés hasta lograr una crema suave y sin tropezones. Tapar para mantener caliente.",
+      "icono": "cortar",
+      "texto": "Lava los espárragos y desecha la base dura doblando el tallo hasta que chasque. Corta las puntas enteras (unos 3 cm) y resérvalas; corta el resto del tallo tierno en rodajitas finas. Pica la cebolla en trocitos lo más diminutos posible.",
       "usa": [
-       "20 g de mantequilla"
+       "250 g de espárragos verdes",
+       "1 cebolla pequeña (100 g)"
       ]
      },
      {
-      "icono": "cortar",
-      "texto": "Con un cuchillo bien afilado, hacer cortes superficiales en forma de rombos sobre la capa gruesa de grasa blanca del magret de pato, teniendo cuidado de no llegar a cortar la carne roja.",
+      "icono": "sarten",
+      "texto": "En una sartén amplia o cazuela baja, echa 1 cucharada de aceite a fuego fuerte. Añade los langostinos y las puntas de los espárragos, y cocínalos durante 2 minutos hasta que cambien a color rosado. Retíralos a un plato y resérvalos.",
       "usa": [
-       "1 magret de pato grande (400 g)"
+       "1 cucharada de aceite de oliva virgen extra",
+       "200 g de langostinos crudos pelados"
       ],
-      "consejo": "Hacer los cortes permite que la grasa se funda lentamente y la piel quede crujiente."
+      "fuego": "fuerte",
+      "min": 2,
+      "consejo": "No los cocines de más ahora para que queden jugosos al final."
      },
      {
       "icono": "sarten",
-      "texto": "Colocar el magret en una sartén totalmente fría con el lado de la grasa hacia abajo, sin añadir nada de aceite. Encender a fuego medio y dejar que se dore durante 8 minutos mientras la grasa se derrite.",
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Si se acumula demasiada grasa líquida en la sartén, retira con cuidado unas cucharadas a un cuenco."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Dar la vuelta al magret y cocinar por el lado de la carne durante 4 minutos a fuego medio. Sacar la pieza a un plato y tapar con papel de aluminio durante 5 minutos para que los jugos se asienten. Cortar una pequeña porción para el niño y volver a pasarla por la sartén 2 minutos más para que quede completamente hecha y sin zonas rosadas.",
-      "fuego": "medio",
-      "min": 6
-     },
-     {
-      "icono": "sarten",
-      "texto": "Retirar casi toda la grasa de la sartén dejando solo una fina capa. Exprimir las 2 naranjas y verter los 150 ml de zumo junto con los 100 ml de caldo de pollo y 1 cucharadita de miel. Cocinar a fuego medio 6 minutos removiendo con cuchara hasta que el líquido reduzca a la mitad y adquiera textura de jarabe ligero.",
+      "texto": "En la misma sartén, baja a fuego suave y vierte la otra cucharada de aceite. Añade la cebolla picada con una pizca muy ligera de sal y póchala durante 6 minutos removiendo con frecuencia, hasta que esté blandita y transparente.",
       "usa": [
-       "2 naranjas de zumo (150 ml de zumo)",
-       "100 ml de caldo de pollo suave",
-       "1 cucharadita de miel (7 g)"
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 pizca de sal"
       ],
-      "fuego": "medio",
-      "min": 6
+      "fuego": "suave",
+      "min": 6,
+      "consejo": "Si ves que la cebolla coge color dorado demasiado rápido, baja un punto más el fuego."
      },
      {
-      "icono": "cortar",
-      "texto": "Cortar la carne de los adultos en filetes finos inclinando un poco el cuchillo. Cortar la porción bien hecha del niño en tiritas muy finas y fáciles de masticar."
+      "icono": "sarten",
+      "texto": "Sube el fuego a intensidad media e incorpora el arroz. Remueve durante 1 minuto para nacarar el grano (notarás que se vuelve brillante y translúcido). Vierte el vino blanco y sigue removiendo 1 minuto hasta que se evapore por completo el olor a alcohol.",
+      "usa": [
+       "240 g de arroz arborio",
+       "50 ml de vino blanco"
+      ],
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añade los tallos de espárrago cortados en rodajitas. Vierte dos cucharones de caldo caliente y remueve despacio en círculos con una cuchara de madera o silicona.",
+      "fuego": "medio"
+     },
+     {
+      "icono": "sarten",
+      "texto": "Continúa cocinando el arroz durante 14 a 16 minutos a fuego medio, añadiendo un cucharón de caldo caliente cada vez que veas que el fondo se va quedando seco. Remueve con regularidad para ayudar a soltar el almidón.",
+      "fuego": "medio",
+      "min": 16,
+      "consejo": "El grano estará listo cuando esté tierno por fuera pero guarde un ligerísimo punto firme en el corazón."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Cuando falten solo 2 minutos para terminar la cocción, incorpora a la sartén las puntas de espárrago y los langostinos que tenías reservados. Remueve bien para integrar los sabores y que tomen temperatura.",
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Apaga el fuego y aparta la sartén. Añade la mantequilla y el parmesano rallado, y remueve con energía durante 1 minuto para mantecar (ligar y conseguir esa textura sedosa tan característica del risotto). Deja reposar 1 minuto tapado.",
+      "usa": [
+       "25 g de mantequilla",
+       "40 g de queso parmesano rallado"
+      ],
+      "min": 2
      },
      {
       "icono": "emplatar",
-      "texto": "Emplatar una base generosa de puré de boniato tibio en cada plato. Colocar los filetes de pato al lado. Napar (bañar suavemente) la carne de los adultos con la salsa de naranja y servir la porción del niño con la salsita aparte en un cuenco pequeño."
+      "texto": "Sirve el risotto en platos hondos. Para el niño de 4 años, trocea sus langostinos y las puntas de espárrago en trocitos muy pequeños para evitar atragantamientos, y asegúrate de que el arroz se temple antes de dárselo."
      }
     ]
    }

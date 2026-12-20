@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T05:58:20+01:00",
+ "actualizado": "2026-12-20T05:58:47+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -23339,6 +23339,448 @@
     {
      "fecha": "2026-12-19",
      "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pescadilla-horno-pimientos-asados-cebolla",
+   "titulo": "Pescadilla al horno con pimientos asados",
+   "subtitulo": "Con cebolla tierna y un toque de limón",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco suave con mucha verdura y casi sin hidrato, para compensar una comida de domingo contundente.",
+   "truco": "Desmenúzale el pescado delante de él para que vea que no tiene espinas y mézclalo con un poco del jugo de los pimientos.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 filetes de pescadilla sin piel ni espinas (unos 450 g en total)",
+    "2 pimientos rojos medianos (unos 350 g)",
+    "1 cebolla mediana (unos 150 g)",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 cucharada de zumo de limón recién exprimido",
+    "1 cucharadita de perejil fresco picado",
+    "1 pizca de sal (menos de media cucharadita)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Enciende el horno a 200 °C con calor arriba y abajo. Saca una bandeja de horno y fórrala con papel vegetal para que no se pegue nada."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lava los pimientos, quítales el tallo y las semillas interiores, y córtalos en tiras finas de 1 cm. Pela la cebolla y córtala en juliana (tiras finas alargadas).",
+     "usa": [
+      "2 pimientos rojos medianos (unos 350 g)",
+      "1 cebolla mediana (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pon las tiras de pimiento y cebolla repartidas en la bandeja de horno. Riégalas con 2 cucharadas de aceite de oliva y una pizca muy pequeña de sal, y mezcla con las manos para que se impregnen bien.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 pizca de sal (menos de media cucharadita)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la bandeja al horno a media altura a 200 °C y deja que se asen las verduras durante 15 minutos, hasta que empiecen a ablandarse.",
+     "min": 15,
+     "consejo": "Tienen que quedar tiernas pero no quemadas; si tu horno calienta mucho, baja a 190 °C."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Saca con cuidado la bandeja del horno. Revisa con los dedos los filetes de pescadilla para asegurar que no tengan ninguna espina y colócalos encima de la cama de pimientos y cebolla.",
+     "usa": [
+      "3 filetes de pescadilla sin piel ni espinas (unos 450 g en total)"
+     ],
+     "consejo": "Pasa la yema de los dedos por el centro del lomo; si notas algo duro, sácalo con una pinza o con la punta del cuchillo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Riega el pescado con la cucharada restante de aceite de oliva, unas gotas de zumo de limón por encima y espolvorea el perejil fresco picado.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 cucharada de zumo de limón recién exprimido",
+      "1 cucharadita de perejil fresco picado"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Vuelve a meter la bandeja al horno a 200 °C arriba y abajo y hornea durante 10 o 12 minutos, hasta que el pescado esté blanco y opaco por dentro.",
+     "min": 11,
+     "consejo": "Sabrás que está en su punto si al pinchar con un tenedor las lascas del pescado se separan con facilidad."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en los platos las verduras y el pescado. Para el niño, desmenuza su filete con un tenedor delante de él para comprobar que no queda ninguna espina y mézclalo con un poquito del jugo sabroso de los pimientos."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-20",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "calabacin-relleno-atun-tomate-gratinado",
+   "titulo": "Calabacines rellenos de atún y tomate",
+   "subtitulo": "Gratinados con un poco de queso",
+   "cocina": "Mediterránea",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Verdura protagonista con la proteína suave del atún, ligero y sin hidrato.",
+   "truco": "Que él ponga el queso por encima antes de gratinar y sírvele su barquita cortada en trocitos.",
+   "etiquetas": [
+    "Atún",
+    "Horno",
+    "Verdura"
+   ],
+   "foto": "https://images.unsplash.com/photo-1649434150059-13fee33e1de4?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3R1ZmZlZCUyMHp1Y2NoaW5pJTIwdHVuYXxlbnwxfDB8fHwxNzk3NzQyNTc4fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Joachim Lesne / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 calabacines medianos (unos 750 g en total)",
+    "2 latas de atún en aceite de oliva o al natural (120 g escurridos)",
+    "150 g de tomate triturado",
+    "½ cebolla mediana (unos 70 g)",
+    "60 g de queso rallado suave tipo mozzarella o gouda",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Enciende el horno a 200 °C con calor arriba y abajo. Lava bien los calabacines bajo el grifo y sécalos con un paño limpio.",
+     "usa": [
+      "3 calabacines medianos (unos 750 g en total)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta los extremos de los calabacines y córtalos por la mitad a lo largo. Con una cuchara sopera, raspa el centro para sacar la pulpa dejando un borde de 1 cm para formar unas barquitas firmes. Pica toda la pulpa extraída en trocitos muy pequeños.",
+     "consejo": "No apures demasiado la piel para que las barquitas no se rompan al rellenarlas."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela y pica la media cebolla en cuadraditos lo más diminutos posible.",
+     "usa": [
+      "½ cebolla mediana (unos 70 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén grande a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla y la pulpa picada del calabacín con una pizca suave de sal, y sofríe durante 7 minutos hasta que estén muy tiernos (pochados).",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Pochar es cocinar lentamente removiendo de vez en cuando hasta que la verdura pierda el agua y quede transparente y blanda."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Escurre bien el aceite o líquido de las latas de atún. Añade a la sartén el atún desmigado y los 150 g de tomate triturado. Remueve todo junto a fuego suave durante 4 minutos para que los sabores se mezclen bien.",
+     "usa": [
+      "2 latas de atún en aceite de oliva o al natural (120 g escurridos)",
+      "150 g de tomate triturado"
+     ],
+     "fuego": "suave",
+     "min": 4
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Coloca las barquitas de calabacín en una fuente para horno. Con una cuchara, rellena generosamente cada barquita con la mezcla de la sartén."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Reparte los 60 g de queso rallado por encima de cada calabacín. Puedes pedirle al peque que te ayude a poner el queso con sus manitas limpias.",
+     "usa": [
+      "60 g de queso rallado suave tipo mozzarella o gouda"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la fuente al horno a 200 °C durante 17 minutos. Después, activa la función gratinador (grill) a máxima potencia durante los últimos 3 minutos hasta que el queso esté dorado y burbujeante.",
+     "min": 20,
+     "consejo": "Vigila el grill bien de cerca para que el queso no se queme."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca del horno y deja templar 3 minutos para no quemarse. Para el niño, corta su barquita en rodajitas o dados fáciles de pinchar con el tenedor."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@joaching?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-20",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "arancini-queso-guisantes-airfryer",
+   "titulo": "Arancini de queso y guisantes en air fryer",
+   "subtitulo": "Bolitas de arroz crujientes con salsa de tomate",
+   "cocina": "Italiana",
+   "imagen": "arroz",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 35,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 25,
+    "hidratos": 45
+   },
+   "porque": "Unas bolitas crujientes sin freír que encantan a los niños, con guisantes y zanahoria dentro.",
+   "truco": "Dile que cada bolita esconde un tesoro de queso fundido y que la moje en tomate.",
+   "etiquetas": [
+    "Arroz",
+    "Queso",
+    "Air fryer"
+   ],
+   "foto": "https://images.unsplash.com/photo-1751199393301-1fcbd21bd34d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YXJhbmNpbmklMjByaWNlJTIwYmFsbHN8ZW58MXwwfHx8MTc5Nzc0MjU3OXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Zoshua Colah / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "200 g de arroz redondo",
+    "600 ml de caldo de verduras suave bajo en sal",
+    "1 zanahoria mediana (unos 80 g)",
+    "80 g de guisantes finos (frescos o congelados)",
+    "40 g de queso parmesano o grana padano rallado",
+    "80 g de queso mozzarella firme cortado en 12 daditos",
+    "1 huevo mediano",
+    "70 g de pan rallado",
+    "1 cucharadita de aceite de oliva en spray (o para pincelar)",
+    "120 g de salsa de tomate frito casera o suave",
+    "100 g de lechuga limpia cortada"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela la zanahoria y córtala en daditos diminutos, casi del tamaño de un guisante.",
+     "usa": [
+      "1 zanahoria mediana (unos 80 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "En una olla mediana, pon a calentar a fuego medio el caldo de verduras con el arroz redondo, los daditos de zanahoria y los guisantes. Deja cocer durante unos 18 minutos removiendo a menudo, hasta que el arroz absorba todo el caldo y quede muy meloso y pegajoso.",
+     "usa": [
+      "200 g de arroz redondo",
+      "600 ml de caldo de verduras suave bajo en sal",
+      "80 g de guisantes finos (frescos o congelados)"
+     ],
+     "fuego": "medio",
+     "min": 18,
+     "consejo": "Buscamos un arroz pasado y espeso para que las bolitas no se desarmen al formarlas."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Aparta la olla del fuego, añade los 40 g de queso parmesano rallado y mezcla bien. Vierte el arroz en un plato amplio y déjalo enfriar unos 15 minutos hasta que esté tibio y se pueda manipular sin quemarte.",
+     "usa": [
+      "40 g de queso parmesano o grana padano rallado"
+     ],
+     "min": 15
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta la mozzarella en 12 daditos de 1 cm. Bate el huevo en un plato hondo y pon el pan rallado en otro plato llano.",
+     "usa": [
+      "80 g de queso mozzarella firme cortado en 12 daditos",
+      "1 huevo mediano",
+      "70 g de pan rallado"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Con las manos humedecidas, coge una porción de arroz (tamaño pelota de golf), aplástala en la palma, coloca un dado de mozzarella en el centro y ciérrala formando una bola bien compacta. Repite hasta tener 12 bolitas.",
+     "consejo": "Moja tus manos con unas gotas de agua entre bolita y bolita para que el arroz no se te pegue a los dedos."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasa cada bolita primero por el huevo batido asegurando que quede cubierta y luego por el pan rallado, apretando ligeramente con suavidad."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 190 °C durante 3 minutos. Coloca las 12 bolitas en la cesta en una sola capa sin amontonar y pulverízalas con una cucharadita de aceite de oliva en spray.",
+     "usa": [
+      "1 cucharadita de aceite de oliva en spray (o para pincelar)"
+     ],
+     "min": 3,
+     "consejo": "Si tu air fryer es pequeña, hazlas en dos tandas de 6 para que el aire circule bien y queden crujientes."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Cocina a 190 °C durante 10 a 12 minutos. A mitad de cocción (en el minuto 6), abre la cesta y dales la vuelta con cuidado con unas pinzas para que se doren de forma pareja.",
+     "min": 11,
+     "consejo": "Estarán listas cuando tengan un color dorado claro y la corteza se sienta crujiente al tocarlas con la pinza."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve 4 bolitas por plato acompañadas de una base de lechuga limpia y un cuenco pequeño con salsa de tomate suave. Dile al niño que dentro hay un tesoro escondido de queso derretido y anímale a mojar su bolita en el tomate.",
+     "usa": [
+      "120 g de salsa de tomate frito casera o suave",
+      "100 g de lechuga limpia cortada"
+     ],
+     "consejo": "Abre una bolita por la mitad antes de dársela al niño para comprobar que el queso fundido no esté demasiado caliente."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@zoshuacolah?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-20",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "sopa-picadillo-huevo-jamon-hierbabuena",
+   "titulo": "Sopa de picadillo",
+   "subtitulo": "Caldo de pollo con huevo duro, jamón y fideos finos",
+   "cocina": "Española",
+   "imagen": "sopa",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 35,
+    "hidratos": 35
+   },
+   "porque": "Una sopa de toda la vida, calentita y suave para una noche de domingo de diciembre.",
+   "truco": "Sírvele la suya templada, con el huevo picado muy fino y una cucharada de fideos de más.",
+   "etiquetas": [
+    "Huevo",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1,2 l de caldo de pollo bajo en sal",
+    "1 puerro mediano (unos 100 g)",
+    "1 zanahoria mediana (unos 80 g)",
+    "60 g de fideos finos (tipo cabello de ángel)",
+    "2 huevos medianos",
+    "60 g de jamón serrano en taquitos muy pequeños (sin ternillas ni grasa dura)",
+    "4-5 hojas de hierbabuena fresca"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Pon los huevos en un cazo pequeño cubiertos con agua fría. Lleva a ebullición a fuego fuerte y, cuando empiece a hervir con fuerza, baja a fuego medio y cuenta 10 minutos. Pásalos después por agua muy fría para frenar la cocción y pélalos.",
+     "usa": [
+      "2 huevos medianos"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Enfriarlos de golpe con agua con hielo o bajo el grifo ayuda a que la cáscara se despegue de una sola pieza."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Lava bien el puerro bajo el grifo, retirando la parte verde más oscura y la raíz, asegurándote de que no quede tierra entre sus capas. Pela la zanahoria con un pelador de verduras.",
+     "usa": [
+      "1 puerro mediano (unos 100 g)",
+      "1 zanahoria mediana (unos 80 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta la parte blanca del puerro y la zanahoria pelada en dados muy pequeñitos (de unos 3 milímetros), para que se cocinen rápido y el niño los coma sin dificultad.",
+     "consejo": "Cuanto más diminutos sean los cubitos, más agradables resultarán en la cuchara junto al caldo."
+    },
+    {
+     "icono": "olla",
+     "texto": "En una olla mediana, vierte el caldo de pollo y añade los daditos de puerro y zanahoria. Pon la olla a fuego medio y deja hervir suavemente durante 10 minutos con la tapa medio puesta.",
+     "usa": [
+      "1,2 l de caldo de pollo bajo en sal"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Sabrás que están listas si pinchas un trocito de zanahoria con la punta del cuchillo y entra sin resistencia."
+    },
+    {
+     "icono": "olla",
+     "texto": "Agrega los fideos finos al caldo hirviendo y remueve con una cuchara para que queden sueltos. Deja cocer a fuego medio durante 4 minutos.",
+     "usa": [
+      "60 g de fideos finos (tipo cabello de ángel)"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se hacen los fideos, pica los huevos duros muy finitos sobre una tabla. Revisa que los taquitos de jamón sean muy pequeños y no tengan trozos duros o nervios que puedan atragantar al niño.",
+     "usa": [
+      "60 g de jamón serrano en taquitos muy pequeños (sin ternillas ni grasa dura)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Retira la olla del fuego, echa la mitad del huevo picado y la mitad del jamón serrano, y remueve para que se integren y aporten su sabor al caldo."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve primero el plato del niño: ponle una ración templada, con una cucharada extra de fideos, abundante huevo picado fino y unos poquitos taquitos de jamón, sin hierbabuena. En los platos de los adultos, reparte el resto del huevo, el jamón y añade unas hojas de hierbabuena fresca lavadas.",
+     "usa": [
+      "4-5 hojas de hierbabuena fresca"
+     ],
+     "consejo": "Para que el niño no se queme, puedes enfriar su ración añadiendo un chorrito pequeño de agua fría o soplando unos minutos antes de llevarlo a la mesa."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-20",
+     "dia": "Domingo",
      "momento": "Cena"
     }
    ]
