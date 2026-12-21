@@ -42,8 +42,8 @@ window.MENU_DATA = {
      "Microondas",
      "Súper rápida"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/2067421/pexels-photo-2067421.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "500 g de ramilletes de brócoli (bolsa para microondas)",
@@ -436,8 +436,8 @@ window.MENU_DATA = {
      "Pescado",
      "Sartén"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/14941247/pexels-photo-14941247.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "6 huevos medianos",
@@ -1161,8 +1161,8 @@ window.MENU_DATA = {
        "Olla",
        "Japonés"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/27219790/pexels-photo-27219790.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1 litro de caldo de pollo bajo en sal",
@@ -1381,8 +1381,8 @@ window.MENU_DATA = {
        "Carne",
        "Olla"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/12720645/pexels-photo-12720645.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "240 g de espaguetis",
@@ -1491,8 +1491,8 @@ window.MENU_DATA = {
        "Horno",
        "Americano"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/37081054/pexels-photo-37081054.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1 kg de costillas de cerdo cortadas en tiras",
@@ -1729,8 +1729,8 @@ window.MENU_DATA = {
        "Horno",
        "Peques"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/33706245/pexels-photo-33706245.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "1 kg de tomates maduros (tipo pera o en rama)",
