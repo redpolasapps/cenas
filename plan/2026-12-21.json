@@ -1,0 +1,546 @@
+{
+  "fecha": "2026-12-21",
+  "hoy": {
+    "cole": {
+      "platos": [
+        "Crema de carbassa i moniato amb crostons integrals",
+        "Pollastre rostit a la catalana (orellanes i panses)",
+        "Patates al caliu",
+        "Postres de Nadal"
+      ],
+      "nota": "Menú especial de Nadal"
+    },
+    "consejo": "Hoy ha tenido la comida de Navidad del cole: crema de calabaza, pollo asado, patatas y postre dulce. Esta noche conviene cenar pescado, huevo o legumbre, con verdura y poco hidrato.",
+    "explicacion": "Hoy el cole ha celebrado la Navidad con pollo asado, patatas, boniato y postre, así que las cenas dejan descansar la carne asada y el hidrato. De esta semana solo tengo el menú del lunes: como de momento no hay pescado, huevo ni legumbre, las propuestas empiezan a sumarlos con lubina, salmón, tortilla de bacalao y hamburguesitas de lentejas. Y con las fiestas a la vuelta de la esquina, casi todas son ligeras.",
+    "cenas": [
+      {
+        "id": "brocoli-microondas-huevo-plancha-jamon-rapido",
+        "titulo": "Brócoli exprés con huevo a la plancha",
+        "subtitulo": "Con taquitos de jamón cocido",
+        "cocina": "Casera",
+        "imagen": "generico",
+        "peques": false,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": true,
+        "tiempo": 12,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 55,
+          "proteina": 40,
+          "hidratos": 5
+        },
+        "porque": "Verdura y huevo en 12 minutos, justo lo que falta después de una comida de pollo y patatas.",
+        "truco": "Llama \"arbolitos\" al brócoli y deja que los moje en la yema bien cuajada.",
+        "etiquetas": [
+          "Huevo",
+          "Microondas",
+          "Súper rápida"
+        ],
+        "guia": "Máximo 5 pasos. 500 g de brócoli en ramilletes de bolsa, al microondas según el envase (5-6 min) hasta que quede muy tierno; saltear 1-2 min con 100 g de taquitos de jamón cocido y 1 cucharada de aceite. 4 huevos a la plancha con la yema bien cuajada para el niño. Sin sal añadida en la verdura, porque el jamón ya la lleva.",
+        "busqueda_foto": "broccoli fried egg"
+      },
+      {
+        "id": "lubina-horno-alcachofas-puerro",
+        "titulo": "Lubina al horno con alcachofas y puerro",
+        "subtitulo": "Con limón y aceite de oliva",
+        "cocina": "Mediterránea",
+        "imagen": "pescado",
+        "peques": false,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 30,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 50,
+          "proteina": 42,
+          "hidratos": 8
+        },
+        "porque": "Pescado blanco suave y verdura de temporada, casi sin hidrato, para compensar las patatas del mediodía.",
+        "truco": "Dale el lomo ya desmenuzado y sin piel, con el puerro bien blandito mezclado como si fuera una salsa.",
+        "etiquetas": [
+          "Pescado",
+          "Horno"
+        ],
+        "guia": "3 lomos de lubina sin espinas. Asar antes 2 puerros en rodajas finas y 300 g de corazones de alcachofa (congelados ya descongelados o de bote escurridos) en cuartos con 2 cucharadas de aceite y 3 de agua, a 200 °C arriba y abajo 15 min; poner encima el pescado y hornear 10-12 min más. Limón y perejil al final. Repasar las espinas con los dedos.",
+        "busqueda_foto": "baked sea bass artichokes"
+      },
+      {
+        "reutilizar": "hamburguesitas-lentejas-zanahoria-yogur",
+        "porque": "Legumbre en formato hamburguesita: hoy no ha habido en el cole y así la semana empieza sumando."
+      },
+      {
+        "id": "bastoncitos-salmon-airfryer-ensalada-zanahoria",
+        "titulo": "Bastoncitos de salmón en air fryer",
+        "subtitulo": "Con ensalada de zanahoria y maíz",
+        "cocina": "Casera",
+        "imagen": "pescado",
+        "peques": true,
+        "healthy": false,
+        "gourmet": false,
+        "airfryer": true,
+        "rapida": false,
+        "tiempo": 25,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 40,
+          "proteina": 40,
+          "hidratos": 20
+        },
+        "porque": "Pescado azul en formato de palitos crujientes, sin freír y con muy poco pan.",
+        "truco": "Que él reboce los bastoncitos con las manos y los moje en salsa de yogur.",
+        "etiquetas": [
+          "Salmón",
+          "Air fryer"
+        ],
+        "guia": "400 g de lomo de salmón sin piel ni espinas en bastones de 2 cm; pasar por 1 huevo batido y 60 g de pan rallado con perejil, rociar con aceite. Todo el pescado va en la air fryer a 190 °C 8-9 min, dando la vuelta a mitad, en una sola capa. Ensalada de lechuga cortada fina, 2 zanahorias ralladas y 80 g de maíz dulce. Salsa de 1 yogur natural con limón. Revisar bien las espinas.",
+        "busqueda_foto": "breaded salmon sticks"
+      },
+      {
+        "id": "tortilla-bacalao-cebolla-ensalada",
+        "titulo": "Tortilla jugosa de bacalao y cebolla",
+        "subtitulo": "Con ensalada de lechuga y pepino",
+        "cocina": "Española",
+        "imagen": "tortilla",
+        "peques": false,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 25,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": {
+          "verdura": 45,
+          "proteina": 47,
+          "hidratos": 8
+        },
+        "porque": "Huevo y pescado en un solo plato, con ensalada fresca y sin patata, que hoy ya ha comido.",
+        "truco": "Córtala en triángulos como si fuera una pizza y sírvele el pepino en medias lunas finas.",
+        "etiquetas": [
+          "Huevo",
+          "Pescado",
+          "Sartén"
+        ],
+        "guia": "6 huevos, 200 g de bacalao desalado desmigado y sin espinas, 2 cebollas en juliana fina cocinadas a fuego suave 12 min y 1 cucharada de perejil. Añadir el bacalao a la cebolla 2-3 min, escurrir el líquido, mezclar con el huevo y cuajar en sartén antiadherente. Cuajar del todo la porción del niño. No añadir sal. Ensalada de lechuga y 1 pepino.",
+        "busqueda_foto": "spanish omelette salad"
+      },
+      {
+        "id": "timbal-verduras-asadas-langostinos-tomate",
+        "titulo": "Timbal de verduras asadas con langostinos",
+        "subtitulo": "Con salsa suave de tomate asado",
+        "cocina": "Mediterránea",
+        "imagen": "generico",
+        "peques": false,
+        "healthy": false,
+        "gourmet": true,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 50,
+        "dificultad": "Media",
+        "raciones": 3,
+        "plato": {
+          "verdura": 60,
+          "proteina": 32,
+          "hidratos": 8
+        },
+        "porque": "Un capricho vistoso y ligero: mucha verdura y marisco, sin cargar más el día.",
+        "truco": "Sírvele los langostinos pelados y en trocitos, con la verdura picada y la salsa aparte para mojar.",
+        "etiquetas": [
+          "Marisco",
+          "Horno",
+          "Capricho"
+        ],
+        "guia": "1 berenjena y 2 calabacines en rodajas de medio cm y 3 tomates en mitades, asados a 200 °C arriba y abajo 25-30 min con 3 cucharadas de aceite. Triturar los tomates asados sin piel con 1 cucharada de aceite para la salsa. 300 g de langostinos crudos pelados, a la plancha 2 min por lado. Montar con aro (o un vaso ancho) capas de berenjena y calabacín con 100 g de queso fresco, y coronar con los langostinos. Sin picante.",
+        "busqueda_foto": "vegetable timbale shrimp"
+      }
+    ]
+  },
+  "finde": {
+    "fechas": "Sábado 26 y domingo 27 de diciembre",
+    "hasta": "2026-12-27",
+    "comidas": [
+      {
+        "dia": "Sábado",
+        "momento": "Comida",
+        "fecha": "2026-12-26",
+        "opciones": [
+          {
+            "id": "canelones-san-esteban-ternera-cerdo-bechamel",
+            "titulo": "Canelones de San Esteban",
+            "subtitulo": "Rellenos de ternera y cerdo, con bechamel gratinada",
+            "cocina": "Española",
+            "imagen": "pasta",
+            "peques": true,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 20,
+              "proteina": 35,
+              "hidratos": 45
+            },
+            "porque": "El plato de toda la vida para el 26 de diciembre en Barcelona, y una buena forma de aprovechar la carne que sobre de Navidad.",
+            "truco": "Córtale el canelón en rodajas y deja que él espolvoree el queso antes de gratinar.",
+            "etiquetas": [
+              "Carne",
+              "Horno",
+              "Fin de semana"
+            ],
+            "guia": "12 placas de canelón. Relleno de 200 g de ternera picada y 200 g de cerdo picado (o carne asada sobrante) dorados con 1 cebolla, 1 zanahoria y 2 cucharadas de tomate triturado, y todo triturado fino. Bechamel suave con 40 g de mantequilla, 40 g de harina y 600 ml de leche. Cubrir con 60 g de queso rallado y gratinar a 220 °C 10 min. Sin vino.",
+            "busqueda_foto": "cannelloni bechamel"
+          },
+          {
+            "id": "arroz-horno-valenciano-garbanzos-costilla",
+            "titulo": "Arroz al horno con garbanzos y costilla",
+            "subtitulo": "Con tomate, patata y ajos asados",
+            "cocina": "Española",
+            "imagen": "arroz",
+            "peques": false,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 25,
+              "proteina": 30,
+              "hidratos": 45
+            },
+            "porque": "Un arroz de cazuela que se hace casi solo en el horno, perfecto para un sábado tranquilo.",
+            "truco": "Aparta su ración con los garbanzos y la carne de costilla deshuesada y desmenuzada, sin ningún hueso.",
+            "etiquetas": [
+              "Arroz",
+              "Horno",
+              "Fin de semana"
+            ],
+            "guia": "250 g de arroz redondo, 300 g de costilla de cerdo en trozos, 200 g de garbanzos cocidos, 1 patata en rodajas, 2 tomates, 1 cabeza de ajos y 600 ml de caldo caliente. Dorar la costilla 15 min en cazuela apta para horno, sofreír 1 tomate rallado, añadir arroz, garbanzos y caldo, poner encima patata y tomate en rodajas, y hornear a 200 °C arriba y abajo 20-25 min. Precocinar la patata 5 min en la sartén. Quitar los huesos de la ración del niño.",
+            "busqueda_foto": "baked rice casserole chickpeas"
+          },
+          {
+            "id": "zarzuela-pescado-marisco-suave",
+            "titulo": "Zarzuela de pescado y marisco",
+            "subtitulo": "Con sofrito de tomate y picada de almendra",
+            "cocina": "Mediterránea",
+            "imagen": "pescado",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 55,
+              "hidratos": 15
+            },
+            "porque": "Un clásico catalán de fiesta, para lucirse en la mesa.",
+            "truco": "Sírvele solo pescado blanco desmenuzado y langostino pelado en trocitos, con pan para mojar en la salsa.",
+            "etiquetas": [
+              "Pescado",
+              "Marisco",
+              "Capricho"
+            ],
+            "guia": "300 g de rape en dados sin espinas, 300 g de merluza en lomos sin espinas, 9 langostinos y 300 g de mejillones limpios. Sofrito de 1 cebolla y 300 g de tomate triturado 15 min, 400 ml de caldo de pescado y picada muy fina triturada de 30 g de almendra, 1 ajo y perejil. Añadir el pescado por orden: rape, merluza, langostinos; abrir los mejillones aparte y desechar los cerrados. Sin picante ni alcohol.",
+            "busqueda_foto": "seafood stew"
+          }
+        ]
+      },
+      {
+        "dia": "Sábado",
+        "momento": "Cena",
+        "fecha": "2026-12-26",
+        "opciones": [
+          {
+            "id": "calzone-york-mozzarella-espinacas",
+            "titulo": "Calzone de york, mozzarella y espinacas",
+            "subtitulo": "Con salsa de tomate para mojar",
+            "cocina": "Italiana",
+            "imagen": "pizza",
+            "peques": true,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 35,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 25,
+              "proteina": 30,
+              "hidratos": 45
+            },
+            "porque": "Una pizza cerrada, divertida y fácil para cenar delante de una peli.",
+            "truco": "Hazle un mini calzone para él solo y que cierre los bordes apretando con un tenedor.",
+            "etiquetas": [
+              "Pizza",
+              "Horno",
+              "Peques"
+            ],
+            "guia": "1 masa de pizza refrigerada dividida en 3 círculos; relleno de 120 g de jamón cocido, 180 g de mozzarella rallada baja en humedad y 150 g de espinacas salteadas y muy escurridas. Cerrar en media luna, pintar con huevo, hacer un corte arriba y hornear a 220 °C arriba y abajo 14-16 min. 200 g de tomate triturado cocinado 10 min para mojar. Dejar templar: el relleno quema.",
+            "busqueda_foto": "calzone pizza"
+          },
+          {
+            "id": "ramen-suave-pollo-huevo-casero",
+            "titulo": "Ramen suave de pollo y huevo",
+            "subtitulo": "Con fideos, maíz y zanahoria",
+            "cocina": "Japonesa",
+            "imagen": "sopa",
+            "peques": false,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 35,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 35,
+              "hidratos": 35
+            },
+            "porque": "Un bol calentito y diferente, ideal después de los platos fuertes de Navidad.",
+            "truco": "Sírvele los fideos cortados y con poco caldo, y que elija él los ingredientes de encima.",
+            "etiquetas": [
+              "Pollo",
+              "Olla",
+              "Japonés"
+            ],
+            "guia": "1 litro de caldo de pollo bajo en sal con 1 cucharada de salsa de soja y 1 rodaja de jengibre que se retira; 2 pechugas de pollo cocidas en el caldo 12-15 min y cortadas finas; 200 g de fideos de ramen o noodles de trigo; 3 huevos cocidos 10 min; 2 zanahorias en tiras finas, 100 g de maíz y 100 g de espinaca fresca. Sin picante.",
+            "busqueda_foto": "chicken ramen egg"
+          },
+          {
+            "id": "tatin-puerros-queso-cabra",
+            "titulo": "Tatin de puerros y queso de cabra",
+            "subtitulo": "Con ensalada verde y manzana",
+            "cocina": "Mediterránea",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 55,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 45,
+              "proteina": 20,
+              "hidratos": 35
+            },
+            "porque": "Una tarta salada dorada y vistosa, con el puerro muy dulce y tierno.",
+            "truco": "Cambia el queso de cabra de su parte por mozzarella y dale la manzana en láminas finas.",
+            "etiquetas": [
+              "Verdura",
+              "Horno",
+              "Capricho"
+            ],
+            "guia": "4 puerros (solo la parte blanca) en trozos de 3 cm, cocinados tapados con 30 g de mantequilla, 1 cucharadita de miel y 4 cucharadas de agua 15 min, hasta quedar tiernos; colocar de pie en molde de 22 cm, 100 g de rulo de queso de cabra pasteurizado en rodajas y 1 lámina de hojaldre encima, remetiendo los bordes. Hornear a 200 °C arriba y abajo 25-30 min y dar la vuelta con cuidado. Ensalada de hojas verdes y 1 manzana en láminas finas.",
+            "busqueda_foto": "leek tart goat cheese"
+          }
+        ]
+      },
+      {
+        "dia": "Domingo",
+        "momento": "Comida",
+        "fecha": "2026-12-27",
+        "opciones": [
+          {
+            "id": "espaguetis-albondiguitas-ternera-tomate",
+            "titulo": "Espaguetis con albondiguitas",
+            "subtitulo": "En salsa de tomate con verduras escondidas",
+            "cocina": "Italiana",
+            "imagen": "pasta",
+            "peques": true,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 45,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 25,
+              "proteina": 30,
+              "hidratos": 45
+            },
+            "porque": "Un plato de domingo que gusta a grandes y pequeños.",
+            "truco": "Tritura las verduras en la salsa, córtale los espaguetis y que él dé forma a las bolitas.",
+            "etiquetas": [
+              "Pasta",
+              "Carne",
+              "Olla"
+            ],
+            "guia": "240 g de espaguetis; 350 g de carne picada de ternera, 1 huevo y 40 g de pan rallado en bolitas de 2-3 cm; salsa de 500 g de tomate triturado con 1 cebolla, 1 zanahoria y ½ calabacín, cocinada 15 min y triturada. Dorar las albondiguitas y acabarlas 10 min en la salsa. Parmesano rallado. Partir en trozos las del niño.",
+            "busqueda_foto": "spaghetti meatballs"
+          },
+          {
+            "id": "costillas-barbacoa-horno-boniato-col",
+            "titulo": "Costillas a la barbacoa al horno",
+            "subtitulo": "Con boniato asado y ensalada de col",
+            "cocina": "Americana",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 35,
+              "hidratos": 35
+            },
+            "porque": "Comida americana de domingo, tierna y sin tener que encender la barbacoa.",
+            "truco": "Deshuésale la carne, revisa que no quede ningún huesecito y sírvesela con bastones de boniato.",
+            "etiquetas": [
+              "Cerdo",
+              "Horno",
+              "Americano"
+            ],
+            "guia": "1 kg de costillas de cerdo en tiras. Cocer tapadas en agua a fuego suave 30 min para que queden tiernas, secar, pintar con 120 ml de salsa barbacoa suave no picante y hornear a 210 °C arriba y abajo 20-25 min pintándolas otra vez a mitad. 2 boniatos en bastones asados en otra bandeja a la vez, 25 min. Ensalada de ¼ de col y 1 zanahoria ralladas muy finas con 1 yogur natural y limón.",
+            "busqueda_foto": "barbecue pork ribs"
+          },
+          {
+            "id": "fricando-ternera-setas",
+            "titulo": "Fricandó de ternera con setas",
+            "subtitulo": "Con salsa de verduras y picada fina",
+            "cocina": "Española",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 60,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 30,
+              "proteina": 45,
+              "hidratos": 25
+            },
+            "porque": "El guiso catalán de domingo por excelencia, con una salsa para mojar pan.",
+            "truco": "Córtale la carne en tiritas muy pequeñas y dale la salsa triturada aparte, sin setas si no le gustan.",
+            "etiquetas": [
+              "Ternera",
+              "Olla",
+              "Capricho"
+            ],
+            "guia": "500 g de filetes muy finos de llata o tapa de ternera, enharinados y dorados; sofrito de 1 cebolla, 1 zanahoria y 200 g de tomate triturado; 500 ml de caldo de carne; 250 g de setas (moixernons rehidratados o champiñones y setas de cultivo). Guisar a fuego suave 35-40 min hasta que la carne esté muy tierna; al final, picada muy triturada de 25 g de almendra y 1 ajo. Sin vino. Acompañar con pan.",
+            "busqueda_foto": "beef stew mushrooms"
+          }
+        ]
+      },
+      {
+        "dia": "Domingo",
+        "momento": "Cena",
+        "fecha": "2026-12-27",
+        "opciones": [
+          {
+            "id": "crema-tomate-asado-sandwich-queso",
+            "titulo": "Crema de tomate con sándwich de queso",
+            "subtitulo": "El clásico americano para mojar",
+            "cocina": "Americana",
+            "imagen": "crema",
+            "peques": true,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 35,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 45,
+              "proteina": 20,
+              "hidratos": 35
+            },
+            "porque": "Calentita, fácil y muy de domingo por la noche.",
+            "truco": "Corta el sándwich en tiras para que las moje en la crema como si fueran cucharas.",
+            "etiquetas": [
+              "Verdura",
+              "Horno",
+              "Peques"
+            ],
+            "guia": "1 kg de tomates maduros en mitades, 1 cebolla y 1 zanahoria en rodajas finas, asados con 2 cucharadas de aceite a 200 °C arriba y abajo 25 min; triturar con 250 ml de caldo de verduras caliente y colar si hay pieles. Sándwiches con 6 rebanadas de pan de molde integral y 150 g de queso que funda, dorados en sartén a fuego medio-suave 3 min por lado.",
+            "busqueda_foto": "tomato soup grilled cheese"
+          },
+          {
+            "id": "calamares-encebollados-tiernos-guisantes",
+            "titulo": "Calamares encebollados con guisantes",
+            "subtitulo": "Tiernos y con salsa ligera",
+            "cocina": "Española",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": false,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 45,
+            "dificultad": "Fácil",
+            "raciones": 3,
+            "plato": {
+              "verdura": 45,
+              "proteina": 45,
+              "hidratos": 10
+            },
+            "porque": "Un plato de cuchara ligero que deja buen sabor de boca tras la comida del domingo.",
+            "truco": "Corta su calamar en trocitos muy pequeños y aplasta un poco los guisantes con el tenedor.",
+            "etiquetas": [
+              "Marisco",
+              "Sartén"
+            ],
+            "guia": "500 g de calamar limpio en tiras finas, 3 cebollas en juliana cocinadas a fuego suave 15 min, 200 ml de caldo de pescado y 150 g de guisantes congelados. Guisar el calamar tapado 20-25 min a fuego suave hasta que esté muy tierno (se corta con el tenedor) y añadir los guisantes los últimos 6 min. Sin vino ni picante.",
+            "busqueda_foto": "squid with onions"
+          },
+          {
+            "id": "souffle-queso-espinacas",
+            "titulo": "Suflé de queso y espinacas",
+            "subtitulo": "Con ensalada de tomate y rúcula",
+            "cocina": "Mediterránea",
+            "imagen": "generico",
+            "peques": false,
+            "healthy": false,
+            "gourmet": true,
+            "airfryer": false,
+            "rapida": false,
+            "tiempo": 50,
+            "dificultad": "Media",
+            "raciones": 3,
+            "plato": {
+              "verdura": 35,
+              "proteina": 40,
+              "hidratos": 25
+            },
+            "porque": "Un final de fin de semana especial con huevos, queso y poco más.",
+            "truco": "Hornéale el suyo en un molde pequeño y miradlo subir juntos a través del cristal del horno.",
+            "etiquetas": [
+              "Huevo",
+              "Horno",
+              "Capricho"
+            ],
+            "guia": "4 huevos separados, 40 g de mantequilla, 40 g de harina, 300 ml de leche, 100 g de gruyer rallado y 150 g de espinacas cocidas, muy escurridas y picadas finas. Bechamel espesa templada, añadir yemas, queso y espinacas, e incorporar las claras a punto de nieve con movimientos suaves. 3-4 moldes individuales con mantequilla, a 190 °C arriba y abajo 20-25 min sin abrir el horno, hasta que esté bien cuajado. Servir al momento con 2 tomates en trozos pequeños y rúcula.",
+            "busqueda_foto": "cheese souffle"
+          }
+        ]
+      }
+    ]
+  }
+}
