@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-22",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy no hay cole (vacaciones de Navidad), así que no sé qué ha comido al mediodía: para cenar conviene legumbre, pescado o huevo, con mucha verdura y poco hidrato.",
+    "explicacion": "Empiezan las vacaciones y de esta semana solo tengo el menú del lunes, que fue pollo asado con patatas. Por eso las cenas de hoy siguen sumando lo que aún falta: legumbre (albóndigas de garbanzos, ensalada templada de lentejas y unos sloppy joes con lentejas escondidas), pescado blanco con el rape y huevo, siempre con verdura. Y para quien tenga ganas de cocinar, un solomillo ibérico de fiesta.",
+    "cenas": [
+      {
+        "reutilizar": "crema-de-coliflor-y-parmesano-con-jamon",
+        "porque": "Una crema suave y ligera de verdura, con jamón para la proteína: perfecta para una noche tranquila de vacaciones."
+      },
+      {
+        "reutilizar": "albondigas-garbanzos-tomate-horno",
+        "porque": "Legumbre en formato albóndiga, que los peques aceptan bien, para seguir sumando legumbre esta semana."
+      },
+      {
+        "id": "brochetas-rape-calabacin-airfryer-yogur",
+        "titulo": "Brochetas de rape y calabacín en air fryer",
+        "subtitulo": "Con salsa de yogur y limón",
+        "cocina": "Mediterránea",
+        "imagen": "pescado",
+        "peques": false,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": true,
+        "rapida": false,
+        "tiempo": 25,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 42, "hidratos": 8 },
+        "porque": "Pescado blanco sin espinas y verdura, casi sin hidrato, para sumar pescado a la semana.",
+        "truco": "Sácale los tacos de la brocheta en el plato y que los moje en la salsa de yogur como si fuera un juego.",
+        "etiquetas": ["Pescado", "Air fryer"],
+        "guia": "450 g de cola de rape limpia sin espinas ni membrana en tacos de 3 cm, marinados 10 min con 1 cucharada de aceite, limón y pimentón dulce (nada de picante); ensartar alternando con rodajas gruesas de 1 calabacín y trozos de 1 pimiento rojo en brochetas cortas. Toda la brocheta va en la air fryer a 190 °C 10-12 min, dando la vuelta a mitad. Salsa aparte: 1 yogur natural, zumo de ½ limón y eneldo o perejil. Acompañar con una ensalada de lechuga y zanahoria rallada.",
+        "busqueda_foto": "monkfish skewers"
+      },
+      {
+        "id": "ensalada-templada-lentejas-pimiento-huevo",
+        "titulo": "Ensalada templada de lentejas con pimiento asado y huevo",
+        "subtitulo": "Con zanahoria, pepino y vinagreta suave",
+        "cocina": "Mediterránea",
+        "imagen": "garbanzos",
+        "peques": false,
+        "healthy": true,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 20,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Legumbre y huevo juntos, con mucha verdura y sin pan, pasta ni patata.",
+        "truco": "Sírvele las lentejas templadas con el huevo picado por encima como si fuera 'nieve' y la verdura en trocitos muy pequeños.",
+        "etiquetas": ["Legumbre", "Huevo", "Sartén"],
+        "guia": "400 g de lentejas cocidas de bote, bien enjuagadas y escurridas, templadas 3-4 min en sartén con 1 cucharada de aceite y ½ cebolleta muy picada. 3 huevos cocidos 10 min, pelados y picados. Mezclar con 2 pimientos rojos asados de bote en tiras finas, 1 zanahoria rallada y ½ pepino pelado en dados pequeños. Vinagreta de aceite de oliva, unas gotas de vinagre suave y pizca de sal. Servir templada.",
+        "busqueda_foto": "lentil salad egg"
+      },
+      {
+        "id": "sloppy-joes-pavo-lentejas-panecillo",
+        "titulo": "Sloppy joes de pavo y lentejas",
+        "subtitulo": "En panecillo con ensalada de col y zanahoria",
+        "cocina": "Americana",
+        "imagen": "hamburguesa",
+        "peques": true,
+        "healthy": false,
+        "gourmet": false,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 30,
+        "dificultad": "Fácil",
+        "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 35, "hidratos": 30 },
+        "porque": "Un capricho americano casero con lentejas y verdura escondidas en la salsa: legumbre sin que se note.",
+        "truco": "Tritura la verdura en la salsa y deja que él monte su panecillo con una cuchara.",
+        "etiquetas": ["Pavo", "Legumbre", "Sartén", "Americano"],
+        "guia": "300 g de carne picada de pavo dorada en sartén con 1 cebolla, 1 zanahoria y ½ pimiento rojo muy picados; añadir 200 g de lentejas cocidas de bote aplastadas con un tenedor y 300 g de tomate triturado con 1 cucharada de ketchup y 1 cucharadita de pimentón dulce (nada picante). Cocer a fuego suave 10 min hasta que espese. Servir dentro de 3-4 panecillos pequeños tostados. Ensalada de col blanca muy fina y zanahoria rallada con yogur.",
+        "busqueda_foto": "sloppy joe sandwich"
+      },
+      {
+        "id": "solomillo-iberico-mostaza-miel-pure-chirivia",
+        "titulo": "Solomillo ibérico glaseado con mostaza y miel",
+        "subtitulo": "Con puré de chirivía y judías verdes",
+        "cocina": "Española",
+        "imagen": "generico",
+        "peques": false,
+        "healthy": false,
+        "gourmet": true,
+        "airfryer": false,
+        "rapida": false,
+        "tiempo": 50,
+        "dificultad": "Media",
+        "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
+        "porque": "Un plato de fiesta para estos días de Navidad: carne jugosa, un glaseado brillante y un puré suave y dulce.",
+        "truco": "Al niño sírvele los medallones sin glaseado (o con muy poco) y el puré en un montoncito con forma de nube.",
+        "etiquetas": ["Cerdo ibérico", "Horno", "Capricho"],
+        "guia": "1 solomillo ibérico (unos 500 g) sellado en sartén caliente 1 min por cada lado y terminado en horno a 180 °C arriba y abajo 12-15 min, pintado con un glaseado de 1 cucharada de mostaza suave (no la de grano picante), 1 cucharada de miel y 1 cucharada de aceite. Reposar 5 min y cortar en medallones. Puré: 3 chirivías y 1 patata pequeña cocidas 20 min y trituradas con un chorrito de leche y 15 g de mantequilla. 250 g de judías verdes redondas hervidas 8 min y salteadas con un poco de ajo. Emplatar con el puré en la base, medallones encima y el jugo de la bandeja por encima.",
+        "busqueda_foto": "glazed pork tenderloin"
+      }
+    ]
+  },
+  "finde": null
+}
