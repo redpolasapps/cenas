@@ -1,202 +1,127 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-21T06:10:56+01:00",
- "plan": "2026-12-21.json",
+ "actualizado": "2026-12-22T05:54:24+01:00",
+ "plan": "2026-12-22.json",
  "hoy": {
-  "fecha": "2026-12-21",
-  "cole": {
-   "platos": [
-    "Crema de carbassa i moniato amb crostons integrals",
-    "Pollastre rostit a la catalana (orellanes i panses)",
-    "Patates al caliu",
-    "Postres de Nadal"
-   ],
-   "nota": "Menú especial de Nadal"
-  },
-  "consejo": "Hoy ha tenido la comida de Navidad del cole: crema de calabaza, pollo asado, patatas y postre dulce. Esta noche conviene cenar pescado, huevo o legumbre, con verdura y poco hidrato.",
-  "explicacion": "Hoy el cole ha celebrado la Navidad con pollo asado, patatas, boniato y postre, así que las cenas dejan descansar la carne asada y el hidrato. De esta semana solo tengo el menú del lunes: como de momento no hay pescado, huevo ni legumbre, las propuestas empiezan a sumarlos con lubina, salmón, tortilla de bacalao y hamburguesitas de lentejas. Y con las fiestas a la vuelta de la esquina, casi todas son ligeras.",
+  "fecha": "2026-12-22",
+  "cole": {},
+  "consejo": "Hoy no hay cole (vacaciones de Navidad), así que no sé qué ha comido al mediodía: para cenar conviene legumbre, pescado o huevo, con mucha verdura y poco hidrato.",
+  "explicacion": "Empiezan las vacaciones y de esta semana solo tengo el menú del lunes, que fue pollo asado con patatas. Por eso las cenas de hoy siguen sumando lo que aún falta: legumbre (albóndigas de garbanzos, ensalada templada de lentejas y unos sloppy joes con lentejas escondidas), pescado blanco con el rape y huevo, siempre con verdura. Y para quien tenga ganas de cocinar, un solomillo ibérico de fiesta.",
   "cenas": [
    {
-    "id": "brocoli-microondas-huevo-plancha-jamon-rapido",
-    "titulo": "Brócoli exprés con huevo a la plancha",
-    "subtitulo": "Con taquitos de jamón cocido",
-    "cocina": "Casera",
-    "imagen": "generico",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": true,
-    "tiempo": 12,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 55,
-     "proteina": 40,
-     "hidratos": 5
-    },
-    "porque": "Verdura y huevo en 12 minutos, justo lo que falta después de una comida de pollo y patatas.",
-    "truco": "Llama \"arbolitos\" al brócoli y deja que los moje en la yema bien cuajada.",
-    "etiquetas": [
-     "Huevo",
-     "Microondas",
-     "Súper rápida"
-    ],
-    "foto": "https://images.pexels.com/photos/2067421/pexels-photo-2067421.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
-    "fotosUrl": "",
-    "ingredientes": [
-     "500 g de ramilletes de brócoli (bolsa para microondas)",
-     "100 g de taquitos de jamón cocido",
-     "1 cucharada de aceite de oliva (15 ml)",
-     "4 huevos grandes"
-    ],
-    "pasos": [
-     {
-      "icono": "micro",
-      "texto": "Poner la bolsa de 500 g de ramilletes de brócoli directamente en el microondas y cocinar a máxima potencia durante 5-6 minutos hasta que esté muy tierno.",
-      "usa": [
-       "500 g de ramilletes de brócoli (bolsa para microondas)"
-      ],
-      "min": 6,
-      "consejo": "Para comprobar que está tierno, pincha un ramillete con un tenedor a través de la bolsa (con cuidado del vapor); debe entrar sin resistencia."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén grande a fuego medio, añadir 1 cucharada de aceite de oliva y saltear los 100 g de taquitos de jamón cocido durante 1 minuto.",
-      "usa": [
-       "100 g de taquitos de jamón cocido",
-       "1 cucharada de aceite de oliva (15 ml)"
-      ],
-      "fuego": "medio",
-      "min": 1
-     },
-     {
-      "icono": "sarten",
-      "texto": "Abrir la bolsa de brócoli con cuidado de no quemarte con el vapor, añadir el brócoli a la sartén con el jamón y saltear todo junto durante 2 minutos a fuego medio. No añadir sal, ya que el jamón cocido aporta bastante sabor.",
-      "usa": [
-       "500 g de ramilletes de brócoli (bolsa para microondas)",
-       "100 g de taquitos de jamón cocido"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén antiadherente pequeña a fuego medio con unas gotas de aceite, cocinar los 4 huevos a la plancha hasta que la clara esté cuajada y la yema bien firme y cuajada para la seguridad del niño.",
-      "usa": [
-       "4 huevos grandes"
-      ],
-      "fuego": "medio",
-      "min": 4,
-      "consejo": "Asegúrate de que la yema quede bien cocinada para evitar riesgos de huevo crudo en niños pequeños."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Servir el brócoli salteado con jamón en tres platos y colocar un huevo a la plancha en cada ración. Para el niño de 4 años, dile que los ramilletes son 'arbolitos' y trocea su huevo bien cuajado sobre el brócoli."
-     }
-    ]
-   },
-   {
-    "id": "lubina-horno-alcachofas-puerro",
-    "titulo": "Lubina al horno con alcachofas y puerro",
-    "subtitulo": "Con limón y aceite de oliva",
+    "id": "crema-de-coliflor-y-parmesano-con-jamon",
+    "titulo": "Crema suave de coliflor y parmesano con taquitos de jamón",
+    "subtitulo": "Cremosa, templada y sin sabor fuerte",
     "cocina": "Mediterránea",
-    "imagen": "pescado",
-    "peques": false,
+    "imagen": "crema",
+    "peques": true,
     "healthy": true,
     "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 30,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 50,
-     "proteina": 42,
-     "hidratos": 8
+     "verdura": 60,
+     "proteina": 25,
+     "hidratos": 15
     },
-    "porque": "Pescado blanco suave y verdura de temporada, casi sin hidrato, para compensar las patatas del mediodía.",
-    "truco": "Dale el lomo ya desmenuzado y sin piel, con el puerro bien blandito mezclado como si fuera una salsa.",
+    "porque": "Una crema suave y ligera de verdura, con jamón para la proteína: perfecta para una noche tranquila de vacaciones.",
+    "truco": "Añade un quesito suave o un poco de leche al triturar para que la textura quede como una papilla fina y dulce.",
     "etiquetas": [
-     "Pescado",
-     "Horno"
+     "crema",
+     "coliflor",
+     "healthy",
+     "jamón"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 lomos de lubina sin espinas (450 g)",
-     "2 puerros (200 g)",
-     "300 g de corazones de alcachofa en conserva escurridos",
-     "2 cucharadas de aceite de oliva (30 ml)",
-     "3 cucharadas de agua (45 ml)",
+     "500 g de coliflor limpia cortada en ramilletes",
+     "1 patata pequeña (100 g)",
+     "1 puerro mediano (solo la parte blanca, unos 100 g)",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "500 ml de caldo de verduras suave",
      "1 pizca de sal",
-     "0.5 limón",
-     "1 ramita de perejil fresco"
+     "1 quesito suave en porciones",
+     "40 g de queso parmesano rallado",
+     "60 g de taquitos pequeños de jamón serrano"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar 2 puerros, retirar la parte verde dura y cortarlos en rodajas finas. Cortar los 300 g de corazones de alcachofa escurridos en cuartos.",
+      "icono": "lavar",
+      "texto": "Lava la coliflor y el puerro bajo el grifo. Pela la patata.",
       "usa": [
-       "2 puerros (200 g)",
-       "300 g de corazones de alcachofa en conserva escurridos"
+       "500 g de coliflor limpia cortada en ramilletes",
+       "1 patata pequeña (100 g)",
+       "1 puerro mediano (solo la parte blanca, unos 100 g)"
       ]
      },
      {
-      "icono": "mezclar",
-      "texto": "En una fuente apta para horno, colocar las rodajas de puerro y las alcachofas en cuartos. Añadir 2 cucharadas de aceite de oliva, 3 cucharadas de agua y 1 pizca de sal, y mezclar todo bien.",
+      "icono": "cortar",
+      "texto": "Corta la parte blanca del puerro en rodajas finas y la patata en dados pequeños de unos 2 cm sobre la tabla de cortar.",
       "usa": [
-       "2 puerros (200 g)",
-       "300 g de corazones de alcachofa en conserva escurridos",
-       "2 cucharadas de aceite de oliva (30 ml)",
-       "3 cucharadas de agua (45 ml)",
+       "1 patata pequeña (100 g)",
+       "1 puerro mediano (solo la parte blanca, unos 100 g)"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla mediana, calienta 1 cucharada de aceite a fuego suave y pocha el puerro (cocinar despacio sin que tome color oscuro) durante 3 minutos.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 puerro mediano (solo la parte blanca, unos 100 g)"
+      ],
+      "fuego": "suave",
+      "min": 3
+     },
+     {
+      "icono": "olla",
+      "texto": "Añade a la olla los ramilletes de coliflor, la patata troceada, el caldo de verduras suave y la pizca de sal. Tapa y cocina a fuego medio hasta que la verdura esté muy blanda.",
+      "usa": [
+       "500 g de coliflor limpia cortada en ramilletes",
+       "1 patata pequeña (100 g)",
+       "500 ml de caldo de verduras suave",
        "1 pizca de sal"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Meter la fuente con las verduras en el horno precalentado a 200 °C durante 15 minutos hasta que el puerro empiece a estar blandito.",
-      "min": 15
-     },
-     {
-      "icono": "cortar",
-      "texto": "Mientras se asan las verduras, repasar cuidadosamente los 3 lomos de lubina pasando las yemas de los dedos de un extremo a otro para detectar y retirar cualquier espina restante.",
-      "usa": [
-       "3 lomos de lubina sin espinas (450 g)"
       ],
-      "consejo": "Toca con las yemas haciendo ligera presión; si notas un pinchacito, saca la espina con unas pinzas de cocina."
+      "fuego": "medio",
+      "min": 15,
+      "consejo": "Pincha la patata con la punta de un cuchillo: si entra sin resistencia, ya está lista."
      },
      {
-      "icono": "horno",
-      "texto": "Sacar la fuente del horno con guantes de cocina, colocar los 3 lomos de lubina con la piel hacia abajo sobre las verduras y hornear todo a 200 °C durante 10-12 minutos.",
+      "icono": "sarten",
+      "texto": "Mientras cuece la verdura, pon una sartén pequeña a fuego medio con la otra cucharada de aceite y saltea los taquitos de jamón 2 minutos hasta que cambien de color; resérvalos en un plato.",
       "usa": [
-       "3 lomos de lubina sin espinas (450 g)"
+       "1 cucharada de aceite de oliva virgen extra",
+       "60 g de taquitos pequeños de jamón serrano"
       ],
-      "min": 12,
-      "consejo": "El pescado estará listo cuando la carne se vea blanca opaca y se separe fácilmente en lascas al tocarla con un tenedor."
+      "fuego": "medio",
+      "min": 2
      },
      {
       "icono": "mezclar",
-      "texto": "Sacar la fuente del horno, exprimir encima las gotas de 0.5 limón y espolvorear con la ramita de perejil fresco bien picado.",
+      "texto": "Retira la olla del fuego, añade el queso parmesano rallado y el quesito suave, y tritura todo con la batidora de mano hasta lograr una textura muy fina y sin grumos.",
       "usa": [
-       "0.5 limón",
-       "1 ramita de perejil fresco"
-      ]
+       "1 quesito suave en porciones",
+       "40 g de queso parmesano rallado"
+      ],
+      "consejo": "Si queda demasiado espesa para el niño, puedes añadir un chorrito de leche tibia para aligerarla."
      },
      {
       "icono": "emplatar",
-      "texto": "Emplatar los lomos para los adultos. Para el plato del niño de 4 años, desmenuzar su lomo de lubina retirando la piel y mezclándolo con el puerro asado bien blandito como si fuera una salsa."
+      "texto": "Sirve la crema tibia en boles y coloca por encima los taquitos de jamón crujiente, picando muy finita la porción que vaya al plato del peque.",
+      "usa": [
+       "60 g de taquitos pequeños de jamón serrano"
+      ]
      }
     ]
    },
    {
-    "id": "hamburguesitas-lentejas-zanahoria-yogur",
-    "titulo": "Hamburguesitas de lentejas y zanahoria",
-    "subtitulo": "Con salsa suave de yogur y pepino",
-    "cocina": "Casera",
-    "imagen": "hamburguesa",
+    "id": "albondigas-garbanzos-tomate-horno",
+    "titulo": "Albóndigas de garbanzos",
+    "subtitulo": "Al horno, en salsa de tomate suave",
+    "cocina": "Mediterránea",
+    "imagen": "garbanzos",
     "peques": true,
     "healthy": false,
     "gourmet": false,
@@ -210,107 +135,108 @@ window.MENU_DATA = {
      "proteina": 30,
      "hidratos": 30
     },
-    "porque": "Legumbre en formato hamburguesita: hoy no ha habido en el cole y así la semana empieza sumando.",
-    "truco": "Hazlas pequeñitas como monedas grandes y que él las moje en la salsa de yogur.",
+    "porque": "Legumbre en formato albóndiga, que los peques aceptan bien, para seguir sumando legumbre esta semana.",
+    "truco": "Llámalas 'albóndigas mágicas' y que él ayude a hacer las bolitas con las manos.",
     "etiquetas": [
      "Legumbre",
-     "Sartén"
+     "Horno"
     ],
-    "foto": "https://images.unsplash.com/photo-1600802084641-ed4c8d984fb9?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8bGVudGlsJTIwcGF0dGllcyUyMHlvZ3VydCUyMHNhdWNlfGVufDF8MHx8fDE3OTU0OTYyNzV8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Jan Landau / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "400 g de lentejas cocidas en conserva (1 bote escurrido)",
+     "400 g de garbanzos cocidos (1 bote grande escurrido)",
      "1 zanahoria grande (100 g)",
-     "1/2 cebolla pequeña (50 g)",
-     "1 huevo",
-     "40 g de pan rallado",
-     "40 g de queso rallado suave",
-     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-     "1/2 pepino (100 g)",
-     "1 yogur natural no edulcorado (125 g)",
-     "1 pizca de sal (2 g)",
-     "100 g de brotes de lechuga variados"
+     "1 huevo M",
+     "40 g de pan rallado (3 cucharadas soperas)",
+     "1 ramita de perejil fresco picado",
+     "1/4 cucharadita de comino molido",
+     "1 cebolla mediana (150 g)",
+     "400 g de tomate triturado en conserva",
+     "3 cucharadas de aceite de oliva virgen extra",
+     "200 g de judías verdes redondas",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "sarten",
-      "texto": "Picar la cebolla en trocitos muy pequeños. Poner una sartén a fuego suave con 1 cucharada de aceite y pochar la cebolla durante 5 minutos. Pochar: cocinar lentamente hasta que la cebolla esté transparente y suave.",
+      "icono": "horno",
+      "texto": "Precalienta el horno a 200 ºC con calor arriba y abajo. Cubre la bandeja del horno con papel vegetal para que no se peguen las albóndigas."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Lava la zanahoria y con un rallador pásala por el lado fino. Pica la cebolla muy finita con el cuchillo. Pica el perejil fresco.",
       "usa": [
-       "1/2 cebolla pequeña (50 g)",
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+       "1 zanahoria grande (100 g)",
+       "1 cebolla mediana (150 g)",
+       "1 ramita de perejil fresco picado"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol grande, pon los garbanzos bien escurridos y chafalos con un tenedor hasta tener una pasta. Añade la zanahoria rallada, el huevo, el pan rallado, el perejil picado, el comino molido y una pizca de sal. Mezcla todo con una cuchara hasta formar una masa homogénea.",
+      "usa": [
+       "400 g de garbanzos cocidos (1 bote grande escurrido)",
+       "1 zanahoria grande (100 g)",
+       "1 huevo M",
+       "40 g de pan rallado (3 cucharadas soperas)",
+       "1 ramita de perejil fresco picado",
+       "1/4 cucharadita de comino molido",
+       "1 pizca de sal"
       ],
+      "consejo": "Si notas la masa demasiado húmeda para formar bolitas, puedes añadir una cucharada extra de pan rallado."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pídele a tu hijo que se lave las manos y te ayude a hacer las 'albóndigas mágicas'. Coged porciones pequeñas de masa y rodadlas entre las palmas hasta formar unas 12 bolitas del tamaño de una nuez. Id colocándolas en la bandeja de horno."
+     },
+     {
+      "icono": "horno",
+      "texto": "Mete la bandeja al horno a 200 ºC durante 15 minutos hasta que las albóndigas estén doraditas por fuera y firmes al tacto.",
+      "min": 15
+     },
+     {
+      "icono": "olla",
+      "texto": "Mientras se hornean, pon las judías verdes limpias a cocer en una olla pequeña con agua hirviendo y una pizca de sal durante 10 minutos hasta que estén tiernas. Escurre y reserva.",
+      "usa": [
+       "200 g de judías verdes redondas",
+       "1 pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 10
+     },
+     {
+      "icono": "sarten",
+      "texto": "En una sartén grande, echa 2 cucharadas de aceite de oliva y pon a pochar la cebolla (cocinar a fuego suave hasta que esté blandita y transparente). Añade el tomate triturado y una pizca de sal, y cocina a fuego medio 5 minutos moviendo con cuchara de palo.",
+      "usa": [
+       "1 cebolla mediana (150 g)",
+       "400 g de tomate triturado en conserva",
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 5,
+      "consejo": "Tapa la sartén si el tomate salpica al hervir."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Saca las albóndigas del horno e introdúcelas con cuidado en la sartén con la salsa de tomate. Cocina todo junto a fuego suave 5 minutos para que absorban el sabor.",
       "fuego": "suave",
       "min": 5
      },
      {
-      "icono": "cortar",
-      "texto": "Pelar la zanahoria y el medio pepino. Rallar la zanahoria fina y el pepino con la parte fina del rallador. Reservar el pepino picado aparte.",
-      "usa": [
-       "1 zanahoria grande (100 g)",
-       "1/2 pepino (100 g)"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Volcar el bote de lentejas en un colador, lavarlas con agua del grifo y escurrirlas bien. Ponerlas en un bol grande y aplastarlas bien con un tenedor hasta tener una pasta grumosa.",
-      "usa": [
-       "400 g de lentejas cocidas en conserva (1 bote escurrido)"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Añadir al bol de las lentejas la zanahoria rallada, la cebolla pochada, el huevo, el queso rallado y el pan rallado. Mezclar con una cuchara hasta tener una masa firme.",
-      "usa": [
-       "1 zanahoria grande (100 g)",
-       "1 cebolla pequeña (50 g)",
-       "1 huevo",
-       "40 g de queso rallado suave",
-       "40 g de pan rallado"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Para la salsa: en un vaso o bol pequeño, mezclar el yogur natural con el pepino rallado y una pizca de sal.",
-      "usa": [
-       "1/2 pepino (100 g)",
-       "1 yogur natural no edulcorado (125 g)",
-       "1 pizca de sal (2 g)"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Con las manos limpias, formar hamburguesitas pequeñas (tamaño de una ciruela pequeña). Para el niño, hacerlas bien pequeñas, del tamaño de monedas grandes."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Poner una sartén a fuego medio con 1 cucharada de aceite de oliva. Dorar las hamburguesitas durante 3-4 minutos por lado hasta que tengan un bonito color dorado.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
-      ],
-      "fuego": "medio",
-      "min": 7,
-      "consejo": "Manejar con cuidado al darles la vuelta con una espátula para que no se rompan."
-     },
-     {
       "icono": "emplatar",
-      "texto": "Servir las hamburguesas calientes acompañadas de los brotes de lechuga lavados y el cuenco de salsa de yogur para mojar. Las hamburguesitas del niño se presentan listas para mojar en la salsa.",
-      "usa": [
-       "100 g de brotes de lechuga variados"
-      ]
+      "texto": "Sirve las albóndigas bañadas en salsa junto a las judías verdes. Para la ración del niño, preséntalas como 'albóndigas mágicas', ponle 3 o 4 bolitas con salsa suave y las judías verdes cortadas en trocitos pequeños fáciles de pinchar."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@janlandau?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "bastoncitos-salmon-airfryer-ensalada-zanahoria",
-    "titulo": "Bastoncitos de salmón en air fryer",
-    "subtitulo": "Con ensalada de zanahoria y maíz",
-    "cocina": "Casera",
+    "id": "brochetas-rape-calabacin-airfryer-yogur",
+    "titulo": "Brochetas de rape y calabacín en air fryer",
+    "subtitulo": "Con salsa de yogur y limón",
+    "cocina": "Mediterránea",
     "imagen": "pescado",
-    "peques": true,
-    "healthy": false,
+    "peques": false,
+    "healthy": true,
     "gourmet": false,
     "airfryer": true,
     "rapida": false,
@@ -318,217 +244,325 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 40,
-     "proteina": 40,
-     "hidratos": 20
+     "verdura": 50,
+     "proteina": 42,
+     "hidratos": 8
     },
-    "porque": "Pescado azul en formato de palitos crujientes, sin freír y con muy poco pan.",
-    "truco": "Que él reboce los bastoncitos con las manos y los moje en salsa de yogur.",
+    "porque": "Pescado blanco sin espinas y verdura, casi sin hidrato, para sumar pescado a la semana.",
+    "truco": "Sácale los tacos de la brocheta en el plato y que los moje en la salsa de yogur como si fuera un juego.",
     "etiquetas": [
-     "Salmón",
+     "Pescado",
      "Air fryer"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "400 g de lomo de salmón sin piel ni espinas",
-     "1 huevo grande",
-     "60 g de pan rallado",
-     "1 cucharadita de perejil fresco picado",
-     "1 cucharada de aceite de oliva en spray (10 ml)",
-     "100 g de lechuga",
-     "2 zanahorias (150 g)",
-     "80 g de maíz dulce en conserva escurrido",
+     "450 g de cola de rape limpia (sin piel ni espinas)",
+     "1 calabacín mediano (unos 200 g)",
+     "1 pimiento rojo mediano (unos 150 g)",
+     "1 limón entero (para zumo)",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "1/2 cucharadita de pimentón dulce",
      "1 yogur natural sin azúcar (125 g)",
-     "1 cucharadita de zumo de limón",
-     "1 pizca suave de sal"
+     "1 cucharadita de perejil fresco o eneldo picado",
+     "150 g de lechuga limpia variada",
+     "1 zanahoria mediana (unos 80 g)",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
       "icono": "cortar",
-      "texto": "Precalentar la freidora de aire (air fryer) a 190 °C durante 3 minutos. Pasarle los dedos al lomo de salmón para revisar que no tenga ninguna espina y cortarlo en bastones de 2 cm de grosor.",
+      "texto": "Revisa bien los 450 g de rape pasando los dedos para asegurar que no quede ninguna espina ni restos de telilla blanca. Córtalo con un cuchillo afilado en dados de unos 3 cm de grosor.",
       "usa": [
-       "400 g de lomo de salmón sin piel ni espinas"
+       "450 g de cola de rape limpia (sin piel ni espinas)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Coloca los dados de pescado en un bol hondo. Añade 1 cucharada de aceite de oliva virgen extra, el zumo de medio limón, media cucharadita de pimentón dulce y una pizca ligera de sal; remueve bien y deja reposar 10 minutos para que coja sabor.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "1/2 limón entero (para zumo)",
+       "1/2 cucharadita de pimentón dulce",
+       "1 pizca de sal"
       ],
-      "min": 3
-     },
-     {
-      "icono": "mezclar",
-      "texto": "En un plato hondo batir 1 huevo grande. En otro plato llano, mezclar 60 g de pan rallado con 1 cucharadita de perejil picado y 1 pizca suave de sal.",
-      "usa": [
-       "1 huevo grande",
-       "60 g de pan rallado",
-       "1 cucharadita de perejil fresco picado",
-       "1 pizca suave de sal"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pasar los bastones de salmón primero por el huevo batido y luego por la mezcla de pan rallado, presionando suavemente para que queden bien empanados.",
-      "usa": [
-       "400 g de lomo de salmón sin piel ni espinas",
-       "1 huevo grande",
-       "60 g de pan rallado",
-       "1 cucharadita de perejil fresco picado",
-       "1 pizca suave de sal"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Colocar los bastones empanados en la cesta de la air fryer en una sola capa sin que se amontonen y rociarlos uniformemente con 1 cucharada de aceite de oliva en spray.",
-      "usa": [
-       "1 cucharada de aceite de oliva en spray (10 ml)"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Programar la air fryer a 190 °C durante 8-9 minutos. A los 4 minutos, abrir la cesta y dar la vuelta a los bastones con unas pinzas para que se doren por ambos lados.",
-      "min": 9,
-      "consejo": "Estarán hechos cuando el rebozado esté crujiente y dorado, y el salmón firme al tacto."
+      "min": 10
      },
      {
       "icono": "cortar",
-      "texto": "Mientras se cocina el pescado, cortar fina 100 g de lechuga lavada, pelar y rallar 2 zanahorias y escurrir 80 g de maíz dulce. Mezclar todo en una ensaladera.",
+      "texto": "Enciende la freidora de aire y precaliéntala a 190 °C durante 3 minutos. Lava el calabacín y el pimiento rojo; corta el calabacín en rodajas gruesas de 1,5 cm y el pimiento en cuadrados de unos 3 cm.",
       "usa": [
-       "100 g de lechuga",
-       "2 zanahorias (150 g)",
-       "80 g de maíz dulce en conserva escurrido"
+       "1 calabacín mediano (unos 200 g)",
+       "1 pimiento rojo mediano (unos 150 g)"
+      ],
+      "min": 3,
+      "consejo": "Corta las verduras de un tamaño similar al pescado para que todo se cocine al mismo tiempo."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Ensarta en brochetas cortas (adecuadas al tamaño de tu cesta) alternando un trozo de pimiento, un taco de rape marinado y una rodaja de calabacín hasta completar unas 4 o 6 brochetas."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Coloca las brochetas dentro del cestillo de la air fryer en una sola capa sin amontonar y cocínalas a 190 °C durante 10 a 12 minutos, dándoles la vuelta a mitad del tiempo (hacia el minuto 6) para que se doren de forma pareja.",
+      "min": 11,
+      "consejo": "Sabrás que el rape está en su punto cuando pase de translúcido a blanco opaco y se separe fácilmente con un tenedor."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Prepara la salsa vertiendo en un cuenco pequeño 1 yogur natural, el zumo del medio limón restante y 1 cucharadita de perejil picado, batiendo con una cuchara hasta obtener una crema homogénea.",
+      "usa": [
+       "1 yogur natural sin azúcar (125 g)",
+       "1/2 limón entero (para zumo)",
+       "1 cucharadita de perejil fresco o eneldo picado"
       ]
      },
      {
       "icono": "mezclar",
-      "texto": "En un cuenco pequeño, mezclar 1 yogur natural sin azúcar con 1 cucharadita de zumo de limón hasta lograr una salsa homogénea.",
+      "texto": "Pela y ralla la zanahoria con un rallador de cocina; ponla en una ensaladera junto con los 150 g de lechuga limpia y alíñala con 1 cucharada de aceite de oliva virgen extra.",
       "usa": [
-       "1 yogur natural sin azúcar (125 g)",
-       "1 cucharadita de zumo de limón"
+       "1 zanahoria mediana (unos 80 g)",
+       "150 g de lechuga limpia variada",
+       "1 cucharada de aceite de oliva virgen extra"
       ]
      },
      {
       "icono": "emplatar",
-      "texto": "Servir los bastoncitos de salmón acompañados de la ensalada de zanahoria y maíz y el cuenco de salsa de yogur. Deja que el niño de 4 años moje él mismo sus bastoncitos en la salsa."
+      "texto": "Sirve las brochetas recién hechas junto a la ensalada y el cuenco de salsa. Para el niño de 4 años, retira los trozos del palo de la brocheta, déjalos en su plato y anímale a mojar los dados de pescado y verdura directamente en la salsa de yogur.",
+      "consejo": "Quitar el pincho antes de dárselo al niño evita cualquier riesgo de pinchazo involuntario."
      }
     ]
    },
    {
-    "id": "tortilla-bacalao-cebolla-ensalada",
-    "titulo": "Tortilla jugosa de bacalao y cebolla",
-    "subtitulo": "Con ensalada de lechuga y pepino",
-    "cocina": "Española",
-    "imagen": "tortilla",
+    "id": "ensalada-templada-lentejas-pimiento-huevo",
+    "titulo": "Ensalada templada de lentejas con pimiento asado y huevo",
+    "subtitulo": "Con zanahoria, pepino y vinagreta suave",
+    "cocina": "Mediterránea",
+    "imagen": "garbanzos",
     "peques": false,
     "healthy": true,
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 25,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
      "verdura": 45,
-     "proteina": 47,
-     "hidratos": 8
+     "proteina": 35,
+     "hidratos": 20
     },
-    "porque": "Huevo y pescado en un solo plato, con ensalada fresca y sin patata, que hoy ya ha comido.",
-    "truco": "Córtala en triángulos como si fuera una pizza y sírvele el pepino en medias lunas finas.",
+    "porque": "Legumbre y huevo juntos, con mucha verdura y sin pan, pasta ni patata.",
+    "truco": "Sírvele las lentejas templadas con el huevo picado por encima como si fuera 'nieve' y la verdura en trocitos muy pequeños.",
     "etiquetas": [
+     "Legumbre",
      "Huevo",
-     "Pescado",
      "Sartén"
     ],
-    "foto": "https://images.pexels.com/photos/14941247/pexels-photo-14941247.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "6 huevos medianos",
-     "200 g de bacalao desalado desmigado y sin espinas",
-     "2 cebollas medianas (300 g)",
-     "1 cucharada de perejil fresco picado",
+     "400 g de lentejas cocidas en conserva (1 bote escurrido)",
+     "3 huevos medianos",
+     "1/2 cebolleta fresca (unos 50 g)",
+     "2 pimientos rojos asados en conserva (unos 150 g)",
+     "1 zanahoria mediana (unos 80 g)",
+     "1/2 pepino mediano (unos 100 g)",
      "3 cucharadas de aceite de oliva virgen extra",
-     "150 g de lechuga limpia",
-     "1 pepino mediano (200 g)",
-     "1 cucharadita de aceite de oliva para la ensalada"
+     "1 cucharadita de vinagre de manzana suave",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "lavar",
-      "texto": "Lavar bien las hojas de lechuga y el pepino bajo el grifo. Escurrir la lechuga y pelar el pepino.",
+      "icono": "olla",
+      "texto": "Pon los 3 huevos en un cazo pequeño cubiertos con agua fría; lleva a ebullición a fuego medio y, cuando el agua empiece a hervir con fuerza, cuenta exactamente 10 minutos de cocción.",
       "usa": [
-       "150 g de lechuga limpia",
-       "1 pepino mediano (200 g)"
+       "3 huevos medianos"
+      ],
+      "fuego": "medio",
+      "min": 10,
+      "consejo": "Al terminar los 10 minutos, pásalos enseguida a un bol con agua muy fría para frenar la cocción y pelarlos más fácilmente."
+     },
+     {
+      "icono": "lavar",
+      "texto": "Vuelca las lentejas en un colador grande y lávalas bajo el grifo con agua fría hasta que deje de salir espuma del líquido de conserva; déjalas escurrir bien un par de minutos.",
+      "usa": [
+       "400 g de lentejas cocidas en conserva (1 bote escurrido)"
       ]
      },
      {
       "icono": "cortar",
-      "texto": "Cortar el pepino en rodajas muy finas y luego por la mitad para formar medias lunas cómodas de masticar para el niño. Cortar las cebollas en juliana fina (en tiras muy delgadas). Revisar con las yemas de los dedos que el bacalao no tenga ninguna espina.",
+      "texto": "Pela y pica la media cebolleta en trocitos muy pequeños. Pela la zanahoria y rállala con la parte fina del rallador. Pela el medio pepino y córtalo en dados diminutos de medio centímetro.",
       "usa": [
-       "1 pepino mediano (200 g)",
-       "2 cebollas medianas (300 g)",
-       "200 g de bacalao desalado desmigado y sin espinas"
-      ],
-      "consejo": "Tocar bien el bacalao húmedo con los dedos es la mejor forma de detectar cualquier espina oculta."
+       "1/2 cebolleta fresca (unos 50 g)",
+       "1 zanahoria mediana (unos 80 g)",
+       "1/2 pepino mediano (unos 100 g)"
+      ]
+     },
+     {
+      "icono": "cortar",
+      "texto": "Saca los 2 pimientos asados del bote, escúrrelos sobre una tabla y córtalos en tiras finas de unos 2 o 3 cm de largo para que sean fáciles de masticar.",
+      "usa": [
+       "2 pimientos rojos asados en conserva (unos 150 g)"
+      ]
      },
      {
       "icono": "sarten",
-      "texto": "Poner 2 cucharadas de aceite en una sartén a fuego suave y pochar la cebolla durante 12 minutos. Pochar significa cocinar a fuego lento hasta que esté muy blanda, transparente y sin quemarse.",
-      "usa": [
-       "2 cebollas medianas (300 g)",
-       "2 cucharadas de aceite de oliva virgen extra"
-      ],
-      "fuego": "suave",
-      "min": 12
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadir a la sartén el bacalao desmigado y el perejil fresco picado. Remover y cocinar todo junto a fuego suave durante 3 minutos.",
-      "usa": [
-       "200 g de bacalao desalado desmigado y sin espinas",
-       "1 cucharada de perejil fresco picado"
-      ],
-      "fuego": "suave",
-      "min": 3
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Verter el contenido de la sartén sobre un colador para escurrir bien el exceso de agua y aceite que suelta el bacalao.",
-      "consejo": "Escurrir el líquido es el secreto para que la tortilla cuaje bien y no quede aguada."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Cascar los 6 huevos en un bol grande y batirlos con un tenedor durante 1 minuto. No añadas sal, ya que el bacalao desalado aporta todo el punto salino necesario.",
-      "usa": [
-       "6 huevos medianos"
-      ],
-      "min": 1
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Echar la cebolla y el bacalao bien escurridos en el bol con los huevos batidos y mezclar suavemente."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Poner 1 cucharada de aceite en una sartén antiadherente a fuego medio. Cuando esté caliente, verter la mezcla de tortilla y cocinar 3 minutos moviendo en círculos para que no se pegue; dar la vuelta con ayuda de un plato llano grande y cocinar 3 minutos más por el otro lado.",
+      "texto": "Calienta 1 cucharada de aceite de oliva en una sartén amplia a fuego medio. Añade la cebolleta picada y sofríela (cocinar suavemente hasta que quede transparente y tierna) durante 2 minutos; incorpora las lentejas escurridas y remueve todo junto durante 3 o 4 minutos para que tomen calor.",
       "usa": [
        "1 cucharada de aceite de oliva virgen extra"
       ],
       "fuego": "medio",
-      "min": 6,
-      "consejo": "Para la ración del niño, asegúrate de que el huevo quede bien cuajado por completo por seguridad alimentaria."
+      "min": 4
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pela los huevos ya templados y pícalos finos sobre la tabla de cortar utilizando un cuchillo."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Prepara la vinagreta en una taza batiendo con un tenedor 2 cucharadas de aceite de oliva virgen extra, 1 cucharadita de vinagre suave de manzana y una pizca de sal hasta que espese un poco.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 cucharadita de vinagre de manzana suave",
+       "1 pizca de sal"
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Mezclar en una ensaladera la lechuga picada con las medias lunas de pepino y 1 cucharadita de aceite de oliva. Servir la tortilla cortada en triángulos como si fueran porciones de pizza y acompañar con la ensalada.",
-      "usa": [
-       "1 cucharadita de aceite de oliva para la ensalada"
-      ]
+      "texto": "Pasa las lentejas templadas a una fuente y mézclalas con las tiras de pimiento, la zanahoria rallada, el pepino y la vinagreta. Para el niño, sírvele su ración templada y esparce el huevo picado por encima como si fuera nieve sobre la verdura."
      }
     ]
    },
    {
-    "id": "timbal-verduras-asadas-langostinos-tomate",
-    "titulo": "Timbal de verduras asadas con langostinos",
-    "subtitulo": "Con salsa suave de tomate asado",
-    "cocina": "Mediterránea",
+    "id": "sloppy-joes-pavo-lentejas-panecillo",
+    "titulo": "Sloppy joes de pavo y lentejas",
+    "subtitulo": "En panecillo con ensalada de col y zanahoria",
+    "cocina": "Americana",
+    "imagen": "hamburguesa",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 35,
+     "proteina": 35,
+     "hidratos": 30
+    },
+    "porque": "Un capricho americano casero con lentejas y verdura escondidas en la salsa: legumbre sin que se note.",
+    "truco": "Tritura la verdura en la salsa y deja que él monte su panecillo con una cuchara.",
+    "etiquetas": [
+     "Pavo",
+     "Legumbre",
+     "Sartén",
+     "Americano"
+    ],
+    "foto": "https://images.unsplash.com/photo-1584946763491-4b3f703b0bd3?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8c2xvcHB5JTIwam9lJTIwc2FuZHdpY2h8ZW58MXwwfHx8MTc5NzkxNTE5M3ww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "The Fry Family Food Co. / Unsplash",
+    "fotosUrl": "",
+    "ingredientes": [
+     "300 g de carne picada de pavo",
+     "200 g de lentejas cocidas en conserva (escurridas)",
+     "1 cebolla mediana (unos 120 g)",
+     "2 zanahorias medianas (unos 160 g en total)",
+     "1/2 pimiento rojo (unos 70 g)",
+     "300 g de tomate triturado en conserva",
+     "1 cucharada de ketchup (unos 15 g)",
+     "1 cucharadita de pimentón dulce",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "150 g de col blanca (repollo)",
+     "1 yogur natural sin azúcar (125 g)",
+     "4 panecillos pequeños redondos suaves",
+     "1 pizca de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Pela la cebolla y 1 zanahoria. Lava el medio pimiento rojo y retira las semillas y partes blancas del interior; pica las tres verduras con el cuchillo en daditos lo más pequeños posible.",
+      "usa": [
+       "1 cebolla mediana (unos 120 g)",
+       "1 zanahoria mediana (unos 80 g)",
+       "1/2 pimiento rojo (unos 70 g)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Calienta 2 cucharadas de aceite de oliva en una sartén grande a fuego medio. Añade la cebolla, la zanahoria y el pimiento picados, y sofríelos durante 5 minutos removiendo con frecuencia hasta que la verdura esté tierna y no cruja.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra"
+      ],
+      "fuego": "medio",
+      "min": 5
+     },
+     {
+      "icono": "sarten",
+      "texto": "Incorpora los 300 g de carne picada de pavo a la sartén; sube ligeramente a fuego medio-fuerte y cocínala durante 4 minutos rompiendo los trozos grandes con una cuchara de madera hasta que cambie de color rosado a blanquecino.",
+      "usa": [
+       "300 g de carne picada de pavo"
+      ],
+      "fuego": "medio",
+      "min": 4
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Coloca los 200 g de lentejas cocidas escurridas en un plato hondo y aplástalas con la ayuda de un tenedor hasta formar una pasta rugosa antes de añadirlas a la sartén.",
+      "usa": [
+       "200 g de lentejas cocidas en conserva (escurridas)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Añade a la sartén las lentejas chafadas, los 300 g de tomate triturado, 1 cucharada de ketchup, 1 cucharadita de pimentón dulce y una pizca suave de sal; remueve bien todo.",
+      "usa": [
+       "300 g de tomate triturado en conserva",
+       "1 cucharada de ketchup (unos 15 g)",
+       "1 cucharadita de pimentón dulce",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Baja a fuego suave y deja cocer la mezcla destapada durante 10 minutos, removiendo de vez en cuando, hasta que el tomate reduzca y quede una salsa espesa y jugosa sin líquido suelto.",
+      "fuego": "suave",
+      "min": 10,
+      "consejo": "Para los niños que rechacen ver trocitos de verdura, puedes pasar unas cucharadas de este guiso por la batidora y volver a integrarlo."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Corta la col blanca en juliana (tiras finísimas como hilos) y ralla la otra zanahoria. En un cuenco, mezcla ambas verduras con el yogur natural para formar una ensalada fresca y suave.",
+      "usa": [
+       "150 g de col blanca (repollo)",
+       "1 zanahoria mediana (unos 80 g)",
+       "1 yogur natural sin azúcar (125 g)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Corta los 4 panecillos por la mitad y tuéstalos durante 1 o 2 minutos en una tostadora o sartén limpia para que no se ablanden con la salsa.",
+      "usa": [
+       "4 panecillos pequeños redondos suaves"
+      ],
+      "min": 2
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Rellena los panecillos con dos o tres cucharadas colmadas del relleno caliente de pavo y lentejas, y acompáñalos con la ensalada de col. Para el niño, déjale la base de su panecillo abierta para que él mismo lo rellene con una cuchara a modo de juego."
+     }
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@fryfamilyfoodco?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+   },
+   {
+    "id": "solomillo-iberico-mostaza-miel-pure-chirivia",
+    "titulo": "Solomillo ibérico glaseado con mostaza y miel",
+    "subtitulo": "Con puré de chirivía y judías verdes",
+    "cocina": "Española",
     "imagen": "generico",
     "peques": false,
     "healthy": false,
@@ -539,14 +573,14 @@ window.MENU_DATA = {
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 60,
-     "proteina": 32,
-     "hidratos": 8
+     "verdura": 40,
+     "proteina": 35,
+     "hidratos": 25
     },
-    "porque": "Un capricho vistoso y ligero: mucha verdura y marisco, sin cargar más el día.",
-    "truco": "Sírvele los langostinos pelados y en trocitos, con la verdura picada y la salsa aparte para mojar.",
+    "porque": "Un plato de fiesta para estos días de Navidad: carne jugosa, un glaseado brillante y un puré suave y dulce.",
+    "truco": "Al niño sírvele los medallones sin glaseado (o con muy poco) y el puré en un montoncito con forma de nube.",
     "etiquetas": [
-     "Marisco",
+     "Cerdo ibérico",
      "Horno",
      "Capricho"
     ],
@@ -554,73 +588,93 @@ window.MENU_DATA = {
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "1 berenjena mediana (250 g)",
-     "2 calabacines medianos (400 g)",
-     "3 tomates maduros medianos (350 g)",
-     "300 g de langostinos crudos pelados",
-     "100 g de queso fresco",
-     "4 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal (1 g)"
+     "1 solomillo de cerdo ibérico (unos 500 g)",
+     "3 chirivías medianas (unos 300 g)",
+     "1 patata pequeña (unos 100 g)",
+     "250 g de judías verdes redondas",
+     "1 diente de ajo",
+     "1 cucharada de mostaza suave (sin grano, 15 g)",
+     "1 cucharada de miel (20 g)",
+     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "15 g de mantequilla",
+     "50 ml de leche entera",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "lavar",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar bajo el grifo la berenjena, los calabacines y los tomates.",
-      "usa": [
-       "1 berenjena mediana (250 g)",
-       "2 calabacines medianos (400 g)",
-       "3 tomates maduros medianos (350 g)"
-      ]
-     },
-     {
       "icono": "cortar",
-      "texto": "Cortar la berenjena y los dos calabacines en rodajas de medio centímetro de grosor. Cortar los tres tomates por la mitad. Cortar el queso fresco en láminas finas.",
+      "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Pela las chirivías y la patata, y córtalas en dados medianos (de unos 2 o 3 centímetros) para que se cocinen más rápido.",
       "usa": [
-       "1 berenjena mediana (250 g)",
-       "2 calabacines medianos (400 g)",
-       "3 tomates maduros medianos (350 g)",
-       "100 g de queso fresco"
+       "3 chirivías medianas (unos 300 g)",
+       "1 patata pequeña (unos 100 g)"
       ]
      },
      {
-      "icono": "horno",
-      "texto": "Repartir las rodajas de berenjena, calabacín y las mitades de tomate sobre una bandeja de horno forrada con papel vegetal. Rociar por encima con 3 cucharadas de aceite de oliva y repartir 1 pizca muy ligera de sal.",
+      "icono": "olla",
+      "texto": "Mete los trozos de chirivía y patata en una olla, cúbrelos totalmente con agua y añade una pizca muy pequeña de sal. Pon la olla a fuego medio y deja que hierva durante 20 minutos.",
       "usa": [
-       "3 cucharadas de aceite de oliva virgen extra",
-       "1 pizca de sal (1 g)"
-      ]
+       "1 pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 20,
+      "consejo": "Para comprobar que están listas, pínchalas con la punta de un cuchillo: debe entrar con total suavidad sin hacer fuerza."
      },
      {
-      "icono": "horno",
-      "texto": "Meter la bandeja al horno a 200 °C con calor arriba y abajo durante 28 minutos, hasta que las rodajas estén tiernas y ligeramente tostadas.",
-      "min": 28,
-      "consejo": "Sabrás que están listas si pinchas una rodaja de berenjena con la punta de un tenedor y entra sin esfuerzo."
+      "icono": "olla",
+      "texto": "Lava las judías verdes y córtales las puntas con una tijera o cuchillo. Ponlas en otra olla con agua hirviendo a fuego fuerte durante 8 minutos. Después, escúrrelas y resérvalas.",
+      "usa": [
+       "250 g de judías verdes redondas"
+      ],
+      "fuego": "fuerte",
+      "min": 8
      },
      {
       "icono": "mezclar",
-      "texto": "Retirar los tomates asados de la bandeja y quitarles la piel con ayuda de unas pinzas o tenedor. Colocar la pulpa en el vaso de la batidora con 1 cucharada de aceite de oliva virgen extra y triturar hasta tener una salsa homogénea y fina.",
+      "texto": "Prepara el glaseado: en un vasito o cuenco pequeño, mezcla la mostaza suave, la miel y una cucharada de aceite de oliva virgen extra. Remueve con una cucharita hasta que quede una salsa brillante y bien unida.",
       "usa": [
+       "1 cucharada de mostaza suave (sin grano, 15 g)",
+       "1 cucharada de miel (20 g)",
        "1 cucharada de aceite de oliva virgen extra"
-      ],
-      "consejo": "Al hornearse, la piel del tomate sale casi sola al tirar suavemente."
+      ]
      },
      {
       "icono": "sarten",
-      "texto": "Poner una sartén a fuego fuerte. Añadir los langostinos pelados y cocinar durante 2 minutos por cada lado hasta que cambien de grisáceo a un color rosa brillante y opaco.",
+      "texto": "Pon una sartén amplia a fuego fuerte con una cucharada de aceite. Cuando esté bien caliente, coloca el solomillo entero y dóralo (séllalo) durante 1 minuto por cada uno de sus cuatro lados para que quede bien cerrado y no pierda sus jugos.",
       "usa": [
-       "300 g de langostinos crudos pelados"
+       "1 solomillo de cerdo ibérico (unos 500 g)",
+       "1 cucharada de aceite de oliva virgen extra"
       ],
       "fuego": "fuerte",
       "min": 4
      },
      {
-      "icono": "cortar",
-      "texto": "Para la ración del niño, picar su parte de verduras asadas en daditos fáciles de comer con tenedor y cortar sus langostinos en trocitos pequeños sin partes duras.",
-      "consejo": "Trozar los langostinos evita atragantamientos en niños pequeños."
+      "icono": "horno",
+      "texto": "Pasa el solomillo a una bandeja de horno y píntalo por encima con la salsa de mostaza y miel con la ayuda de una cuchara o pincel. Hornea a 180 °C (con calor arriba y abajo) durante 12-15 minutos.",
+      "min": 14,
+      "consejo": "Al sacarlo del horno, déjalo reposar 5 minutos tapado con un plato o papel antes de cortarlo; así la carne se mantendrá muy jugosa."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Escurre el agua de la chirivía y la patata. Añade a la misma olla la mantequilla y la leche, y tritúralo todo con la batidora de mano hasta lograr un puré fino, cremoso y sin grumos.",
+      "usa": [
+       "15 g de mantequilla",
+       "50 ml de leche entera"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Pela el diente de ajo y córtalo en láminas finas. Calienta una cucharada de aceite en una sartén a fuego medio, echa el ajo durante 1 minuto y añade las judías verdes cocidas para saltearlas durante 2 minutos más.",
+      "usa": [
+       "1 diente de ajo",
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "medio",
+      "min": 3,
+      "consejo": "Vigila el ajo de cerca: si se pone demasiado dorado o marrón, amargará el salteado."
      },
      {
       "icono": "emplatar",
-      "texto": "Montar los platos de los adultos colocando un aro de cocina o molde cilíndrico e intercalando capas de berenjena, calabacín y láminas de queso fresco. Coronar con los langostinos enteros y salsear con el tomate asado. Servir la ración del peque con la salsa suave en un cuenco pequeño para que moje a su gusto."
+      "texto": "Corta el solomillo en medallones. Sirve en la base de los platos el puré de chirivía, coloca los medallones encima, acompaña con las judías salteadas y vierte los jugos de la bandeja sobre la carne. Para el niño, sirve el puré formando un montoncito con forma de nube y sus medallones limpios de glaseado cortaditos en bocados pequeños."
      }
     ]
    }

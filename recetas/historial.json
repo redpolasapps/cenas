@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T06:10:56+01:00",
+ "actualizado": "2026-12-22T05:54:24+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -1749,6 +1749,11 @@
    "usos": [
     {
      "fecha": "2026-11-19",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-22",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -7094,6 +7099,11 @@
    "usos": [
     {
      "fecha": "2026-11-25",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-22",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -25785,6 +25795,483 @@
     {
      "fecha": "2026-12-27",
      "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "brochetas-rape-calabacin-airfryer-yogur",
+   "titulo": "Brochetas de rape y calabacín en air fryer",
+   "subtitulo": "Con salsa de yogur y limón",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 42,
+    "hidratos": 8
+   },
+   "porque": "Pescado blanco sin espinas y verdura, casi sin hidrato, para sumar pescado a la semana.",
+   "truco": "Sácale los tacos de la brocheta en el plato y que los moje en la salsa de yogur como si fuera un juego.",
+   "etiquetas": [
+    "Pescado",
+    "Air fryer"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de cola de rape limpia (sin piel ni espinas)",
+    "1 calabacín mediano (unos 200 g)",
+    "1 pimiento rojo mediano (unos 150 g)",
+    "1 limón entero (para zumo)",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1/2 cucharadita de pimentón dulce",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 cucharadita de perejil fresco o eneldo picado",
+    "150 g de lechuga limpia variada",
+    "1 zanahoria mediana (unos 80 g)",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Revisa bien los 450 g de rape pasando los dedos para asegurar que no quede ninguna espina ni restos de telilla blanca. Córtalo con un cuchillo afilado en dados de unos 3 cm de grosor.",
+     "usa": [
+      "450 g de cola de rape limpia (sin piel ni espinas)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Coloca los dados de pescado en un bol hondo. Añade 1 cucharada de aceite de oliva virgen extra, el zumo de medio limón, media cucharadita de pimentón dulce y una pizca ligera de sal; remueve bien y deja reposar 10 minutos para que coja sabor.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/2 limón entero (para zumo)",
+      "1/2 cucharadita de pimentón dulce",
+      "1 pizca de sal"
+     ],
+     "min": 10
+    },
+    {
+     "icono": "cortar",
+     "texto": "Enciende la freidora de aire y precaliéntala a 190 °C durante 3 minutos. Lava el calabacín y el pimiento rojo; corta el calabacín en rodajas gruesas de 1,5 cm y el pimiento en cuadrados de unos 3 cm.",
+     "usa": [
+      "1 calabacín mediano (unos 200 g)",
+      "1 pimiento rojo mediano (unos 150 g)"
+     ],
+     "min": 3,
+     "consejo": "Corta las verduras de un tamaño similar al pescado para que todo se cocine al mismo tiempo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Ensarta en brochetas cortas (adecuadas al tamaño de tu cesta) alternando un trozo de pimiento, un taco de rape marinado y una rodaja de calabacín hasta completar unas 4 o 6 brochetas."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca las brochetas dentro del cestillo de la air fryer en una sola capa sin amontonar y cocínalas a 190 °C durante 10 a 12 minutos, dándoles la vuelta a mitad del tiempo (hacia el minuto 6) para que se doren de forma pareja.",
+     "min": 11,
+     "consejo": "Sabrás que el rape está en su punto cuando pase de translúcido a blanco opaco y se separe fácilmente con un tenedor."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara la salsa vertiendo en un cuenco pequeño 1 yogur natural, el zumo del medio limón restante y 1 cucharadita de perejil picado, batiendo con una cuchara hasta obtener una crema homogénea.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "1/2 limón entero (para zumo)",
+      "1 cucharadita de perejil fresco o eneldo picado"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pela y ralla la zanahoria con un rallador de cocina; ponla en una ensaladera junto con los 150 g de lechuga limpia y alíñala con 1 cucharada de aceite de oliva virgen extra.",
+     "usa": [
+      "1 zanahoria mediana (unos 80 g)",
+      "150 g de lechuga limpia variada",
+      "1 cucharada de aceite de oliva virgen extra"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve las brochetas recién hechas junto a la ensalada y el cuenco de salsa. Para el niño de 4 años, retira los trozos del palo de la brocheta, déjalos en su plato y anímale a mojar los dados de pescado y verdura directamente en la salsa de yogur.",
+     "consejo": "Quitar el pincho antes de dárselo al niño evita cualquier riesgo de pinchazo involuntario."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-22",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "ensalada-templada-lentejas-pimiento-huevo",
+   "titulo": "Ensalada templada de lentejas con pimiento asado y huevo",
+   "subtitulo": "Con zanahoria, pepino y vinagreta suave",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Legumbre y huevo juntos, con mucha verdura y sin pan, pasta ni patata.",
+   "truco": "Sírvele las lentejas templadas con el huevo picado por encima como si fuera 'nieve' y la verdura en trocitos muy pequeños.",
+   "etiquetas": [
+    "Legumbre",
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de lentejas cocidas en conserva (1 bote escurrido)",
+    "3 huevos medianos",
+    "1/2 cebolleta fresca (unos 50 g)",
+    "2 pimientos rojos asados en conserva (unos 150 g)",
+    "1 zanahoria mediana (unos 80 g)",
+    "1/2 pepino mediano (unos 100 g)",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 cucharadita de vinagre de manzana suave",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Pon los 3 huevos en un cazo pequeño cubiertos con agua fría; lleva a ebullición a fuego medio y, cuando el agua empiece a hervir con fuerza, cuenta exactamente 10 minutos de cocción.",
+     "usa": [
+      "3 huevos medianos"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Al terminar los 10 minutos, pásalos enseguida a un bol con agua muy fría para frenar la cocción y pelarlos más fácilmente."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Vuelca las lentejas en un colador grande y lávalas bajo el grifo con agua fría hasta que deje de salir espuma del líquido de conserva; déjalas escurrir bien un par de minutos.",
+     "usa": [
+      "400 g de lentejas cocidas en conserva (1 bote escurrido)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela y pica la media cebolleta en trocitos muy pequeños. Pela la zanahoria y rállala con la parte fina del rallador. Pela el medio pepino y córtalo en dados diminutos de medio centímetro.",
+     "usa": [
+      "1/2 cebolleta fresca (unos 50 g)",
+      "1 zanahoria mediana (unos 80 g)",
+      "1/2 pepino mediano (unos 100 g)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Saca los 2 pimientos asados del bote, escúrrelos sobre una tabla y córtalos en tiras finas de unos 2 o 3 cm de largo para que sean fáciles de masticar.",
+     "usa": [
+      "2 pimientos rojos asados en conserva (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta 1 cucharada de aceite de oliva en una sartén amplia a fuego medio. Añade la cebolleta picada y sofríela (cocinar suavemente hasta que quede transparente y tierna) durante 2 minutos; incorpora las lentejas escurridas y remueve todo junto durante 3 o 4 minutos para que tomen calor.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela los huevos ya templados y pícalos finos sobre la tabla de cortar utilizando un cuchillo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara la vinagreta en una taza batiendo con un tenedor 2 cucharadas de aceite de oliva virgen extra, 1 cucharadita de vinagre suave de manzana y una pizca de sal hasta que espese un poco.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 cucharadita de vinagre de manzana suave",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Pasa las lentejas templadas a una fuente y mézclalas con las tiras de pimiento, la zanahoria rallada, el pepino y la vinagreta. Para el niño, sírvele su ración templada y esparce el huevo picado por encima como si fuera nieve sobre la verdura."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-22",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "sloppy-joes-pavo-lentejas-panecillo",
+   "titulo": "Sloppy joes de pavo y lentejas",
+   "subtitulo": "En panecillo con ensalada de col y zanahoria",
+   "cocina": "Americana",
+   "imagen": "hamburguesa",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 35,
+    "proteina": 35,
+    "hidratos": 30
+   },
+   "porque": "Un capricho americano casero con lentejas y verdura escondidas en la salsa: legumbre sin que se note.",
+   "truco": "Tritura la verdura en la salsa y deja que él monte su panecillo con una cuchara.",
+   "etiquetas": [
+    "Pavo",
+    "Legumbre",
+    "Sartén",
+    "Americano"
+   ],
+   "foto": "https://images.unsplash.com/photo-1584946763491-4b3f703b0bd3?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8c2xvcHB5JTIwam9lJTIwc2FuZHdpY2h8ZW58MXwwfHx8MTc5NzkxNTE5M3ww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "The Fry Family Food Co. / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "300 g de carne picada de pavo",
+    "200 g de lentejas cocidas en conserva (escurridas)",
+    "1 cebolla mediana (unos 120 g)",
+    "2 zanahorias medianas (unos 160 g en total)",
+    "1/2 pimiento rojo (unos 70 g)",
+    "300 g de tomate triturado en conserva",
+    "1 cucharada de ketchup (unos 15 g)",
+    "1 cucharadita de pimentón dulce",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "150 g de col blanca (repollo)",
+    "1 yogur natural sin azúcar (125 g)",
+    "4 panecillos pequeños redondos suaves",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla y 1 zanahoria. Lava el medio pimiento rojo y retira las semillas y partes blancas del interior; pica las tres verduras con el cuchillo en daditos lo más pequeños posible.",
+     "usa": [
+      "1 cebolla mediana (unos 120 g)",
+      "1 zanahoria mediana (unos 80 g)",
+      "1/2 pimiento rojo (unos 70 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta 2 cucharadas de aceite de oliva en una sartén grande a fuego medio. Añade la cebolla, la zanahoria y el pimiento picados, y sofríelos durante 5 minutos removiendo con frecuencia hasta que la verdura esté tierna y no cruja.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorpora los 300 g de carne picada de pavo a la sartén; sube ligeramente a fuego medio-fuerte y cocínala durante 4 minutos rompiendo los trozos grandes con una cuchara de madera hasta que cambie de color rosado a blanquecino.",
+     "usa": [
+      "300 g de carne picada de pavo"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Coloca los 200 g de lentejas cocidas escurridas en un plato hondo y aplástalas con la ayuda de un tenedor hasta formar una pasta rugosa antes de añadirlas a la sartén.",
+     "usa": [
+      "200 g de lentejas cocidas en conserva (escurridas)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Añade a la sartén las lentejas chafadas, los 300 g de tomate triturado, 1 cucharada de ketchup, 1 cucharadita de pimentón dulce y una pizca suave de sal; remueve bien todo.",
+     "usa": [
+      "300 g de tomate triturado en conserva",
+      "1 cucharada de ketchup (unos 15 g)",
+      "1 cucharadita de pimentón dulce",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Baja a fuego suave y deja cocer la mezcla destapada durante 10 minutos, removiendo de vez en cuando, hasta que el tomate reduzca y quede una salsa espesa y jugosa sin líquido suelto.",
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Para los niños que rechacen ver trocitos de verdura, puedes pasar unas cucharadas de este guiso por la batidora y volver a integrarlo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Corta la col blanca en juliana (tiras finísimas como hilos) y ralla la otra zanahoria. En un cuenco, mezcla ambas verduras con el yogur natural para formar una ensalada fresca y suave.",
+     "usa": [
+      "150 g de col blanca (repollo)",
+      "1 zanahoria mediana (unos 80 g)",
+      "1 yogur natural sin azúcar (125 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Corta los 4 panecillos por la mitad y tuéstalos durante 1 o 2 minutos en una tostadora o sartén limpia para que no se ablanden con la salsa.",
+     "usa": [
+      "4 panecillos pequeños redondos suaves"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Rellena los panecillos con dos o tres cucharadas colmadas del relleno caliente de pavo y lentejas, y acompáñalos con la ensalada de col. Para el niño, déjale la base de su panecillo abierta para que él mismo lo rellene con una cuchara a modo de juego."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@fryfamilyfoodco?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-22",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "solomillo-iberico-mostaza-miel-pure-chirivia",
+   "titulo": "Solomillo ibérico glaseado con mostaza y miel",
+   "subtitulo": "Con puré de chirivía y judías verdes",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 50,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 35,
+    "hidratos": 25
+   },
+   "porque": "Un plato de fiesta para estos días de Navidad: carne jugosa, un glaseado brillante y un puré suave y dulce.",
+   "truco": "Al niño sírvele los medallones sin glaseado (o con muy poco) y el puré en un montoncito con forma de nube.",
+   "etiquetas": [
+    "Cerdo ibérico",
+    "Horno",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 solomillo de cerdo ibérico (unos 500 g)",
+    "3 chirivías medianas (unos 300 g)",
+    "1 patata pequeña (unos 100 g)",
+    "250 g de judías verdes redondas",
+    "1 diente de ajo",
+    "1 cucharada de mostaza suave (sin grano, 15 g)",
+    "1 cucharada de miel (20 g)",
+    "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "15 g de mantequilla",
+    "50 ml de leche entera",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Pela las chirivías y la patata, y córtalas en dados medianos (de unos 2 o 3 centímetros) para que se cocinen más rápido.",
+     "usa": [
+      "3 chirivías medianas (unos 300 g)",
+      "1 patata pequeña (unos 100 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Mete los trozos de chirivía y patata en una olla, cúbrelos totalmente con agua y añade una pizca muy pequeña de sal. Pon la olla a fuego medio y deja que hierva durante 20 minutos.",
+     "usa": [
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 20,
+     "consejo": "Para comprobar que están listas, pínchalas con la punta de un cuchillo: debe entrar con total suavidad sin hacer fuerza."
+    },
+    {
+     "icono": "olla",
+     "texto": "Lava las judías verdes y córtales las puntas con una tijera o cuchillo. Ponlas en otra olla con agua hirviendo a fuego fuerte durante 8 minutos. Después, escúrrelas y resérvalas.",
+     "usa": [
+      "250 g de judías verdes redondas"
+     ],
+     "fuego": "fuerte",
+     "min": 8
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara el glaseado: en un vasito o cuenco pequeño, mezcla la mostaza suave, la miel y una cucharada de aceite de oliva virgen extra. Remueve con una cucharita hasta que quede una salsa brillante y bien unida.",
+     "usa": [
+      "1 cucharada de mostaza suave (sin grano, 15 g)",
+      "1 cucharada de miel (20 g)",
+      "1 cucharada de aceite de oliva virgen extra"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego fuerte con una cucharada de aceite. Cuando esté bien caliente, coloca el solomillo entero y dóralo (séllalo) durante 1 minuto por cada uno de sus cuatro lados para que quede bien cerrado y no pierda sus jugos.",
+     "usa": [
+      "1 solomillo de cerdo ibérico (unos 500 g)",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "fuerte",
+     "min": 4
+    },
+    {
+     "icono": "horno",
+     "texto": "Pasa el solomillo a una bandeja de horno y píntalo por encima con la salsa de mostaza y miel con la ayuda de una cuchara o pincel. Hornea a 180 °C (con calor arriba y abajo) durante 12-15 minutos.",
+     "min": 14,
+     "consejo": "Al sacarlo del horno, déjalo reposar 5 minutos tapado con un plato o papel antes de cortarlo; así la carne se mantendrá muy jugosa."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Escurre el agua de la chirivía y la patata. Añade a la misma olla la mantequilla y la leche, y tritúralo todo con la batidora de mano hasta lograr un puré fino, cremoso y sin grumos.",
+     "usa": [
+      "15 g de mantequilla",
+      "50 ml de leche entera"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pela el diente de ajo y córtalo en láminas finas. Calienta una cucharada de aceite en una sartén a fuego medio, echa el ajo durante 1 minuto y añade las judías verdes cocidas para saltearlas durante 2 minutos más.",
+     "usa": [
+      "1 diente de ajo",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 3,
+     "consejo": "Vigila el ajo de cerca: si se pone demasiado dorado o marrón, amargará el salteado."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Corta el solomillo en medallones. Sirve en la base de los platos el puré de chirivía, coloca los medallones encima, acompaña con las judías salteadas y vierte los jugos de la bandeja sobre la carne. Para el niño, sirve el puré formando un montoncito con forma de nube y sus medallones limpios de glaseado cortaditos en bocados pequeños."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-22",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ]
