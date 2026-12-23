@@ -446,8 +446,8 @@ window.MENU_DATA = {
      "Olla",
      "Japonés"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/37065023/pexels-photo-37065023.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "300 g de ternera en lonchas finas",
@@ -547,8 +547,8 @@ window.MENU_DATA = {
      "Horno",
      "Capricho"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/17391580/pexels-photo-17391580.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "3 muslos de confit de pato (600 g)",
