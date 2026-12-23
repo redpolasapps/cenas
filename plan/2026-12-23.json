@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-23",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy no hay cole (vacaciones de Navidad), así que no sé qué ha comido al mediodía: para cenar conviene huevo, legumbre o pescado, con mucha verdura y poco hidrato.",
+    "explicacion": "Seguimos de vacaciones y de esta semana solo tengo el menú del lunes (pollo asado con patatas), así que no fuerzo las cuentas. Las cenas de hoy reparten lo que suele faltar: huevo con verduras al horno, legumbre escondida en la boloñesa y pescado en una sopa exprés para la noche de prisas antes de Nochebuena. Para variar, un nikujaga japonés muy suave y, si apetece cocinar, un confit de pato de fiesta.",
+    "cenas": [
+      { "reutilizar": "nidos-huevo-verduras-horno", "porque": "Huevo con mucha verdura y casi sin hidrato: ligera y fácil para una noche de vacaciones." },
+      { "reutilizar": "pasta-bolonesa-lentejas-verduras", "porque": "Legumbre escondida en un formato que el peque acepta siempre." },
+      {
+        "id": "sopa-expres-merluza-fideos-huevo",
+        "titulo": "Sopa exprés de merluza con fideos finos y huevo",
+        "subtitulo": "Con caldo de pescado de brick y verduritas",
+        "cocina": "Casera", "imagen": "sopa",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true,
+        "tiempo": 15, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 45, "hidratos": 20 },
+        "porque": "Pescado y huevo en 15 minutos, reconfortante y ligera para una noche de cansancio.",
+        "truco": "Sírvele su cuenco con poco caldo y que busque los 'tesoros' (tacos de merluza y huevo) con la cuchara.",
+        "etiquetas": ["Pescado", "Huevo", "Olla", "Súper rápida"],
+        "guia": "Máximo 5 pasos. 1 litro de caldo de pescado de brick a hervir con 1 zanahoria rallada y 1 puerro pequeño en rodajas finas; 300 g de lomos de merluza congelada sin espinas en tacos y un puñado pequeño (60 g) de fideos finos, 4-5 min; al final 2 huevos cocidos picados (o batidos en hilo) y perejil. Sin sal añadida (el caldo ya la trae).",
+        "busqueda_foto": "fish noodle soup"
+      },
+      {
+        "id": "empanadillas-pollo-pisto-airfryer",
+        "titulo": "Empanadillas de pollo y pisto suave en air fryer",
+        "subtitulo": "Con ensalada de lechuga y zanahoria",
+        "cocina": "Española", "imagen": "generico",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false,
+        "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 30, "hidratos": 30 },
+        "porque": "Carne blanca con verdura escondida en un formato de picoteo que gusta a todos.",
+        "truco": "Que él cierre las empanadillas apretando el borde con un tenedor; se come mejor lo que ha hecho él.",
+        "etiquetas": ["Pollo", "Air fryer", "Peques"],
+        "guia": "Relleno: 250 g de pechuga de pollo picada muy fina salteada con ½ cebolla, ½ calabacín y ½ pimiento rojo en daditos muy pequeños y 3 cucharadas de tomate frito, sin picante. 12-16 obleas de empanadilla compradas, cerradas con tenedor y pintadas con huevo batido. Todas van a la air fryer a 180 °C 8-10 min, dando la vuelta a mitad, en tandas sin amontonar. Servir con ensalada de lechuga y zanahoria rallada.",
+        "busqueda_foto": "baked empanadas"
+      },
+      {
+        "id": "nikujaga-suave-ternera-patata-zanahoria",
+        "titulo": "Nikujaga suave",
+        "subtitulo": "Guiso japonés de ternera, patata y zanahoria",
+        "cocina": "Japonesa", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 30, "hidratos": 30 },
+        "porque": "La única carne roja de la semana, en un guiso dulce y suave con mucha verdura.",
+        "truco": "Córtale la carne en tiras pequeñitas y deja que elija sus 'monedas' de zanahoria.",
+        "etiquetas": ["Ternera", "Olla", "Japonés"],
+        "guia": "300 g de ternera en lonchas muy finas (tipo carpaccio o para sukiyaki) cortadas en tiras, 2 patatas medianas en trozos, 2 zanahorias en rodajas, 1 cebolla en gajos y un puñado de judías verdes o guisantes. Saltear la carne y la cebolla, añadir verduras y 400 ml de caldo dashi o de verduras con 2 cucharadas de salsa de soja baja en sal, 1 cucharada de mirin (o azúcar) y nada de picante; cocer tapado a fuego medio 15-18 min hasta que la patata esté tierna. Servir en cuenco.",
+        "busqueda_foto": "nikujaga beef potato stew"
+      },
+      {
+        "id": "confit-pato-peras-asadas-pure-boniato",
+        "titulo": "Confit de pato con peras asadas",
+        "subtitulo": "Sobre puré de boniato y ensalada de canónigos",
+        "cocina": "Mediterránea", "imagen": "pollo-horno",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false,
+        "tiempo": 45, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 35, "hidratos": 30 },
+        "porque": "Un plato de fiesta que parece de restaurante, pero el pato ya viene confitado y solo hay que hornearlo.",
+        "truco": "Desmígale el pato sin piel ni huesos sobre su puré y ponle unos daditos de pera asada encima.",
+        "etiquetas": ["Pato", "Horno", "Capricho"],
+        "guia": "3 muslos de pato confitado comprados (lata o envasado), quitar la grasa sobrante y hornear con la piel hacia arriba a 200 °C arriba y abajo 20-25 min hasta que la piel cruja, junto con 2 peras en cuartos con un hilo de miel. Puré de 2 boniatos cocidos (o al microondas) con un poco de mantequilla y leche. Ensalada de canónigos con vinagreta suave. Al niño, el pato desmigado sin piel ni huesos.",
+        "busqueda_foto": "duck confit pears"
+      }
+    ]
+  },
+  "finde": null
+}
