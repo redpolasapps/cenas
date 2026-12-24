@@ -124,8 +124,8 @@ window.MENU_DATA = {
      "Air fryer",
      "Healthy"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/16195014/pexels-photo-16195014.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "400 g de langostinos crudos pelados y limpios",
@@ -439,8 +439,8 @@ window.MENU_DATA = {
      "Legumbre",
      "Olla"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/30635687/pexels-photo-30635687.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "800 g de alubias blancas cocidas en bote",
