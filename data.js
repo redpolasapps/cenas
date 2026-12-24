@@ -1,114 +1,19 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-23T05:57:40+01:00",
- "plan": "2026-12-23.json",
+ "actualizado": "2026-12-24T06:07:57+01:00",
+ "plan": "2026-12-24.json",
  "hoy": {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "cole": {},
-  "consejo": "Hoy no hay cole (vacaciones de Navidad), así que no sé qué ha comido al mediodía: para cenar conviene huevo, legumbre o pescado, con mucha verdura y poco hidrato.",
-  "explicacion": "Seguimos de vacaciones y de esta semana solo tengo el menú del lunes (pollo asado con patatas), así que no fuerzo las cuentas. Las cenas de hoy reparten lo que suele faltar: huevo con verduras al horno, legumbre escondida en la boloñesa y pescado en una sopa exprés para la noche de prisas antes de Nochebuena. Para variar, un nikujaga japonés muy suave y, si apetece cocinar, un confit de pato de fiesta.",
+  "consejo": "Hoy es Nochebuena y no hay cole, así que no sé qué ha comido al mediodía: para cenar conviene algo de fiesta pero ligero, con pescado, marisco o legumbre y mucha verdura.",
+  "explicacion": "Es Nochebuena y seguimos de vacaciones: de esta semana solo tengo el menú del lunes (pollo asado con patatas), así que no fuerzo las cuentas. Las cenas de hoy tienen un punto festivo sin complicarse: langostinos en air fryer y pavo con verduras para quien quiera algo ligero, pizzetas y estrellas de hojaldre para el peque, un guiso de alubias para sumar legumbre y, si apetece lucirse, rape al horno con salsa de azafrán.",
   "cenas": [
    {
-    "id": "nidos-huevo-verduras-horno",
-    "titulo": "Nidos de huevo con verduras al horno",
-    "subtitulo": "Calabacín, pimiento y un toque de queso",
-    "cocina": "Casera",
-    "imagen": "tortilla",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 30,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 55,
-     "proteina": 35,
-     "hidratos": 10
-    },
-    "porque": "Huevo con mucha verdura y casi sin hidrato: ligera y fácil para una noche de vacaciones.",
-    "truco": "Que él haga el 'nido' con la cuchara y ponga el queso rallado por encima antes de meterlo al horno.",
-    "etiquetas": [
-     "Huevo",
-     "Horno"
-    ],
-    "foto": "https://images.unsplash.com/photo-1601579112521-5d6badb0bf3c?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8YmFrZWQlMjBlZ2dzJTIwdmVnZXRhYmxlcyUyMHNraWxsZXR8ZW58MXwwfHx8MTc5NTcyNzY3N3ww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Megan Bucknall / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "1 calabacín mediano (200 g)",
-     "1 pimiento rojo (150 g)",
-     "1 cebolla mediana (150 g)",
-     "3 huevos grandes",
-     "60 g de queso mozzarella rallado",
-     "2 cucharadas de aceite de oliva",
-     "1 pizca suave de sal"
-    ],
-    "pasos": [
-     {
-      "icono": "horno",
-      "texto": "Precalentar el horno a 190 ºC con calor arriba y abajo. Lavar el calabacín y el pimiento rojo, y pelar la cebolla.",
-      "usa": [
-       "1 calabacín mediano (200 g)",
-       "1 pimiento rojo (150 g)",
-       "1 cebolla mediana (150 g)"
-      ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Cortar el calabacín, el pimiento rojo y la cebolla en dados pequeñitos de 0,5 cm.",
-      "usa": [
-       "1 calabacín mediano (200 g)",
-       "1 pimiento rojo (150 g)",
-       "1 cebolla mediana (150 g)"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén a fuego medio, verter 2 cucharadas de aceite de oliva y añadir todas las verduras picadas con una pizca suave de sal. Pochar (cocinar a fuego suave hasta que esté blandita) durante 8 minutos.",
-      "usa": [
-       "2 cucharadas de aceite de oliva",
-       "1 calabacín mediano (200 g)",
-       "1 pimiento rojo (150 g)",
-       "1 cebolla mediana (150 g)",
-       "1 pizca suave de sal"
-      ],
-      "fuego": "medio",
-      "min": 8
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Repartir las verduras salteadas en una fuente apta para horno o en 3 cazuelitas de barro individuales. Pedir al niño que, usando el dorso de una cuchara, haga un hueco cóncavo en el centro de cada porción."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Cascar 1 huevo dentro de cada hueco preparado. Dejar que el niño espolvoree los 60 g de queso mozzarella rallado alrededor de la yema.",
-      "usa": [
-       "3 huevos grandes",
-       "60 g de queso mozzarella rallado"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Meter la fuente al horno a 190 ºC durante 10-12 minutos hasta que la clara cuaje. Para la ración del niño, dejar 2 minutos extra en el horno para que la yema quede bien cuajada y totalmente hecha.",
-      "min": 12,
-      "consejo": "Sabrás que está listo cuando la clara esté completamente blanca y firme al tacto."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Sacar la fuente del horno con cuidado usando manoplas protectoras. Servir las raciones templadas para evitar que el niño se queme."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@meganmarkham?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "pasta-bolonesa-lentejas-verduras",
-    "titulo": "Pasta con boloñesa de lentejas y verduras escondidas",
-    "subtitulo": "Salsa de tomate, zanahoria y lentejas rojas",
+    "id": "pizzetas-berenjena-york-mozzarella",
+    "titulo": "Pizzetas de berenjena con york y mozzarella",
+    "subtitulo": "La base es la propia berenjena",
     "cocina": "Italiana",
-    "imagen": "pasta",
+    "imagen": "pizza",
     "peques": true,
     "healthy": false,
     "gourmet": false,
@@ -118,314 +23,403 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 35,
-     "proteina": 25,
-     "hidratos": 40
-    },
-    "porque": "Legumbre escondida en un formato que el peque acepta siempre.",
-    "truco": "La salsa se tritura: no verá ni la zanahoria ni las lentejas. Que ponga él el queso rallado.",
-    "etiquetas": [
-     "Legumbre",
-     "Olla",
-     "Peques"
-    ],
-    "foto": "https://images.pexels.com/photos/6287525/pexels-photo-6287525.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
-    "fotosUrl": "",
-    "ingredientes": [
-     "200 g de pasta corta (macarrones o espirales)",
-     "100 g de lentejas rojas secas",
-     "400 g de tomate triturado en conserva",
-     "1 cebolla pequeña (100 g)",
-     "1 zanahoria mediana (100 g)",
-     "1/2 calabacín pequeño (100 g)",
-     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-     "150 ml de agua",
-     "1 pizca de sal",
-     "50 g de queso rallado suave"
-    ],
-    "pasos": [
-     {
-      "icono": "cortar",
-      "texto": "Lavar bien las verduras. Picar la cebolla, la zanahoria y el calabacín en trocitos lo más pequeños posible con un cuchillo afilado sobre una tabla.",
-      "usa": [
-       "1 cebolla pequeña (100 g)",
-       "1 zanahoria mediana (100 g)",
-       "1/2 calabacín pequeño (100 g)"
-      ]
-     },
-     {
-      "icono": "olla",
-      "texto": "En una olla, poner 2 cucharadas de aceite de oliva a fuego medio. Añadir las verduras picadas y pochar (cocinar a fuego suave hasta que estén blanditas y transparentes) durante 8 minutos removiendo con una cuchara de madera.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (20 ml)",
-       "1 cebolla pequeña (100 g)",
-       "1 zanahoria mediana (100 g)",
-       "1/2 calabacín pequeño (100 g)"
-      ],
-      "fuego": "suave",
-      "min": 8,
-      "consejo": "Si ves que la verdura se agarra al fondo, baja un poco más el fuego."
-     },
-     {
-      "icono": "olla",
-      "texto": "Añadir a la misma olla los 100 g de lentejas rojas (aclaradas en agua fría), los 400 g de tomate triturado, los 150 ml de agua y una pizca de sal. Mezclar todo bien.",
-      "usa": [
-       "100 g de lentejas rojas secas",
-       "400 g de tomate triturado en conserva",
-       "150 ml de agua",
-       "1 pizca de sal"
-      ],
-      "fuego": "medio"
-     },
-     {
-      "icono": "olla",
-      "texto": "Tapar la olla y dejar cocer a fuego suave durante 15 minutos. Las lentejas rojas deben quedar totalmente tiernas y casi deshacerse al presionarlas.",
-      "fuego": "suave",
-      "min": 15
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pasar todo el contenido de la olla al vaso de la batidora y triturar durante 1 o 2 minutos a máxima potencia hasta lograr una salsa fina y homogénea sin ningún grumo visible.",
-      "consejo": "Triturar muy bien evita que el niño detecte los trocitos de verdura o lentejas."
-     },
-     {
-      "icono": "olla",
-      "texto": "En una cazuela aparte con abundante agua hirviendo y una pizca de sal, cocer los 200 g de pasta corta a fuego fuerte el tiempo que indique el paquete (unos 9 minutos). Escurrir bien con un colador.",
-      "usa": [
-       "200 g de pasta corta (macarrones o espirales)",
-       "1 pizca de sal"
-      ],
-      "fuego": "fuerte",
-      "min": 9
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Volver a poner la salsa triturada en la olla a fuego suave, añadir la pasta cocida y mezclarlo todo durante 1 minuto para que la pasta absorba bien la salsa.",
-      "fuego": "suave",
-      "min": 1
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Servir la pasta en los platos. Espolvorear los 50 g de queso rallado por encima y permitir que el niño añada su parte de queso al suyo. Comprobar que no queme antes de servírselo al pequeño.",
-      "usa": [
-       "50 g de queso rallado suave"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "sopa-expres-merluza-fideos-huevo",
-    "titulo": "Sopa exprés de merluza con fideos finos y huevo",
-    "subtitulo": "Con caldo de pescado de brick y verduritas",
-    "cocina": "Casera",
-    "imagen": "sopa",
-    "peques": false,
-    "healthy": true,
-    "gourmet": false,
-    "airfryer": false,
-    "rapida": true,
-    "tiempo": 15,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 35,
-     "proteina": 45,
+     "verdura": 50,
+     "proteina": 30,
      "hidratos": 20
     },
-    "porque": "Pescado y huevo en 15 minutos, reconfortante y ligera para una noche de cansancio.",
-    "truco": "Sírvele su cuenco con poco caldo y que busque los 'tesoros' (tacos de merluza y huevo) con la cuchara.",
+    "porque": "Formato pizza que el peque acepta siempre, con la berenjena como base: verdura sin pelearse en una noche de fiesta.",
+    "truco": "Que él ponga el tomate, el jamón en trocitos y el queso en su pizzeta.",
     "etiquetas": [
-     "Pescado",
-     "Huevo",
-     "Olla",
-     "Súper rápida"
+     "Verdura",
+     "Horno"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "1 l de caldo de pescado envasado",
-     "1 zanahoria mediana (100 g)",
-     "1 puerro pequeño (80 g)",
-     "300 g de lomos de merluza congelada sin espinas",
-     "60 g de fideos finos",
-     "2 huevos cocidos",
-     "2 ramitas de perejil fresco (5 g)"
+     "2 berenjenas grandes (600 g)",
+     "30 ml de aceite de oliva (3 cucharadas)",
+     "1 g de sal",
+     "150 g de tomate triturado natural suave",
+     "100 g de jamón york",
+     "150 g de queso mozzarella rallado",
+     "1 g de orégano seco"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Pela la zanahoria y con un rallador pásala por el lado fino. Quita la primera capa del puerro, lávalo muy bien bajo el grifo para quitar la tierra y córtalo en rodajas lo más finas que puedas.",
+      "icono": "horno",
+      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar 2 berenjenas grandes (600 g) con agua tibia y secarlas bien con papel absorbente.",
       "usa": [
-       "1 zanahoria mediana (100 g)",
-       "1 puerro pequeño (80 g)"
-      ],
-      "consejo": "Comprueba que la merluza no tenga ninguna espina pasando los dedos por los tacos."
-     },
-     {
-      "icono": "olla",
-      "texto": "Pon en una olla grande el litro de caldo de pescado junto con la zanahoria rallada y el puerro en rodajas. Enciende el fuego a nivel fuerte y espera hasta que empiece a hervir a borbotones.",
-      "usa": [
-       "1 l de caldo de pescado envasado",
-       "1 zanahoria mediana (100 g)",
-       "1 puerro pequeño (80 g)"
-      ],
-      "fuego": "fuerte",
-      "min": 4
-     },
-     {
-      "icono": "olla",
-      "texto": "Cuando el caldo hierva, baja el fuego a nivel medio y añade los 300 g de lomos de merluza congelada cortados en tacos y los 60 g de fideos finos. Deja cocinar todo junto durante 4 o 5 minutos.",
-      "usa": [
-       "300 g de lomos de merluza congelada sin espinas",
-       "60 g de fideos finos"
-      ],
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Los fideos estarán listos cuando estén blanditos y la merluza cambie a un color blanco opaco."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pela los 2 huevos cocidos, pícalos en trocitos muy pequeños y agrégalos a la sopa junto con el perejil lavado y picado fino. Remueve suavemente y apaga el fuego.",
-      "usa": [
-       "2 huevos cocidos",
-       "2 ramitas de perejil fresco (5 g)"
+       "2 berenjenas grandes (600 g)"
       ]
      },
      {
+      "icono": "cortar",
+      "texto": "Cortar las berenjenas en rodajas gruesas de 1,5 cm de grosor sobre una tabla de cortar firme.",
+      "usa": [
+       "2 berenjenas grandes (600 g)"
+      ]
+     },
+     {
+      "icono": "horno",
+      "texto": "Colocar las rodajas en una bandeja de horno cubierta con papel vegetal. Pincelar la superficie de las rodajas con 30 ml de aceite de oliva (3 cucharadas) y añadir 1 g de sal. Hornear a 200 °C durante 15 minutos hasta que estén tiernas.",
+      "usa": [
+       "30 ml de aceite de oliva (3 cucharadas)",
+       "1 g de sal"
+      ],
+      "min": 15,
+      "consejo": "Pincha el centro de una rodaja con un tenedor; si entra sin resistencia, están listas."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Mientras las berenjenas se hornean, cortar 100 g de jamón york en trocitos pequeños.",
+      "usa": [
+       "100 g de jamón york"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Sacar la bandeja del horno con cuidado. Repartir sobre cada rodaja 150 g de tomate triturado natural suave, los 100 g de jamón york picado, 150 g de queso mozzarella rallado y espolvorear 1 g de orégano seco.",
+      "usa": [
+       "150 g de tomate triturado natural suave",
+       "100 g de jamón york",
+       "150 g de queso mozzarella rallado",
+       "1 g de orégano seco"
+      ]
+     },
+     {
+      "icono": "horno",
+      "texto": "Meter de nuevo la bandeja al horno a 200 °C y gratinar durante 5 minutos hasta que el queso esté derretido y ligeramente dorado. Gratinar significa dorar la superficie con el calor superior del horno.",
+      "min": 5
+     },
+     {
       "icono": "emplatar",
-      "texto": "Sirve la sopa caliente en cuencos. Para el niño de 4 años, ponle poco caldo y déjale que busque los 'tesoros' (tacos de merluza y trocitos de huevo) con la cuchara.",
-      "consejo": "Asegúrate de que la sopa del niño esté templada antes de servirla para evitar quemaduras."
+      "texto": "Servir las pizzetas en los platos. Para el niño de 4 años, deja que él mismo coloque el tomate, el jamón y el queso en su rodaja antes del gratinado final, y sírvesela entibiada y cortada en bocados pequeños."
      }
     ]
    },
    {
-    "id": "empanadillas-pollo-pisto-airfryer",
-    "titulo": "Empanadillas de pollo y pisto suave en air fryer",
-    "subtitulo": "Con ensalada de lechuga y zanahoria",
-    "cocina": "Española",
-    "imagen": "generico",
-    "peques": true,
-    "healthy": false,
+    "id": "langostinos-calabacin-airfryer-yogur-limon",
+    "titulo": "Langostinos y calabacín en air fryer",
+    "subtitulo": "Con salsa de yogur y limón",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
+    "peques": false,
+    "healthy": true,
     "gourmet": false,
     "airfryer": true,
     "rapida": false,
-    "tiempo": 30,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 40,
-     "proteina": 30,
-     "hidratos": 30
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
     },
-    "porque": "Carne blanca con verdura escondida en un formato de picoteo que gusta a todos.",
-    "truco": "Que él cierre las empanadillas apretando el borde con un tenedor; se come mejor lo que ha hecho él.",
+    "porque": "Marisco de Nochebuena muy ligero: mucha proteína y verdura, casi sin hidrato.",
+    "truco": "Pélale los langostinos del todo y sírveselos pinchados en palillos de colores para mojar en la salsa de yogur.",
     "etiquetas": [
-     "Pollo",
+     "Marisco",
      "Air fryer",
-     "Peques"
+     "Healthy"
     ],
-    "foto": "https://images.unsplash.com/photo-1792426443134-e8a423d9e2b3?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjBlbXBhbmFkYXN8ZW58MXwwfHx8MTc5ODAwMTc2NHww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Michael Navarro / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "250 g de pechuga de pollo picada",
-     "½ cebolla (75 g)",
-     "½ calabacín pequeño (100 g)",
-     "½ pimiento rojo (75 g)",
-     "3 cucharadas de tomate frito (45 g)",
-     "2 cucharadas de aceite de oliva (20 ml)",
-     "16 obleas para empanadillas",
-     "1 huevo",
-     "100 g de lechuga variada",
-     "1 zanahoria (100 g)",
+     "400 g de langostinos crudos pelados y limpios",
+     "1 calabacín mediano (unos 250 g)",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "1/2 cucharadita de ajo en polvo",
+     "1/2 cucharadita de pimentón dulce",
+     "1 limón (su ralladura y 1 cucharada de zumo)",
+     "1 yogur natural sin azúcar (125 g)",
+     "1 cucharadita de perejil o eneldo fresco picado",
      "1 pizca de sal"
     ],
     "pasos": [
      {
       "icono": "cortar",
-      "texto": "Lava bien el calabacín, el pimiento y la lechuga. Pica en daditos muy pequeños (brunoise) la cebolla, el calabacín y el pimiento rojo para que se cocinen rápido y el niño no los rechace.",
+      "texto": "Lava el calabacín, sécalo con papel y córtalo a lo largo por la mitad; luego corta cada mitad en rodajas de un dedo de grosor para obtener medias lunas gruesas.",
       "usa": [
-       "½ cebolla (75 g)",
-       "½ calabacín pequeño (100 g)",
-       "½ pimiento rojo (75 g)"
+       "1 calabacín mediano (unos 250 g)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pon las medias lunas de calabacín en un bol amplio. Añade una cucharada de aceite de oliva, la mitad del ajo en polvo, la mitad del pimentón dulce y una pizca muy pequeña de sal. Remueve bien para que se impregnen.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "1/4 cucharadita de ajo en polvo",
+       "1/4 cucharadita de pimentón dulce",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalienta la freidora de aire a 200 °C durante 3 minutos. Coloca el calabacín en la cesta repartido en una sola capa sin amontonar demasiado y cocina a 200 °C durante 8 minutos.",
+      "min": 8,
+      "consejo": "A los 4 minutos, abre la cesta y sacúdela un poco para que se doren de forma pareja."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Mientras tanto, pon en otro bol los langostinos pelados (revisa que no tengan restos de tripa negra ni cáscara). Añade la otra cucharada de aceite, el resto del ajo en polvo, el pimentón restante y la ralladura de medio limón. Mezcla bien.",
+      "usa": [
+       "400 g de langostinos crudos pelados y limpios",
+       "1 cucharada de aceite de oliva virgen extra",
+       "1/4 cucharadita de ajo en polvo",
+       "1/4 cucharadita de pimentón dulce",
+       "1 limón (su ralladura y 1 cucharada de zumo)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Prepara la salsa: en un cuenco pequeño, vierte el yogur natural, una cucharada de zumo de limón, el perejil o eneldo picado y una pizca diminuta de sal. Bate con una cuchara hasta que quede suave y homogénea.",
+      "usa": [
+       "1 yogur natural sin azúcar (125 g)",
+       "1 cucharadita de perejil o eneldo fresco picado"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Abre la freidora de aire, echa los langostinos sobre el calabacín y reparte bien. Cocina todo junto a 200 °C durante 5 o 6 minutos.",
+      "min": 6,
+      "consejo": "Sabrás que están listos cuando los langostinos pasen de grisáceos y translúcidos a un color rosado brillante y blanco opaco por dentro."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve el calabacín y los langostinos calientes con el cuenco de salsa al lado. Para el peque de 4 años, asegúrate de que sus langostinos no tengan colita y pínchalos en palitos o tenedores divertidos para que los moje en el yogur."
+     }
+    ]
+   },
+   {
+    "id": "pavo-salteado-judias-zanahoria-naranja",
+    "titulo": "Pavo salteado con judías verdes y zanahoria",
+    "subtitulo": "Con salsa suave de naranja",
+    "cocina": "Casera",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
+    },
+    "porque": "Carne blanca magra con mucha verdura y un toque festivo de naranja, ligero para la noche.",
+    "truco": "Corta su parte en tiritas finas y deja que elija qué verdura come primero; la salsa de naranja es dulce y suele gustar.",
+    "etiquetas": [
+     "Pavo",
+     "Sartén",
+     "Healthy"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "400 g de pechuga o solomillo de pavo",
+     "150 g de judías verdes redondas o planas",
+     "2 zanahorias medianas (unos 150 g)",
+     "2 naranjas de zumo (unos 120 ml de zumo)",
+     "1 cucharadita colmada de maicena (almidón de maíz)",
+     "1 cucharadita de miel",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Limpia las judías verdes quitándoles las puntas con un cuchillo y córtalas en trocitos cortos de unos 2 a 3 centímetros. Pela las zanahorias y córtalas en bastoncitos finos del mismo tamaño.",
+      "usa": [
+       "150 g de judías verdes redondas o planas",
+       "2 zanahorias medianas (unos 150 g)"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "Pon un cazo con agua a hervir. Cuando rompa el hervor, echa las judías y la zanahoria y cuécelas durante 4 minutos para escaldarlas (ablandarlas ligeramente). Escúrrelas bien y reserva.",
+      "fuego": "fuerte",
+      "min": 4,
+      "consejo": "Al escaldarlas antes, se terminarán de hacer en la sartén rápidamente sin quedar duras para el niño."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Corta el pavo en tiras finas de bocado sobre una tabla limpia, retirando cualquier exceso de grasa visible, y échale una pizca pequeña de sal.",
+      "usa": [
+       "400 g de pechuga o solomillo de pavo",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Exprime las naranjas en un vaso. Añade al zumo la cucharadita de maicena y la cucharadita de miel, removiendo enérgicamente con un tenedor hasta que no queden grumos.",
+      "usa": [
+       "2 naranjas de zumo (unos 120 ml de zumo)",
+       "1 cucharadita colmada de maicena (almidón de maíz)",
+       "1 cucharadita de miel"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "En una sartén con las 2 cucharadas de aceite de oliva a fuego medio, pocha la cebolla, el calabacín y el pimiento con una pizca de sal. Pochar significa cocinar a fuego suave hasta que la verdura esté muy blandita y transparente.",
+      "texto": "Pon una sartén amplia a fuego medio-fuerte con las 2 cucharadas de aceite. Añade las tiras de pavo y saltea removiendo seguido durante unos 4 minutos hasta que cambien de color y se doren un poco.",
       "usa": [
-       "½ cebolla (75 g)",
-       "½ calabacín pequeño (100 g)",
-       "½ pimiento rojo (75 g)",
-       "2 cucharadas de aceite de oliva (20 ml)",
-       "1 pizca de sal"
+       "2 cucharadas de aceite de oliva virgen extra"
       ],
-      "fuego": "medio",
-      "min": 6
+      "fuego": "fuerte",
+      "min": 4
      },
      {
       "icono": "sarten",
-      "texto": "Añade los 250 g de pechuga de pollo picada a la sartén y mezcla bien rompiendo la carne con una cuchara de madera. Cocina 4 minutos hasta que cambie de color rosado a blanco.",
+      "texto": "Incorpora a la sartén las judías verdes y las zanahorias escurridas. Saltea todo junto durante 2 minutos más para que se mezclen los sabores.",
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Baja el fuego a suave, dale una última batida al zumo con maicena y viértelo en la sartén. Remueve despacio durante 1 o 2 minutos hasta que la salsa espese y nape (cubra con un brillo ligero) la carne y la verdura.",
+      "fuego": "suave",
+      "min": 2,
+      "consejo": "La maicena espesa muy rápido con el calor: si ves que se queda demasiado densa, añade un par de cucharadas de agua."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve caliente en los platos. En el plato del niño, corta las tiras de pavo y las judías en trozos muy pequeños y deja que él elija si empieza probando la zanahoria dulce o el pavo jugoso."
+     }
+    ]
+   },
+   {
+    "id": "estrella-hojaldre-pollo-champinones-queso",
+    "titulo": "Estrella de hojaldre rellena de pollo",
+    "subtitulo": "Con champiñones, puerro y queso fundido",
+    "cocina": "Casera",
+    "imagen": "generico",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 40,
+    "dificultad": "Media",
+    "raciones": 3,
+    "plato": {
+     "verdura": 30,
+     "proteina": 35,
+     "hidratos": 35
+    },
+    "porque": "Un formato de fiesta que encanta a los niños, con el pollo y la verdura picaditos dentro.",
+    "truco": "Que él ayude a retorcer las puntas de la estrella y a pintarla con huevo: cada uno arranca su punta.",
+    "etiquetas": [
+     "Pollo",
+     "Horno",
+     "Peques",
+     "Navidad"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "2 láminas redondas de masa de hojaldre",
+     "300 g de pechuga de pollo picada limpia",
+     "1 puerro mediano (unos 100 g, solo la parte blanca)",
+     "150 g de champiñones limpios",
+     "2 cucharadas de aceite de oliva virgen extra",
+     "100 g de queso crema suave",
+     "100 g de queso mozzarella rallado",
+     "1 huevo mediano (para pintar)",
+     "1 pizca de sal",
+     "150 g de lechuga variada limpia",
+     "1 zanahoria rallada (unos 70 g)",
+     "1 cucharada de aceite de oliva y unas gotas de vinagre suave para la ensalada"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava el puerro y los champiñones, sécalos y pica ambos en trocitos muy pequeños.",
       "usa": [
-       "250 g de pechuga de pollo picada"
+       "1 puerro mediano (unos 100 g, solo la parte blanca)",
+       "150 g de champiñones limpios"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Pon una sartén a fuego medio con 2 cucharadas de aceite de oliva. Añade el puerro y póchalo (cocínalo suavemente sin que se queme) durante 4 minutos hasta que esté transparente.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra"
       ],
       "fuego": "medio",
       "min": 4
      },
      {
-      "icono": "mezclar",
-      "texto": "Agrega las 3 cucharadas de tomate frito, remueve durante 1 minuto para integrarlo todo y apaga el fuego. Deja que la mezcla se temple unos minutos para no romper las empanadillas al rellenarlas.",
+      "icono": "sarten",
+      "texto": "Añade a la sartén los champiñones y la carne de pollo picada con una pizca de sal. Cocina a fuego medio-fuerte durante 5 minutos, deshaciendo la carne con la cuchara de madera hasta que pierda el color crudo y no quede agua suelta.",
       "usa": [
-       "3 cucharadas de tomate frito (45 g)"
+       "300 g de pechuga de pollo picada limpia",
+       "1 pizca de sal"
       ],
-      "min": 1,
-      "consejo": "Si el relleno está muy caliente, ablandará la masa y se romperá al cerrarla."
+      "fuego": "medio",
+      "min": 5
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Retira la sartén del fuego. Incorpora el queso crema y el queso mozzarella rallado, mezclando bien hasta obtener una masa cremosa y unida. Deja templar 5 minutos para no ablandar el hojaldre.",
+      "usa": [
+       "100 g de queso crema suave",
+       "100 g de queso mozzarella rallado"
+      ],
+      "consejo": "Si pones el relleno ardiendo sobre el hojaldre, la mantequilla de la masa se derretirá y costará mucho manipularlo."
      },
      {
       "icono": "envolver",
-      "texto": "Extiende las 16 obleas sobre la encimera. Pon una cucharadita de relleno en el centro de cada una y ciérralas doblando por la mitad.",
+      "texto": "Desenrolla una lámina de hojaldre sobre la bandeja de horno con su propio papel vegetal. Extiende el relleno por toda la superficie dejando un borde limpio de 1 centímetro. Tapa con la segunda lámina y presiona los bordes con los dedos para sellar.",
       "usa": [
-       "16 obleas para empanadillas"
-      ],
-      "consejo": "Deja que el niño te ayude a apretar los bordes de cada empanadilla con las puntas de un tenedor para sellarlas."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Bate el huevo en un vaso y pinta la superficie de las empanadillas con un pincel de cocina para que queden doradas y brillantes.",
-      "usa": [
-       "1 huevo"
+       "2 láminas redondas de masa de hojaldre"
       ]
      },
      {
-      "icono": "airfryer",
-      "texto": "Precalienta la air fryer a 180 °C durante 2 minutos. Coloca la mitad de las empanadillas en la cesta sin amontonar. Cocina a 180 °C durante 8 a 10 minutos, dándoles la vuelta a mitad de tiempo. Repite con la segunda tanda.",
-      "min": 10,
-      "consejo": "Están listas cuando la superficie se vea dorada y crujiente al tacto."
+      "icono": "cortar",
+      "texto": "Coloca un vaso boca abajo en el centro exacto sin apretar. Con un cuchillo afilado, corta la masa en 16 tiras desde el borde del vaso hacia afuera (primero en cuartos, luego cada cuarto en dos y luego cada tira en dos). Retira el vaso."
      },
      {
-      "icono": "cortar",
-      "texto": "Ralla la zanahoria pelada y mézclala en un bol con la lechuga lavada y picada con una gota de aceite y una pizca sal.",
+      "icono": "mezclar",
+      "texto": "Toma dos tiras contiguas y retuércelas dos veces hacia afuera (una hacia la izquierda y otra hacia la derecha) uniendo sus puntas al final para dar forma de estrella de 8 puntas. Bate el huevo en una taza y pincela suavemente toda la superficie.",
       "usa": [
-       "100 g de lechuga variada",
-       "1 zanahoria (100 g)"
+       "1 huevo mediano (para pintar)"
+      ],
+      "consejo": "Pide ayuda al peque para girar las puntas y pintar con la brocha; es como jugar con plastilina."
+     },
+     {
+      "icono": "horno",
+      "texto": "Mete la bandeja a media altura en el horno a 200 °C arriba y abajo y hornea durante 20 a 25 minutos, hasta que el hojaldre esté inflado y con un color dorado apetitoso.",
+      "min": 22,
+      "consejo": "Para saber si está listo, mira que la base no esté blanca ni blanda y la superficie tenga un tono miel brillante."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Prepara una ensalada sencilla mezclando la lechuga limpia con la zanahoria rallada, aliñada con una cucharada de aceite y unas gotas de vinagre suave.",
+      "usa": [
+       "150 g de lechuga variada limpia",
+       "1 zanahoria rallada (unos 70 g)",
+       "1 cucharada de aceite de oliva y unas gotas de vinagre suave para la ensalada"
       ]
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve las empanadillas templadas acompañadas de un puñadito de ensalada de lechuga y zanahoria. Tu hijo disfrutará mucho comiendo lo que él mismo ha ayudado a cerrar."
+      "texto": "Lleva la estrella tibia al centro de la mesa acompañada del bol de ensalada. Cada comensal puede desprender fácilmente su punta con las manos, y puedes cortar la del niño en bocaditos para que no se queme."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@mitchnavar?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "nikujaga-suave-ternera-patata-zanahoria",
-    "titulo": "Nikujaga suave",
-    "subtitulo": "Guiso japonés de ternera, patata y zanahoria",
-    "cocina": "Japonesa",
-    "imagen": "generico",
+    "id": "guiso-alubias-blancas-setas-zanahoria",
+    "titulo": "Guiso suave de alubias blancas con setas",
+    "subtitulo": "Con zanahoria y calabaza",
+    "cocina": "Española",
+    "imagen": "garbanzos",
     "peques": false,
     "healthy": false,
     "gourmet": false,
@@ -439,94 +433,100 @@ window.MENU_DATA = {
      "proteina": 30,
      "hidratos": 30
     },
-    "porque": "La única carne roja de la semana, en un guiso dulce y suave con mucha verdura.",
-    "truco": "Córtale la carne en tiras pequeñitas y deja que elija sus 'monedas' de zanahoria.",
+    "porque": "Suma legumbre a la semana con un plato de cuchara reconfortante para una noche fría.",
+    "truco": "Tritura un cucharón del guiso y mézclalo con su ración: la salsa queda más espesa y las setas pasan desapercibidas.",
     "etiquetas": [
-     "Ternera",
-     "Olla",
-     "Japonés"
+     "Legumbre",
+     "Olla"
     ],
-    "foto": "https://images.pexels.com/photos/37065023/pexels-photo-37065023.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "300 g de ternera en lonchas finas",
-     "2 patatas medianas (400 g)",
-     "2 zanahorias (200 g)",
-     "1 cebolla grande (150 g)",
-     "100 g de guisantes congelados",
-     "1 cucharada de aceite de oliva (10 ml)",
-     "400 ml de caldo de verduras",
-     "2 cucharadas de salsa de soja baja en sal (30 ml)",
-     "1 cucharada de azúcar (15 g)"
+     "800 g de alubias blancas cocidas en bote",
+     "1 cebolla mediana (150 g)",
+     "1 diente de ajo (5 g)",
+     "1 zanahoria grande (100 g)",
+     "150 g de calabaza",
+     "150 g de champiñones",
+     "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "1 cucharadita de pimentón dulce (3 g)",
+     "1 hoja de laurel",
+     "500 ml de caldo de verduras bajo en sal",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Pela las patatas y las zanahorias. Corta las patatas en trozos grandes de bocado (chasqueándolas al final del corte para que suelten almidón) y las zanahorias en rodajas gruesas tipo monedas. Corta la cebolla en gajos gruesos.",
+      "icono": "lavar",
+      "texto": "Abre los 2 botes de alubias blancas y ponlas en un colador grande. Lávalas muy bien bajo el grifo con agua fría hasta que deje de salir espuma y déjalas escurrir.",
       "usa": [
-       "2 patatas medianas (400 g)",
-       "2 zanahorias (200 g)",
-       "1 cebolla grande (150 g)"
-      ]
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta las lonchas finas de ternera en tiras cortas de unos 3-4 cm para que sean fáciles de masticar. Comprueba que la carne no tenga ningún huesecillo.",
-      "usa": [
-       "300 g de ternera en lonchas finas"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "Calienta la cucharada de aceite de oliva en una olla o cazuela ancha a fuego medio. Añade la cebolla y las tiras de ternera y saltea brevemente unos 3 minutos hasta que la carne pierda el color crudo.",
-      "usa": [
-       "300 g de ternera en lonchas finas",
-       "1 cebolla grande (150 g)",
-       "1 cucharada de aceite de oliva (10 ml)"
+       "800 g de alubias blancas cocidas en bote"
       ],
-      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pela la cebolla, el diente de ajo, la zanahoria y la calabaza. Pica la cebolla y el ajo muy finitos. Corta la zanahoria y la calabaza en dados pequeños de unos 1 cm de tamaño.",
+      "usa": [
+       "1 cebolla mediana (150 g)",
+       "1 diente de ajo (5 g)",
+       "1 zanahoria grande (100 g)",
+       "150 g de calabaza"
+      ],
+      "min": 5
+     },
+     {
+      "icono": "cortar",
+      "texto": "Limpia los champiñones pasándoles un papel de cocina húmedo para quitar la tierra sobrante. Córtalos en trozos pequeños para que sean fáciles de masticar.",
+      "usa": [
+       "150 g de champiñones"
+      ],
       "min": 3
      },
      {
       "icono": "olla",
-      "texto": "Incorpora a la olla los trozos de patata, las rodajas de zanahoria y los 100 g de guisantes congelados. Remueve todo junto con una cuchara de madera durante 2 minutos.",
+      "texto": "Pon una olla a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla, el ajo, la zanahoria y la calabaza picadas. Pocha las verduras (cocinar suavemente removiendo con cuchara de madera) durante 7 minutos hasta que estén blanditas.",
       "usa": [
-       "2 patatas medianas (400 g)",
-       "2 zanahorias (200 g)",
-       "100 g de guisantes congelados"
+       "2 cucharadas de aceite de oliva virgen extra (30 ml)"
       ],
       "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Vierte en la olla los 400 ml de caldo de verduras, las 2 cucharadas de salsa de soja baja en sal y la cucharada de azúcar. Mezcla bien para disolver el azúcar.",
-      "usa": [
-       "400 ml de caldo de verduras",
-       "2 cucharadas de salsa de soja baja en sal (30 ml)",
-       "1 cucharada de azúcar (15 g)"
-      ]
+      "min": 7,
+      "consejo": "Si notas que la cebolla se dore demasiado rápido o empieza a pegarse, baja el fuego a suave."
      },
      {
       "icono": "olla",
-      "texto": "Tapa la olla, baja el fuego a intensidad media-suave y deja cocer despacio durante 15 a 18 minutos hasta que las patatas estén muy tiernas.",
+      "texto": "Agrega los champiñones picados a la olla y remueve durante 3 minutos. Aparta la olla un momento del fuego, echa la cucharadita de pimentón dulce y remueve rápido.",
+      "usa": [
+       "1 cucharadita de pimentón dulce (3 g)"
+      ],
+      "fuego": "medio",
+      "min": 3,
+      "consejo": "Apartamos del fuego al echar el pimentón porque si se quema amargará todo el guiso."
+     },
+     {
+      "icono": "olla",
+      "texto": "Vuelve a poner la olla al fuego y añade las alubias escurridas, la hoja de laurel, 500 ml de caldo de verduras y una pizca de sal. Tapa la olla y deja cocinar a fuego suave durante 15 minutos.",
+      "usa": [
+       "1 hoja de laurel",
+       "500 ml de caldo de verduras bajo en sal",
+       "1 pizca de sal"
+      ],
       "fuego": "suave",
-      "min": 18,
-      "consejo": "Pincha una patata con la punta de un cuchillo; si entra y sale sin resistencia, el guiso está listo."
+      "min": 15,
+      "consejo": "El guiso estará listo cuando compruebes pinchando con un tenedor que la zanahoria y la calabaza están completamente tiernas."
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve el Nikujaga caliente en cuencos hondos con algo de su caldo dulzón. Para el niño de 4 años, pícale las tiras de ternera aún más pequeñitas y anima a que elija y cuente sus 'monedas' de zanahoria."
+      "texto": "Retira la hoja de laurel antes de servir. Sirve las raciones de los adultos y, para el niño, saca un cucharón del guiso a un vaso, tritúralo con la batidora y vuélvelo a mezclar con su plato para espesar la salsa y esconder las setas."
      }
     ]
    },
    {
-    "id": "confit-pato-peras-asadas-pure-boniato",
-    "titulo": "Confit de pato con peras asadas",
-    "subtitulo": "Sobre puré de boniato y ensalada de canónigos",
+    "id": "rape-horno-verduritas-salsa-azafran",
+    "titulo": "Rape al horno con verduritas y salsa de azafrán",
+    "subtitulo": "Un pescado de fiesta para el viernes",
     "cocina": "Mediterránea",
-    "imagen": "pollo-horno",
+    "imagen": "pescado",
     "peques": false,
     "healthy": false,
     "gourmet": true,
@@ -536,96 +536,101 @@ window.MENU_DATA = {
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 35,
-     "proteina": 35,
-     "hidratos": 30
+     "verdura": 45,
+     "proteina": 40,
+     "hidratos": 15
     },
-    "porque": "Un plato de fiesta que parece de restaurante, pero el pato ya viene confitado y solo hay que hornearlo.",
-    "truco": "Desmígale el pato sin piel ni huesos sobre su puré y ponle unos daditos de pera asada encima.",
+    "porque": "Pescado de fiesta para Nochebuena, con salsa de azafrán aparte para el peque.",
+    "truco": "Sírvele el rape en dados con la salsa aparte, para que moje si quiere.",
     "etiquetas": [
-     "Pato",
-     "Horno",
-     "Capricho"
+     "Pescado",
+     "Horno"
     ],
-    "foto": "https://images.pexels.com/photos/17391580/pexels-photo-17391580.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "https://images.unsplash.com/photo-1579631542761-d7c4e913f8d4?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8bW9ua2Zpc2glMjBzYWZmcm9uJTIwc2F1Y2V8ZW58MXwwfHx8MTc5NTc1NTE2Mnww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Sebastian Coman Photography / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "3 muslos de confit de pato (600 g)",
-     "2 boniatos medianos (500 g)",
-     "2 peras conferencia (300 g)",
-     "1 cucharada de miel (20 g)",
-     "20 g de mantequilla",
-     "50 ml de leche entera",
-     "100 g de canónigos lavados",
-     "3 cucharadas de aceite de oliva virgen extra (45 ml)",
-     "1 cucharada de vinagre de manzana (15 ml)",
-     "1 pizca de sal (2 g)"
+     "500 g de lomo de rape limpio sin espinas",
+     "1 puerro mediano (100 g)",
+     "2 zanahorias medianas (150 g)",
+     "1 pimiento verde mediano (100 g)",
+     "2 chalotas (50 g)",
+     "40 ml de aceite de oliva (4 cucharadas)",
+     "50 ml de vino blanco",
+     "200 ml de caldo de pescado",
+     "8 hebras de azafrán",
+     "5 g de maicena (1 cucharadita)",
+     "1 g de sal"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Pelar los 2 boniatos con un pelador de patatas y cortarlos en rodajas finas de 1 cm de grosor.",
+      "icono": "horno",
+      "texto": "Precalentar el horno a 190 °C con calor arriba y abajo. Lavar bajo el grifo 1 puerro (100 g), 2 zanahorias (150 g) y 1 pimiento verde (100 g).",
       "usa": [
-       "2 boniatos medianos (500 g)"
-      ],
-      "min": 5,
-      "consejo": "Cortar el boniato en trozos iguales ayuda a que todos se cocinen al mismo tiempo."
-     },
-     {
-      "icono": "micro",
-      "texto": "Colocar los trozos de boniato en un bol apto para microondas, tapar con un plato o film transparente apto pinchado un par de veces, y cocinar a máxima potencia durante 8-10 minutos hasta que estén bien tiernos.",
-      "min": 9,
-      "consejo": "Sabrás que está listo si al pinchar con un tenedor entra sin hacer ninguna resistencia y el boniato se deshace."
+       "1 puerro mediano (100 g)",
+       "2 zanahorias medianas (150 g)",
+       "1 pimiento verde mediano (100 g)"
+      ]
      },
      {
       "icono": "cortar",
-      "texto": "Lavar las 2 peras, retirarle a cada una el rabillo y el corazón con las semillas, y cortarlas a lo largo en 4 cuartos. Retirar con una cuchara el exceso de grasa blanca que envuelve a los 3 muslos de pato.",
+      "texto": "Cortar el puerro, las zanahorias y el pimiento verde en juliana (en tiras finas y alargadas de unos 4 cm). Pelar y picar muy fino 2 chalotas (50 g).",
       "usa": [
-       "2 peras conferencia (300 g)",
-       "3 muslos de confit de pato (600 g)"
+       "1 puerro mediano (100 g)",
+       "2 zanahorias medianas (150 g)",
+       "1 pimiento verde mediano (100 g)",
+       "2 chalotas (50 g)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Calentar 20 ml de aceite de oliva (2 cucharadas) en una sartén a fuego medio y pochar las verduras cortadas en juliana con 0,5 g de sal durante 8 minutos. Pochar es cocinar suavemente hasta que la verdura esté blanda y transparente.",
+      "usa": [
+       "20 ml de aceite de oliva (2 cucharadas)",
+       "0,5 g de sal"
       ],
-      "min": 5,
-      "consejo": "Puedes guardar la grasa de pato en un tarro en la nevera para asar patatas en otra ocasión."
+      "fuego": "medio",
+      "min": 8
      },
      {
       "icono": "horno",
-      "texto": "Colocar los muslos de pato en una bandeja de horno con la piel hacia arriba. Acomodar los cuartos de pera a los lados y verter 1 cucharada de miel cayendo en un hilo fino sobre las peras. Hornear a 200 °C arriba y abajo durante 20-25 minutos.",
+      "texto": "Colocar las verduras pochadas en una fuente para horno formando una cama. Disponer encima 500 g de lomo de rape en medallones, añadir 0,5 g de sal y regar con 10 ml de aceite de oliva (1 cucharada). Hornear a 190 °C durante 15 minutos.",
       "usa": [
-       "1 cucharada de miel (20 g)"
+       "500 g de lomo de rape limpio sin espinas",
+       "0,5 g de sal",
+       "10 ml de aceite de oliva (1 cucharada)"
       ],
-      "min": 22,
-      "consejo": "Estará listo cuando la piel del pato se vea dorada y muy crujiente al tocarla flojito con un tenedor."
+      "min": 15,
+      "consejo": "El rape estará listo cuando la carne se vea blanca opaca y firme al tacto."
      },
      {
-      "icono": "mezclar",
-      "texto": "Mientras se hornea el pato, chafar los boniatos calientes en un bol grande con un tenedor o pasapurés. Añadir 20 g de mantequilla, 50 ml de leche entera y 1 pizca de sal, y mezclar vigorosamente hasta tener un puré cremoso.",
+      "icono": "sarten",
+      "texto": "Para la salsa, calentar 10 ml de aceite de oliva (1 cucharada) en un cazo pequeño a fuego suave, añadir las chalotas picadas y pochar durante 4 minutos. Verter 50 ml de vino blanco y dejar hervir 2 minutos para que se evapore el alcohol.",
       "usa": [
-       "20 g de mantequilla",
-       "50 ml de leche entera",
-       "1 pizca de sal (2 g)"
+       "10 ml de aceite de oliva (1 cucharada)",
+       "50 ml de vino blanco"
       ],
-      "min": 4,
-      "consejo": "Si queda muy espeso para el niño, puedes añadir un chorrito extra de leche hasta que quede suave."
+      "fuego": "suave",
+      "min": 6
      },
      {
-      "icono": "mezclar",
-      "texto": "En un vaso o bol pequeño, batir 3 cucharadas de aceite de oliva con 1 cucharada de vinagre de manzana hasta emulsionar (mezclar bien ambos líquidos). Mezclar esta vinagreta con los 100 g de canónigos justo antes de servir.",
+      "icono": "sarten",
+      "texto": "Añadir al cazo 200 ml de caldo de pescado y 8 hebras de azafrán. Disolver 5 g de maicena en 15 ml de agua fría, incorporarla al cazo y remover a fuego suave durante 4 minutos hasta que la salsa espese suavemente.",
       "usa": [
-       "100 g de canónigos lavados",
-       "3 cucharadas de aceite de oliva virgen extra (45 ml)",
-       "1 cucharada de vinagre de manzana (15 ml)"
+       "200 ml de caldo de pescado",
+       "8 hebras de azafrán",
+       "5 g de maicena (1 cucharadita)"
       ],
-      "min": 2,
-      "consejo": "Aliña los canónigos en el último segundo para evitar que las hojas se ablanden."
+      "fuego": "suave",
+      "min": 4
      },
      {
       "icono": "emplatar",
-      "texto": "Para los adultos, poner una base de puré de boniato, colocar encima un muslo de pato crujiente, peras asadas y los canónigos al lado. Para el niño de 4 años, desmigar su muslo retirando totalmente la piel y revisando con los dedos que no quede ningún huesecillo; servir la carne blanda sobre el puré con unos daditos de pera asada encima.",
-      "min": 3,
-      "consejo": "Comprueba minuciosamente al desmigar el pato del niño que no quede ninguna esquirla de hueso pequeña."
+      "texto": "Napar el fondo del plato con la salsa de azafrán, colocar encima la cama de verduritas y los medallones de rape. Para el niño de 4 años, sirve el rape cortado en dados sin espinas con las verduras y ponle la salsa en un cuenquito aparte para que moje si quiere."
      }
-    ]
+    ],
+    "fotoAutorUrl": "https://unsplash.com/@sebastiancoman?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    }
   ]
  },

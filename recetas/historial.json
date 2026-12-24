@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T05:57:40+01:00",
+ "actualizado": "2026-12-24T06:07:57+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -8417,6 +8417,11 @@
      "fecha": "2026-11-27",
      "dia": "Entre semana",
      "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-24",
+     "dia": "Entre semana",
+     "momento": "Cena"
     }
    ]
   },
@@ -8645,6 +8650,11 @@
    "usos": [
     {
      "fecha": "2026-11-27",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-24",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -26722,6 +26732,457 @@
    "usos": [
     {
      "fecha": "2026-12-23",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "langostinos-calabacin-airfryer-yogur-limon",
+   "titulo": "Langostinos y calabacín en air fryer",
+   "subtitulo": "Con salsa de yogur y limón",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Marisco de Nochebuena muy ligero: mucha proteína y verdura, casi sin hidrato.",
+   "truco": "Pélale los langostinos del todo y sírveselos pinchados en palillos de colores para mojar en la salsa de yogur.",
+   "etiquetas": [
+    "Marisco",
+    "Air fryer",
+    "Healthy"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de langostinos crudos pelados y limpios",
+    "1 calabacín mediano (unos 250 g)",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1/2 cucharadita de ajo en polvo",
+    "1/2 cucharadita de pimentón dulce",
+    "1 limón (su ralladura y 1 cucharada de zumo)",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 cucharadita de perejil o eneldo fresco picado",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava el calabacín, sécalo con papel y córtalo a lo largo por la mitad; luego corta cada mitad en rodajas de un dedo de grosor para obtener medias lunas gruesas.",
+     "usa": [
+      "1 calabacín mediano (unos 250 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pon las medias lunas de calabacín en un bol amplio. Añade una cucharada de aceite de oliva, la mitad del ajo en polvo, la mitad del pimentón dulce y una pizca muy pequeña de sal. Remueve bien para que se impregnen.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/4 cucharadita de ajo en polvo",
+      "1/4 cucharadita de pimentón dulce",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 200 °C durante 3 minutos. Coloca el calabacín en la cesta repartido en una sola capa sin amontonar demasiado y cocina a 200 °C durante 8 minutos.",
+     "min": 8,
+     "consejo": "A los 4 minutos, abre la cesta y sacúdela un poco para que se doren de forma pareja."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras tanto, pon en otro bol los langostinos pelados (revisa que no tengan restos de tripa negra ni cáscara). Añade la otra cucharada de aceite, el resto del ajo en polvo, el pimentón restante y la ralladura de medio limón. Mezcla bien.",
+     "usa": [
+      "400 g de langostinos crudos pelados y limpios",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/4 cucharadita de ajo en polvo",
+      "1/4 cucharadita de pimentón dulce",
+      "1 limón (su ralladura y 1 cucharada de zumo)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara la salsa: en un cuenco pequeño, vierte el yogur natural, una cucharada de zumo de limón, el perejil o eneldo picado y una pizca diminuta de sal. Bate con una cuchara hasta que quede suave y homogénea.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "1 cucharadita de perejil o eneldo fresco picado"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abre la freidora de aire, echa los langostinos sobre el calabacín y reparte bien. Cocina todo junto a 200 °C durante 5 o 6 minutos.",
+     "min": 6,
+     "consejo": "Sabrás que están listos cuando los langostinos pasen de grisáceos y translúcidos a un color rosado brillante y blanco opaco por dentro."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve el calabacín y los langostinos calientes con el cuenco de salsa al lado. Para el peque de 4 años, asegúrate de que sus langostinos no tengan colita y pínchalos en palitos o tenedores divertidos para que los moje en el yogur."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-24",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pavo-salteado-judias-zanahoria-naranja",
+   "titulo": "Pavo salteado con judías verdes y zanahoria",
+   "subtitulo": "Con salsa suave de naranja",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Carne blanca magra con mucha verdura y un toque festivo de naranja, ligero para la noche.",
+   "truco": "Corta su parte en tiritas finas y deja que elija qué verdura come primero; la salsa de naranja es dulce y suele gustar.",
+   "etiquetas": [
+    "Pavo",
+    "Sartén",
+    "Healthy"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de pechuga o solomillo de pavo",
+    "150 g de judías verdes redondas o planas",
+    "2 zanahorias medianas (unos 150 g)",
+    "2 naranjas de zumo (unos 120 ml de zumo)",
+    "1 cucharadita colmada de maicena (almidón de maíz)",
+    "1 cucharadita de miel",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Limpia las judías verdes quitándoles las puntas con un cuchillo y córtalas en trocitos cortos de unos 2 a 3 centímetros. Pela las zanahorias y córtalas en bastoncitos finos del mismo tamaño.",
+     "usa": [
+      "150 g de judías verdes redondas o planas",
+      "2 zanahorias medianas (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon un cazo con agua a hervir. Cuando rompa el hervor, echa las judías y la zanahoria y cuécelas durante 4 minutos para escaldarlas (ablandarlas ligeramente). Escúrrelas bien y reserva.",
+     "fuego": "fuerte",
+     "min": 4,
+     "consejo": "Al escaldarlas antes, se terminarán de hacer en la sartén rápidamente sin quedar duras para el niño."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta el pavo en tiras finas de bocado sobre una tabla limpia, retirando cualquier exceso de grasa visible, y échale una pizca pequeña de sal.",
+     "usa": [
+      "400 g de pechuga o solomillo de pavo",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Exprime las naranjas en un vaso. Añade al zumo la cucharadita de maicena y la cucharadita de miel, removiendo enérgicamente con un tenedor hasta que no queden grumos.",
+     "usa": [
+      "2 naranjas de zumo (unos 120 ml de zumo)",
+      "1 cucharadita colmada de maicena (almidón de maíz)",
+      "1 cucharadita de miel"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio-fuerte con las 2 cucharadas de aceite. Añade las tiras de pavo y saltea removiendo seguido durante unos 4 minutos hasta que cambien de color y se doren un poco.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "fuerte",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorpora a la sartén las judías verdes y las zanahorias escurridas. Saltea todo junto durante 2 minutos más para que se mezclen los sabores.",
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Baja el fuego a suave, dale una última batida al zumo con maicena y viértelo en la sartén. Remueve despacio durante 1 o 2 minutos hasta que la salsa espese y nape (cubra con un brillo ligero) la carne y la verdura.",
+     "fuego": "suave",
+     "min": 2,
+     "consejo": "La maicena espesa muy rápido con el calor: si ves que se queda demasiado densa, añade un par de cucharadas de agua."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve caliente en los platos. En el plato del niño, corta las tiras de pavo y las judías en trozos muy pequeños y deja que él elija si empieza probando la zanahoria dulce o el pavo jugoso."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-24",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "estrella-hojaldre-pollo-champinones-queso",
+   "titulo": "Estrella de hojaldre rellena de pollo",
+   "subtitulo": "Con champiñones, puerro y queso fundido",
+   "cocina": "Casera",
+   "imagen": "generico",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 40,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 35,
+    "hidratos": 35
+   },
+   "porque": "Un formato de fiesta que encanta a los niños, con el pollo y la verdura picaditos dentro.",
+   "truco": "Que él ayude a retorcer las puntas de la estrella y a pintarla con huevo: cada uno arranca su punta.",
+   "etiquetas": [
+    "Pollo",
+    "Horno",
+    "Peques",
+    "Navidad"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 láminas redondas de masa de hojaldre",
+    "300 g de pechuga de pollo picada limpia",
+    "1 puerro mediano (unos 100 g, solo la parte blanca)",
+    "150 g de champiñones limpios",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "100 g de queso crema suave",
+    "100 g de queso mozzarella rallado",
+    "1 huevo mediano (para pintar)",
+    "1 pizca de sal",
+    "150 g de lechuga variada limpia",
+    "1 zanahoria rallada (unos 70 g)",
+    "1 cucharada de aceite de oliva y unas gotas de vinagre suave para la ensalada"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava el puerro y los champiñones, sécalos y pica ambos en trocitos muy pequeños.",
+     "usa": [
+      "1 puerro mediano (unos 100 g, solo la parte blanca)",
+      "150 g de champiñones limpios"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén a fuego medio con 2 cucharadas de aceite de oliva. Añade el puerro y póchalo (cocínalo suavemente sin que se queme) durante 4 minutos hasta que esté transparente.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade a la sartén los champiñones y la carne de pollo picada con una pizca de sal. Cocina a fuego medio-fuerte durante 5 minutos, deshaciendo la carne con la cuchara de madera hasta que pierda el color crudo y no quede agua suelta.",
+     "usa": [
+      "300 g de pechuga de pollo picada limpia",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Retira la sartén del fuego. Incorpora el queso crema y el queso mozzarella rallado, mezclando bien hasta obtener una masa cremosa y unida. Deja templar 5 minutos para no ablandar el hojaldre.",
+     "usa": [
+      "100 g de queso crema suave",
+      "100 g de queso mozzarella rallado"
+     ],
+     "consejo": "Si pones el relleno ardiendo sobre el hojaldre, la mantequilla de la masa se derretirá y costará mucho manipularlo."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Desenrolla una lámina de hojaldre sobre la bandeja de horno con su propio papel vegetal. Extiende el relleno por toda la superficie dejando un borde limpio de 1 centímetro. Tapa con la segunda lámina y presiona los bordes con los dedos para sellar.",
+     "usa": [
+      "2 láminas redondas de masa de hojaldre"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Coloca un vaso boca abajo en el centro exacto sin apretar. Con un cuchillo afilado, corta la masa en 16 tiras desde el borde del vaso hacia afuera (primero en cuartos, luego cada cuarto en dos y luego cada tira en dos). Retira el vaso."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Toma dos tiras contiguas y retuércelas dos veces hacia afuera (una hacia la izquierda y otra hacia la derecha) uniendo sus puntas al final para dar forma de estrella de 8 puntas. Bate el huevo en una taza y pincela suavemente toda la superficie.",
+     "usa": [
+      "1 huevo mediano (para pintar)"
+     ],
+     "consejo": "Pide ayuda al peque para girar las puntas y pintar con la brocha; es como jugar con plastilina."
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la bandeja a media altura en el horno a 200 °C arriba y abajo y hornea durante 20 a 25 minutos, hasta que el hojaldre esté inflado y con un color dorado apetitoso.",
+     "min": 22,
+     "consejo": "Para saber si está listo, mira que la base no esté blanca ni blanda y la superficie tenga un tono miel brillante."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Prepara una ensalada sencilla mezclando la lechuga limpia con la zanahoria rallada, aliñada con una cucharada de aceite y unas gotas de vinagre suave.",
+     "usa": [
+      "150 g de lechuga variada limpia",
+      "1 zanahoria rallada (unos 70 g)",
+      "1 cucharada de aceite de oliva y unas gotas de vinagre suave para la ensalada"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Lleva la estrella tibia al centro de la mesa acompañada del bol de ensalada. Cada comensal puede desprender fácilmente su punta con las manos, y puedes cortar la del niño en bocaditos para que no se queme."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-24",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "guiso-alubias-blancas-setas-zanahoria",
+   "titulo": "Guiso suave de alubias blancas con setas",
+   "subtitulo": "Con zanahoria y calabaza",
+   "cocina": "Española",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 30,
+    "hidratos": 30
+   },
+   "porque": "Suma legumbre a la semana con un plato de cuchara reconfortante para una noche fría.",
+   "truco": "Tritura un cucharón del guiso y mézclalo con su ración: la salsa queda más espesa y las setas pasan desapercibidas.",
+   "etiquetas": [
+    "Legumbre",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "800 g de alubias blancas cocidas en bote",
+    "1 cebolla mediana (150 g)",
+    "1 diente de ajo (5 g)",
+    "1 zanahoria grande (100 g)",
+    "150 g de calabaza",
+    "150 g de champiñones",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 cucharadita de pimentón dulce (3 g)",
+    "1 hoja de laurel",
+    "500 ml de caldo de verduras bajo en sal",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Abre los 2 botes de alubias blancas y ponlas en un colador grande. Lávalas muy bien bajo el grifo con agua fría hasta que deje de salir espuma y déjalas escurrir.",
+     "usa": [
+      "800 g de alubias blancas cocidas en bote"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla, el diente de ajo, la zanahoria y la calabaza. Pica la cebolla y el ajo muy finitos. Corta la zanahoria y la calabaza en dados pequeños de unos 1 cm de tamaño.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "1 diente de ajo (5 g)",
+      "1 zanahoria grande (100 g)",
+      "150 g de calabaza"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Limpia los champiñones pasándoles un papel de cocina húmedo para quitar la tierra sobrante. Córtalos en trozos pequeños para que sean fáciles de masticar.",
+     "usa": [
+      "150 g de champiñones"
+     ],
+     "min": 3
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon una olla a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla, el ajo, la zanahoria y la calabaza picadas. Pocha las verduras (cocinar suavemente removiendo con cuchara de madera) durante 7 minutos hasta que estén blanditas.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 7,
+     "consejo": "Si notas que la cebolla se dore demasiado rápido o empieza a pegarse, baja el fuego a suave."
+    },
+    {
+     "icono": "olla",
+     "texto": "Agrega los champiñones picados a la olla y remueve durante 3 minutos. Aparta la olla un momento del fuego, echa la cucharadita de pimentón dulce y remueve rápido.",
+     "usa": [
+      "1 cucharadita de pimentón dulce (3 g)"
+     ],
+     "fuego": "medio",
+     "min": 3,
+     "consejo": "Apartamos del fuego al echar el pimentón porque si se quema amargará todo el guiso."
+    },
+    {
+     "icono": "olla",
+     "texto": "Vuelve a poner la olla al fuego y añade las alubias escurridas, la hoja de laurel, 500 ml de caldo de verduras y una pizca de sal. Tapa la olla y deja cocinar a fuego suave durante 15 minutos.",
+     "usa": [
+      "1 hoja de laurel",
+      "500 ml de caldo de verduras bajo en sal",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 15,
+     "consejo": "El guiso estará listo cuando compruebes pinchando con un tenedor que la zanahoria y la calabaza están completamente tiernas."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Retira la hoja de laurel antes de servir. Sirve las raciones de los adultos y, para el niño, saca un cucharón del guiso a un vaso, tritúralo con la batidora y vuélvelo a mezclar con su plato para espesar la salsa y esconder las setas."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-24",
      "dia": "Entre semana",
      "momento": "Cena"
     }
