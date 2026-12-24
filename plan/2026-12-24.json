@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-24",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es Nochebuena y no hay cole, así que no sé qué ha comido al mediodía: para cenar conviene algo de fiesta pero ligero, con pescado, marisco o legumbre y mucha verdura.",
+    "explicacion": "Es Nochebuena y seguimos de vacaciones: de esta semana solo tengo el menú del lunes (pollo asado con patatas), así que no fuerzo las cuentas. Las cenas de hoy tienen un punto festivo sin complicarse: langostinos en air fryer y pavo con verduras para quien quiera algo ligero, pizzetas y estrellas de hojaldre para el peque, un guiso de alubias para sumar legumbre y, si apetece lucirse, rape al horno con salsa de azafrán.",
+    "cenas": [
+      { "reutilizar": "pizzetas-berenjena-york-mozzarella", "porque": "Formato pizza que el peque acepta siempre, con la berenjena como base: verdura sin pelearse en una noche de fiesta." },
+      {
+        "id": "langostinos-calabacin-airfryer-yogur-limon",
+        "titulo": "Langostinos y calabacín en air fryer",
+        "subtitulo": "Con salsa de yogur y limón",
+        "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false,
+        "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Marisco de Nochebuena muy ligero: mucha proteína y verdura, casi sin hidrato.",
+        "truco": "Pélale los langostinos del todo y sírveselos pinchados en palillos de colores para mojar en la salsa de yogur.",
+        "etiquetas": ["Marisco", "Air fryer", "Healthy"],
+        "guia": "Langostinos crudos pelados (unos 400 g) y calabacín en medias lunas gruesas, con aceite, ajo en polvo suave, pimentón dulce y ralladura de limón; air fryer a 200 °C: primero el calabacín 8 min, luego se añaden los langostinos 5-6 min. Salsa aparte de yogur natural, limón, eneldo o perejil y una pizca de sal. Sin picante.",
+        "busqueda_foto": "grilled shrimp zucchini"
+      },
+      {
+        "id": "pavo-salteado-judias-zanahoria-naranja",
+        "titulo": "Pavo salteado con judías verdes y zanahoria",
+        "subtitulo": "Con salsa suave de naranja",
+        "cocina": "Casera", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Carne blanca magra con mucha verdura y un toque festivo de naranja, ligero para la noche.",
+        "truco": "Corta su parte en tiritas finas y deja que elija qué verdura come primero; la salsa de naranja es dulce y suele gustar.",
+        "etiquetas": ["Pavo", "Sartén", "Healthy"],
+        "guia": "Pechuga o solomillo de pavo en tiras finas, salteado en sartén con judías verdes (frescas o congeladas, cortadas en trozos cortos y escaldadas antes) y zanahoria en bastoncitos finos; salsa de zumo de naranja natural con una cucharadita de miel y un poco de maicena para espesar, sin soja. Sin acompañamiento de arroz.",
+        "busqueda_foto": "turkey stir fry green beans"
+      },
+      {
+        "id": "estrella-hojaldre-pollo-champinones-queso",
+        "titulo": "Estrella de hojaldre rellena de pollo",
+        "subtitulo": "Con champiñones, puerro y queso fundido",
+        "cocina": "Casera", "imagen": "generico",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 40, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 35, "hidratos": 35 },
+        "porque": "Un formato de fiesta que encanta a los niños, con el pollo y la verdura picaditos dentro.",
+        "truco": "Que él ayude a retorcer las puntas de la estrella y a pintarla con huevo: cada uno arranca su punta.",
+        "etiquetas": ["Pollo", "Horno", "Peques", "Navidad"],
+        "guia": "Dos láminas redondas de hojaldre; relleno de pechuga de pollo picada muy fina salteada con puerro y champiñones picados pequeños, con queso crema y mozzarella rallada. Se monta en un disco, se tapa con el otro, se corta en 16 tiras desde el centro dejando un círculo central, se retuercen de dos en dos formando la estrella y se pinta con huevo. Horno 200 °C arriba y abajo, 20-25 min. Acompañar con ensalada de lechuga y zanahoria rallada.",
+        "busqueda_foto": "puff pastry star"
+      },
+      {
+        "id": "guiso-alubias-blancas-setas-zanahoria",
+        "titulo": "Guiso suave de alubias blancas con setas",
+        "subtitulo": "Con zanahoria y calabaza",
+        "cocina": "Española", "imagen": "garbanzos",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 30, "hidratos": 30 },
+        "porque": "Suma legumbre a la semana con un plato de cuchara reconfortante para una noche fría.",
+        "truco": "Tritura un cucharón del guiso y mézclalo con su ración: la salsa queda más espesa y las setas pasan desapercibidas.",
+        "etiquetas": ["Legumbre", "Olla"],
+        "guia": "Alubias blancas cocidas de bote (2 botes, bien lavadas) guisadas en olla con sofrito de cebolla y ajo, zanahoria y calabaza en dados pequeños, champiñones o setas variadas picadas, pimentón dulce, laurel y caldo de verduras; 20 min a fuego suave. Sin chorizo ni picante.",
+        "busqueda_foto": "white bean stew mushrooms"
+      },
+      { "reutilizar": "rape-horno-verduritas-salsa-azafran", "porque": "Pescado de fiesta para Nochebuena, con salsa de azafrán aparte para el peque." }
+    ]
+  },
+  "finde": null
+}
