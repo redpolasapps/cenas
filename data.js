@@ -34,8 +34,8 @@ window.MENU_DATA = {
      "Olla",
      "Peques"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/5644942/pexels-photo-5644942.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "500 g de calabacín (2 unidades medianas)",
@@ -224,8 +224,8 @@ window.MENU_DATA = {
      "Sartén",
      "Healthy"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/34759946/pexels-photo-34759946.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "450 g de lomos de salmón sin piel ni espinas (3 piezas de 150 g)",
