@@ -1,0 +1,82 @@
+{
+  "fecha": "2026-12-25",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es Navidad y no hay cole, así que no sé qué ha comido al mediodía; después de la comida de fiesta conviene una cena ligera, con mucha verdura, algo de pescado, huevo o legumbre y poco hidrato.",
+    "explicacion": "Es Navidad y seguimos de vacaciones: de esta semana solo tengo el menú del lunes (pollo asado con patatas), así que no fuerzo las cuentas. Después de la comida de Navidad las cenas van ligeras: una crema de calabacín con quesito, un revuelto exprés de trigueros, salmón con puré de coliflor y unas hamburguesitas de merluza en air fryer para el peque, más una ensalada templada de garbanzos para sumar legumbre. Y si aún quedan ganas de fiesta, un solomillo relleno de ciruelas y manzana.",
+    "cenas": [
+      { "reutilizar": "crema-calabacin-quesito-tostas", "porque": "Cena suavísima y reconfortante tras la comida de Navidad, que el peque se toma sin rechistar." },
+      {
+        "id": "revuelto-esparragos-trigueros-jamon-rapido",
+        "titulo": "Revuelto exprés de trigueros y jamón",
+        "subtitulo": "Con tomate rallado y pan integral",
+        "cocina": "Española", "imagen": "tortilla",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true,
+        "tiempo": 12, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "Lista en 12 minutos para una noche de cansancio tras el día de fiesta: huevo y verdura, casi sin hidrato.",
+        "truco": "Córtale los trigueros en trocitos muy pequeños (solo las puntas tiernas) y deja que él eche el jamón picado por encima.",
+        "etiquetas": ["Huevo", "Sartén", "Súper rápida"],
+        "guia": "Un manojo de espárragos trigueros (solo la parte tierna) en trozos de 2 cm salteados 4-5 min en sartén con aceite de oliva; se añaden 5 huevos batidos con una pizca de sal y 50 g de jamón serrano o cocido en taquitos, cuajado suave y jugoso. Acompañar con tomate rallado y una rebanada de pan integral tostado. Como mucho 5 pasos.",
+        "busqueda_foto": "scrambled eggs asparagus"
+      },
+      {
+        "id": "salmon-plancha-pure-coliflor-judias",
+        "titulo": "Salmón a la plancha con puré de coliflor",
+        "subtitulo": "Con judías verdes salteadas",
+        "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Pescado azul con mucha verdura y un puré cremoso sin patata: ligero y saciante después de la comida de Navidad.",
+        "truco": "Desmenúzale el salmón sobre el puré de coliflor, que parece puré de patata, y sírvele las judías cortadas cortitas.",
+        "etiquetas": ["Pescado", "Sartén", "Healthy"],
+        "guia": "Lomos de salmón sin piel ni espinas (unos 450 g) a la plancha con un poco de aceite, 3-4 min por lado, con sal y limón. Puré de coliflor cocida 12 min, triturada con un chorrito de leche, una cucharada de aceite de oliva y un poco de queso rallado suave. Judías verdes (frescas o congeladas) cocidas y salteadas con ajo suave. Sin nata.",
+        "busqueda_foto": "salmon cauliflower puree"
+      },
+      {
+        "id": "hamburguesitas-merluza-zanahoria-airfryer",
+        "titulo": "Hamburguesitas de merluza y zanahoria",
+        "subtitulo": "En air fryer, con ensalada y mayonesa de yogur",
+        "cocina": "Casera", "imagen": "hamburguesa",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false,
+        "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 40, "hidratos": 25 },
+        "porque": "Pescado blanco en un formato que el peque acepta siempre, con la zanahoria escondida dentro.",
+        "truco": "Hazle las suyas tamaño moneda grande y que las moje en la salsa de yogur; la zanahoria rallada no se nota.",
+        "etiquetas": ["Pescado", "Air fryer", "Peques"],
+        "guia": "Merluza congelada en lomos sin piel ni espinas (400 g) descongelada y picada a cuchillo o con picadora, mezclada con 1 zanahoria rallada fina, 1 huevo, perejil, 3 cucharadas de pan rallado y una pizca de sal. Se forman hamburguesitas pequeñas, se pintan con un poco de aceite y van a la air fryer a 190 °C 10-12 min, dándoles la vuelta a mitad. Acompañar con lechuga y tomate en dados, y salsa de yogur con unas gotas de limón.",
+        "busqueda_foto": "fish patties salad"
+      },
+      {
+        "id": "ensalada-templada-garbanzos-pollo-pimiento",
+        "titulo": "Ensalada templada de garbanzos y pollo",
+        "subtitulo": "Con pimiento asado y espinacas",
+        "cocina": "Mediterránea", "imagen": "garbanzos",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
+        "porque": "Suma legumbre a una semana de vacaciones con un plato templado y ligero.",
+        "truco": "Sírvele los garbanzos, el pollo y el pimiento por montoncitos separados en su plato, para que elija el orden.",
+        "etiquetas": ["Legumbre", "Pollo", "Sartén"],
+        "guia": "Un bote de garbanzos cocidos (400 g, bien lavados) salteados en sartén con aceite y pimentón dulce; pechuga de pollo (300 g) en dados pequeños dorada en la misma sartén; se mezcla templado con pimiento rojo asado de bote en tiras, espinacas baby que se ablandan con el calor y un aliño de aceite de oliva, limón y una pizca de comino suave. Sin picante.",
+        "busqueda_foto": "chickpea chicken salad"
+      },
+      {
+        "id": "solomillo-cerdo-relleno-ciruelas-manzana",
+        "titulo": "Solomillo de cerdo relleno de ciruelas y manzana",
+        "subtitulo": "Con salsa de manzana y calabaza asada",
+        "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false,
+        "tiempo": 55, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 40, "hidratos": 20 },
+        "porque": "Un capricho de Navidad con sabores dulces y tradicionales, para quien aún tenga ganas de fiesta.",
+        "truco": "Sírvele medallones finos sin relleno o con la ciruela muy picada, y la salsa de manzana aparte para mojar.",
+        "etiquetas": ["Cerdo", "Horno", "Capricho", "Navidad"],
+        "guia": "Un solomillo de cerdo grande (unos 600 g) abierto en libro, relleno de ciruelas pasas sin hueso picadas y manzana en dados pequeños salteada, enrollado y atado con hilo de cocina. Se marca en sartén por todos lados y se hornea a 180 °C arriba y abajo 20-25 min sobre dados de calabaza y cebolla. Salsa: los jugos de la bandeja con zumo de manzana natural reducido (sin alcohol). Se sirve en medallones con la calabaza asada.",
+        "busqueda_foto": "stuffed pork tenderloin"
+      }
+    ]
+  },
+  "finde": null
+}
