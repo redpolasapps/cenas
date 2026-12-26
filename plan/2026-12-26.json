@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-26",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es Sant Esteve y no hay cole; si a mediodía han caído los canelones, conviene una cena ligera con pescado o carne blanca, mucha verdura y poco hidrato.",
+    "explicacion": "Es sábado de Sant Esteve, así que hoy no aplicamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (el calzone para el peque y la tatin de puerros de capricho) y cuatro nuevas pensando en compensar los canelones: bacalao a la llauna y pavo con escalivada para cenar ligero, unas quesadillas de pollo en air fryer que el niño se come seguro y un trinxat de col con huevo, muy de aquí y de temporada.",
+    "cenas": [
+      { "reutilizar": "calzone-york-mozzarella-espinacas", "porque": "Es la cena de sábado del plan del fin de semana y un formato que el peque acepta siempre." },
+      {
+        "id": "bacalao-llauna-suave-espinacas",
+        "titulo": "Bacalao a la llauna suave",
+        "subtitulo": "Con espinacas salteadas",
+        "cocina": "Española", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 45, "hidratos": 10 },
+        "porque": "Pescado blanco al horno con mucha verdura y casi sin hidrato, ideal después de los canelones de Sant Esteve.",
+        "truco": "Desmígale el bacalao en lascas sobre las espinacas y que él le eche unas gotas de limón.",
+        "etiquetas": ["Pescado", "Horno", "Healthy"],
+        "guia": "Lomos de bacalao desalado o fresco sin piel ni espinas (unos 500 g), enharinados muy ligeramente y marcados en sartén con aceite de oliva; se pasan a una bandeja de horno y se cubren con un sofrito suave de ajo laminado (sin dorar mucho), pimentón dulce (nada de picante), perejil y un chorrito de agua o caldo de pescado en lugar de vino; horno a 200 °C arriba y abajo 8-10 min. Acompañar con espinacas frescas salteadas con aceite y una pizca de sal.",
+        "busqueda_foto": "baked cod fillet spinach"
+      },
+      {
+        "id": "pavo-plancha-escalivada-suave",
+        "titulo": "Pavo a la plancha con escalivada",
+        "subtitulo": "Berenjena, pimiento y cebolla asados",
+        "cocina": "Mediterránea", "imagen": "pollo-horno",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 40, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Carne blanca y verdura asada de toda la vida, ligera y sin apenas hidrato para compensar la comida de fiesta.",
+        "truco": "Córtale el pavo en tiras finas y la escalivada en trocitos pequeños mezclada con un poco de aceite; que moje el pavo en el jugo.",
+        "etiquetas": ["Pavo", "Horno", "Plancha", "Healthy"],
+        "guia": "Escalivada: 1 berenjena, 2 pimientos rojos y 1 cebolla enteros, untados con aceite y asados en el horno a 200 °C arriba y abajo unos 35-40 min (se puede hacer mientras tanto lo demás); se pelan y se cortan en tiras, aliñadas con aceite de oliva y una pizca de sal (sin ajo crudo). Filetes de pechuga de pavo (450 g) a la plancha con un poco de aceite, 2-3 min por lado. Servir el pavo con la escalivada templada.",
+        "busqueda_foto": "grilled turkey roasted vegetables"
+      },
+      {
+        "id": "quesadillas-pollo-maiz-calabacin-airfryer",
+        "titulo": "Quesadillas de pollo, maíz y calabacín",
+        "subtitulo": "En air fryer, con guacamole suave",
+        "cocina": "Mexicana", "imagen": "quesadilla",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false,
+        "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 35, "hidratos": 30 },
+        "porque": "Un formato que gusta a todos los niños, con pollo y verdura dentro y sin freír.",
+        "truco": "Córtale la suya en triángulos pequeños como si fuera pizza y que él reparta el queso antes de cerrarlas.",
+        "etiquetas": ["Pollo", "Air fryer", "Peques"],
+        "guia": "Pechuga de pollo (300 g) en dados muy pequeños salteada con 1 calabacín rallado o en daditos y 1 lata pequeña de maíz dulce escurrido, con una pizca de sal y comino suave (nada de picante). Se reparte sobre 3 tortillas de trigo grandes con 120 g de queso rallado para fundir, se doblan por la mitad y van a la air fryer a 180 °C 6-7 min, dándoles la vuelta a mitad, de una en una o de dos en dos. Acompañar con un guacamole suave (aguacate, tomate en daditos, limón y sal, sin cebolla cruda ni picante).",
+        "busqueda_foto": "chicken quesadilla"
+      },
+      {
+        "id": "trinxat-col-patata-huevo",
+        "titulo": "Trinxat de col y patata con huevo",
+        "subtitulo": "Con taquitos de jamón",
+        "cocina": "Española", "imagen": "tortilla",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 25, "hidratos": 30 },
+        "porque": "Plato catalán de invierno con mucha verdura y huevo, sencillo y reconfortante para una noche de fiesta.",
+        "truco": "Hazle a él una tortita pequeña de trinxat y ponle el huevo encima como si fuera un sombrero.",
+        "etiquetas": ["Huevo", "Verdura", "Sartén", "Olla"],
+        "guia": "Media col de invierno (unos 500 g) en tiras y 2 patatas medianas en trozos, cocidas juntas en agua con sal unos 20 min y bien escurridas; se chafan con un tenedor. En una sartén con aceite de oliva se dora un ajo suave (se retira) y 50 g de jamón serrano en taquitos, se añade el chafado y se aplana como una tortita gruesa, dorándolo por los dos lados. Servir cada ración con un huevo a la plancha. Sin panceta ni tocino.",
+        "busqueda_foto": "cabbage potato cake egg"
+      },
+      { "reutilizar": "tatin-puerros-queso-cabra", "porque": "El capricho previsto para esta noche en el plan del fin de semana." }
+    ]
+  },
+  "finde": null
+}
