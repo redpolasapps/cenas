@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:09:17+01:00",
+ "actualizado": "2026-12-26T06:11:39+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -27734,6 +27734,454 @@
     {
      "fecha": "2026-12-25",
      "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bacalao-llauna-suave-espinacas",
+   "titulo": "Bacalao a la llauna suave",
+   "subtitulo": "Con espinacas salteadas",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 45,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco al horno con mucha verdura y casi sin hidrato, ideal después de los canelones de Sant Esteve.",
+   "truco": "Desmígale el bacalao en lascas sobre las espinacas y que él le eche unas gotas de limón.",
+   "etiquetas": [
+    "Pescado",
+    "Horno",
+    "Healthy"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de lomos de bacalao desalado sin espinas ni piel",
+    "2 cucharadas de harina de trigo",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "2 dientes de ajo",
+    "1 cucharadita de pimentón dulce",
+    "1 ramita de perejil fresco",
+    "50 ml de caldo de pescado o agua",
+    "300 g de espinacas frescas limpias",
+    "1 pizca de sal",
+    "1/2 limón"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que se vaya calentando. Pela los 2 dientes de ajo y córtalos en láminas finitas. Pica fino las hojas de la ramita de perejil.",
+     "usa": [
+      "2 dientes de ajo",
+      "1 ramita de perejil fresco"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Seca bien los lomos de bacalao con papel de cocina para quitar la humedad. Pásalos suavemente por un plato con las 2 cucharadas de harina y dales unos toques con los dedos para retirar todo el sobrante; solo debe quedar una capa casi invisible.",
+     "usa": [
+      "500 g de lomos de bacalao desalado sin espinas ni piel",
+      "2 cucharadas de harina de trigo"
+     ],
+     "consejo": "Enharinarlo muy poco evita que se pegue a la sartén y ayuda a que luego la salsa espese ligeramente."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio-fuerte con 2 cucharadas de aceite de oliva. Cuando esté caliente, pon los lomos de bacalao y márcalos 1 o 2 minutos por cada lado, solo para sellarlos (dorar ligeramente el exterior sin cocinarlos por dentro).",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "horno",
+     "texto": "Pasa los lomos dorados a una fuente o bandeja apta para horno, colocándolos con cuidado con la parte más bonita hacia arriba."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En la misma sartén a fuego suave, añade 1 cucharada de aceite y echa los ajos laminados. Deja que se cocinen muy despacio sin dorarse en exceso. Retira la sartén del fuego, añade la cucharadita de pimentón dulce, el perejil picado y los 50 ml de caldo o agua. Remueve rápido para que el pimentón no se queme.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 cucharadita de pimentón dulce",
+      "50 ml de caldo de pescado o agua"
+     ],
+     "fuego": "suave",
+     "min": 2,
+     "consejo": "Es fundamental apartar la sartén del fuego antes de poner el pimentón; si se quema, la salsa amarga."
+    },
+    {
+     "icono": "horno",
+     "texto": "Vierte este sofrito por encima de los lomos de bacalao y mete la bandeja en el horno a 200 °C arriba y abajo durante 8 a 10 minutos.",
+     "min": 10,
+     "consejo": "Sabrás que el bacalao está listo si al presionar suavemente con un tenedor las lascas de carne tienden a separarse con facilidad."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras el pescado está en el horno, pon otra sartén a fuego medio con 1 cucharada de aceite. Añade las espinacas frescas y 1 pizca de sal. Saltea removiendo continuamente durante 3 o 4 minutos hasta que se reduzcan y queden tiernas.",
+     "usa": [
+      "300 g de espinacas frescas limpias",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 4
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en los platos una cama de espinacas salteadas y coloca encima el lomo de bacalao con un poco de su salsita. Para el peque, desmiga su ración en lascas tiernas sobre las espinacas y deja que él mismo exprima unas gotitas de limón por encima.",
+     "usa": [
+      "1/2 limón"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-26",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pavo-plancha-escalivada-suave",
+   "titulo": "Pavo a la plancha con escalivada",
+   "subtitulo": "Berenjena, pimiento y cebolla asados",
+   "cocina": "Mediterránea",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 40,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Carne blanca y verdura asada de toda la vida, ligera y sin apenas hidrato para compensar la comida de fiesta.",
+   "truco": "Córtale el pavo en tiras finas y la escalivada en trocitos pequeños mezclada con un poco de aceite; que moje el pavo en el jugo.",
+   "etiquetas": [
+    "Pavo",
+    "Horno",
+    "Plancha",
+    "Healthy"
+   ],
+   "foto": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8Z3JpbGxlZCUyMHR1cmtleSUyMHJvYXN0ZWQlMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTgyNjE2NzF8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Mark DeYoung / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 berenjena mediana (unos 250 g)",
+    "2 pimientos rojos medianos (unos 400 g)",
+    "1 cebolla mediana (unos 150 g)",
+    "450 g de filetes de pechuga de pavo",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "1/2 cucharadita de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava bien la berenjena y los 2 pimientos rojos bajo el grifo. Pela la primera capa seca y exterior de la cebolla.",
+     "usa": [
+      "1 berenjena mediana (unos 250 g)",
+      "2 pimientos rojos medianos (unos 400 g)",
+      "1 cebolla mediana (unos 150 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Coloca las verduras enteras en una bandeja de horno y úntalas con 1 cucharada de aceite de oliva usando las manos para que queden bien cubiertas.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la bandeja al horno a 200 °C durante 35-40 minutos. A mitad de tiempo (a los 20 minutos), dales la vuelta con unas pinzas para que se asen de forma pareja.",
+     "min": 40,
+     "consejo": "Estarán listas cuando al pincharlas con la punta de un cuchillo notes que el interior está completamente blando y la piel arrugada."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Saca las verduras del horno y tápalas en la misma bandeja con un paño limpio o un trozo de papel de aluminio durante 10 minutos. El vapor atrapado hará que la piel se despegue sola.",
+     "min": 10
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cuando ya no quemen, retira la piel y las semillas a los pimientos, pela la berenjena y retira las capas exteriores duras de la cebolla. Corta toda la verdura en tiras largas y colócala en una fuente."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Aliña las tiras de verdura asada con 2 cucharadas de aceite de oliva virgen extra y una pizca de sal (aproximadamente la mitad de la sal). Mezcla suavemente con una cuchara.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1/4 cucharadita de sal"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén o plancha a fuego medio-fuerte con 1 cucharada de aceite. Coloca los filetes de pechuga de pavo con el resto de la sal y cocínalos durante 2 a 3 minutos por cada lado hasta que estén doraditos por fuera pero jugosos por dentro.",
+     "usa": [
+      "450 g de filetes de pechuga de pavo",
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/4 cucharadita de sal"
+     ],
+     "fuego": "medio",
+     "min": 6,
+     "consejo": "No los cocines de más para evitar que la pechuga de pavo quede seca."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte los filetes de pavo acompañados de la escalivada templada. Para el niño, corta su filete en tiritas muy finas y pica su parte de verdura en daditos pequeños con un poquito de aceite para que pueda mojar la carne en el jugo."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@tempestdesigner?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-26",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "quesadillas-pollo-maiz-calabacin-airfryer",
+   "titulo": "Quesadillas de pollo, maíz y calabacín",
+   "subtitulo": "En air fryer, con guacamole suave",
+   "cocina": "Mexicana",
+   "imagen": "quesadilla",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 35,
+    "proteina": 35,
+    "hidratos": 30
+   },
+   "porque": "Un formato que gusta a todos los niños, con pollo y verdura dentro y sin freír.",
+   "truco": "Córtale la suya en triángulos pequeños como si fuera pizza y que él reparta el queso antes de cerrarlas.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer",
+    "Peques"
+   ],
+   "foto": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHF1ZXNhZGlsbGF8ZW58MXwwfHx8MTc5ODI2MTY3MXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Lottie Griffiths / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "300 g de pechuga de pollo limpia y sin huesos",
+    "1 calabacín mediano (unos 200 g)",
+    "1 lata pequeña de maíz dulce (140 g escurrido)",
+    "3 tortillas de trigo grandes",
+    "120 g de queso rallado para fundir",
+    "1 aguacate maduro",
+    "1 tomate pequeño (unos 80 g)",
+    "1 cucharada de zumo de limón",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "1/4 cucharadita de comino molido",
+    "1/2 cucharadita de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Corta la pechuga de pollo en daditos muy pequeños (de menos de 1 cm). Lava el calabacín y rállalo con la parte gruesa de un rallador. Abre la lata de maíz dulce y escúrrele todo el líquido.",
+     "usa": [
+      "300 g de pechuga de pollo limpia y sin huesos",
+      "1 calabacín mediano (unos 200 g)",
+      "1 lata pequeña de maíz dulce (140 g escurrido)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Calienta una sartén a fuego medio con 1 cucharada de aceite de oliva. Añade el pollo en dados, el calabacín rallado, el maíz escurrido, el comino y una pizca de sal. Cocina removiendo durante 5 minutos hasta que el pollo no se vea crudo. Reserva en un plato.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1/4 cucharadita de comino molido",
+      "1/4 cucharadita de sal"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Para el guacamole suave: abre el aguacate, retira el hueso y aplasta la pulpa en un cuenco con un tenedor. Añade el tomate lavado y cortado en daditos muy pequeños, la cucharada de zumo de limón y una pizca de sal. Mezcla bien y reserva.",
+     "usa": [
+      "1 aguacate maduro",
+      "1 tomate pequeño (unos 80 g)",
+      "1 cucharada de zumo de limón",
+      "1/4 cucharadita de sal"
+     ]
+    },
+    {
+     "icono": "envolver",
+     "texto": "Extiende las tortillas de trigo sobre una tabla. Coloca el salteado de pollo templado en una sola mitad de cada tortilla y reparte el queso rallado por encima (el niño puede encargarse de poner el queso). Dobla la otra mitad sobre el relleno formando una media luna y pincela la superficie ligeramente con 1 cucharada de aceite.",
+     "usa": [
+      "3 tortillas de trigo grandes",
+      "120 g de queso rallado para fundir",
+      "1 cucharada de aceite de oliva virgen extra"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 180 °C durante 2 minutos vacía.",
+     "min": 2
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca las quesadillas en la cesta de la air fryer (de una en una o de dos en dos, sin montarlas una encima de otra para que circule el aire). Cocínalas a 180 °C durante 6-7 minutos en total, dándoles la vuelta con una espátula a la mitad del tiempo (a los 3-4 minutos) para que queden crujientes por los dos lados.",
+     "min": 7,
+     "consejo": "Si la tortilla tiende a levantarse al principio por el aire del ventilador, puedes sujetarla con un palillo de dientes sin punta durante los primeros 2 minutos."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Corta la quesadilla del niño en triángulos pequeños, como si fuesen porciones de pizza, para que le resulte muy fácil comerla con las manos. Sírvelas con el guacamole suave al lado para mojar."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@lottiegriffiths?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2026-12-26",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "trinxat-col-patata-huevo",
+   "titulo": "Trinxat de col y patata con huevo",
+   "subtitulo": "Con taquitos de jamón",
+   "cocina": "Española",
+   "imagen": "tortilla",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 25,
+    "hidratos": 30
+   },
+   "porque": "Plato catalán de invierno con mucha verdura y huevo, sencillo y reconfortante para una noche de fiesta.",
+   "truco": "Hazle a él una tortita pequeña de trinxat y ponle el huevo encima como si fuera un sombrero.",
+   "etiquetas": [
+    "Huevo",
+    "Verdura",
+    "Sartén",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de col de invierno",
+    "400 g de patatas (2 unidades medianas)",
+    "1,5 l de agua",
+    "1 cucharadita de sal",
+    "3 cucharadas de aceite de oliva",
+    "1 diente de ajo",
+    "50 g de taquitos de jamón serrano",
+    "3 huevos"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava la col bajo el grifo, retira las hojas exteriores si están dañadas y córtala en tiras finas. Pela las patatas y córtalas en trozos medianos de unos 3 cm.",
+     "usa": [
+      "500 g de col de invierno",
+      "400 g de patatas (2 unidades medianas)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon una olla grande al fuego con el agua y la sal. Cuando empiece a hervir a borbotones, añade las tiras de col y los trozos de patata para cocerlos juntos durante 20 minutos.",
+     "usa": [
+      "1,5 l de agua",
+      "1 cucharadita de sal",
+      "500 g de col de invierno",
+      "400 g de patatas (2 unidades medianas)"
+     ],
+     "fuego": "medio",
+     "min": 20,
+     "consejo": "Comprueba que las patatas están tiernas pinchándolas con un tenedor: debe entrar suavemente sin resistencia."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Vuelca toda la verdura en un escurridor grande en el fregadero para quitar todo el agua sobrante. Pásala a un bol grande y cháfala con un tenedor (aplastar con firmeza la verdura hasta deshacerla en una masa grumosa).",
+     "min": 3,
+     "consejo": "Escurre muy bien la verdura; si queda con demasiada agua, la tortita no se dorará correctamente."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon 2 cucharadas de aceite de oliva en una sartén antiadherente grande. Pela el diente de ajo, dóralo entero durante 2 minutos a fuego suave para aromatizar el aceite y luego retíralo de la sartén. En ese mismo aceite, añade los taquitos de jamón y dóralos 1 minuto.",
+     "usa": [
+      "2 cucharadas de aceite de oliva",
+      "1 diente de ajo",
+      "50 g de taquitos de jamón serrano"
+     ],
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Retiramos el ajo para que no quede demasiado fuerte de sabor para el niño."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade la verdura chafada a la sartén junto con el jamón. Con una espátula de cocina, aplana toda la mezcla dándole forma de tortita grande y gruesa. Deja que se cocine sin tocarla a fuego medio durante 5 minutos.",
+     "fuego": "medio",
+     "min": 5,
+     "consejo": "Verás que por los bordes empieza a coger un tono dorado y una textura crujiente."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Coloca un plato llano grande sobre la sartén y dale la vuelta a la tortita con cuidado. Vuelve a deslizarla en la sartén para dorar el otro lado durante 4 minutos más.",
+     "fuego": "medio",
+     "min": 4,
+     "consejo": "Haz el movimiento de dar la vuelta sobre la encimera por seguridad para evitar salpicaduras de aceite."
+    },
+    {
+     "icono": "sarten",
+     "texto": "En otra sartén pequeña con 1 cucharada de aceite de oliva, cocina los 3 huevos a la plancha a fuego medio durante 3 minutos hasta que la clara esté blanca y cuajada.",
+     "usa": [
+      "1 cucharada de aceite de oliva",
+      "3 huevos"
+     ],
+     "fuego": "medio",
+     "min": 3
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve las raciones para los adultos cortando trozos del trinxat con un huevo encima de cada uno. Para el niño de 4 años, sirve una tortita pequeña de trinxat y ponle su huevo encima como si fuera un sombrero divertido.",
+     "consejo": "Corta la parte del niño en trozos pequeños antes de servírselo y asegúrate de que no esté muy caliente."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-26",
+     "dia": "Sábado",
      "momento": "Cena"
     }
    ]
