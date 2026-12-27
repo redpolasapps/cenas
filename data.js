@@ -1,19 +1,19 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-26T06:11:39+01:00",
- "plan": "2026-12-26.json",
+ "actualizado": "2026-12-27T06:11:17+01:00",
+ "plan": "2026-12-27.json",
  "hoy": {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "cole": {},
-  "consejo": "Hoy es Sant Esteve y no hay cole; si a mediodía han caído los canelones, conviene una cena ligera con pescado o carne blanca, mucha verdura y poco hidrato.",
-  "explicacion": "Es sábado de Sant Esteve, así que hoy no aplicamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (el calzone para el peque y la tatin de puerros de capricho) y cuatro nuevas pensando en compensar los canelones: bacalao a la llauna y pavo con escalivada para cenar ligero, unas quesadillas de pollo en air fryer que el niño se come seguro y un trinxat de col con huevo, muy de aquí y de temporada.",
+  "consejo": "Hoy es domingo y no hay cole; si a mediodía ha habido carne (albóndigas, costillas o fricandó), conviene cenar pescado, legumbre o verdura, ligero y con poco hidrato.",
+  "explicacion": "Es domingo de vacaciones, así que hoy no contamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (la crema de tomate con sándwich de queso para el peque y el suflé de capricho) y cuatro nuevas para compensar la comida de domingo: merluza con samfaina y barquitas de berenjena con atún para cenar ligero con pescado, un empedrat templado de alubias muy de aquí y una crema de brócoli con quesito que el niño se toma sin protestar.",
   "cenas": [
    {
-    "id": "calzone-york-mozzarella-espinacas",
-    "titulo": "Calzone de york, mozzarella y espinacas",
-    "subtitulo": "Con salsa de tomate para mojar",
-    "cocina": "Italiana",
-    "imagen": "pizza",
+    "id": "crema-tomate-asado-sandwich-queso",
+    "titulo": "Crema de tomate con sándwich de queso",
+    "subtitulo": "El clásico americano para mojar",
+    "cocina": "Americana",
+    "imagen": "crema",
     "peques": true,
     "healthy": false,
     "gourmet": false,
@@ -23,102 +23,103 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 25,
-     "proteina": 30,
-     "hidratos": 45
+     "verdura": 45,
+     "proteina": 20,
+     "hidratos": 35
     },
-    "porque": "Es la cena de sábado del plan del fin de semana y un formato que el peque acepta siempre.",
-    "truco": "Hazle un mini calzone para él solo y que cierre los bordes apretando con un tenedor.",
+    "porque": "Es la cena de domingo del plan del fin de semana y un formato que al peque le encanta.",
+    "truco": "Corta el sándwich en tiras para que las moje en la crema como si fueran cucharas.",
     "etiquetas": [
-     "Pizza",
+     "Verdura",
      "Horno",
      "Peques"
     ],
-    "foto": "https://images.unsplash.com/photo-1753656681797-3234c89d6d4d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2Fsem9uZSUyMHBpenphfGVufDF8MHx8fDE3OTc4Mjk3ODR8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "bahareh moradian / Unsplash",
+    "foto": "https://images.pexels.com/photos/33706245/pexels-photo-33706245.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
-     "1 lámina de masa de pizza refrigerada (aprox. 260 g)",
-     "150 g de espinacas frescas",
-     "120 g de jamón cocido en tiras o dados finos",
-     "180 g de queso mozzarella rallado (bajo en humedad)",
-     "200 g de tomate triturado",
-     "1 huevo mediano",
+     "1 kg de tomates maduros (tipo pera o en rama)",
+     "1 cebolla mediana (150 g)",
+     "1 zanahoria mediana (100 g)",
      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "1 pizca de orégano seco",
-     "1 pizca suave de sal"
+     "250 ml de caldo de verduras caliente",
+     "1 pizca suave de sal",
+     "6 rebanadas de pan de molde integral",
+     "150 g de queso que funda bien (tipo gouda o havarti rallado)",
+     "1 cucharada de mantequilla o aceite (15 g, para dorar)"
     ],
     "pasos": [
      {
-      "icono": "olla",
-      "texto": "Precalienta el horno a 220 °C con calor arriba y abajo. En un cazo pequeño, calienta 1 cucharada de aceite de oliva a fuego medio, añade los 200 g de tomate triturado, una pizca de orégano y una pizca suave de sal, y deja cocinar a fuego suave durante 10 minutos hasta que espese; resérvalo templado para mojar después.",
-      "usa": [
-       "200 g de tomate triturado",
-       "1 cucharada de aceite de oliva virgen extra (15 ml)",
-       "1 pizca de orégano seco",
-       "1 pizca suave de sal"
-      ],
-      "fuego": "suave",
-      "min": 10
-     },
-     {
-      "icono": "sarten",
-      "texto": "Lava las espinacas frescas. En una sartén con 1 cucharada de aceite a fuego medio, saltea las espinacas durante 3 minutos removiendo hasta que encojan por completo. Pásalas a un colador y presiona con una cuchara para escurrir bien todo el líquido.",
-      "usa": [
-       "150 g de espinacas frescas",
-       "1 cucharada de aceite de oliva virgen extra (15 ml)"
-      ],
-      "fuego": "medio",
-      "min": 3,
-      "consejo": "Escurre muy bien las espinacas para que no humedezcan la masa y quede crujiente."
+      "icono": "horno",
+      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo."
      },
      {
       "icono": "cortar",
-      "texto": "Desenrolla la masa de pizza sobre una tabla limpia y divídela en 3 partes iguales cortándola con un cuchillo o cortapizzas, formando 3 círculos (puedes hacer uno un poquito más pequeño para el niño).",
+      "texto": "Lavar 1 kg de tomates y cortarlos por la mitad. Pelar 1 cebolla y 1 zanahoria y cortarlas en rodajas finas (de medio centímetro de grosor).",
       "usa": [
-       "1 lámina de masa de pizza refrigerada (aprox. 260 g)"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Reparte sobre una de las mitades de cada círculo las espinacas muy bien escurridas, los 120 g de jamón cocido y los 180 g de mozzarella rallada, dejando un borde libre de 1 centímetro en todo el contorno.",
-      "usa": [
-       "120 g de jamón cocido en tiras o dados finos",
-       "180 g de queso mozzarella rallado (bajo en humedad)",
-       "espinacas cocinadas y escurridas"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Dobla la otra mitad de la masa por encima del relleno formando una media luna. Presiona bien los bordes con los dedos y luego séllalos marcando con las puntas de un tenedor para que el queso no se escape al derretirse (el niño de 4 años puede ayudarte apretando el tenedor en su calzone).",
-      "consejo": "Asegúrate de que los bordes quedan bien pegados para que no se salga el queso derretido en el horno."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Bate el huevo en un bol pequeño y pinta la superficie de los calzones con una brocha de cocina. Con la punta de un cuchillo, haz un corte pequeño de medio centímetro en la parte superior de cada calzone para que salga el vapor mientras se hornea.",
-      "usa": [
-       "1 huevo mediano"
+       "1 kg de tomates maduros (tipo pera o en rama)",
+       "1 cebolla mediana (150 g)",
+       "1 zanahoria mediana (100 g)"
       ]
      },
      {
       "icono": "horno",
-      "texto": "Coloca los 3 calzones sobre una bandeja de horno forrada con papel vegetal a media altura. Hornea a 220 °C con calor arriba y abajo durante 14 a 16 minutos, hasta que la masa esté dorada y crujiente.",
-      "min": 15,
-      "consejo": "Sabrás que están listos cuando adquieran un color dorado brillante y uniforme."
+      "texto": "Poner los tomates boca arriba, la cebolla y la zanahoria en una bandeja de horno. Regar con 2 cucharadas de aceite de oliva virgen extra y una pizca suave de sal, y hornear a 200 °C arriba y abajo durante 25 minutos.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+       "1 pizca suave de sal"
+      ],
+      "min": 25,
+      "consejo": "Estarán listos cuando la piel de los tomates esté arrugada y las rodajas de zanahoria blanditas al pincharlas."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pasar las verduras asadas con todo el jugo que hayan soltado al vaso de la batidora, añadir 250 ml de caldo de verduras caliente y triturar a potencia alta durante 2 minutos hasta que quede una crema homogénea.",
+      "usa": [
+       "250 ml de caldo de verduras caliente"
+      ],
+      "min": 2
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pasar la crema triturada por un colador metálico apretando con un cucharón para retirar las pieles y pepitas que hayan quedado, dejando una textura muy fina y suave para el niño."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Montar 3 sándwiches repartiendo 150 g de queso rallado entre las 6 rebanadas de pan de molde integral (50 g de queso por sándwich).",
+      "usa": [
+       "6 rebanadas de pan de molde integral",
+       "150 g de queso que funda bien (tipo gouda o havarti rallado)"
+      ]
+     },
+     {
+      "icono": "sarten",
+      "texto": "Poner media cucharada de mantequilla en una sartén grande a fuego medio-suave. Colocar los sándwiches y dorar durante 3 minutos, presionando con suavidad con una espátula para ayudar a que el queso se funda.",
+      "usa": [
+       "media cucharada de mantequilla o aceite (7 g, para dorar)"
+      ],
+      "fuego": "suave",
+      "min": 3
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añadir la otra media cucharada de mantequilla a la sartén, dar la vuelta a los sándwiches y dorar el otro lado durante 3 minutos más a fuego suave hasta que el pan quede crujiente y el queso completamente derretido.",
+      "usa": [
+       "media cucharada de mantequilla o aceite (8 g, para dorar)"
+      ],
+      "fuego": "suave",
+      "min": 3
      },
      {
       "icono": "emplatar",
-      "texto": "Saca la bandeja del horno y deja templar los calzones durante al menos 6 o 7 minutos, ya que el queso y las espinacas del interior guardan mucho vapor y queman. Corta el mini calzone del niño por la mitad para comprobar que esté tibio y sírvelo con cuenquitos individuales de la salsa de tomate casera para mojar.",
-      "consejo": "Comprueba siempre la temperatura del relleno antes de dejar que el niño lo muerda."
+      "texto": "Servir la crema de tomate caliente en platos hondos o tazas. Para el niño de 4 años, corta su sándwich en bastones alargados de 2 cm de ancho para que los use para mojar en la crema y comprueba antes que no queme."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@bahar_mr?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "bacalao-llauna-suave-espinacas",
-    "titulo": "Bacalao a la llauna suave",
-    "subtitulo": "Con espinacas salteadas",
+    "id": "merluza-samfaina-suave-horno",
+    "titulo": "Merluza con samfaina suave",
+    "subtitulo": "Pisto catalán de berenjena, calabacín y pimiento",
     "cocina": "Española",
     "imagen": "pescado",
     "peques": false,
@@ -126,18 +127,19 @@ window.MENU_DATA = {
     "gourmet": false,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 25,
+    "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 45,
-     "hidratos": 10
+     "verdura": 55,
+     "proteina": 40,
+     "hidratos": 5
     },
-    "porque": "Pescado blanco al horno con mucha verdura y casi sin hidrato, ideal después de los canelones de Sant Esteve.",
-    "truco": "Desmígale el bacalao en lascas sobre las espinacas y que él le eche unas gotas de limón.",
+    "porque": "Pescado blanco con mucha verdura y casi sin hidrato, justo lo que pide una cena después de la comida de domingo.",
+    "truco": "Tritúrale un par de cucharadas de samfaina como salsa y pon encima la merluza en lascas.",
     "etiquetas": [
      "Pescado",
+     "Sartén",
      "Horno",
      "Healthy"
     ],
@@ -145,400 +147,377 @@ window.MENU_DATA = {
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "500 g de lomos de bacalao desalado sin espinas ni piel",
-     "2 cucharadas de harina de trigo",
-     "4 cucharadas de aceite de oliva virgen extra",
-     "2 dientes de ajo",
-     "1 cucharadita de pimentón dulce",
-     "1 ramita de perejil fresco",
-     "50 ml de caldo de pescado o agua",
-     "300 g de espinacas frescas limpias",
-     "1 pizca de sal",
-     "1/2 limón"
+     "500 g de lomos de merluza sin piel ni espinas",
+     "1 cebolla mediana (150 g)",
+     "1 pimiento rojo pequeño (100 g)",
+     "1 berenjena pequeña (150 g)",
+     "1 calabacín pequeño (150 g)",
+     "200 g de tomate triturado",
+     "3 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
+      "icono": "horno",
+      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que esté caliente cuando toque hornear el pescado."
+     },
+     {
       "icono": "cortar",
-      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que se vaya calentando. Pela los 2 dientes de ajo y córtalos en láminas finitas. Pica fino las hojas de la ramita de perejil.",
+      "texto": "Pela la cebolla. Lava el pimiento, la berenjena y el calabacín (no hace falta pelarlo). Corta todas las verduras en daditos muy pequeños, de medio centímetro.",
       "usa": [
-       "2 dientes de ajo",
-       "1 ramita de perejil fresco"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Seca bien los lomos de bacalao con papel de cocina para quitar la humedad. Pásalos suavemente por un plato con las 2 cucharadas de harina y dales unos toques con los dedos para retirar todo el sobrante; solo debe quedar una capa casi invisible.",
-      "usa": [
-       "500 g de lomos de bacalao desalado sin espinas ni piel",
-       "2 cucharadas de harina de trigo"
+       "1 cebolla mediana (150 g)",
+       "1 pimiento rojo pequeño (100 g)",
+       "1 berenjena pequeña (150 g)",
+       "1 calabacín pequeño (150 g)"
       ],
-      "consejo": "Enharinarlo muy poco evita que se pegue a la sartén y ayuda a que luego la salsa espese ligeramente."
+      "consejo": "Cortarlas pequeñas ayuda a que se cocinen antes y queden muy suaves para el niño."
      },
      {
       "icono": "sarten",
-      "texto": "Pon una sartén amplia a fuego medio-fuerte con 2 cucharadas de aceite de oliva. Cuando esté caliente, pon los lomos de bacalao y márcalos 1 o 2 minutos por cada lado, solo para sellarlos (dorar ligeramente el exterior sin cocinarlos por dentro).",
+      "texto": "Pon una sartén amplia a fuego medio-suave con el aceite de oliva. Añade la cebolla, el pimiento, la berenjena, el calabacín y una pizca suave de sal. Cocina removiendo de vez en cuando durante unos 15 o 18 minutos hasta que todo esté muy tierno y blandito (pochar).",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra"
-      ],
-      "fuego": "medio",
-      "min": 4
-     },
-     {
-      "icono": "horno",
-      "texto": "Pasa los lomos dorados a una fuente o bandeja apta para horno, colocándolos con cuidado con la parte más bonita hacia arriba."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén a fuego suave, añade 1 cucharada de aceite y echa los ajos laminados. Deja que se cocinen muy despacio sin dorarse en exceso. Retira la sartén del fuego, añade la cucharadita de pimentón dulce, el perejil picado y los 50 ml de caldo o agua. Remueve rápido para que el pimentón no se queme.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra",
-       "1 cucharadita de pimentón dulce",
-       "50 ml de caldo de pescado o agua"
-      ],
-      "fuego": "suave",
-      "min": 2,
-      "consejo": "Es fundamental apartar la sartén del fuego antes de poner el pimentón; si se quema, la salsa amarga."
-     },
-     {
-      "icono": "horno",
-      "texto": "Vierte este sofrito por encima de los lomos de bacalao y mete la bandeja en el horno a 200 °C arriba y abajo durante 8 a 10 minutos.",
-      "min": 10,
-      "consejo": "Sabrás que el bacalao está listo si al presionar suavemente con un tenedor las lascas de carne tienden a separarse con facilidad."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Mientras el pescado está en el horno, pon otra sartén a fuego medio con 1 cucharada de aceite. Añade las espinacas frescas y 1 pizca de sal. Saltea removiendo continuamente durante 3 o 4 minutos hasta que se reduzcan y queden tiernas.",
-      "usa": [
-       "300 g de espinacas frescas limpias",
-       "1 cucharada de aceite de oliva virgen extra",
+       "3 cucharadas de aceite de oliva virgen extra",
        "1 pizca de sal"
       ],
-      "fuego": "medio",
-      "min": 4
+      "fuego": "suave",
+      "min": 16,
+      "consejo": "Si notas que se doran demasiado rápido o se pegan, baja el fuego un punto y tapa la sartén."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añade el tomate triturado a la sartén, mezcla bien con las verduras y deja cocinar todo junto a fuego medio-suave durante 5 minutos para que espese.",
+      "usa": [
+       "200 g de tomate triturado"
+      ],
+      "fuego": "suave",
+      "min": 5
+     },
+     {
+      "icono": "horno",
+      "texto": "Pasa la samfaina al fondo de una fuente apta para horno. Coloca encima los lomos de merluza limpios, asegurándote de que no tengan ninguna espina.",
+      "usa": [
+       "500 g de lomos de merluza sin piel ni espinas"
+      ],
+      "consejo": "Pasa los dedos por la merluza para comprobar al tacto que no queda ninguna espina oculta."
+     },
+     {
+      "icono": "horno",
+      "texto": "Mete la fuente en el horno precalentado a 200 °C con calor arriba y abajo durante 8 a 10 minutos.",
+      "min": 9,
+      "consejo": "Sabrás que el pescado está listo si al pinchar con un tenedor la carne se separa sola en lascas blancas y jugosas."
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve en los platos una cama de espinacas salteadas y coloca encima el lomo de bacalao con un poco de su salsita. Para el peque, desmiga su ración en lascas tiernas sobre las espinacas y deja que él mismo exprima unas gotitas de limón por encima.",
-      "usa": [
-       "1/2 limón"
-      ]
+      "texto": "Para los mayores, sirve la samfaina con un lomo de merluza encima. Para el niño de 4 años, tritura con la batidora 2 o 3 cucharadas de samfaina hasta formar una salsa suave, y desmenuza su ración de merluza en lasquitas sin espinas sobre la salsa."
      }
     ]
    },
    {
-    "id": "pavo-plancha-escalivada-suave",
-    "titulo": "Pavo a la plancha con escalivada",
-    "subtitulo": "Berenjena, pimiento y cebolla asados",
+    "id": "barquitas-berenjena-atun-tomate-airfryer",
+    "titulo": "Barquitas de berenjena con atún",
+    "subtitulo": "Gratinadas en air fryer con tomate y mozzarella",
     "cocina": "Mediterránea",
-    "imagen": "pollo-horno",
-    "peques": false,
+    "imagen": "generico",
+    "peques": true,
     "healthy": true,
     "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 40,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 55,
-     "proteina": 35,
-     "hidratos": 10
-    },
-    "porque": "Carne blanca y verdura asada de toda la vida, ligera y sin apenas hidrato para compensar la comida de fiesta.",
-    "truco": "Córtale el pavo en tiras finas y la escalivada en trocitos pequeños mezclada con un poco de aceite; que moje el pavo en el jugo.",
-    "etiquetas": [
-     "Pavo",
-     "Horno",
-     "Plancha",
-     "Healthy"
-    ],
-    "foto": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8Z3JpbGxlZCUyMHR1cmtleSUyMHJvYXN0ZWQlMjB2ZWdldGFibGVzfGVufDF8MHx8fDE3OTgyNjE2NzF8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Mark DeYoung / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "1 berenjena mediana (unos 250 g)",
-     "2 pimientos rojos medianos (unos 400 g)",
-     "1 cebolla mediana (unos 150 g)",
-     "450 g de filetes de pechuga de pavo",
-     "4 cucharadas de aceite de oliva virgen extra",
-     "1/2 cucharadita de sal"
-    ],
-    "pasos": [
-     {
-      "icono": "lavar",
-      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava bien la berenjena y los 2 pimientos rojos bajo el grifo. Pela la primera capa seca y exterior de la cebolla.",
-      "usa": [
-       "1 berenjena mediana (unos 250 g)",
-       "2 pimientos rojos medianos (unos 400 g)",
-       "1 cebolla mediana (unos 150 g)"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Coloca las verduras enteras en una bandeja de horno y úntalas con 1 cucharada de aceite de oliva usando las manos para que queden bien cubiertas.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Mete la bandeja al horno a 200 °C durante 35-40 minutos. A mitad de tiempo (a los 20 minutos), dales la vuelta con unas pinzas para que se asen de forma pareja.",
-      "min": 40,
-      "consejo": "Estarán listas cuando al pincharlas con la punta de un cuchillo notes que el interior está completamente blando y la piel arrugada."
-     },
-     {
-      "icono": "envolver",
-      "texto": "Saca las verduras del horno y tápalas en la misma bandeja con un paño limpio o un trozo de papel de aluminio durante 10 minutos. El vapor atrapado hará que la piel se despegue sola.",
-      "min": 10
-     },
-     {
-      "icono": "cortar",
-      "texto": "Cuando ya no quemen, retira la piel y las semillas a los pimientos, pela la berenjena y retira las capas exteriores duras de la cebolla. Corta toda la verdura en tiras largas y colócala en una fuente."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Aliña las tiras de verdura asada con 2 cucharadas de aceite de oliva virgen extra y una pizca de sal (aproximadamente la mitad de la sal). Mezcla suavemente con una cuchara.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra",
-       "1/4 cucharadita de sal"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "Pon una sartén o plancha a fuego medio-fuerte con 1 cucharada de aceite. Coloca los filetes de pechuga de pavo con el resto de la sal y cocínalos durante 2 a 3 minutos por cada lado hasta que estén doraditos por fuera pero jugosos por dentro.",
-      "usa": [
-       "450 g de filetes de pechuga de pavo",
-       "1 cucharada de aceite de oliva virgen extra",
-       "1/4 cucharadita de sal"
-      ],
-      "fuego": "medio",
-      "min": 6,
-      "consejo": "No los cocines de más para evitar que la pechuga de pavo quede seca."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Reparte los filetes de pavo acompañados de la escalivada templada. Para el niño, corta su filete en tiritas muy finas y pica su parte de verdura en daditos pequeños con un poquito de aceite para que pueda mojar la carne en el jugo."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@tempestdesigner?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "quesadillas-pollo-maiz-calabacin-airfryer",
-    "titulo": "Quesadillas de pollo, maíz y calabacín",
-    "subtitulo": "En air fryer, con guacamole suave",
-    "cocina": "Mexicana",
-    "imagen": "quesadilla",
-    "peques": true,
-    "healthy": false,
-    "gourmet": false,
     "airfryer": true,
-    "rapida": false,
-    "tiempo": 25,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 35,
-     "proteina": 35,
-     "hidratos": 30
-    },
-    "porque": "Un formato que gusta a todos los niños, con pollo y verdura dentro y sin freír.",
-    "truco": "Córtale la suya en triángulos pequeños como si fuera pizza y que él reparta el queso antes de cerrarlas.",
-    "etiquetas": [
-     "Pollo",
-     "Air fryer",
-     "Peques"
-    ],
-    "foto": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2hpY2tlbiUyMHF1ZXNhZGlsbGF8ZW58MXwwfHx8MTc5ODI2MTY3MXww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Lottie Griffiths / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "300 g de pechuga de pollo limpia y sin huesos",
-     "1 calabacín mediano (unos 200 g)",
-     "1 lata pequeña de maíz dulce (140 g escurrido)",
-     "3 tortillas de trigo grandes",
-     "120 g de queso rallado para fundir",
-     "1 aguacate maduro",
-     "1 tomate pequeño (unos 80 g)",
-     "1 cucharada de zumo de limón",
-     "2 cucharadas de aceite de oliva virgen extra",
-     "1/4 cucharadita de comino molido",
-     "1/2 cucharadita de sal"
-    ],
-    "pasos": [
-     {
-      "icono": "cortar",
-      "texto": "Corta la pechuga de pollo en daditos muy pequeños (de menos de 1 cm). Lava el calabacín y rállalo con la parte gruesa de un rallador. Abre la lata de maíz dulce y escúrrele todo el líquido.",
-      "usa": [
-       "300 g de pechuga de pollo limpia y sin huesos",
-       "1 calabacín mediano (unos 200 g)",
-       "1 lata pequeña de maíz dulce (140 g escurrido)"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "Calienta una sartén a fuego medio con 1 cucharada de aceite de oliva. Añade el pollo en dados, el calabacín rallado, el maíz escurrido, el comino y una pizca de sal. Cocina removiendo durante 5 minutos hasta que el pollo no se vea crudo. Reserva en un plato.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra",
-       "1/4 cucharadita de comino molido",
-       "1/4 cucharadita de sal"
-      ],
-      "fuego": "medio",
-      "min": 5
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Para el guacamole suave: abre el aguacate, retira el hueso y aplasta la pulpa en un cuenco con un tenedor. Añade el tomate lavado y cortado en daditos muy pequeños, la cucharada de zumo de limón y una pizca de sal. Mezcla bien y reserva.",
-      "usa": [
-       "1 aguacate maduro",
-       "1 tomate pequeño (unos 80 g)",
-       "1 cucharada de zumo de limón",
-       "1/4 cucharadita de sal"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Extiende las tortillas de trigo sobre una tabla. Coloca el salteado de pollo templado en una sola mitad de cada tortilla y reparte el queso rallado por encima (el niño puede encargarse de poner el queso). Dobla la otra mitad sobre el relleno formando una media luna y pincela la superficie ligeramente con 1 cucharada de aceite.",
-      "usa": [
-       "3 tortillas de trigo grandes",
-       "120 g de queso rallado para fundir",
-       "1 cucharada de aceite de oliva virgen extra"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Precalienta la freidora de aire a 180 °C durante 2 minutos vacía.",
-      "min": 2
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Coloca las quesadillas en la cesta de la air fryer (de una en una o de dos en dos, sin montarlas una encima de otra para que circule el aire). Cocínalas a 180 °C durante 6-7 minutos en total, dándoles la vuelta con una espátula a la mitad del tiempo (a los 3-4 minutos) para que queden crujientes por los dos lados.",
-      "min": 7,
-      "consejo": "Si la tortilla tiende a levantarse al principio por el aire del ventilador, puedes sujetarla con un palillo de dientes sin punta durante los primeros 2 minutos."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Corta la quesadilla del niño en triángulos pequeños, como si fuesen porciones de pizza, para que le resulte muy fácil comerla con las manos. Sírvelas con el guacamole suave al lado para mojar."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@lottiegriffiths?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "trinxat-col-patata-huevo",
-    "titulo": "Trinxat de col y patata con huevo",
-    "subtitulo": "Con taquitos de jamón",
-    "cocina": "Española",
-    "imagen": "tortilla",
-    "peques": false,
-    "healthy": false,
-    "gourmet": false,
-    "airfryer": false,
     "rapida": false,
     "tiempo": 30,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 25,
-     "hidratos": 30
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
     },
-    "porque": "Plato catalán de invierno con mucha verdura y huevo, sencillo y reconfortante para una noche de fiesta.",
-    "truco": "Hazle a él una tortita pequeña de trinxat y ponle el huevo encima como si fuera un sombrero.",
+    "porque": "Verdura y pescado en un formato divertido, sin apenas hidrato.",
+    "truco": "Que él rellene las barquitas con la cuchara y ponga la mozzarella por encima.",
     "etiquetas": [
-     "Huevo",
+     "Pescado",
+     "Air fryer",
      "Verdura",
-     "Sartén",
-     "Olla"
+     "Healthy"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "500 g de col de invierno",
-     "400 g de patatas (2 unidades medianas)",
-     "1,5 l de agua",
-     "1 cucharadita de sal",
-     "3 cucharadas de aceite de oliva",
-     "1 diente de ajo",
-     "50 g de taquitos de jamón serrano",
-     "3 huevos"
+     "2 berenjenas medianas (unos 500 g en total)",
+     "2 cucharaditas de aceite de oliva virgen extra",
+     "1 cebolla pequeña (80 g)",
+     "2 latas de atún en aceite de oliva o al natural (120 g escurridas)",
+     "4 cucharadas de tomate frito suave (60 g)",
+     "60 g de queso mozzarella rallado"
     ],
     "pasos": [
      {
       "icono": "cortar",
-      "texto": "Lava la col bajo el grifo, retira las hojas exteriores si están dañadas y córtala en tiras finas. Pela las patatas y córtalas en trozos medianos de unos 3 cm.",
+      "texto": "Lava las berenjenas, sécalas y córtalas por la mitad a lo largo. Haz cortes en la pulpa en forma de cuadrícula con la punta del cuchillo, con cuidado de no romper la piel exterior.",
       "usa": [
-       "500 g de col de invierno",
-       "400 g de patatas (2 unidades medianas)"
+       "2 berenjenas medianas (unos 500 g en total)"
       ]
      },
      {
-      "icono": "olla",
-      "texto": "Pon una olla grande al fuego con el agua y la sal. Cuando empiece a hervir a borbotones, añade las tiras de col y los trozos de patata para cocerlos juntos durante 20 minutos.",
+      "icono": "airfryer",
+      "texto": "Pinta la carne de las berenjenas con una cucharadita de aceite de oliva. Colócalas en la cesta de la freidora de aire con la pulpa hacia arriba y cocínalas a 180 °C durante 13 minutos.",
       "usa": [
-       "1,5 l de agua",
-       "1 cucharadita de sal",
-       "500 g de col de invierno",
-       "400 g de patatas (2 unidades medianas)"
+       "1 cucharadita de aceite de oliva virgen extra"
+      ],
+      "min": 13,
+      "consejo": "Estarán listas cuando pinches el centro con un tenedor y la carne se sienta completamente blanda."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Mientras tanto, pica la cebolla muy finita. Pon una sartén a fuego medio con la otra cucharadita de aceite y pocha la cebolla (cocínala despacio hasta que quede transparente y blanda) durante unos 5 minutos.",
+      "usa": [
+       "1 cebolla pequeña (80 g)",
+       "1 cucharadita de aceite de oliva virgen extra"
       ],
       "fuego": "medio",
-      "min": 20,
-      "consejo": "Comprueba que las patatas están tiernas pinchándolas con un tenedor: debe entrar suavemente sin resistencia."
+      "min": 5
+     },
+     {
+      "icono": "cortar",
+      "texto": "Saca las berenjenas de la air fryer con cuidado de no quemarte. Con una cuchara sopera, retira la pulpa dejando un borde fino para que las pieles mantengan su forma de 'barquita'.",
+      "consejo": "Deja enfriar 2 minutos antes de manipularlas para no quemarte los dedos."
      },
      {
       "icono": "mezclar",
-      "texto": "Vuelca toda la verdura en un escurridor grande en el fregadero para quitar todo el agua sobrante. Pásala a un bol grande y cháfala con un tenedor (aplastar con firmeza la verdura hasta deshacerla en una masa grumosa).",
-      "min": 3,
-      "consejo": "Escurre muy bien la verdura; si queda con demasiada agua, la tortita no se dorará correctamente."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Pon 2 cucharadas de aceite de oliva en una sartén antiadherente grande. Pela el diente de ajo, dóralo entero durante 2 minutos a fuego suave para aromatizar el aceite y luego retíralo de la sartén. En ese mismo aceite, añade los taquitos de jamón y dóralos 1 minuto.",
+      "texto": "Pica la pulpa que has sacado sobre una tabla. En un bol, mézclala con la cebolla pochada, las dos latas de atún bien escurridas y las 4 cucharadas de tomate frito suave.",
       "usa": [
-       "2 cucharadas de aceite de oliva",
-       "1 diente de ajo",
-       "50 g de taquitos de jamón serrano"
-      ],
-      "fuego": "suave",
-      "min": 3,
-      "consejo": "Retiramos el ajo para que no quede demasiado fuerte de sabor para el niño."
+       "2 latas de atún en aceite de oliva o al natural (120 g escurridas)",
+       "4 cucharadas de tomate frito suave (60 g)"
+      ]
      },
      {
-      "icono": "sarten",
-      "texto": "Añade la verdura chafada a la sartén junto con el jamón. Con una espátula de cocina, aplana toda la mezcla dándole forma de tortita grande y gruesa. Deja que se cocine sin tocarla a fuego medio durante 5 minutos.",
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Verás que por los bordes empieza a coger un tono dorado y una textura crujiente."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Coloca un plato llano grande sobre la sartén y dale la vuelta a la tortita con cuidado. Vuelve a deslizarla en la sartén para dorar el otro lado durante 4 minutos más.",
-      "fuego": "medio",
-      "min": 4,
-      "consejo": "Haz el movimiento de dar la vuelta sobre la encimera por seguridad para evitar salpicaduras de aceite."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En otra sartén pequeña con 1 cucharada de aceite de oliva, cocina los 3 huevos a la plancha a fuego medio durante 3 minutos hasta que la clara esté blanca y cuajada.",
+      "icono": "mezclar",
+      "texto": "Rellena los huecos de las barquitas con la mezcla de atún y verdura usando una cuchara. Cubre cada barquita con la mozzarella rallada.",
       "usa": [
-       "1 cucharada de aceite de oliva",
-       "3 huevos"
+       "60 g de queso mozzarella rallado"
       ],
-      "fuego": "medio",
-      "min": 3
+      "consejo": "¡Aquí puede ayudarte el peque! Le encantará rellenar los barquitos y espolvorear el queso por encima."
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Coloca las barquitas rellenas en la cesta de la air fryer sin amontonarlas y cocínalas a 180 °C durante 5 o 6 minutos.",
+      "min": 6,
+      "consejo": "Estarán listas cuando el queso esté completamente fundido y con un bonito tono dorado."
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve las raciones para los adultos cortando trozos del trinxat con un huevo encima de cada uno. Para el niño de 4 años, sirve una tortita pequeña de trinxat y ponle su huevo encima como si fuera un sombrero divertido.",
-      "consejo": "Corta la parte del niño en trozos pequeños antes de servírselo y asegúrate de que no esté muy caliente."
+      "texto": "Saca las barquitas de la freidora con ayuda de una espátula. Para el niño, puedes cortarle su barquita en bocaditos templados y fáciles de pinchar con el tenedor."
      }
     ]
    },
    {
-    "id": "tatin-puerros-queso-cabra",
-    "titulo": "Tatin de puerros y queso de cabra",
-    "subtitulo": "Con ensalada verde y manzana",
+    "id": "empedrat-templado-alubias-huevo-pimiento",
+    "titulo": "Empedrat templado de alubias",
+    "subtitulo": "Con huevo duro, pimiento asado y tomate",
+    "cocina": "Española",
+    "imagen": "garbanzos",
+    "peques": false,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 45,
+     "proteina": 35,
+     "hidratos": 20
+    },
+    "porque": "Legumbre ligera, sin carne, para equilibrar el domingo con algo muy de aquí.",
+    "truco": "Sírvele las alubias, el huevo y el pimiento en montoncitos separados en el plato para que elija.",
+    "etiquetas": [
+     "Legumbre",
+     "Huevo",
+     "Verdura"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "2 botes de alubias blancas cocidas (800 g peso escurrido)",
+     "3 huevos medianos",
+     "150 g de pimiento rojo asado en tiras (de bote o conserva)",
+     "1 tomate maduro mediano (120 g)",
+     "1/2 cebolleta pequeña (40 g)",
+     "40 g de aceitunas negras sin hueso",
+     "3 cucharadas de aceite de oliva virgen extra",
+     "1 cucharadita de vinagre suave de manzana",
+     "1 pizca de sal"
+    ],
+    "pasos": [
+     {
+      "icono": "olla",
+      "texto": "Pon un cazo con agua a calentar a fuego fuerte. Cuando rompa a hervir, introduce los 3 huevos con cuidado y cuécelos durante 10 minutos a fuego medio. Al terminar, refréscalos bajo el grifo con agua fría y pélalos.",
+      "usa": [
+       "3 huevos medianos"
+      ],
+      "fuego": "medio",
+      "min": 10,
+      "consejo": "Ponerlos bajo agua fría corta la cocción enseguida y hace que la cáscara salga con mucha facilidad."
+     },
+     {
+      "icono": "lavar",
+      "texto": "Vuelca los botes de alubias en un escurridor y lávalas bajo el grifo con agua fría para quitarles el líquido de conserva. Deja que escurran bien el agua.",
+      "usa": [
+       "2 botes de alubias blancas cocidas (800 g peso escurrido)"
+      ]
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pela el tomate maduro y córtalo en daditos pequeños. Pica la cebolleta muy fina. Corta las aceitunas negras sin hueso en rodajitas o trozos pequeños, asegurándote de que no quede ningún fragmento duro.",
+      "usa": [
+       "1 tomate maduro mediano (120 g)",
+       "1/2 cebolleta pequeña (40 g)",
+       "40 g de aceitunas negras sin hueso"
+      ],
+      "consejo": "Para los niños de 4 años es esencial trocear bien las aceitunas para evitar cualquier atragantamiento."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Pon una sartén grande a fuego suave con 1 cucharada de aceite de oliva. Añade las alubias bien escurridas y remueve despacio durante 2 o 3 minutos solo para que pierdan el frío y se templen.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "suave",
+      "min": 3,
+      "consejo": "Remueve con suavidad para que las alubias no se rompan ni se hagan puré."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Pasa las alubias templadas a una ensaladera amplia. Añade las tiras de pimiento rojo asado, el tomate en dados, la cebolleta picada y las aceitunas troceadas.",
+      "usa": [
+       "150 g de pimiento rojo asado en tiras (de bote o conserva)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un vasito, mezcla las 2 cucharadas restantes de aceite de oliva, la cucharadita de vinagre suave y una pizca de sal. Vierte el aliño sobre la ensalada templada y mezcla todo con suavidad.",
+      "usa": [
+       "2 cucharadas de aceite de oliva virgen extra",
+       "1 cucharadita de vinagre suave de manzana",
+       "1 pizca de sal"
+      ]
+     },
+     {
+      "icono": "cortar",
+      "texto": "Corta los huevos cocidos en cuatro cuartos a lo largo."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Para los platos de los mayores, reparte la ensalada con los cuartos de huevo por encima. Para el niño de 4 años, sirve en su plato tres montoncitos separados: uno de alubias templadas, otro de huevo en trocitos y otro de tiras tiernas de pimiento asado."
+     }
+    ]
+   },
+   {
+    "id": "crema-brocoli-puerro-quesito-york",
+    "titulo": "Crema de brócoli y puerro con quesito",
+    "subtitulo": "Con taquitos de jamón york",
+    "cocina": "Casera",
+    "imagen": "crema",
+    "peques": true,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 65,
+     "proteina": 25,
+     "hidratos": 10
+    },
+    "porque": "Mucha verdura en una crema suave y reconfortante, con un poco de proteína.",
+    "truco": "Que él eche los taquitos de york por encima y lo haga 'nevar' con un poco de queso rallado.",
+    "etiquetas": [
+     "Verdura",
+     "Olla",
+     "Peques",
+     "Healthy"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "1 brócoli grande (500 g)",
+     "1 puerro (120 g)",
+     "1 patata pequeña (100 g)",
+     "600 ml de caldo de verduras bajo en sal",
+     "1 pizca pequeña de sal",
+     "3 quesitos en porciones (45 g)",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "100 g de jamón york en taquitos pequeños",
+     "20 g de queso rallado suave"
+    ],
+    "pasos": [
+     {
+      "icono": "cortar",
+      "texto": "Lava bien el brócoli y el puerro bajo el grifo. Corta el brócoli separando los arbolitos pequeños y desecha la base leñosa del tallo. Retira la parte verde oscura y las raíces del puerro, límpialo de posibles restos de tierra y córtalo en rodajas finas. Pela la patata y córtala en dados de unos 2 centímetros.",
+      "usa": [
+       "1 brócoli grande (500 g)",
+       "1 puerro (120 g)",
+       "1 patata pequeña (100 g)"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "Coloca los ramilletes de brócoli, las rodajas de puerro y los dados de patata en una olla mediana. Vierte el caldo de verduras por encima hasta cubrir las verduras y añade una pizca pequeña de sal.",
+      "usa": [
+       "600 ml de caldo de verduras bajo en sal",
+       "1 pizca pequeña de sal"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "Pon la olla al fuego. Cuando empiece a hervir y salgan burbujas grandes, baja a fuego medio, tapa la olla y deja cocer durante 15 minutos.",
+      "fuego": "medio",
+      "min": 15,
+      "consejo": "Para saber si está listo, pincha la patata con la punta de un cuchillo: debe entrar con total facilidad y sin resistencia."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Apaga el fuego, retira la olla a una superficie segura y añade los 3 quesitos junto con 1 cucharada de aceite de oliva virgen extra.",
+      "usa": [
+       "3 quesitos en porciones (45 g)",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ]
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Introduce la batidora de mano en el fondo de la olla y tritura todo a máxima potencia con movimientos suaves durante 2 minutos, hasta obtener una crema muy lisa, sin hebras ni grumos.",
+      "min": 2,
+      "consejo": "Si a tu peque le gusta más líquida, puedes añadir un chorrito más de caldo o un poco de leche tibia y volver a batir unos segundos."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Pon una sartén pequeña a fuego medio con 1 cucharada de aceite de oliva virgen extra. Añade los taquitos de jamón york y saltea removiendo con una espátula durante 1 o 2 minutos, hasta que estén ligeramente templados y doraditos.",
+      "usa": [
+       "100 g de jamón york en taquitos pequeños",
+       "1 cucharada de aceite de oliva virgen extra (10 ml)"
+      ],
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Reparte la crema caliente o templada en tres cuencos. Deja que el niño participe echando los taquitos de jamón york por encima de su plato y espolvoreando el queso rallado para que parezca que está nevando.",
+      "usa": [
+       "20 g de queso rallado suave"
+      ],
+      "consejo": "Comprueba siempre la temperatura de la crema probándola antes de servirla al niño para evitar que se queme."
+     }
+    ]
+   },
+   {
+    "id": "souffle-queso-espinacas",
+    "titulo": "Suflé de queso y espinacas",
+    "subtitulo": "Con ensalada de tomate y rúcula",
     "cocina": "Mediterránea",
     "imagen": "generico",
     "peques": false,
@@ -546,18 +525,18 @@ window.MENU_DATA = {
     "gourmet": true,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 55,
+    "tiempo": 50,
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 45,
-     "proteina": 20,
-     "hidratos": 35
+     "verdura": 35,
+     "proteina": 40,
+     "hidratos": 25
     },
-    "porque": "El capricho previsto para esta noche en el plan del fin de semana.",
-    "truco": "Cambia el queso de cabra de su parte por mozzarella y dale la manzana en láminas finas.",
+    "porque": "Es la cena de capricho de domingo del plan del fin de semana.",
+    "truco": "Hornéale el suyo en un molde pequeño y miradlo subir juntos a través del cristal del horno.",
     "etiquetas": [
-     "Verdura",
+     "Huevo",
      "Horno",
      "Capricho"
     ],
@@ -565,82 +544,99 @@ window.MENU_DATA = {
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "4 puerros grandes (solo la parte blanca)",
-     "30 g de mantequilla",
-     "1 cucharadita de miel",
-     "4 cucharadas de agua",
-     "70 g de queso de rulo de cabra pasteurizado",
-     "40 g de queso mozzarella rallado o en lonchas",
-     "1 lámina redonda de masa de hojaldre refrigerada",
-     "100 g de hojas verdes variadas para ensalada",
-     "1 manzana dulce",
+     "4 huevos medianos",
+     "40 g de mantequilla (y un poco extra para untar los moldes)",
+     "40 g de harina de trigo",
+     "300 ml de leche entera",
+     "100 g de queso gruyer rallado",
+     "150 g de espinacas cocidas",
+     "2 tomates medianos",
+     "50 g de hojas de rúcula",
      "1 cucharada de aceite de oliva virgen extra",
      "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. Lava muy bien los puerros retirando la tierra y corta solo la parte blanca en rodajas gruesas o cilindros de unos 3 cm.",
-      "usa": [
-       "4 puerros grandes (solo la parte blanca)"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén grande, pon los 30 g de mantequilla a derretir a fuego medio. Añade la cucharadita de miel, las 4 cucharadas de agua y coloca los trozos de puerro tumbados.",
-      "usa": [
-       "30 g de mantequilla",
-       "1 cucharadita de miel",
-       "4 cucharadas de agua"
-      ],
-      "fuego": "medio",
-      "min": 2
-     },
-     {
-      "icono": "sarten",
-      "texto": "Tapa la sartén y cocina a fuego suave durante 15 minutos, dándoles la vuelta a mitad de tiempo, hasta que los puerros estén bien tiernos y ligeramente caramelizados.",
-      "fuego": "suave",
-      "min": 15,
-      "consejo": "Pincha un trozo con un tenedor: debe entrar suavemente sin resistencia."
-     },
-     {
-      "icono": "envolver",
-      "texto": "En un molde redondo apto para horno de unos 22 cm, coloca los cilindros de puerro de pie, apretados unos contra otros hasta cubrir todo el fondo."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta el queso de cabra en rodajas. Colócalas sobre dos tercios de la tarta para los adultos, y en el tercio restante pon la mozzarella para la porción del niño.",
-      "usa": [
-       "70 g de queso de rulo de cabra pasteurizado",
-       "40 g de queso mozzarella rallado o en lonchas"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Desenrolla el hojaldre y colócalo sobre el queso y los puerros. Remete bien los bordes hacia dentro del molde por los lados y pincha toda la superficie de la masa varias veces con un tenedor para que no se infle en exceso.",
-      "usa": [
-       "1 lámina redonda de masa de hojaldre refrigerada"
-      ]
-     },
-     {
       "icono": "horno",
-      "texto": "Hornea a 200 °C arriba y abajo durante 25 a 30 minutos, hasta que el hojaldre adquiera un color dorado uniforme y textura crujiente.",
-      "min": 28,
-      "consejo": "Vigila hacia el minuto 25 para que no se dore de más."
+      "texto": "Precalienta el horno a 190 °C con calor arriba y abajo. Unta el interior de 3 o 4 moldes individuales tipo ramequín con un poco de mantequilla usando los dedos o un pincel de cocina.",
+      "usa": [
+       "40 g de mantequilla (y un poco extra para untar los moldes)"
+      ]
+     },
+     {
+      "icono": "cortar",
+      "texto": "Escurre muy bien las espinacas cocidas apretándolas con las manos o un colador para quitar todo el agua sobrante. Córtalas muy finitas sobre una tabla con un cuchillo.",
+      "usa": [
+       "150 g de espinacas cocidas"
+      ],
+      "consejo": "Quitar bien el agua es clave para que el suflé no quede aguado."
      },
      {
       "icono": "mezclar",
-      "texto": "Mientras se hornea, lava las hojas verdes. Pela y descorazona la manzana y córtala en láminas muy finas para evitar cualquier riesgo de atragantamiento infantil. Mezcla todo en una ensaladera con 1 cucharada de aceite de oliva y una pizca de sal.",
+      "texto": "Separa con cuidado las 4 claras de las 4 yemas en dos boles diferentes, vigilando que no caiga nada de yema en el bol de las claras.",
       "usa": [
-       "100 g de hojas verdes variadas para ensalada",
-       "1 manzana dulce",
-       "1 cucharada de aceite de oliva virgen extra",
+       "4 huevos medianos"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "En un cazo a fuego suave, derrite los 40 g de mantequilla. Añade los 40 g de harina y remueve con una cuchara de madera durante 1 minuto para cocinarla sin que se dore.",
+      "usa": [
+       "40 g de mantequilla (y un poco extra para untar los moldes)",
+       "40 g de harina de trigo"
+      ],
+      "fuego": "suave",
+      "min": 2
+     },
+     {
+      "icono": "olla",
+      "texto": "Vierte los 300 ml de leche poco a poco mientras remueves con unas varillas para evitar grumos. Cocina a fuego medio unos 3 o 4 minutos hasta obtener una bechamel espesa. Retira del fuego y deja templar 5 minutos.",
+      "usa": [
+       "300 ml de leche entera"
+      ],
+      "fuego": "medio",
+      "min": 4
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Añade a la bechamel templada las 4 yemas de huevo una a una removiendo bien, luego los 100 g de queso gruyer rallado, las espinacas bien picadas y una pizca suave de sal. Mezcla todo bien.",
+      "usa": [
+       "4 huevos medianos",
+       "100 g de queso gruyer rallado",
+       "150 g de espinacas cocidas",
        "1 pizca de sal"
       ]
      },
      {
+      "icono": "mezclar",
+      "texto": "Bate las 4 claras a punto de nieve con una batidora de varillas o a mano hasta que formen picos firmes y al dar la vuelta al bol no se caigan.",
+      "usa": [
+       "4 huevos medianos"
+      ],
+      "consejo": "El punto de nieve se logra batiendo enérgicamente hasta que las claras parezcan espuma espesa y brillante."
+     },
+     {
+      "icono": "envolver",
+      "texto": "Incorpora las claras a la mezcla de bechamel en tres tandas, usando una espátula de cocina y haciendo movimientos suaves y envolventes de abajo a arriba para que no pierda aire."
+     },
+     {
+      "icono": "horno",
+      "texto": "Reparte la mezcla en los moldes individuales llenándolos hasta unas tres cuartas partes. Hornea a 190 °C con calor arriba y abajo durante 20-25 minutos sin abrir el horno bajo ningún concepto.",
+      "min": 22,
+      "consejo": "No abras el horno durante la cocción o el aire frío hará que los suflés se bajen de golpe. Estarán listos cuando hayan subido y se vean dorados y firmes."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Lava y corta los 2 tomates en trocitos pequeños, y mézclalos en un bol con los 50 g de rúcula y 1 cucharada de aceite de oliva.",
+      "usa": [
+       "2 tomates medianos",
+       "50 g de hojas de rúcula",
+       "1 cucharada de aceite de oliva virgen extra"
+      ]
+     },
+     {
       "icono": "emplatar",
-      "texto": "Saca la tatin del horno y déjala reposar 5 minutos. Con cuidado y usando manoplas, coloca un plato llano grande encima del molde y dale la vuelta con un movimiento firme y seguro. Sirve las porciones (la de mozzarella para el peque) acompañadas de la ensalada de manzana."
+      "texto": "Sirve los suflés de inmediato directamente en sus moldes acompañados de la ensalada de tomate. Para el niño, sirve su molde templado y deja que disfrute viéndolo recién salido del horno; comprueba la temperatura antes de que coma."
      }
     ]
    }

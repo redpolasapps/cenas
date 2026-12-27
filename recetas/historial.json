@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:11:39+01:00",
+ "actualizado": "2026-12-27T06:11:17+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -28182,6 +28182,432 @@
     {
      "fecha": "2026-12-26",
      "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "merluza-samfaina-suave-horno",
+   "titulo": "Merluza con samfaina suave",
+   "subtitulo": "Pisto catalán de berenjena, calabacín y pimiento",
+   "cocina": "Española",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 40,
+    "hidratos": 5
+   },
+   "porque": "Pescado blanco con mucha verdura y casi sin hidrato, justo lo que pide una cena después de la comida de domingo.",
+   "truco": "Tritúrale un par de cucharadas de samfaina como salsa y pon encima la merluza en lascas.",
+   "etiquetas": [
+    "Pescado",
+    "Sartén",
+    "Horno",
+    "Healthy"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "500 g de lomos de merluza sin piel ni espinas",
+    "1 cebolla mediana (150 g)",
+    "1 pimiento rojo pequeño (100 g)",
+    "1 berenjena pequeña (150 g)",
+    "1 calabacín pequeño (150 g)",
+    "200 g de tomate triturado",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que esté caliente cuando toque hornear el pescado."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla. Lava el pimiento, la berenjena y el calabacín (no hace falta pelarlo). Corta todas las verduras en daditos muy pequeños, de medio centímetro.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "1 pimiento rojo pequeño (100 g)",
+      "1 berenjena pequeña (150 g)",
+      "1 calabacín pequeño (150 g)"
+     ],
+     "consejo": "Cortarlas pequeñas ayuda a que se cocinen antes y queden muy suaves para el niño."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio-suave con el aceite de oliva. Añade la cebolla, el pimiento, la berenjena, el calabacín y una pizca suave de sal. Cocina removiendo de vez en cuando durante unos 15 o 18 minutos hasta que todo esté muy tierno y blandito (pochar).",
+     "usa": [
+      "3 cucharadas de aceite de oliva virgen extra",
+      "1 pizca de sal"
+     ],
+     "fuego": "suave",
+     "min": 16,
+     "consejo": "Si notas que se doran demasiado rápido o se pegan, baja el fuego un punto y tapa la sartén."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade el tomate triturado a la sartén, mezcla bien con las verduras y deja cocinar todo junto a fuego medio-suave durante 5 minutos para que espese.",
+     "usa": [
+      "200 g de tomate triturado"
+     ],
+     "fuego": "suave",
+     "min": 5
+    },
+    {
+     "icono": "horno",
+     "texto": "Pasa la samfaina al fondo de una fuente apta para horno. Coloca encima los lomos de merluza limpios, asegurándote de que no tengan ninguna espina.",
+     "usa": [
+      "500 g de lomos de merluza sin piel ni espinas"
+     ],
+     "consejo": "Pasa los dedos por la merluza para comprobar al tacto que no queda ninguna espina oculta."
+    },
+    {
+     "icono": "horno",
+     "texto": "Mete la fuente en el horno precalentado a 200 °C con calor arriba y abajo durante 8 a 10 minutos.",
+     "min": 9,
+     "consejo": "Sabrás que el pescado está listo si al pinchar con un tenedor la carne se separa sola en lascas blancas y jugosas."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los mayores, sirve la samfaina con un lomo de merluza encima. Para el niño de 4 años, tritura con la batidora 2 o 3 cucharadas de samfaina hasta formar una salsa suave, y desmenuza su ración de merluza en lasquitas sin espinas sobre la salsa."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-27",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "barquitas-berenjena-atun-tomate-airfryer",
+   "titulo": "Barquitas de berenjena con atún",
+   "subtitulo": "Gratinadas en air fryer con tomate y mozzarella",
+   "cocina": "Mediterránea",
+   "imagen": "generico",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Verdura y pescado en un formato divertido, sin apenas hidrato.",
+   "truco": "Que él rellene las barquitas con la cuchara y ponga la mozzarella por encima.",
+   "etiquetas": [
+    "Pescado",
+    "Air fryer",
+    "Verdura",
+    "Healthy"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 berenjenas medianas (unos 500 g en total)",
+    "2 cucharaditas de aceite de oliva virgen extra",
+    "1 cebolla pequeña (80 g)",
+    "2 latas de atún en aceite de oliva o al natural (120 g escurridas)",
+    "4 cucharadas de tomate frito suave (60 g)",
+    "60 g de queso mozzarella rallado"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava las berenjenas, sécalas y córtalas por la mitad a lo largo. Haz cortes en la pulpa en forma de cuadrícula con la punta del cuchillo, con cuidado de no romper la piel exterior.",
+     "usa": [
+      "2 berenjenas medianas (unos 500 g en total)"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Pinta la carne de las berenjenas con una cucharadita de aceite de oliva. Colócalas en la cesta de la freidora de aire con la pulpa hacia arriba y cocínalas a 180 °C durante 13 minutos.",
+     "usa": [
+      "1 cucharadita de aceite de oliva virgen extra"
+     ],
+     "min": 13,
+     "consejo": "Estarán listas cuando pinches el centro con un tenedor y la carne se sienta completamente blanda."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Mientras tanto, pica la cebolla muy finita. Pon una sartén a fuego medio con la otra cucharadita de aceite y pocha la cebolla (cocínala despacio hasta que quede transparente y blanda) durante unos 5 minutos.",
+     "usa": [
+      "1 cebolla pequeña (80 g)",
+      "1 cucharadita de aceite de oliva virgen extra"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Saca las berenjenas de la air fryer con cuidado de no quemarte. Con una cuchara sopera, retira la pulpa dejando un borde fino para que las pieles mantengan su forma de 'barquita'.",
+     "consejo": "Deja enfriar 2 minutos antes de manipularlas para no quemarte los dedos."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pica la pulpa que has sacado sobre una tabla. En un bol, mézclala con la cebolla pochada, las dos latas de atún bien escurridas y las 4 cucharadas de tomate frito suave.",
+     "usa": [
+      "2 latas de atún en aceite de oliva o al natural (120 g escurridas)",
+      "4 cucharadas de tomate frito suave (60 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Rellena los huecos de las barquitas con la mezcla de atún y verdura usando una cuchara. Cubre cada barquita con la mozzarella rallada.",
+     "usa": [
+      "60 g de queso mozzarella rallado"
+     ],
+     "consejo": "¡Aquí puede ayudarte el peque! Le encantará rellenar los barquitos y espolvorear el queso por encima."
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca las barquitas rellenas en la cesta de la air fryer sin amontonarlas y cocínalas a 180 °C durante 5 o 6 minutos.",
+     "min": 6,
+     "consejo": "Estarán listas cuando el queso esté completamente fundido y con un bonito tono dorado."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca las barquitas de la freidora con ayuda de una espátula. Para el niño, puedes cortarle su barquita en bocaditos templados y fáciles de pinchar con el tenedor."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-27",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "empedrat-templado-alubias-huevo-pimiento",
+   "titulo": "Empedrat templado de alubias",
+   "subtitulo": "Con huevo duro, pimiento asado y tomate",
+   "cocina": "Española",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 35,
+    "hidratos": 20
+   },
+   "porque": "Legumbre ligera, sin carne, para equilibrar el domingo con algo muy de aquí.",
+   "truco": "Sírvele las alubias, el huevo y el pimiento en montoncitos separados en el plato para que elija.",
+   "etiquetas": [
+    "Legumbre",
+    "Huevo",
+    "Verdura"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 botes de alubias blancas cocidas (800 g peso escurrido)",
+    "3 huevos medianos",
+    "150 g de pimiento rojo asado en tiras (de bote o conserva)",
+    "1 tomate maduro mediano (120 g)",
+    "1/2 cebolleta pequeña (40 g)",
+    "40 g de aceitunas negras sin hueso",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "1 cucharadita de vinagre suave de manzana",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Pon un cazo con agua a calentar a fuego fuerte. Cuando rompa a hervir, introduce los 3 huevos con cuidado y cuécelos durante 10 minutos a fuego medio. Al terminar, refréscalos bajo el grifo con agua fría y pélalos.",
+     "usa": [
+      "3 huevos medianos"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Ponerlos bajo agua fría corta la cocción enseguida y hace que la cáscara salga con mucha facilidad."
+    },
+    {
+     "icono": "lavar",
+     "texto": "Vuelca los botes de alubias en un escurridor y lávalas bajo el grifo con agua fría para quitarles el líquido de conserva. Deja que escurran bien el agua.",
+     "usa": [
+      "2 botes de alubias blancas cocidas (800 g peso escurrido)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela el tomate maduro y córtalo en daditos pequeños. Pica la cebolleta muy fina. Corta las aceitunas negras sin hueso en rodajitas o trozos pequeños, asegurándote de que no quede ningún fragmento duro.",
+     "usa": [
+      "1 tomate maduro mediano (120 g)",
+      "1/2 cebolleta pequeña (40 g)",
+      "40 g de aceitunas negras sin hueso"
+     ],
+     "consejo": "Para los niños de 4 años es esencial trocear bien las aceitunas para evitar cualquier atragantamiento."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén grande a fuego suave con 1 cucharada de aceite de oliva. Añade las alubias bien escurridas y remueve despacio durante 2 o 3 minutos solo para que pierdan el frío y se templen.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 3,
+     "consejo": "Remueve con suavidad para que las alubias no se rompan ni se hagan puré."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Pasa las alubias templadas a una ensaladera amplia. Añade las tiras de pimiento rojo asado, el tomate en dados, la cebolleta picada y las aceitunas troceadas.",
+     "usa": [
+      "150 g de pimiento rojo asado en tiras (de bote o conserva)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un vasito, mezcla las 2 cucharadas restantes de aceite de oliva, la cucharadita de vinagre suave y una pizca de sal. Vierte el aliño sobre la ensalada templada y mezcla todo con suavidad.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra",
+      "1 cucharadita de vinagre suave de manzana",
+      "1 pizca de sal"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Corta los huevos cocidos en cuatro cuartos a lo largo."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Para los platos de los mayores, reparte la ensalada con los cuartos de huevo por encima. Para el niño de 4 años, sirve en su plato tres montoncitos separados: uno de alubias templadas, otro de huevo en trocitos y otro de tiras tiernas de pimiento asado."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-27",
+     "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "crema-brocoli-puerro-quesito-york",
+   "titulo": "Crema de brócoli y puerro con quesito",
+   "subtitulo": "Con taquitos de jamón york",
+   "cocina": "Casera",
+   "imagen": "crema",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 65,
+    "proteina": 25,
+    "hidratos": 10
+   },
+   "porque": "Mucha verdura en una crema suave y reconfortante, con un poco de proteína.",
+   "truco": "Que él eche los taquitos de york por encima y lo haga 'nevar' con un poco de queso rallado.",
+   "etiquetas": [
+    "Verdura",
+    "Olla",
+    "Peques",
+    "Healthy"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 brócoli grande (500 g)",
+    "1 puerro (120 g)",
+    "1 patata pequeña (100 g)",
+    "600 ml de caldo de verduras bajo en sal",
+    "1 pizca pequeña de sal",
+    "3 quesitos en porciones (45 g)",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "100 g de jamón york en taquitos pequeños",
+    "20 g de queso rallado suave"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava bien el brócoli y el puerro bajo el grifo. Corta el brócoli separando los arbolitos pequeños y desecha la base leñosa del tallo. Retira la parte verde oscura y las raíces del puerro, límpialo de posibles restos de tierra y córtalo en rodajas finas. Pela la patata y córtala en dados de unos 2 centímetros.",
+     "usa": [
+      "1 brócoli grande (500 g)",
+      "1 puerro (120 g)",
+      "1 patata pequeña (100 g)"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Coloca los ramilletes de brócoli, las rodajas de puerro y los dados de patata en una olla mediana. Vierte el caldo de verduras por encima hasta cubrir las verduras y añade una pizca pequeña de sal.",
+     "usa": [
+      "600 ml de caldo de verduras bajo en sal",
+      "1 pizca pequeña de sal"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pon la olla al fuego. Cuando empiece a hervir y salgan burbujas grandes, baja a fuego medio, tapa la olla y deja cocer durante 15 minutos.",
+     "fuego": "medio",
+     "min": 15,
+     "consejo": "Para saber si está listo, pincha la patata con la punta de un cuchillo: debe entrar con total facilidad y sin resistencia."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Apaga el fuego, retira la olla a una superficie segura y añade los 3 quesitos junto con 1 cucharada de aceite de oliva virgen extra.",
+     "usa": [
+      "3 quesitos en porciones (45 g)",
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Introduce la batidora de mano en el fondo de la olla y tritura todo a máxima potencia con movimientos suaves durante 2 minutos, hasta obtener una crema muy lisa, sin hebras ni grumos.",
+     "min": 2,
+     "consejo": "Si a tu peque le gusta más líquida, puedes añadir un chorrito más de caldo o un poco de leche tibia y volver a batir unos segundos."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén pequeña a fuego medio con 1 cucharada de aceite de oliva virgen extra. Añade los taquitos de jamón york y saltea removiendo con una espátula durante 1 o 2 minutos, hasta que estén ligeramente templados y doraditos.",
+     "usa": [
+      "100 g de jamón york en taquitos pequeños",
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte la crema caliente o templada en tres cuencos. Deja que el niño participe echando los taquitos de jamón york por encima de su plato y espolvoreando el queso rallado para que parezca que está nevando.",
+     "usa": [
+      "20 g de queso rallado suave"
+     ],
+     "consejo": "Comprueba siempre la temperatura de la crema probándola antes de servirla al niño para evitar que se queme."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-27",
+     "dia": "Domingo",
      "momento": "Cena"
     }
    ]
