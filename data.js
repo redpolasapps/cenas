@@ -239,8 +239,8 @@ window.MENU_DATA = {
      "Verdura",
      "Healthy"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/29040190/pexels-photo-29040190.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "2 berenjenas medianas (unos 500 g en total)",
