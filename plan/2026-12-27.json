@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-27",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es domingo y no hay cole; si a mediodía ha habido carne (albóndigas, costillas o fricandó), conviene cenar pescado, legumbre o verdura, ligero y con poco hidrato.",
+    "explicacion": "Es domingo de vacaciones, así que hoy no contamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (la crema de tomate con sándwich de queso para el peque y el suflé de capricho) y cuatro nuevas para compensar la comida de domingo: merluza con samfaina y barquitas de berenjena con atún para cenar ligero con pescado, un empedrat templado de alubias muy de aquí y una crema de brócoli con quesito que el niño se toma sin protestar.",
+    "cenas": [
+      { "reutilizar": "crema-tomate-asado-sandwich-queso", "porque": "Es la cena de domingo del plan del fin de semana y un formato que al peque le encanta." },
+      {
+        "id": "merluza-samfaina-suave-horno",
+        "titulo": "Merluza con samfaina suave",
+        "subtitulo": "Pisto catalán de berenjena, calabacín y pimiento",
+        "cocina": "Española", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 40, "hidratos": 5 },
+        "porque": "Pescado blanco con mucha verdura y casi sin hidrato, justo lo que pide una cena después de la comida de domingo.",
+        "truco": "Tritúrale un par de cucharadas de samfaina como salsa y pon encima la merluza en lascas.",
+        "etiquetas": ["Pescado", "Sartén", "Horno", "Healthy"],
+        "guia": "Samfaina suave: cebolla, pimiento rojo, berenjena y calabacín en dados pequeños pochados a fuego medio-suave en sartén con aceite de oliva unos 15-18 min, luego tomate triturado 5 min, sin picante y con poca sal. Lomos de merluza sin piel ni espinas (unos 500 g) colocados sobre la samfaina en una fuente y al horno a 200 °C arriba y abajo 8-10 min hasta que se separe en lascas.",
+        "busqueda_foto": "hake fillet ratatouille"
+      },
+      {
+        "id": "barquitas-berenjena-atun-tomate-airfryer",
+        "titulo": "Barquitas de berenjena con atún",
+        "subtitulo": "Gratinadas en air fryer con tomate y mozzarella",
+        "cocina": "Mediterránea", "imagen": "generico",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false,
+        "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Verdura y pescado en un formato divertido, sin apenas hidrato.",
+        "truco": "Que él rellene las barquitas con la cuchara y ponga la mozzarella por encima.",
+        "etiquetas": ["Pescado", "Air fryer", "Verdura", "Healthy"],
+        "guia": "2 berenjenas medianas partidas a lo largo, con cortes en cuadrícula en la carne y un poco de aceite, a la air fryer a 180 °C 12-14 min hasta que estén tiernas; se vacía la carne con cuchara, se pica y se mezcla con 2 latas de atún escurrido, cebolla pochada y tomate frito suave; se rellenan, se cubren con mozzarella rallada y vuelven a la air fryer a 180 °C 5-6 min para gratinar.",
+        "busqueda_foto": "stuffed eggplant boats cheese"
+      },
+      {
+        "id": "empedrat-templado-alubias-huevo-pimiento",
+        "titulo": "Empedrat templado de alubias",
+        "subtitulo": "Con huevo duro, pimiento asado y tomate",
+        "cocina": "Española", "imagen": "garbanzos",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 35, "hidratos": 20 },
+        "porque": "Legumbre ligera, sin carne, para equilibrar el domingo con algo muy de aquí.",
+        "truco": "Sírvele las alubias, el huevo y el pimiento en montoncitos separados en el plato para que elija.",
+        "etiquetas": ["Legumbre", "Huevo", "Verdura"],
+        "guia": "Versión templada y suave del empedrat catalán: 2 botes de alubias blancas cocidas lavadas y templadas en sartén con un hilo de aceite; se mezclan con pimiento rojo asado (de bote) en tiras, tomate maduro pelado en dados, cebolleta muy picada y aceitunas negras sin hueso picadas finas; 3 huevos duros en cuartos por encima; aliño de aceite de oliva, unas gotas de vinagre suave y una pizca de sal. Sin bacalao.",
+        "busqueda_foto": "white bean salad egg peppers"
+      },
+      {
+        "id": "crema-brocoli-puerro-quesito-york",
+        "titulo": "Crema de brócoli y puerro con quesito",
+        "subtitulo": "Con taquitos de jamón york",
+        "cocina": "Casera", "imagen": "crema",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+        "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 65, "proteina": 25, "hidratos": 10 },
+        "porque": "Mucha verdura en una crema suave y reconfortante, con un poco de proteína.",
+        "truco": "Que él eche los taquitos de york por encima y lo haga 'nevar' con un poco de queso rallado.",
+        "etiquetas": ["Verdura", "Olla", "Peques", "Healthy"],
+        "guia": "1 brócoli grande en ramitos, 1 puerro y 1 patata pequeña (solo para dar cremosidad) cocidos en caldo de verduras unos 15 min; se trituran con 3 quesitos y un chorrito de aceite de oliva hasta que quede muy fina. Se sirve con 100 g de jamón york en taquitos pequeños salteados un minuto en sartén.",
+        "busqueda_foto": "broccoli cream soup"
+      },
+      { "reutilizar": "souffle-queso-espinacas", "porque": "Es la cena de capricho de domingo del plan del fin de semana." }
+    ]
+  },
+  "finde": null,
+  "autor": "claude"
+}
