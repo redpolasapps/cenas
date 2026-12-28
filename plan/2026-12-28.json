@@ -1,0 +1,471 @@
+{
+ "fecha": "2026-12-28",
+ "autor": "claude",
+ "hoy": {
+  "cole": {},
+  "consejo": "Hoy es lunes de vacaciones de Navidad y no hay cole; después de tantas comidas de fiesta, conviene cenar ligero: pescado, huevo o legumbre con mucha verdura y poco hidrato.",
+  "explicacion": "Seguimos de vacaciones de Navidad, así que no hay menú del cole que contar esta semana. Después de los atracones de fiestas, las cenas van a lo ligero: bacalao en air fryer, una crema de calabacín con pavo y una tortilla francesa exprés para la noche de pereza. Para el peque hay nuggets caseros y unos macarrones con salsa de lentejas escondidas, y de capricho una merluza con costra de patata y salsa de puerro.",
+  "cenas": [
+   {
+    "reutilizar": "tortilla-francesa-espinacas-tomate-rapida",
+    "porque": "Lunes de vuelta a la rutina: cena súper rápida, ligera y con verdura."
+   },
+   {
+    "reutilizar": "nuggets-pollo-copos-maiz",
+    "porque": "Un formato seguro para el peque, al horno y sin fritura."
+   },
+   {
+    "id": "bacalao-costra-perejil-airfryer-calabacin",
+    "titulo": "Bacalao fresco crujiente en air fryer",
+    "subtitulo": "Con costra de pan y perejil, calabacín y zanahoria",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": true,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 40,
+     "hidratos": 10
+    },
+    "porque": "Pescado blanco ligero y mucha verdura para compensar los excesos de las fiestas.",
+    "truco": "Córtale el bacalao en dados y que los moje en un poco de tomate triturado.",
+    "etiquetas": [
+     "Pescado",
+     "Air fryer",
+     "Healthy"
+    ],
+    "guia": "Lomos de bacalao fresco sin piel ni espinas (unos 500 g), untados con un poco de aceite y cubiertos con pan rallado, perejil picado y ralladura de limón; a la air fryer precalentada a 190 °C 9-10 min. Antes, calabacín y zanahoria en bastones con una cucharadita de aceite a 190 °C 10-12 min, sacudiendo a mitad.",
+    "busqueda_foto": "breaded cod fillet vegetables"
+   },
+   {
+    "id": "crema-calabacin-espinacas-dados-pavo",
+    "titulo": "Crema de calabacín y espinacas con pavo",
+    "subtitulo": "Con dados de pavo dorados por encima",
+    "cocina": "Casera",
+    "imagen": "crema",
+    "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 60,
+     "proteina": 30,
+     "hidratos": 10
+    },
+    "porque": "Mucha verdura en una cena suave y templada, con proteína magra.",
+    "truco": "Que él eche los dados de pavo y un poco de queso rallado en su cuenco, como si fueran tropezones.",
+    "etiquetas": [
+     "Verdura",
+     "Pavo",
+     "Olla",
+     "Healthy"
+    ],
+    "guia": "Crema: puerro y cebolla pochados, 3 calabacines en trozos, un puñado grande de espinacas y caldo de verduras justo para cubrir, 15 min en olla y triturar con un quesito. Pechuga de pavo (350 g) en dados pequeños dorada a la plancha con una pizca de sal. Sin patata.",
+    "busqueda_foto": "zucchini cream soup"
+   },
+   {
+    "id": "macarrones-salsa-lentejas-rojas-tomate",
+    "titulo": "Macarrones con salsa de lentejas rojas",
+    "subtitulo": "Tomate, zanahoria y lentejas escondidas",
+    "cocina": "Italiana",
+    "imagen": "pasta",
+    "peques": true,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 35,
+     "proteina": 25,
+     "hidratos": 40
+    },
+    "porque": "Legumbre escondida en un plato que el niño ya conoce, para sumar legumbre sin protestas.",
+    "truco": "Tritura bien la salsa: parece una boloñesa y no se notan las lentejas ni la zanahoria.",
+    "etiquetas": [
+     "Legumbre",
+     "Pasta",
+     "Olla",
+     "Peques"
+    ],
+    "guia": "Sofrito de cebolla y zanahoria rallada, 120 g de lentejas rojas (sin remojo) con tomate triturado y agua, 15 min a fuego suave hasta que se deshagan; triturar como una boloñesa. 240 g de macarrones integrales cocidos, mezclados con la salsa y queso rallado por encima.",
+    "busqueda_foto": "pasta tomato lentil sauce"
+   },
+   {
+    "id": "merluza-costra-patata-salsa-puerro",
+    "titulo": "Merluza en costra de patata",
+    "subtitulo": "Con salsa cremosa de puerro",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
+    "peques": false,
+    "healthy": false,
+    "gourmet": true,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 45,
+    "dificultad": "Media",
+    "raciones": 3,
+    "plato": {
+     "verdura": 35,
+     "proteina": 40,
+     "hidratos": 25
+    },
+    "porque": "Un pescado blanco de lujo pero ligero, para un día con más ganas de cocinar.",
+    "truco": "Sírvele la merluza con la patata crujiente y la salsa aparte para mojar.",
+    "etiquetas": [
+     "Pescado",
+     "Horno",
+     "Capricho"
+    ],
+    "guia": "4 lomos de merluza sin piel ni espinas, cubiertos con láminas muy finas de patata (con mandolina) solapadas como escamas, pintadas con aceite; al horno a 200 °C arriba y abajo 15-18 min hasta que la patata se dore. Salsa: 2 puerros pochados con un chorrito de caldo y 100 ml de nata ligera, triturada y colada. Acompañar con judías verdes.",
+    "busqueda_foto": "fish fillet potato crust"
+   }
+  ]
+ },
+ "finde": {
+  "fechas": "Sábado 2 y domingo 3 de enero",
+  "comidas": [
+   {
+    "dia": "Sábado",
+    "momento": "Comida",
+    "fecha": "2027-01-02",
+    "opciones": [
+     {
+      "reutilizar": "arroz-meloso-pollo-verduras",
+      "porque": "Un arroz de sábado que le gusta a todos, también al peque."
+     },
+     {
+      "id": "pastel-carne-pure-patata-verduras",
+      "titulo": "Pastel de carne y puré gratinado",
+      "subtitulo": "Carne picada con verduritas bajo un puré de patata",
+      "cocina": "Casera",
+      "imagen": "generico",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 55,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 35,
+       "hidratos": 35
+      },
+      "porque": "Plato de cuchara de fin de semana, completo y al horno.",
+      "truco": "Que él reparta el queso por encima del puré antes de gratinar.",
+      "etiquetas": [
+       "Carne",
+       "Horno",
+       "Peques"
+      ],
+      "guia": "Sofrito de cebolla, zanahoria y guisantes con 400 g de carne picada mixta y tomate triturado, 15 min; en una fuente, cubierto con puré de patata casero (700 g de patata, leche y un poco de mantequilla) y queso rallado; horno a 200 °C 15 min hasta dorar.",
+      "busqueda_foto": "cottage pie"
+     },
+     {
+      "id": "canelones-marisco-bechamel",
+      "titulo": "Canelones de merluza y gambas",
+      "subtitulo": "Con bechamel suave gratinada",
+      "cocina": "Mediterránea",
+      "imagen": "pasta",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 60,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 20,
+       "proteina": 40,
+       "hidratos": 40
+      },
+      "porque": "El capricho de Año Nuevo: canelones de mar en vez de los de carne.",
+      "truco": "Sírvele dos canelones con poca bechamel y sin la salsa americana.",
+      "etiquetas": [
+       "Pescado",
+       "Marisco",
+       "Horno",
+       "Capricho"
+      ],
+      "guia": "Relleno: cebolla pochada, 300 g de merluza sin espinas y 200 g de gambas peladas picadas, con un poco de tomate frito y bechamel. 12 placas de canelón cocidas, rellenas y enrolladas, cubiertas con bechamel suave y queso rallado; horno 200 °C 15 min.",
+      "busqueda_foto": "seafood cannelloni"
+     }
+    ]
+   },
+   {
+    "dia": "Sábado",
+    "momento": "Cena",
+    "fecha": "2027-01-02",
+    "opciones": [
+     {
+      "id": "mini-burritos-pollo-maiz-queso",
+      "titulo": "Mini burritos de pollo y maíz",
+      "subtitulo": "Con queso fundido y pimiento suave",
+      "cocina": "Mexicana",
+      "imagen": "quesadilla",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 25,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 40,
+       "hidratos": 30
+      },
+      "porque": "Cena divertida para comer con las manos un sábado por la noche.",
+      "truco": "Que él enrolle su burrito y elija el relleno.",
+      "etiquetas": [
+       "Pollo",
+       "Sartén",
+       "Peques"
+      ],
+      "guia": "400 g de pechuga de pollo en tiras finas salteadas con cebolla y pimiento rojo en dados pequeños y maíz dulce, sin picante; tortillas de trigo pequeñas rellenas con el pollo y queso rallado, enrolladas y doradas en sartén 1-2 min por lado. Yogur natural para mojar.",
+      "busqueda_foto": "chicken burritos"
+     },
+     {
+      "id": "pollo-katsu-horno-arroz-col",
+      "titulo": "Pollo katsu al horno",
+      "subtitulo": "Empanado crujiente con arroz y col en tiras",
+      "cocina": "Japonesa",
+      "imagen": "pollo-horno",
+      "peques": false,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 40,
+       "hidratos": 30
+      },
+      "porque": "Lo japonés fácil del fin de semana: un empanado crujiente sin freír.",
+      "truco": "Córtale el pollo en tiras como si fueran nuggets y la salsa aparte.",
+      "etiquetas": [
+       "Pollo",
+       "Horno",
+       "Japonés"
+      ],
+      "guia": "Filetes de pechuga de pollo (500 g) pasados por harina, huevo y pan rallado panko, con un chorrito de aceite; horno a 210 °C 18-20 min dándoles la vuelta a mitad. Salsa katsu suave casera con kétchup, un poco de salsa de soja baja en sal y miel. Arroz blanco y col cortada muy fina con zanahoria rallada.",
+      "busqueda_foto": "chicken katsu"
+     },
+     {
+      "id": "risotto-calabaza-gorgonzola-suave",
+      "titulo": "Risotto de calabaza y gorgonzola suave",
+      "subtitulo": "Cremoso, con salvia y parmesano",
+      "cocina": "Italiana",
+      "imagen": "arroz",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 45,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 20,
+       "hidratos": 50
+      },
+      "porque": "Un arroz cremoso de cena especial con calabaza de temporada.",
+      "truco": "Aparta su ración antes de añadir el gorgonzola y ponle solo parmesano.",
+      "etiquetas": [
+       "Queso",
+       "Arroz",
+       "Capricho"
+      ],
+      "guia": "Calabaza asada o pochada (500 g) en dados; sofrito de cebolla en mantequilla, 240 g de arroz arborio nacarado, caldo de verduras caliente añadido poco a poco durante 18 min removiendo; al final la calabaza, 60 g de gorgonzola dulce, parmesano y unas hojas de salvia.",
+      "busqueda_foto": "pumpkin risotto"
+     }
+    ]
+   },
+   {
+    "dia": "Domingo",
+    "momento": "Comida",
+    "fecha": "2027-01-03",
+    "opciones": [
+     {
+      "reutilizar": "albondigas-tomate-patatas",
+      "porque": "Comida de domingo de toda la vida, segura para el peque."
+     },
+     {
+      "id": "paella-mixta-pollo-gambas",
+      "titulo": "Paella mixta de pollo y gambas",
+      "subtitulo": "Con judía verde y pimiento",
+      "cocina": "Española",
+      "imagen": "arroz",
+      "peques": false,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 55,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 25,
+       "proteina": 35,
+       "hidratos": 40
+      },
+      "porque": "El arroz de domingo, mitad mar y mitad montaña.",
+      "truco": "Pélale las gambas y sírvele el pollo en trocitos sin hueso.",
+      "etiquetas": [
+       "Arroz",
+       "Pollo",
+       "Marisco",
+       "Paella"
+      ],
+      "guia": "En paella: 400 g de contramuslo de pollo deshuesado en dados dorado, judía verde y pimiento rojo, tomate rallado, pimentón dulce y azafrán, 300 g de arroz redondo y el doble y medio de caldo; 18 min sin remover; las gambas peladas encima los últimos 5 min. Reposo 5 min.",
+      "busqueda_foto": "paella chicken shrimp"
+     },
+     {
+      "id": "lubina-sal-verduras-asadas",
+      "titulo": "Lubina a la sal",
+      "subtitulo": "Con verduras asadas y aceite de hierbas",
+      "cocina": "Mediterránea",
+      "imagen": "pescado",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 50,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 45,
+       "proteina": 45,
+       "hidratos": 10
+      },
+      "porque": "Un pescado entero de lujo, jugoso y con poca grasa, para el último domingo de fiestas.",
+      "truco": "Desmígale la lubina sin piel ni espinas y que la moje en el aceite de hierbas.",
+      "etiquetas": [
+       "Pescado",
+       "Horno",
+       "Capricho"
+      ],
+      "guia": "2 lubinas enteras limpias (sin escamar) cubiertas con una costra de 2 kg de sal gruesa humedecida con un poco de agua y clara de huevo; horno a 200 °C 25 min. Romper la costra, quitar la piel y sacar los lomos sin espinas. Verduras asadas (calabacín, pimiento, cebolla) y aceite con perejil.",
+      "busqueda_foto": "sea bass salt crust"
+     }
+    ]
+   },
+   {
+    "dia": "Domingo",
+    "momento": "Cena",
+    "fecha": "2027-01-03",
+    "opciones": [
+     {
+      "id": "lazos-crema-brocoli-pollo",
+      "titulo": "Lazos con crema de brócoli y pollo",
+      "subtitulo": "Salsa verde suave con queso",
+      "cocina": "Italiana",
+      "imagen": "pasta",
+      "peques": true,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 25,
+      "dificultad": "Fácil",
+      "raciones": 3,
+      "plato": {
+       "verdura": 35,
+       "proteina": 30,
+       "hidratos": 35
+      },
+      "porque": "Pasta que se come sola con la verdura convertida en salsa.",
+      "truco": "Dile que es la pasta verde de los dinosaurios y que ponga él el queso.",
+      "etiquetas": [
+       "Pasta",
+       "Pollo",
+       "Verdura",
+       "Peques"
+      ],
+      "guia": "Brócoli (400 g) cocido 8 min con el agua de la pasta, triturado con un quesito, un chorrito de aceite y un poco del agua de cocción; 240 g de pasta de lazos cocida; 300 g de pechuga de pollo en dados pequeños dorada en sartén; todo mezclado con parmesano.",
+      "busqueda_foto": "broccoli pasta chicken"
+     },
+     {
+      "id": "tortilla-patata-cebolla-clasica-ensalada",
+      "titulo": "Tortilla de patatas jugosa",
+      "subtitulo": "Con cebolla y ensalada de tomate",
+      "cocina": "Española",
+      "imagen": "tortilla",
+      "peques": false,
+      "healthy": false,
+      "gourmet": false,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 35,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 30,
+       "proteina": 35,
+       "hidratos": 35
+      },
+      "porque": "Una cena casera de domingo que se puede dejar hecha y vale para la cena del lunes.",
+      "truco": "Córtale la tortilla en palitos para comer con la mano.",
+      "etiquetas": [
+       "Huevo",
+       "Sartén"
+      ],
+      "guia": "600 g de patata en láminas finas y 1 cebolla pochadas en aceite de oliva a fuego suave 20 min hasta tiernas sin dorar; escurrir, mezclar con 6 huevos batidos y una pizca de sal, cuajar en sartén antiadherente 3-4 min por lado dejándola jugosa. Ensalada de tomate en dados (no cherry).",
+      "busqueda_foto": "spanish omelette potato"
+     },
+     {
+      "id": "crepes-setas-espinacas-gratinados",
+      "titulo": "Crepes de setas y espinacas gratinados",
+      "subtitulo": "Con bechamel ligera y queso",
+      "cocina": "Casera",
+      "imagen": "generico",
+      "peques": false,
+      "healthy": false,
+      "gourmet": true,
+      "airfryer": false,
+      "rapida": false,
+      "tiempo": 50,
+      "dificultad": "Media",
+      "raciones": 3,
+      "plato": {
+       "verdura": 40,
+       "proteina": 30,
+       "hidratos": 30
+      },
+      "porque": "Una cena especial de verdura para cerrar el fin de semana sin carne.",
+      "truco": "Rellena su crepe solo de espinacas, jamón y queso si las setas no le convencen.",
+      "etiquetas": [
+       "Verdura",
+       "Huevo",
+       "Horno",
+       "Capricho"
+      ],
+      "guia": "Crepes caseras (2 huevos, 250 ml de leche, 100 g de harina) hechas en sartén antiadherente. Relleno de 300 g de champiñones y setas picados con cebolla y 200 g de espinacas salteadas, ligado con bechamel ligera. Enrollar, cubrir con bechamel y queso rallado y gratinar a 200 °C 10 min.",
+      "busqueda_foto": "mushroom crepes gratin"
+     }
+    ]
+   }
+  ]
+ }
+}
