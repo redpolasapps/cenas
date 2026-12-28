@@ -411,8 +411,8 @@ window.MENU_DATA = {
      "Olla",
      "Peques"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/31109628/pexels-photo-31109628.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "240 g de macarrones integrales",
@@ -961,8 +961,8 @@ window.MENU_DATA = {
        "Sartén",
        "Peques"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/5848057/pexels-photo-5848057.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "400 g de pechuga de pollo",
@@ -1065,8 +1065,8 @@ window.MENU_DATA = {
        "Horno",
        "Japonés"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/27352273/pexels-photo-27352273.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "500 g de pechuga de pollo en filetes",
@@ -1355,8 +1355,8 @@ window.MENU_DATA = {
        "Marisco",
        "Paella"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/16743523/pexels-photo-16743523.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "400 g de contramuslo de pollo deshuesado",
@@ -1577,8 +1577,8 @@ window.MENU_DATA = {
        "Verdura",
        "Peques"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/9760214/pexels-photo-9760214.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "240 g de pasta de lazos",
@@ -1683,8 +1683,8 @@ window.MENU_DATA = {
        "Huevo",
        "Sartén"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/14941247/pexels-photo-14941247.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "600 g de patatas",
@@ -1777,8 +1777,8 @@ window.MENU_DATA = {
        "Horno",
        "Capricho"
       ],
-      "foto": "",
-      "fotoCredito": "",
+      "foto": "https://images.pexels.com/photos/32924917/pexels-photo-32924917.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "fotoCredito": "Pexels",
       "fotosUrl": "",
       "ingredientes": [
        "2 huevos",
