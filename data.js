@@ -1,164 +1,237 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-28T06:14:27+01:00",
- "plan": "2026-12-28.json",
+ "actualizado": "2026-12-29T06:10:21+01:00",
+ "plan": "2026-12-29.json",
  "hoy": {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "cole": {},
-  "consejo": "Hoy es lunes de vacaciones de Navidad y no hay cole; después de tantas comidas de fiesta, conviene cenar ligero: pescado, huevo o legumbre con mucha verdura y poco hidrato.",
-  "explicacion": "Seguimos de vacaciones de Navidad, así que no hay menú del cole que contar esta semana. Después de los atracones de fiestas, las cenas van a lo ligero: bacalao en air fryer, una crema de calabacín con pavo y una tortilla francesa exprés para la noche de pereza. Para el peque hay nuggets caseros y unos macarrones con salsa de lentejas escondidas, y de capricho una merluza con costra de patata y salsa de puerro.",
+  "consejo": "Hoy martes sigue sin haber cole por las vacaciones de Navidad; entre comidas de fiesta, conviene cenar ligero, con pescado, huevo o legumbre y mucha verdura.",
+  "explicacion": "Seguimos de vacaciones, así que esta semana no hay menú del cole que contar. Para compensar las comilonas de estos días, hoy hay huevos al plato con guisantes, un lenguado al horno con verduras y unos garbanzos con calabaza y espinacas, además de bocaditos de pollo y calabacín en air fryer para el peque. Si apetece algo distinto, unas gyozas a la sartén, y de capricho un arroz meloso de sepia y alcachofas.",
   "cenas": [
    {
-    "id": "tortilla-francesa-espinacas-tomate-rapida",
-    "titulo": "Tortilla francesa de espinacas",
-    "subtitulo": "Con tomate rallado y pan integral",
+    "id": "huevos-plato-guisantes-jamon",
+    "titulo": "Huevos al plato con guisantes y jamón",
+    "subtitulo": "En cazuelitas al horno con tomate",
     "cocina": "Española",
     "imagen": "tortilla",
-    "peques": false,
+    "peques": true,
     "healthy": true,
     "gourmet": false,
     "airfryer": false,
-    "rapida": true,
-    "tiempo": 10,
+    "rapida": false,
+    "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
      "verdura": 45,
-     "proteina": 40,
-     "hidratos": 15
+     "proteina": 45,
+     "hidratos": 10
     },
-    "porque": "Lunes de vuelta a la rutina: cena súper rápida, ligera y con verdura.",
-    "truco": "Enróllale su tortilla como un 'canuto' y que la moje en el tomate.",
+    "porque": "Huevo y verdura, ligero y en formato que le gusta al peque.",
+    "truco": "Que moje un trocito de pan en la yema, y que él eche los guisantes en su cazuelita.",
     "etiquetas": [
      "Huevo",
-     "Sartén",
-     "Súper rápida"
+     "Horno"
     ],
-    "foto": "https://images.unsplash.com/photo-1677844592730-ce9c936d8f1a?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8c3BpbmFjaCUyMG9tZWxldHRlfGVufDF8MHx8fDE3OTU1ODIzNzl8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Bakd&Raw by Karolin Baitinger / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "100 g de espinacas frescas baby de bolsa",
-     "6 huevos grandes",
-     "2 tomates maduros (200 g)",
-     "3 rebanadas de pan integral",
-     "2 cucharadas (30 ml) de aceite de oliva virgen extra",
-     "1 pizca de sal"
+     "1 cebolla pequeña (100 g)",
+     "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "250 g de tomate triturado",
+     "1 pizca de sal",
+     "150 g de guisantes congelados",
+     "75 g de taquitos de jamón serrano",
+     "5 huevos"
     ],
     "pasos": [
      {
-      "icono": "mezclar",
-      "texto": "Rallar los 2 tomates maduros con un rallador sobre un bol pequeño y tostar las 3 rebanadas de pan integral.",
+      "icono": "horno",
+      "texto": "Enciende el horno a 200 °C con calor arriba y abajo para que vaya cogiendo temperatura. Prepara tres cazuelitas individuales de barro o recipientes aptos para horno sobre una bandeja.",
+      "consejo": "Si usas cazuelas de barro tradicionales, asegúrate de que sean aptas para horno."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pela la cebolla y córtala en trocitos muy pequeños (lo más fino posible para que se deshaga en la boca del peque).",
       "usa": [
-       "2 tomates maduros (200 g)",
-       "3 rebanadas de pan integral"
+       "1 cebolla pequeña (100 g)"
       ]
      },
      {
-      "icono": "mezclar",
-      "texto": "En un bol grande, batir los 6 huevos con 1 pizca de sal usando un tenedor hasta que queden bien mezclados.",
+      "icono": "sarten",
+      "texto": "Pon una sartén a fuego medio con el aceite de oliva. Añade la cebolla picada y póchala (cocínala despacio removiendo de vez en cuando hasta que esté blandita y transparente, sin quemarse).",
       "usa": [
-       "6 huevos grandes",
+       "2 cucharadas de aceite de oliva virgen extra (30 ml)"
+      ],
+      "fuego": "medio",
+      "min": 5,
+      "consejo": "Si ves que coge color demasiado rápido, baja un punto el fuego."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Añade el tomate triturado y una pizca mínima de sal a la sartén. Remueve y deja que se cocine a fuego suave para que pierda el agua y espese ligeramente.",
+      "usa": [
+       "250 g de tomate triturado",
        "1 pizca de sal"
-      ]
+      ],
+      "fuego": "suave",
+      "min": 5,
+      "consejo": "Pon muy poca sal, ya que el jamón serrano aportará bastante sabor salado después."
      },
      {
-      "icono": "sarten",
-      "texto": "Calentar 1 cucharada de aceite de oliva en una sartén grande a fuego medio, añadir los 100 g de espinacas frescas baby de bolsa y saltearlas durante 1 minuto hasta que se ablanden.",
+      "icono": "mezclar",
+      "texto": "Incorpora los guisantes directamente congelados a la sartén. Remueve todo junto durante un par de minutos para que se integren bien con la salsa de tomate.",
       "usa": [
-       "1 cucharada (15 ml) de aceite de oliva virgen extra",
-       "100 g de espinacas frescas baby de bolsa"
+       "150 g de guisantes congelados"
       ],
       "fuego": "medio",
-      "min": 1
+      "min": 2
      },
      {
-      "icono": "sarten",
-      "texto": "Añadir la otra cucharada de aceite a la sartén, verter los huevos batidos sobre las espinacas y cuajar a fuego medio durante 3 minutos formando tortillas francesas jugosas al doblarlas por la mitad.",
+      "icono": "mezclar",
+      "texto": "Reparte la mezcla de tomate y guisantes de manera uniforme en el fondo de las tres cazuelitas. Aquí el niño puede ayudarte echando algunos guisantes en su propio plato."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Distribuye los taquitos de jamón serrano por encima de la capa de tomate y guisantes en cada cazuela.",
       "usa": [
-       "1 cucharada (15 ml) de aceite de oliva virgen extra"
+       "75 g de taquitos de jamón serrano"
       ],
-      "fuego": "medio",
-      "min": 3,
-      "consejo": "No las dejes secar demasiado en la sartén para que queden tiernas y fáciles de masticar para el pequeño."
+      "consejo": "Elige taquitos de jamón pequeñitos y tiernos para que el niño los mastique con facilidad."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Casca los huevos con cuidado encima de cada cazuela: pon 2 huevos en cada cazuela de adulto y 1 huevo en la del niño. Intenta que la yema no se rompa al caer.",
+      "usa": [
+       "5 huevos"
+      ],
+      "consejo": "Casca cada huevo primero en una taza o vaso pequeño antes de volcarlo en la cazuela; así evitarás que caigan trozos de cáscara."
+     },
+     {
+      "icono": "horno",
+      "texto": "Introduce la bandeja con las cazuelas en el horno a media altura y hornea a 200 °C durante unos 10 a 12 minutos, hasta que las claras se vean completamente blancas y cuajadas.",
+      "min": 11,
+      "consejo": "Para la cazuela del peque, pincha ligeramente la yema y déjala 2 minutos extra para que quede bien cocinada y segura."
      },
      {
       "icono": "emplatar",
-      "texto": "Servir las tortillas acompañadas del tomate rallado y el pan integral. Para el niño, enrollar su ración como si fuera un 'canuto' para que pueda mojarla en el tomate."
+      "texto": "Saca las cazuelas del horno con manoplas protectoras porque quemarán mucho. Deja reposar 3 minutos para que pierdan el calor fuerte y sirve con una rebanada de pan tierno para que el peque pueda mojar.",
+      "min": 3,
+      "consejo": "Avisa al niño de que la cazuela de barro quema mucho en los bordes; si lo prefieres, pasa su ración a su plato infantil habitual."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@bakdandraw?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "nuggets-pollo-copos-maiz",
-    "imagen": "pollo-horno",
-    "foto": "https://images.pexels.com/photos/10183543/pexels-photo-10183543.jpeg?auto=compress&cs=tinysrgb&w=800",
-    "fotoCredito": "Nadin Sh / Pexels",
-    "titulo": "Nuggets de pollo caseros al horno",
-    "subtitulo": "Rebozados con copos de maíz y bastones de calabacín",
-    "tiempo": 30,
+    "id": "gyozas-cerdo-sarten-verduras",
+    "titulo": "Gyozas a la sartén con verduras salteadas",
+    "subtitulo": "Gyozas compradas doradas y al vapor, con brócoli y zanahoria",
+    "cocina": "Japonesa",
+    "imagen": "generico",
+    "peques": false,
+    "healthy": false,
+    "gourmet": false,
+    "airfryer": false,
+    "rapida": false,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
      "verdura": 45,
-     "proteina": 40,
-     "hidratos": 15
+     "proteina": 25,
+     "hidratos": 30
     },
-    "porque": "Un formato seguro para el peque, al horno y sin fritura.",
+    "porque": "El toque japonés fácil del día, con muchas verduras salteadas.",
+    "truco": "Córtale las gyozas por la mitad y que las moje en un poco de salsa de soja baja en sal con agua.",
     "etiquetas": [
-     "Pollo",
-     "Horno"
+     "Cerdo",
+     "Sartén"
     ],
-    "cocina": "Casera",
-    "peques": true,
-    "gourmet": false,
-    "truco": "Que él rompa los copos de maíz en la bolsa y reboce sus nuggets: lo que cocina, se lo come.",
+    "foto": "https://images.unsplash.com/photo-1738681336104-608b4e7dc3b0?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8M3x8cGFuJTIwZnJpZWQlMjBneW96YXxlbnwxfDB8fHwxNzk1OTI3ODA5fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "Mikey Frost / Unsplash",
+    "fotosUrl": "",
     "ingredientes": [
-     "400 g de pechuga de pollo",
-     "60 g de copos de maíz sin azúcar",
-     "1 huevo",
-     "2 calabacines",
-     "1 cucharada de aceite de oliva",
-     "1 pizca de pimentón dulce",
-     "Tomate triturado para mojar"
+     "18 gyozas congeladas de cerdo y verduras (aprox. 360 g)",
+     "1 brócoli mediano (250 g)",
+     "1 zanahoria grande (120 g)",
+     "2 cucharadas de aceite de oliva (30 ml)",
+     "50 ml de agua (para cocinar al vapor)",
+     "3 cucharadas de salsa de soja baja en sal (45 ml)",
+     "2 cucharadas de agua (30 ml, para la salsa de mojar)",
+     "1 cucharadita de vinagre de arroz (5 ml)"
     ],
     "pasos": [
      {
       "icono": "cortar",
-      "texto": "Corta el pollo en tiras y el calabacín en bastones."
+      "texto": "Lava bien el brócoli y la zanahoria con agua del grifo. Pela la zanahoria con un pelador de patatas y córtala en tiras finas; separa el brócoli en arbolitos pequeños para que se cocinen rápidamente.",
+      "usa": [
+       "1 brócoli mediano (250 g)",
+       "1 zanahoria grande (120 g)"
+      ]
      },
      {
       "icono": "mezclar",
-      "texto": "Machaca los copos de maíz con el pimentón; pasa el pollo por huevo batido y por los copos."
+      "texto": "Prepara la salsa para mojar mezclando en un cuenco pequeño 2 cucharadas de salsa de soja baja en sal, 2 cucharadas de agua y 1 cucharadita de vinagre de arroz. Remueve bien con una cuchara y reserva.",
+      "usa": [
+       "2 cucharadas de salsa de soja baja en sal (45 ml)",
+       "2 cucharadas de agua (30 ml, para la salsa de mojar)",
+       "1 cucharadita de vinagre de arroz (5 ml)"
+      ]
      },
      {
-      "icono": "horno",
-      "texto": "Hornea los nuggets y los bastones en la misma bandeja a 200 °C.",
-      "min": 18
+      "icono": "sarten",
+      "texto": "Pon una sartén antiadherente a fuego medio con 1 cucharada de aceite de oliva. Coloca las 18 gyozas congeladas apoyadas sobre su base plana y déjalas dorar sin moverlas durante 2 minutos.",
+      "usa": [
+       "18 gyozas congeladas de cerdo y verduras (aprox. 360 g)",
+       "2 cucharadas de aceite de oliva (30 ml)"
+      ],
+      "fuego": "medio",
+      "min": 2,
+      "consejo": "Levanta ligeramente una gyoza con una espátula para comprobar que la base está dorada y crujiente antes de seguir."
      },
      {
-      "icono": "olla",
-      "texto": "Calienta el tomate triturado unos minutos para hacer una salsa para mojar.",
+      "icono": "sarten",
+      "texto": "Vierte con cuidado los 50 ml de agua en la sartén y tápala de inmediato. Deja cocinar al vapor (cocinar tapado con el vapor generado por el agua caliente) durante 5 minutos a fuego medio.",
+      "usa": [
+       "50 ml de agua (para cocinar al vapor)"
+      ],
+      "fuego": "medio",
       "min": 5
      },
      {
+      "icono": "sarten",
+      "texto": "Retira la tapa de la sartén y mantén el fuego medio durante 2 minutos hasta que el agua restante se evapore del todo y las bases queden de nuevo crujientes.",
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Mientras se termina de evaporar el agua de las gyozas, calienta otra sartén con 1 cucharada de aceite de oliva a fuego medio. Añade el brócoli y la zanahoria, saltea (cocinar moviendo los ingredientes sin parar) durante 5 minutos y añade 1 cucharada de salsa de soja baja en sal al final.",
+      "usa": [
+       "1 cucharada de salsa de soja baja en sal (45 ml)"
+      ],
+      "fuego": "medio",
+      "min": 5,
+      "consejo": "Comprueba que las verduras estén tiernas pinchando un trozo de zanahoria con un tenedor."
+     },
+     {
       "icono": "emplatar",
-      "texto": "Sirve los nuggets con los bastones y la salsa en un cuenquito."
+      "texto": "Sirve 6 gyozas y una ración de verduras salteadas en cada plato junto con el cuenco de salsa. Para el niño de 4 años, corta sus gyozas por la mitad para facilitar el bocado y comprueba la temperatura antes de servir."
      }
     ],
-    "fotosUrl": ""
+    "fotoAutorUrl": "https://unsplash.com/@frostyfilmsandphoto?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "bacalao-costra-perejil-airfryer-calabacin",
-    "titulo": "Bacalao fresco crujiente en air fryer",
-    "subtitulo": "Con costra de pan y perejil, calabacín y zanahoria",
+    "id": "lenguado-horno-calabacin-tomate-rallado",
+    "titulo": "Lenguado al horno con calabacín y tomate",
+    "subtitulo": "Filetes sin espinas sobre verduras, con un hilo de aceite y limón",
     "cocina": "Mediterránea",
     "imagen": "pescado",
     "peques": false,
     "healthy": true,
     "gourmet": false,
-    "airfryer": true,
+    "airfryer": false,
     "rapida": false,
     "tiempo": 25,
     "dificultad": "Fácil",
@@ -168,229 +241,191 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 10
     },
-    "porque": "Pescado blanco ligero y mucha verdura para compensar los excesos de las fiestas.",
-    "truco": "Córtale el bacalao en dados y que los moje en un poco de tomate triturado.",
+    "porque": "Pescado blanco suave y mucha verdura para una cena ligera tras los días de fiesta.",
+    "truco": "Desmenúzale el lenguado sobre el calabacín y que él exprima el limón.",
     "etiquetas": [
      "Pescado",
-     "Air fryer",
-     "Healthy"
+     "Horno"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "500 g de lomos de bacalao fresco sin piel ni espinas",
-     "2 calabacines",
-     "2 zanahorias",
-     "40 g de pan rallado",
-     "2 cucharadas de perejil fresco picado",
-     "1 limón",
-     "3 cucharaditas de aceite de oliva",
-     "1 pizca de sal",
-     "4 cucharadas de tomate triturado"
+     "450 g de filetes de lenguado limpios (sin piel ni espinas)",
+     "1 calabacín mediano (250 g)",
+     "1 cebolla tierna (100 g)",
+     "2 tomates maduros (200 g)",
+     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "1 cucharada de zumo de limón (15 ml)",
+     "1 ramita de perejil fresco picado (5 g)",
+     "1 pizca de sal (opcional, para adultos)"
     ],
     "pasos": [
      {
-      "icono": "lavar",
-      "texto": "Saca el bacalao de la nevera 10 minutos antes. Lava los calabacines y pela las zanahorias.",
-      "usa": [
-       "2 calabacines",
-       "2 zanahorias"
-      ]
+      "icono": "horno",
+      "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar el calabacín, la cebolla tierna y los tomates."
      },
      {
       "icono": "cortar",
-      "texto": "Corta los calabacines y las zanahorias en bastones del tamaño de un dedo. La zanahoria, un poco más fina, porque tarda más en hacerse.",
+      "texto": "Cortar el calabacín en rodajas muy finas (de unos 2 o 3 milímetros) y la cebolla tierna en tiras finas.",
       "usa": [
-       "2 calabacines",
-       "2 zanahorias"
-      ],
-      "consejo": "Si todos los bastones tienen el mismo grosor, se hacen a la vez."
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Precalienta la air fryer a 190 °C 3 minutos. Mezcla los bastones con una cucharadita de aceite y una pizca de sal, ponlos en la cesta sin amontonar y cocínalos 10-12 minutos, sacudiendo la cesta a mitad.",
-      "usa": [
-       "2 calabacines",
-       "2 zanahorias",
-       "1 cucharadita de aceite de oliva",
-       "1 pizca de sal"
-      ],
-      "min": 11,
-      "consejo": "Están listos cuando se pinchan fácil y tienen alguna punta dorada. Sácalos y guárdalos tapados."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Mientras, mezcla en un plato el pan rallado, el perejil picado y la ralladura de medio limón (solo la parte amarilla).",
-      "usa": [
-       "40 g de pan rallado",
-       "2 cucharadas de perejil fresco picado",
-       "ralladura de ½ limón"
+       "1 calabacín mediano (250 g)",
+       "1 cebolla tierna (100 g)"
       ]
      },
      {
-      "icono": "envolver",
-      "texto": "Seca el bacalao con papel de cocina, córtalo en 3 trozos, úntalo con una cucharadita de aceite y aprieta cada trozo sobre la mezcla de pan para que quede cubierto por arriba y por los lados.",
+      "icono": "horno",
+      "texto": "En una fuente para horno, colocar las rodajas de calabacín y cebolla haciendo una cama. Añadir 1 cucharada de aceite de oliva por encima y una pizca de sal.",
       "usa": [
-       "500 g de lomos de bacalao fresco sin piel ni espinas",
-       "1 cucharadita de aceite de oliva"
-      ],
-      "consejo": "Pasa los dedos por el pescado antes por si queda alguna espina."
+       "1 cucharada de aceite de oliva virgen extra (30 ml)",
+       "1 pizca de sal (opcional, para adultos)"
+      ]
      },
      {
-      "icono": "airfryer",
-      "texto": "Pon el bacalao en la cesta con un papel de horno perforado debajo, rocía la costra con la última cucharadita de aceite y cocínalo a 190 °C 9-10 minutos, sin darle la vuelta.",
-      "usa": [
-       "1 cucharadita de aceite de oliva"
-      ],
+      "icono": "horno",
+      "texto": "Hornear la cama de calabacín y cebolla a 200 °C durante 10 minutos para que empiecen a ablandarse.",
       "min": 10,
-      "consejo": "Está hecho cuando la costra está dorada y el pescado se separa en láminas blancas al pincharlo."
+      "consejo": "El calabacín debe empezar a estar tierno pero no del todo hecho."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Mientras se hornea la verdura, rallar los 2 tomates maduros con un rallador de queso y picar el perejil fresco.",
+      "usa": [
+       "2 tomates maduros (200 g)",
+       "1 ramita de perejil fresco picado (5 g)"
+      ]
+     },
+     {
+      "icono": "horno",
+      "texto": "Sacar la fuente del horno con cuidado. Colocar los filetes de lenguado sin espinas encima de la cama de verduras, cubrir con el tomate rallado, espolvorear el perejil y rociar con las 2 cucharadas de aceite de oliva restantes y el zumo de limón.",
+      "usa": [
+       "450 g de filetes de lenguado limpios (sin piel ni espinas)",
+       "1 cucharada de zumo de limón (15 ml)"
+      ]
+     },
+     {
+      "icono": "horno",
+      "texto": "Volver a meter la fuente al horno a 200 °C y hornear durante 11 minutos.",
+      "min": 11,
+      "consejo": "Sabrás que el pescado está listo cuando su carne pase de transparente a blanca opaca y se desmenuce fácilmente con un tenedor."
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve el bacalao con los bastones de verdura y un gajo de limón. Al peque, córtale el bacalao en dados y ponle al lado un poco de tomate triturado para mojar.",
-      "usa": [
-       "½ limón",
-       "4 cucharadas de tomate triturado"
-      ]
+      "texto": "Servir un filete de lenguado sobre la cama de verduras en cada plato. Para el niño de 4 años, desmenuzar su filete asegurando que no quede ninguna espina y dejar que él mismo exprima unas gotas extra de limón por encima."
      }
     ]
    },
    {
-    "id": "crema-calabacin-espinacas-dados-pavo",
-    "titulo": "Crema de calabacín y espinacas con pavo",
-    "subtitulo": "Con dados de pavo dorados por encima",
+    "id": "bocaditos-pollo-calabacin-airfryer-yogur",
+    "titulo": "Bocaditos de pollo y calabacín en air fryer",
+    "subtitulo": "Con dip de yogur y bastones de zanahoria",
     "cocina": "Casera",
-    "imagen": "crema",
-    "peques": false,
+    "imagen": "pollo-horno",
+    "peques": true,
     "healthy": true,
     "gourmet": false,
-    "airfryer": false,
+    "airfryer": true,
     "rapida": false,
     "tiempo": 25,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 60,
-     "proteina": 30,
-     "hidratos": 10
+     "verdura": 45,
+     "proteina": 40,
+     "hidratos": 15
     },
-    "porque": "Mucha verdura en una cena suave y templada, con proteína magra.",
-    "truco": "Que él eche los dados de pavo y un poco de queso rallado en su cuenco, como si fueran tropezones.",
+    "porque": "Carne blanca con la verdura escondida, en un formato de picoteo que el peque acepta.",
+    "truco": "Que él forme las bolitas y moje cada bocadito en el yogur.",
     "etiquetas": [
-     "Verdura",
-     "Pavo",
-     "Olla",
-     "Healthy"
+     "Pollo",
+     "Air fryer"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "3 calabacines",
-     "1 puerro",
-     "½ cebolla",
-     "100 g de espinacas frescas",
-     "600 ml de caldo de verduras",
-     "1 quesito en porciones",
-     "350 g de pechuga de pavo",
-     "2 cucharadas de aceite de oliva",
-     "1 pizca de sal",
-     "2 cucharadas de queso rallado"
+     "400 g de pechuga de pollo picada",
+     "1 calabacín pequeño (150 g)",
+     "1 huevo mediano",
+     "40 g de queso rallado (tipo emmental o semicurado)",
+     "40 g de pan rallado",
+     "1 cucharada de aceite de oliva (15 ml, o en spray)",
+     "1 yogur natural sin azúcar (125 g)",
+     "1 cucharada de zumo de limón (15 ml)",
+     "2 zanahorias (150 g)",
+     "1 pizca suave de sal"
     ],
     "pasos": [
      {
-      "icono": "lavar",
-      "texto": "Lava los calabacines, el puerro y las espinacas. Del puerro usa solo la parte blanca y verde clara.",
-      "usa": [
-       "3 calabacines",
-       "1 puerro",
-       "100 g de espinacas frescas"
-      ]
+      "icono": "airfryer",
+      "texto": "Precalentar la freidora de aire (air fryer) a 190 °C durante 3 minutos. Lavar el calabacín y pelar las zanahorias.",
+      "min": 3
      },
      {
       "icono": "cortar",
-      "texto": "Corta el puerro y la cebolla en rodajas finas y los calabacines en trozos de unos 2 cm, sin pelar.",
+      "texto": "Rallar el calabacín con un rallador. Colocarlo sobre un paño limpio o colador y apretar muy bien con las manos para escurrir todo el líquido sobrante.",
       "usa": [
-       "1 puerro",
-       "½ cebolla",
-       "3 calabacines"
+       "1 calabacín pequeño (150 g)"
+      ],
+      "consejo": "Escurrir bien el agua del calabacín es clave para que los bocaditos mantengan la forma y no queden demasiado blandos."
+     },
+     {
+      "icono": "cortar",
+      "texto": "Cortar las zanahorias peladas en bastones finos de tamaño cómodo para coger con la mano y reservar.",
+      "usa": [
+       "2 zanahorias (150 g)"
       ]
-     },
-     {
-      "icono": "olla",
-      "texto": "Pon una olla a fuego medio con una cucharada de aceite. Añade el puerro y la cebolla y pocha: cocínalos removiendo de vez en cuando hasta que estén blanditos y transparentes, sin que se doren.",
-      "usa": [
-       "1 cucharada de aceite de oliva",
-       "1 puerro",
-       "½ cebolla"
-      ],
-      "fuego": "medio",
-      "min": 6
-     },
-     {
-      "icono": "olla",
-      "texto": "Añade el calabacín y el caldo, justo hasta cubrir la verdura. Cuando hierva, baja a fuego suave, tapa y deja que cueza.",
-      "usa": [
-       "3 calabacines",
-       "600 ml de caldo de verduras"
-      ],
-      "fuego": "suave",
-      "min": 12,
-      "consejo": "El calabacín está listo cuando se aplasta con una cuchara."
-     },
-     {
-      "icono": "olla",
-      "texto": "Echa las espinacas, remueve y deja 2 minutos más, solo hasta que se ablanden.",
-      "usa": [
-       "100 g de espinacas frescas"
-      ],
-      "fuego": "suave",
-      "min": 2
      },
      {
       "icono": "mezclar",
-      "texto": "Aparta la olla del fuego, añade el quesito y tritura con la batidora hasta que quede una crema fina. Prueba y añade una pizca de sal si hace falta.",
+      "texto": "En un bol grande, mezclar la pechuga de pollo picada, el calabacín rallado y escurrido, el huevo, el queso rallado, el pan rallado y una pizca suave de sal. Remover bien hasta obtener una masa homogénea.",
       "usa": [
-       "1 quesito en porciones",
-       "1 pizca de sal"
-      ],
-      "consejo": "Si queda muy espesa, añade un chorrito de caldo; si queda líquida, déjala hervir 3 minutos sin tapa."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta la pechuga de pavo en dados pequeños, de 1 cm.",
-      "usa": [
-       "350 g de pechuga de pavo"
+       "400 g de pechuga de pollo picada",
+       "1 huevo mediano",
+       "40 g de queso rallado (tipo emmental o semicurado)",
+       "40 g de pan rallado",
+       "1 pizca suave de sal"
       ]
      },
      {
-      "icono": "sarten",
-      "texto": "Calienta una sartén a fuego medio-fuerte con una cucharada de aceite y dora los dados de pavo, removiendo, hasta que estén blancos por dentro y dorados por fuera.",
+      "icono": "mezclar",
+      "texto": "Formar pequeñas bolitas con la masa (salen unas 12 unidades) y aplastarlas ligeramente con la palma de la mano. Pincelar con el aceite de oliva o pulverizar con spray por ambos lados.",
       "usa": [
-       "1 cucharada de aceite de oliva",
-       "350 g de pechuga de pavo"
-      ],
-      "fuego": "fuerte",
-      "min": 5,
-      "consejo": "No los amontones: si hay muchos, hazlos en dos tandas para que se doren y no se cuezan."
+       "1 cucharada de aceite de oliva (15 ml, o en spray)"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Colocar los bocaditos en la cesta de la air fryer en una sola capa sin sobrecargar la cesta. Cocinar a 190 °C durante 5 minutos.",
+      "min": 5
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Abrir la air fryer, dar la vuelta a cada bocadito con unas pinzas y cocinar a 190 °C durante 6 minutos más.",
+      "min": 6,
+      "consejo": "Estarán listos cuando queden doraditos por fuera y perfectamente cocidos por dentro (sin partes rosadas en el pollo)."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "Mientras se terminan de hacer, preparar el dip mezclando en un cuenco el yogur natural con la cucharada de zumo de limón.",
+      "usa": [
+       "1 yogur natural sin azúcar (125 g)",
+       "1 cucharada de zumo de limón (15 ml)"
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve la crema en cuencos con los dados de pavo por encima. Al peque, deja que eche él los dados y el queso rallado.",
-      "usa": [
-       "2 cucharadas de queso rallado"
-      ]
+      "texto": "Servir los bocaditos en el plato con los bastones de zanahoria al lado. Para el niño de 4 años, involucrarle permitiéndole dar forma a las bolitas antes de cocinarlas y animarle a mojar los bocaditos en el dip de yogur."
      }
     ]
    },
    {
-    "id": "macarrones-salsa-lentejas-rojas-tomate",
-    "titulo": "Macarrones con salsa de lentejas rojas",
-    "subtitulo": "Tomate, zanahoria y lentejas escondidas",
-    "cocina": "Italiana",
-    "imagen": "pasta",
-    "peques": true,
+    "id": "garbanzos-guisados-calabaza-espinacas",
+    "titulo": "Garbanzos guisados con calabaza y espinacas",
+    "subtitulo": "Guiso rápido de cuchara con garbanzos cocidos",
+    "cocina": "Mediterránea",
+    "imagen": "garbanzos",
+    "peques": false,
     "healthy": false,
     "gourmet": false,
     "airfryer": false,
@@ -399,209 +434,228 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 35,
-     "proteina": 25,
-     "hidratos": 40
+     "verdura": 45,
+     "proteina": 30,
+     "hidratos": 25
     },
-    "porque": "Legumbre escondida en un plato que el niño ya conoce, para sumar legumbre sin protestas.",
-    "truco": "Tritura bien la salsa: parece una boloñesa y no se notan las lentejas ni la zanahoria.",
+    "porque": "Legumbre con verdura de temporada, reconfortante y sin carne.",
+    "truco": "Aplasta un poco de calabaza en su plato para que el caldo quede cremoso y dulce.",
     "etiquetas": [
      "Legumbre",
-     "Pasta",
-     "Olla",
-     "Peques"
+     "Olla"
     ],
-    "foto": "https://images.pexels.com/photos/31109628/pexels-photo-31109628.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "240 g de macarrones integrales",
-     "120 g de lentejas rojas secas",
-     "1 cebolla",
-     "2 zanahorias",
-     "400 g de tomate triturado",
-     "300 ml de agua",
-     "2 cucharadas de aceite de oliva",
-     "1 pizca de sal",
-     "40 g de queso rallado"
+     "400 g de garbanzos cocidos en conserva (1 bote grande)",
+     "200 g de calabaza",
+     "100 g de espinacas frescas",
+     "1 cebolla pequeña (100 g)",
+     "1 diente de ajo",
+     "1/2 pimiento rojo (70 g)",
+     "1 cucharadita de pimentón dulce (3 g)",
+     "400 ml de caldo de verduras bajo en sal",
+     "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+     "1 pizca de sal (opcional)"
     ],
     "pasos": [
      {
       "icono": "lavar",
-      "texto": "Pon las lentejas rojas en un colador y lávalas bajo el grifo hasta que el agua salga limpia. No hace falta dejarlas en remojo.",
+      "texto": "Poner los garbanzos cocidos en un colador y lavarlos bajo el grifo de agua fría hasta que dejen de soltar espuma. Dejar escurrir bien.",
       "usa": [
-       "120 g de lentejas rojas secas"
+       "400 g de garbanzos cocidos en conserva (1 bote grande)"
       ]
      },
      {
       "icono": "cortar",
-      "texto": "Pica la cebolla en trocitos muy pequeños y pela y ralla las zanahorias con el rallador grueso.",
+      "texto": "Pelar y picar la cebolla, el diente de ajo y el pimiento rojo en trocitos muy pequeños. Pelar la calabaza y cortarla en dados pequeños de 1 cm.",
       "usa": [
-       "1 cebolla",
-       "2 zanahorias"
+       "200 g de calabaza",
+       "1 cebolla pequeña (100 g)",
+       "1 diente de ajo",
+       "1/2 pimiento rojo (70 g)"
       ]
      },
      {
-      "icono": "olla",
-      "texto": "En una cazuela a fuego medio con el aceite, pocha la cebolla y la zanahoria: cocínalas removiendo hasta que estén blanditas.",
+      "icono": "sarten",
+      "texto": "En una cazuela, añadir las 2 cucharadas de aceite de oliva y calentar a fuego medio. Agregar la cebolla, el ajo y el pimiento rojo, y pochar (cocinar a fuego suave hasta que la verdura esté tierna y transparente) durante 7 minutos.",
       "usa": [
-       "2 cucharadas de aceite de oliva",
-       "1 cebolla",
-       "2 zanahorias"
+       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
       ],
-      "fuego": "medio",
+      "fuego": "suave",
       "min": 7
      },
      {
-      "icono": "olla",
-      "texto": "Añade las lentejas, el tomate triturado y el agua. Cuando hierva, baja a fuego suave, tapa a medias y cuece removiendo de vez en cuando.",
+      "icono": "sarten",
+      "texto": "Añadir la cucharadita de pimentón dulce y remover rápidamente con una cuchara de madera durante 10 segundos para integrarlo con el sofrito.",
       "usa": [
-       "120 g de lentejas rojas secas",
-       "400 g de tomate triturado",
-       "300 ml de agua"
+       "1 cucharadita de pimentón dulce (3 g)"
       ],
       "fuego": "suave",
-      "min": 15,
-      "consejo": "Las lentejas rojas están listas cuando se deshacen. Si se queda seca, añade un poco de agua."
+      "consejo": "El pimentón se quema muy rápido y amarga el guiso si se deja demasiado tiempo sin líquido."
      },
      {
-      "icono": "olla",
-      "texto": "Mientras, pon a hervir una olla grande con agua y una pizca de sal y cuece los macarrones el tiempo que diga el paquete.",
-      "usa": [
-       "240 g de macarrones integrales",
-       "1 pizca de sal"
-      ],
-      "fuego": "fuerte",
-      "min": 11
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Tritura la salsa con la batidora hasta que quede fina, como una boloñesa. Prueba de sal.",
-      "consejo": "Bien triturada, el niño no nota ni la zanahoria ni las lentejas."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Escurre la pasta y mézclala en la cazuela con la salsa, removiendo 1 minuto a fuego suave.",
-      "fuego": "suave",
+      "icono": "sarten",
+      "texto": "Incorporar inmediatamente la calabaza en dados y los garbanzos escurridos. Mezclar bien con el sofrito a fuego medio durante 1 minuto.",
+      "fuego": "medio",
       "min": 1
      },
      {
-      "icono": "emplatar",
-      "texto": "Sirve los macarrones con queso rallado por encima. Deja que el peque ponga él su queso.",
+      "icono": "olla",
+      "texto": "Verter los 400 ml de caldo de verduras y añadir una pizca suave de sal. Tapar la cazuela y cocinar a fuego suave durante 15 minutos.",
       "usa": [
-       "40 g de queso rallado"
-      ]
+       "400 ml de caldo de verduras bajo en sal",
+       "1 pizca de sal (opcional)"
+      ],
+      "fuego": "suave",
+      "min": 15,
+      "consejo": "Comprueba que la calabaza está en su punto pinchándola con un tenedor; debe entrar con total facilidad."
+     },
+     {
+      "icono": "olla",
+      "texto": "Apagar el fuego, añadir las espinacas frescas sobre el guiso caliente y remover durante 2 minutos hasta que se ablanden y reduzcan con el calor del vapor.",
+      "usa": [
+       "100 g de espinacas frescas"
+      ],
+      "min": 2
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir el guiso caliente en platos hondos. Para la ración del niño de 4 años, aplastar unos dados de calabaza con el tenedor directamente en su plato para espesar el caldo y darle un toque más dulzón."
      }
     ]
    },
    {
-    "id": "merluza-costra-patata-salsa-puerro",
-    "titulo": "Merluza en costra de patata",
-    "subtitulo": "Con salsa cremosa de puerro",
-    "cocina": "Mediterránea",
-    "imagen": "pescado",
+    "id": "arroz-meloso-sepia-alcachofas",
+    "titulo": "Arroz meloso de sepia y alcachofas",
+    "subtitulo": "Con fumet y un toque de azafrán",
+    "cocina": "Española",
+    "imagen": "arroz",
     "peques": false,
     "healthy": false,
     "gourmet": true,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 45,
+    "tiempo": 50,
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
-     "verdura": 35,
-     "proteina": 40,
-     "hidratos": 25
+     "verdura": 30,
+     "proteina": 30,
+     "hidratos": 40
     },
-    "porque": "Un pescado blanco de lujo pero ligero, para un día con más ganas de cocinar.",
-    "truco": "Sírvele la merluza con la patata crujiente y la salsa aparte para mojar.",
+    "porque": "Un arroz de capricho con marisco y verdura de invierno para una noche con ganas de cocinar.",
+    "truco": "Sírvele la sepia cortada muy pequeña y el arroz sin las hojas duras de alcachofa.",
     "etiquetas": [
-     "Pescado",
-     "Horno",
+     "Marisco",
+     "Arroz",
      "Capricho"
     ],
     "foto": "",
     "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "4 lomos de merluza sin piel ni espinas (unos 600 g)",
-     "2 patatas medianas",
-     "2 puerros",
-     "100 ml de nata ligera para cocinar",
-     "100 ml de caldo de verduras",
-     "250 g de judías verdes",
-     "4 cucharadas de aceite de oliva",
+     "350 g de sepia limpia",
+     "3 alcachofas medianas",
+     "220 g de arroz bomba",
+     "900 ml de caldo o fumet de pescado",
+     "1 cebolla pequeña (100 g)",
+     "1/2 pimiento rojo (70 g)",
+     "2 tomates medianos maduros (150 g)",
+     "2 dientes de ajo",
+     "1 cucharadita de pimentón dulce",
+     "Unas hebras de azafrán",
+     "4 cucharadas de aceite de oliva virgen extra",
      "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "horno",
-      "texto": "Precalienta el horno a 200 °C, calor arriba y abajo, y forra una bandeja con papel de horno."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Pela las patatas y córtalas en láminas muy finas, casi transparentes, con una mandolina o un cuchillo bien afilado. Sécalas con papel de cocina.",
+      "icono": "olla",
+      "texto": "Pon el caldo de pescado en un cazo a fuego suave para mantenerlo bien caliente durante toda la receta.",
       "usa": [
-       "2 patatas medianas"
-      ],
-      "consejo": "Cuidado con los dedos en la mandolina: usa el protector."
-     },
-     {
-      "icono": "envolver",
-      "texto": "Seca la merluza, ponla en la bandeja con una pizca de sal y cúbrela con las láminas de patata solapadas, como escamas. Píntalas con 2 cucharadas de aceite.",
-      "usa": [
-       "4 lomos de merluza sin piel ni espinas (unos 600 g)",
-       "2 patatas medianas",
-       "2 cucharadas de aceite de oliva",
-       "1 pizca de sal"
-      ]
-     },
-     {
-      "icono": "horno",
-      "texto": "Hornea la merluza hasta que la patata esté dorada por los bordes.",
-      "min": 17,
-      "consejo": "Si la patata se dora pero aún no tiene color en el centro, pon el grill 2 minutos vigilando."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Mientras, lava los puerros y córtalos en rodajas finas (parte blanca y verde clara). Quita las puntas a las judías y córtalas por la mitad.",
-      "usa": [
-       "2 puerros",
-       "250 g de judías verdes"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En un cazo a fuego suave con 2 cucharadas de aceite, pocha el puerro hasta que esté muy blandito, sin dorarse.",
-      "usa": [
-       "2 cucharadas de aceite de oliva",
-       "2 puerros"
+       "900 ml de caldo o fumet de pescado"
       ],
       "fuego": "suave",
-      "min": 10
+      "min": 5
+     },
+     {
+      "icono": "cortar",
+      "texto": "Pica la cebolla, el pimiento rojo y los ajos en trocitos muy pequeños. Quita las hojas exteriores duras y la punta de las alcachofas dejando solo los corazones tiernos cortados en cuartos, y asegúrate de cortar la sepia en dados pequeños de 1 cm.",
+      "usa": [
+       "1 cebolla pequeña (100 g)",
+       "1/2 pimiento rojo (70 g)",
+       "2 dientes de ajo",
+       "3 alcachofas medianas",
+       "350 g de sepia limpia"
+      ],
+      "min": 10,
+      "consejo": "Para que los corazones de alcachofa no se ennegrezcan mientras cortas el resto, puedes dejarlos en un cuenco con agua fría y unas ramitas de perejil fresco."
      },
      {
       "icono": "olla",
-      "texto": "Añade el caldo y la nata y deja que hierva suave 3 minutos. Tritúralo y cuélalo para que quede una salsa fina.",
+      "texto": "En una cazuela ancha pon 3 cucharadas de aceite a fuego fuerte. Añade los dados de sepia y los cuartos de alcachofa con una pizca de sal, saltéalos durante 5 minutos hasta que cojan un tono dorado y retíralos a un plato para reservarlos.",
       "usa": [
-       "100 ml de caldo de verduras",
-       "100 ml de nata ligera para cocinar"
+       "3 cucharadas de aceite de oliva virgen extra",
+       "350 g de sepia limpia",
+       "3 alcachofas medianas",
+       "1 pizca de sal"
       ],
-      "fuego": "suave",
+      "fuego": "fuerte",
+      "min": 5,
+      "consejo": "La sepia soltará algo de líquido; espera con paciencia a que se evapore del todo para que empiece a dorarse bien."
+     },
+     {
+      "icono": "olla",
+      "texto": "En la misma cazuela añade la cucharada restante de aceite y baja a fuego medio. Echa la cebolla, el pimiento y los ajos picados, y sofríelos despacio removiendo a menudo hasta que la verdura esté muy blandita y transparente.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "1 cebolla pequeña (100 g)",
+       "1/2 pimiento rojo (70 g)",
+       "2 dientes de ajo"
+      ],
+      "fuego": "medio",
+      "min": 8
+     },
+     {
+      "icono": "olla",
+      "texto": "Ralla los tomates e incorpóralos a la cazuela junto con el pimentón dulce y las hebras de azafrán. Cocina todo junto removiendo de vez en cuando hasta que el agua del tomate se evapore y quede una pasta espesa.",
+      "usa": [
+       "2 tomates medianos maduros (150 g)",
+       "1 cucharadita de pimentón dulce",
+       "Unas hebras de azafrán"
+      ],
+      "fuego": "medio",
+      "min": 4,
+      "consejo": "Integra el pimentón directamente sobre el tomate para evitar que toque el fondo seco de la cazuela y se queme, ya que amargaría."
+     },
+     {
+      "icono": "olla",
+      "texto": "Incorpora el arroz bomba junto con la sepia y las alcachofas reservadas. Remueve todo durante 2 minutos a fuego medio para nacarar el arroz (mezclarlo con los jugos del sofrito hasta que el grano se vuelva ligeramente translúcido).",
+      "usa": [
+       "220 g de arroz bomba"
+      ],
+      "fuego": "medio",
+      "min": 2
+     },
+     {
+      "icono": "olla",
+      "texto": "Vierte la mayor parte del caldo de pescado caliente (unos 750 ml) sobre el arroz y cocina a fuego medio. Ve añadiendo el resto del caldo poco a poco a cucharones según veas que espesa, removiendo suavemente para que suelte almidón y quede jugoso pero meloso.",
+      "usa": [
+       "900 ml de caldo o fumet de pescado"
+      ],
+      "fuego": "medio",
+      "min": 18,
+      "consejo": "Prueba un grano de arroz al minuto 16: debe estar tierno por fuera y apenas firme por dentro, con una textura cremosa tipo risotto pero con caldo ligado."
+     },
+     {
+      "icono": "olla",
+      "texto": "Apaga el fuego, retira la cazuela del calor y déjala reposar sin tapar para que el grano termine de asentarse y absorba los últimos jugos.",
       "min": 3
      },
      {
-      "icono": "olla",
-      "texto": "Cuece las judías verdes en agua hirviendo con una pizca de sal hasta que estén tiernas pero verdes.",
-      "usa": [
-       "250 g de judías verdes"
-      ],
-      "fuego": "fuerte",
-      "min": 7
-     },
-     {
       "icono": "emplatar",
-      "texto": "Pon una lámina de salsa en el plato, la merluza encima y las judías al lado. Al peque, sírvele la salsa aparte para mojar."
+      "texto": "Sirve en platos hondos. Para el niño de 4 años, pon una ración templada cortando los trozos de sepia aún más chiquititos para masticar fácil y revisa que los trozos de alcachofa sean solo el corazón blando sin hojas duras. Los adultos podéis acompañar con alioli suave al gusto."
      }
     ]
    }

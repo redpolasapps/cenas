@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:14:27+01:00",
+ "actualizado": "2026-12-29T06:10:21+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -9120,6 +9120,11 @@
      "fecha": "2026-11-28",
      "dia": "Sábado",
      "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-29",
+     "dia": "Entre semana",
+     "momento": "Cena"
     }
    ]
   },
@@ -9555,6 +9560,11 @@
     {
      "fecha": "2026-11-29",
      "dia": "Domingo",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2026-12-29",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ]
@@ -30272,6 +30282,471 @@
     {
      "fecha": "2027-01-03",
      "dia": "Domingo",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "lenguado-horno-calabacin-tomate-rallado",
+   "titulo": "Lenguado al horno con calabacín y tomate",
+   "subtitulo": "Filetes sin espinas sobre verduras, con un hilo de aceite y limón",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 40,
+    "hidratos": 10
+   },
+   "porque": "Pescado blanco suave y mucha verdura para una cena ligera tras los días de fiesta.",
+   "truco": "Desmenúzale el lenguado sobre el calabacín y que él exprima el limón.",
+   "etiquetas": [
+    "Pescado",
+    "Horno"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "450 g de filetes de lenguado limpios (sin piel ni espinas)",
+    "1 calabacín mediano (250 g)",
+    "1 cebolla tierna (100 g)",
+    "2 tomates maduros (200 g)",
+    "3 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 cucharada de zumo de limón (15 ml)",
+    "1 ramita de perejil fresco picado (5 g)",
+    "1 pizca de sal (opcional, para adultos)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalentar el horno a 200 °C con calor arriba y abajo. Lavar el calabacín, la cebolla tierna y los tomates."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar el calabacín en rodajas muy finas (de unos 2 o 3 milímetros) y la cebolla tierna en tiras finas.",
+     "usa": [
+      "1 calabacín mediano (250 g)",
+      "1 cebolla tierna (100 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "En una fuente para horno, colocar las rodajas de calabacín y cebolla haciendo una cama. Añadir 1 cucharada de aceite de oliva por encima y una pizca de sal.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra (30 ml)",
+      "1 pizca de sal (opcional, para adultos)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Hornear la cama de calabacín y cebolla a 200 °C durante 10 minutos para que empiecen a ablandarse.",
+     "min": 10,
+     "consejo": "El calabacín debe empezar a estar tierno pero no del todo hecho."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se hornea la verdura, rallar los 2 tomates maduros con un rallador de queso y picar el perejil fresco.",
+     "usa": [
+      "2 tomates maduros (200 g)",
+      "1 ramita de perejil fresco picado (5 g)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Sacar la fuente del horno con cuidado. Colocar los filetes de lenguado sin espinas encima de la cama de verduras, cubrir con el tomate rallado, espolvorear el perejil y rociar con las 2 cucharadas de aceite de oliva restantes y el zumo de limón.",
+     "usa": [
+      "450 g de filetes de lenguado limpios (sin piel ni espinas)",
+      "1 cucharada de zumo de limón (15 ml)"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Volver a meter la fuente al horno a 200 °C y hornear durante 11 minutos.",
+     "min": 11,
+     "consejo": "Sabrás que el pescado está listo cuando su carne pase de transparente a blanca opaca y se desmenuce fácilmente con un tenedor."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir un filete de lenguado sobre la cama de verduras en cada plato. Para el niño de 4 años, desmenuzar su filete asegurando que no quede ninguna espina y dejar que él mismo exprima unas gotas extra de limón por encima."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-29",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "bocaditos-pollo-calabacin-airfryer-yogur",
+   "titulo": "Bocaditos de pollo y calabacín en air fryer",
+   "subtitulo": "Con dip de yogur y bastones de zanahoria",
+   "cocina": "Casera",
+   "imagen": "pollo-horno",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 40,
+    "hidratos": 15
+   },
+   "porque": "Carne blanca con la verdura escondida, en un formato de picoteo que el peque acepta.",
+   "truco": "Que él forme las bolitas y moje cada bocadito en el yogur.",
+   "etiquetas": [
+    "Pollo",
+    "Air fryer"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de pechuga de pollo picada",
+    "1 calabacín pequeño (150 g)",
+    "1 huevo mediano",
+    "40 g de queso rallado (tipo emmental o semicurado)",
+    "40 g de pan rallado",
+    "1 cucharada de aceite de oliva (15 ml, o en spray)",
+    "1 yogur natural sin azúcar (125 g)",
+    "1 cucharada de zumo de limón (15 ml)",
+    "2 zanahorias (150 g)",
+    "1 pizca suave de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire (air fryer) a 190 °C durante 3 minutos. Lavar el calabacín y pelar las zanahorias.",
+     "min": 3
+    },
+    {
+     "icono": "cortar",
+     "texto": "Rallar el calabacín con un rallador. Colocarlo sobre un paño limpio o colador y apretar muy bien con las manos para escurrir todo el líquido sobrante.",
+     "usa": [
+      "1 calabacín pequeño (150 g)"
+     ],
+     "consejo": "Escurrir bien el agua del calabacín es clave para que los bocaditos mantengan la forma y no queden demasiado blandos."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar las zanahorias peladas en bastones finos de tamaño cómodo para coger con la mano y reservar.",
+     "usa": [
+      "2 zanahorias (150 g)"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, mezclar la pechuga de pollo picada, el calabacín rallado y escurrido, el huevo, el queso rallado, el pan rallado y una pizca suave de sal. Remover bien hasta obtener una masa homogénea.",
+     "usa": [
+      "400 g de pechuga de pollo picada",
+      "1 huevo mediano",
+      "40 g de queso rallado (tipo emmental o semicurado)",
+      "40 g de pan rallado",
+      "1 pizca suave de sal"
+     ]
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Formar pequeñas bolitas con la masa (salen unas 12 unidades) y aplastarlas ligeramente con la palma de la mano. Pincelar con el aceite de oliva o pulverizar con spray por ambos lados.",
+     "usa": [
+      "1 cucharada de aceite de oliva (15 ml, o en spray)"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar los bocaditos en la cesta de la air fryer en una sola capa sin sobrecargar la cesta. Cocinar a 190 °C durante 5 minutos.",
+     "min": 5
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Abrir la air fryer, dar la vuelta a cada bocadito con unas pinzas y cocinar a 190 °C durante 6 minutos más.",
+     "min": 6,
+     "consejo": "Estarán listos cuando queden doraditos por fuera y perfectamente cocidos por dentro (sin partes rosadas en el pollo)."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Mientras se terminan de hacer, preparar el dip mezclando en un cuenco el yogur natural con la cucharada de zumo de limón.",
+     "usa": [
+      "1 yogur natural sin azúcar (125 g)",
+      "1 cucharada de zumo de limón (15 ml)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir los bocaditos en el plato con los bastones de zanahoria al lado. Para el niño de 4 años, involucrarle permitiéndole dar forma a las bolitas antes de cocinarlas y animarle a mojar los bocaditos en el dip de yogur."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-29",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "garbanzos-guisados-calabaza-espinacas",
+   "titulo": "Garbanzos guisados con calabaza y espinacas",
+   "subtitulo": "Guiso rápido de cuchara con garbanzos cocidos",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 45,
+    "proteina": 30,
+    "hidratos": 25
+   },
+   "porque": "Legumbre con verdura de temporada, reconfortante y sin carne.",
+   "truco": "Aplasta un poco de calabaza en su plato para que el caldo quede cremoso y dulce.",
+   "etiquetas": [
+    "Legumbre",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de garbanzos cocidos en conserva (1 bote grande)",
+    "200 g de calabaza",
+    "100 g de espinacas frescas",
+    "1 cebolla pequeña (100 g)",
+    "1 diente de ajo",
+    "1/2 pimiento rojo (70 g)",
+    "1 cucharadita de pimentón dulce (3 g)",
+    "400 ml de caldo de verduras bajo en sal",
+    "2 cucharadas de aceite de oliva virgen extra (20 ml)",
+    "1 pizca de sal (opcional)"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Poner los garbanzos cocidos en un colador y lavarlos bajo el grifo de agua fría hasta que dejen de soltar espuma. Dejar escurrir bien.",
+     "usa": [
+      "400 g de garbanzos cocidos en conserva (1 bote grande)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pelar y picar la cebolla, el diente de ajo y el pimiento rojo en trocitos muy pequeños. Pelar la calabaza y cortarla en dados pequeños de 1 cm.",
+     "usa": [
+      "200 g de calabaza",
+      "1 cebolla pequeña (100 g)",
+      "1 diente de ajo",
+      "1/2 pimiento rojo (70 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una cazuela, añadir las 2 cucharadas de aceite de oliva y calentar a fuego medio. Agregar la cebolla, el ajo y el pimiento rojo, y pochar (cocinar a fuego suave hasta que la verdura esté tierna y transparente) durante 7 minutos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (20 ml)"
+     ],
+     "fuego": "suave",
+     "min": 7
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir la cucharadita de pimentón dulce y remover rápidamente con una cuchara de madera durante 10 segundos para integrarlo con el sofrito.",
+     "usa": [
+      "1 cucharadita de pimentón dulce (3 g)"
+     ],
+     "fuego": "suave",
+     "consejo": "El pimentón se quema muy rápido y amarga el guiso si se deja demasiado tiempo sin líquido."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorporar inmediatamente la calabaza en dados y los garbanzos escurridos. Mezclar bien con el sofrito a fuego medio durante 1 minuto.",
+     "fuego": "medio",
+     "min": 1
+    },
+    {
+     "icono": "olla",
+     "texto": "Verter los 400 ml de caldo de verduras y añadir una pizca suave de sal. Tapar la cazuela y cocinar a fuego suave durante 15 minutos.",
+     "usa": [
+      "400 ml de caldo de verduras bajo en sal",
+      "1 pizca de sal (opcional)"
+     ],
+     "fuego": "suave",
+     "min": 15,
+     "consejo": "Comprueba que la calabaza está en su punto pinchándola con un tenedor; debe entrar con total facilidad."
+    },
+    {
+     "icono": "olla",
+     "texto": "Apagar el fuego, añadir las espinacas frescas sobre el guiso caliente y remover durante 2 minutos hasta que se ablanden y reduzcan con el calor del vapor.",
+     "usa": [
+      "100 g de espinacas frescas"
+     ],
+     "min": 2
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir el guiso caliente en platos hondos. Para la ración del niño de 4 años, aplastar unos dados de calabaza con el tenedor directamente en su plato para espesar el caldo y darle un toque más dulzón."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-29",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "arroz-meloso-sepia-alcachofas",
+   "titulo": "Arroz meloso de sepia y alcachofas",
+   "subtitulo": "Con fumet y un toque de azafrán",
+   "cocina": "Española",
+   "imagen": "arroz",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 50,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 30,
+    "hidratos": 40
+   },
+   "porque": "Un arroz de capricho con marisco y verdura de invierno para una noche con ganas de cocinar.",
+   "truco": "Sírvele la sepia cortada muy pequeña y el arroz sin las hojas duras de alcachofa.",
+   "etiquetas": [
+    "Marisco",
+    "Arroz",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "350 g de sepia limpia",
+    "3 alcachofas medianas",
+    "220 g de arroz bomba",
+    "900 ml de caldo o fumet de pescado",
+    "1 cebolla pequeña (100 g)",
+    "1/2 pimiento rojo (70 g)",
+    "2 tomates medianos maduros (150 g)",
+    "2 dientes de ajo",
+    "1 cucharadita de pimentón dulce",
+    "Unas hebras de azafrán",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Pon el caldo de pescado en un cazo a fuego suave para mantenerlo bien caliente durante toda la receta.",
+     "usa": [
+      "900 ml de caldo o fumet de pescado"
+     ],
+     "fuego": "suave",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pica la cebolla, el pimiento rojo y los ajos en trocitos muy pequeños. Quita las hojas exteriores duras y la punta de las alcachofas dejando solo los corazones tiernos cortados en cuartos, y asegúrate de cortar la sepia en dados pequeños de 1 cm.",
+     "usa": [
+      "1 cebolla pequeña (100 g)",
+      "1/2 pimiento rojo (70 g)",
+      "2 dientes de ajo",
+      "3 alcachofas medianas",
+      "350 g de sepia limpia"
+     ],
+     "min": 10,
+     "consejo": "Para que los corazones de alcachofa no se ennegrezcan mientras cortas el resto, puedes dejarlos en un cuenco con agua fría y unas ramitas de perejil fresco."
+    },
+    {
+     "icono": "olla",
+     "texto": "En una cazuela ancha pon 3 cucharadas de aceite a fuego fuerte. Añade los dados de sepia y los cuartos de alcachofa con una pizca de sal, saltéalos durante 5 minutos hasta que cojan un tono dorado y retíralos a un plato para reservarlos.",
+     "usa": [
+      "3 cucharadas de aceite de oliva virgen extra",
+      "350 g de sepia limpia",
+      "3 alcachofas medianas",
+      "1 pizca de sal"
+     ],
+     "fuego": "fuerte",
+     "min": 5,
+     "consejo": "La sepia soltará algo de líquido; espera con paciencia a que se evapore del todo para que empiece a dorarse bien."
+    },
+    {
+     "icono": "olla",
+     "texto": "En la misma cazuela añade la cucharada restante de aceite y baja a fuego medio. Echa la cebolla, el pimiento y los ajos picados, y sofríelos despacio removiendo a menudo hasta que la verdura esté muy blandita y transparente.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra",
+      "1 cebolla pequeña (100 g)",
+      "1/2 pimiento rojo (70 g)",
+      "2 dientes de ajo"
+     ],
+     "fuego": "medio",
+     "min": 8
+    },
+    {
+     "icono": "olla",
+     "texto": "Ralla los tomates e incorpóralos a la cazuela junto con el pimentón dulce y las hebras de azafrán. Cocina todo junto removiendo de vez en cuando hasta que el agua del tomate se evapore y quede una pasta espesa.",
+     "usa": [
+      "2 tomates medianos maduros (150 g)",
+      "1 cucharadita de pimentón dulce",
+      "Unas hebras de azafrán"
+     ],
+     "fuego": "medio",
+     "min": 4,
+     "consejo": "Integra el pimentón directamente sobre el tomate para evitar que toque el fondo seco de la cazuela y se queme, ya que amargaría."
+    },
+    {
+     "icono": "olla",
+     "texto": "Incorpora el arroz bomba junto con la sepia y las alcachofas reservadas. Remueve todo durante 2 minutos a fuego medio para nacarar el arroz (mezclarlo con los jugos del sofrito hasta que el grano se vuelva ligeramente translúcido).",
+     "usa": [
+      "220 g de arroz bomba"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "olla",
+     "texto": "Vierte la mayor parte del caldo de pescado caliente (unos 750 ml) sobre el arroz y cocina a fuego medio. Ve añadiendo el resto del caldo poco a poco a cucharones según veas que espesa, removiendo suavemente para que suelte almidón y quede jugoso pero meloso.",
+     "usa": [
+      "900 ml de caldo o fumet de pescado"
+     ],
+     "fuego": "medio",
+     "min": 18,
+     "consejo": "Prueba un grano de arroz al minuto 16: debe estar tierno por fuera y apenas firme por dentro, con una textura cremosa tipo risotto pero con caldo ligado."
+    },
+    {
+     "icono": "olla",
+     "texto": "Apaga el fuego, retira la cazuela del calor y déjala reposar sin tapar para que el grano termine de asentarse y absorba los últimos jugos.",
+     "min": 3
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en platos hondos. Para el niño de 4 años, pon una ración templada cortando los trozos de sepia aún más chiquititos para masticar fácil y revisa que los trozos de alcachofa sean solo el corazón blando sin hojas duras. Los adultos podéis acompañar con alioli suave al gusto."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2026-12-29",
+     "dia": "Entre semana",
      "momento": "Cena"
     }
    ]
