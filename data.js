@@ -444,8 +444,8 @@ window.MENU_DATA = {
      "Legumbre",
      "Olla"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/33597401/pexels-photo-33597401.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "400 g de garbanzos cocidos en conserva (1 bote grande)",
@@ -552,8 +552,8 @@ window.MENU_DATA = {
      "Arroz",
      "Capricho"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/28503613/pexels-photo-28503613.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "350 g de sepia limpia",
