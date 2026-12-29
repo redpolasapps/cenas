@@ -1,0 +1,70 @@
+{
+ "fecha": "2026-12-29",
+ "autor": "claude",
+ "hoy": {
+  "cole": {},
+  "consejo": "Hoy martes sigue sin haber cole por las vacaciones de Navidad; entre comidas de fiesta, conviene cenar ligero, con pescado, huevo o legumbre y mucha verdura.",
+  "explicacion": "Seguimos de vacaciones, así que esta semana no hay menú del cole que contar. Para compensar las comilonas de estos días, hoy hay huevos al plato con guisantes, un lenguado al horno con verduras y unos garbanzos con calabaza y espinacas, además de bocaditos de pollo y calabacín en air fryer para el peque. Si apetece algo distinto, unas gyozas a la sartén, y de capricho un arroz meloso de sepia y alcachofas.",
+  "cenas": [
+   { "reutilizar": "huevos-plato-guisantes-jamon", "porque": "Huevo y verdura, ligero y en formato que le gusta al peque." },
+   { "reutilizar": "gyozas-cerdo-sarten-verduras", "porque": "El toque japonés fácil del día, con muchas verduras salteadas." },
+   {
+    "id": "lenguado-horno-calabacin-tomate-rallado",
+    "titulo": "Lenguado al horno con calabacín y tomate",
+    "subtitulo": "Filetes sin espinas sobre verduras, con un hilo de aceite y limón",
+    "cocina": "Mediterránea", "imagen": "pescado",
+    "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false,
+    "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+    "porque": "Pescado blanco suave y mucha verdura para una cena ligera tras los días de fiesta.",
+    "truco": "Desmenúzale el lenguado sobre el calabacín y que él exprima el limón.",
+    "etiquetas": ["Pescado", "Horno"],
+    "guia": "Filetes de lenguado sin piel ni espinas al horno a 200 °C unos 10-12 min sobre una cama de calabacín en rodajas finas y cebolla tierna (asadas antes 10 min), con tomate rallado por encima, aceite de oliva, perejil y unas gotas de limón. Sin pan ni patata.",
+    "busqueda_foto": "baked sole fish vegetables"
+   },
+   {
+    "id": "bocaditos-pollo-calabacin-airfryer-yogur",
+    "titulo": "Bocaditos de pollo y calabacín en air fryer",
+    "subtitulo": "Con dip de yogur y bastones de zanahoria",
+    "cocina": "Casera", "imagen": "pollo-horno",
+    "peques": true, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false,
+    "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+    "porque": "Carne blanca con la verdura escondida, en un formato de picoteo que el peque acepta.",
+    "truco": "Que él forme las bolitas y moje cada bocadito en el yogur.",
+    "etiquetas": ["Pollo", "Air fryer"],
+    "guia": "Pechuga de pollo picada mezclada con calabacín rallado y escurrido, un huevo, queso rallado y un poco de pan rallado; bolitas aplastadas pinceladas con aceite en la air fryer a 190 °C 10-12 min, dándoles la vuelta a mitad. Dip de yogur natural con limón y bastones de zanahoria aparte.",
+    "busqueda_foto": "chicken zucchini bites"
+   },
+   {
+    "id": "garbanzos-guisados-calabaza-espinacas",
+    "titulo": "Garbanzos guisados con calabaza y espinacas",
+    "subtitulo": "Guiso rápido de cuchara con garbanzos cocidos",
+    "cocina": "Mediterránea", "imagen": "garbanzos",
+    "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false,
+    "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+    "plato": { "verdura": 45, "proteina": 30, "hidratos": 25 },
+    "porque": "Legumbre con verdura de temporada, reconfortante y sin carne.",
+    "truco": "Aplasta un poco de calabaza en su plato para que el caldo quede cremoso y dulce.",
+    "etiquetas": ["Legumbre", "Olla"],
+    "guia": "Sofrito suave de cebolla, ajo y pimiento rojo en una cazuela, calabaza en dados pequeños, pimentón dulce (nada de picante), garbanzos cocidos de bote lavados y caldo de verduras; cocer 15 min hasta que la calabaza esté tierna y añadir espinacas frescas al final. Poca sal.",
+    "busqueda_foto": "chickpea pumpkin spinach stew"
+   },
+   {
+    "id": "arroz-meloso-sepia-alcachofas",
+    "titulo": "Arroz meloso de sepia y alcachofas",
+    "subtitulo": "Con fumet y un toque de azafrán",
+    "cocina": "Española", "imagen": "arroz",
+    "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false,
+    "tiempo": 50, "dificultad": "Media", "raciones": 3,
+    "plato": { "verdura": 30, "proteina": 30, "hidratos": 40 },
+    "porque": "Un arroz de capricho con marisco y verdura de invierno para una noche con ganas de cocinar.",
+    "truco": "Sírvele la sepia cortada muy pequeña y el arroz sin las hojas duras de alcachofa.",
+    "etiquetas": ["Marisco", "Arroz", "Capricho"],
+    "guia": "Sepia limpia en dados pequeños marcada en cazuela, sofrito de cebolla, pimiento rojo y tomate rallado, alcachofas frescas (corazones en cuartos) o congeladas, arroz bomba, pimentón dulce, azafrán y fumet de pescado caliente añadido poco a poco hasta dejarlo meloso (unos 18 min). Reposar 3 min. Alioli suave aparte opcional para los adultos.",
+    "busqueda_foto": "creamy seafood rice artichokes"
+   }
+  ]
+ },
+ "finde": null
+}
