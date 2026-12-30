@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-30",
+  "autor": "claude",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy no hay cole por vacaciones de Navidad: buen día para cenar legumbre, huevo o pescado ligero y mucha verdura, y no cargar antes de Nochevieja.",
+    "explicacion": "Estamos en vacaciones y no hay menú del cole esta semana, así que me guío por las cenas de casa: el lunes y el martes ya salió pescado dos veces, huevo, pollo, garbanzos y lentejas. Hoy propongo alubias con huevo para una noche rápida, lubina ligera, un toque de ternera (que aún no ha salido esta semana) y un capricho de pollo relleno para ir calentando motores antes de Nochevieja.",
+    "cenas": [
+      { "reutilizar": "lubina-plancha-calabacin-zanahoria-limon", "porque": "Pescado ligero y sin espinas con mucha verdura, ideal antes de las cenas de fiesta." },
+      { "reutilizar": "canelones-espinacas-ricotta", "porque": "Un clásico que el peque acepta, con la espinaca escondida en el relleno." },
+      {
+        "id": "alubias-bote-espinacas-huevo-rapida", "titulo": "Alubias salteadas con espinacas y huevo", "subtitulo": "Lista en 12 minutos", "cocina": "Casera", "imagen": "garbanzos",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": true, "tiempo": 12, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 45, "proteina": 40, "hidratos": 15 },
+        "porque": "Legumbre y huevo en una sola sartén para una noche de cansancio.",
+        "truco": "Sírvele las alubias con el huevo cortado en trocitos por encima y deja que lo mezcle él.",
+        "etiquetas": ["Legumbre", "Huevo", "Sartén", "Rápida"],
+        "guia": "Bote de alubias blancas cocidas (400 g) escurridas y lavadas, salteadas en sartén con un diente de ajo laminado sin dorar y una bolsa de espinacas baby (150 g) picadas, un poco de tomate triturado; encima 3 huevos cuajados tapados a fuego medio (yema hecha para el niño). Máximo 5 pasos, poca sal y nada de picante.",
+        "busqueda_foto": "white beans spinach egg"
+      },
+      {
+        "id": "patatas-rellenas-brocoli-jamon-queso-airfryer", "titulo": "Patatas rellenas de brócoli, jamón y queso", "subtitulo": "En air fryer, crujientes por fuera", "cocina": "Casera", "imagen": "generico",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 35, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 25, "hidratos": 40 },
+        "porque": "Formato divertido para el peque con el brócoli bien escondido entre el queso.",
+        "truco": "Que él rellene su patata con la cuchara y ponga el queso por encima antes de gratinar.",
+        "etiquetas": ["Patata", "Verdura", "Air fryer", "Peques"],
+        "guia": "3 patatas medianas lavadas y pinchadas, 5 min al microondas para adelantar y luego 15 min en air fryer a 200 °C; se abren por la mitad, se vacía parte de la pulpa y se mezcla con brócoli cocido muy picado, jamón cocido en daditos y un poco de queso crema; se rellenan, queso rallado por encima y 5-6 min más a 180 °C para gratinar. Acompañar con ensalada de tomate y zanahoria rallada.",
+        "busqueda_foto": "stuffed baked potatoes broccoli cheese"
+      },
+      {
+        "id": "donburi-ternera-teriyaki-verduras", "titulo": "Donburi de ternera teriyaki con verduras", "subtitulo": "Bol japonés suave con arroz", "cocina": "Japonesa", "imagen": "arroz",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 30, "hidratos": 35 },
+        "porque": "La única carne roja de la semana, en un plato exótico pero muy sencillo.",
+        "truco": "Corta su ternera en tiras muy finas y pon el arroz, la carne y las verduras por separado en su bol.",
+        "etiquetas": ["Ternera", "Arroz", "Sartén", "Japonés"],
+        "guia": "Filetes de ternera tierna (300 g) en tiras finas salteados a fuego fuerte, con zanahoria en bastoncitos finos, calabacín y cebolla tierna; salsa teriyaki casera suave (soja baja en sal, un poco de miel, agua y maicena) añadida al final; servir sobre arroz blanco (200 g) con semillas de sésamo opcionales. Sin picante.",
+        "busqueda_foto": "beef teriyaki rice bowl"
+      },
+      {
+        "id": "pollo-relleno-setas-salsa-px-pure-chirivia", "titulo": "Pechuga rellena de setas con salsa de Pedro Ximénez", "subtitulo": "Y puré suave de chirivía", "cocina": "Mediterránea", "imagen": "pollo-horno",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
+        "porque": "Un capricho festivo de carne blanca, jugoso y elegante, sin ser pesado.",
+        "truco": "Sírvele su rodaja de pollo con el puré y la salsa aparte (o sin salsa), para que moje si quiere.",
+        "etiquetas": ["Pollo", "Horno", "Capricho"],
+        "guia": "2 pechugas grandes abiertas en libro, rellenas de champiñones y setas picados muy finos salteados con chalota y un poco de queso crema, enrolladas y atadas, doradas en sartén y terminadas al horno a 190 °C unos 20 min; salsa con el jugo, 100 ml de Pedro Ximénez reducido hasta que se evapore el alcohol y un poco de caldo; puré de chirivía y patata con un chorrito de leche y aceite. Emplatar en rodajas.",
+        "busqueda_foto": "stuffed chicken breast mushroom sauce"
+      }
+    ]
+  },
+  "finde": null
+}
