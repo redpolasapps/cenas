@@ -588,8 +588,8 @@ window.MENU_DATA = {
      "Sartén",
      "Capricho"
     ],
-    "foto": "",
-    "fotoCredito": "",
+    "foto": "https://images.pexels.com/photos/36183176/pexels-photo-36183176.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "fotoCredito": "Pexels",
     "fotosUrl": "",
     "ingredientes": [
      "600 g de solomillo de ternera en 6 medallones gruesos",
