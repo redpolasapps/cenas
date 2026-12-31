@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-31",
+  "autor": "claude",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy no hay cole por las vacaciones de Navidad: para Nochevieja, cenas con pescado, legumbre o carne magra y mucha verdura, y si apetece celebrar, el solomillo de capricho.",
+    "explicacion": "Estamos de vacaciones, así que no tengo el menú del cole de esta semana y cuento solo las cenas: llevamos pescado casi cada noche (bacalao, merluza, lenguado, sepia y lubina), 3 de legumbre y 3 de huevo. Hoy, Nochevieja, propongo cosas ligeras y variadas (crema de coliflor con huevo, pavo con judías, albóndigas de merluza y nuggets de garbanzo para el peque) y, para celebrar, un solomillo con salsa de cava y setas.",
+    "cenas": [
+      { "reutilizar": "albondigas-merluza-salsa-tomate-guisantes", "porque": "Pescado sin espinas en un formato que el peque se come seguro." },
+      { "reutilizar": "nuggets-garbanzo-zanahoria-airfryer", "porque": "Legumbre escondida en un rebozado crujiente hecho en la air fryer." },
+      {
+        "id": "pavo-ajillo-suave-judias-zanahoria", "titulo": "Pavo al ajillo suave con judías verdes", "subtitulo": "Con zanahoria salteada", "cocina": "Casera", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 40, "hidratos": 10 },
+        "porque": "Carne blanca magra y mucha verdura para una cena ligera antes de las uvas.",
+        "truco": "Córtale el pavo en tiritas y las judías en trocitos pequeños, y deja que moje en un poco de tomate.",
+        "etiquetas": ["Carne blanca", "Sartén"],
+        "guia": "Solomillo o pechuga de pavo (450 g) en dados medianos salteados en sartén con 2 dientes de ajo laminados sin dorar demasiado y un poco de perejil; judías verdes (300 g) cocidas al dente y zanahoria en bastoncitos finos salteadas en la misma sartén. Sin guindilla, poca sal, un chorrito de limón al final.",
+        "busqueda_foto": "turkey garlic green beans"
+      },
+      {
+        "id": "crema-coliflor-puerro-huevo-jamon", "titulo": "Crema de coliflor y puerro", "subtitulo": "Con huevo duro y virutas de jamón", "cocina": "Casera", "imagen": "crema",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 60, "proteina": 30, "hidratos": 10 },
+        "porque": "Una crema suave y caliente, con huevo y jamón para que lleve proteína sin pesar.",
+        "truco": "Ponle un quesito en su cuenco y que él espolvoree el huevo rallado por encima.",
+        "etiquetas": ["Verdura", "Huevo", "Olla"],
+        "guia": "Coliflor (1 mediana, unos 700 g) y 2 puerros pochados en olla con aceite, cubiertos con caldo de verduras y cocidos 20 min, triturados finos con un chorrito de leche. Por encima, 3 huevos duros rallados y 60 g de jamón serrano en virutas finas (el jamón ya da sal, así que muy poca sal en la crema).",
+        "busqueda_foto": "cauliflower soup egg"
+      },
+      {
+        "id": "pasta-salsa-calabaza-gambas-parmesano", "titulo": "Pasta con crema de calabaza y gambas", "subtitulo": "Con parmesano rallado", "cocina": "Italiana", "imagen": "pasta",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 25, "hidratos": 40 },
+        "porque": "Un plato de pasta con verdura en la salsa y marisco, rico y sin complicaciones.",
+        "truco": "Córtale las gambas en trocitos y que él ponga el parmesano.",
+        "etiquetas": ["Pasta", "Marisco", "Sartén"],
+        "guia": "Pasta corta (240 g, tipo rigatoni o macarrones) con salsa de calabaza asada o cocida (400 g) y media cebolla pochada, triturada con un poco del agua de cocción y 30 g de parmesano; gambas peladas (250 g) salteadas un minuto con un diente de ajo y añadidas al final. Sin picante.",
+        "busqueda_foto": "pumpkin pasta shrimp"
+      },
+      {
+        "id": "solomillo-ternera-salsa-cava-setas-boniato", "titulo": "Medallones de solomillo con salsa de cava y setas", "subtitulo": "Con puré de boniato", "cocina": "Mediterránea", "imagen": "generico",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 50, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 40, "hidratos": 30 },
+        "porque": "Para celebrar Nochevieja con una carne especial y una salsa de fiesta, pero factible en casa.",
+        "truco": "Sírvele su medallón cortado en tiritas con el puré y la salsa aparte, sin setas si no le gustan.",
+        "etiquetas": ["Carne", "Sartén", "Capricho"],
+        "guia": "Solomillo de ternera (600 g) en 6 medallones gruesos marcados en sartén muy caliente y terminados al punto; salsa en la misma sartén con chalota picada, 250 g de setas variadas (o champiñón) laminadas, 150 ml de cava reducido a la mitad (el alcohol se evapora) y 100 ml de nata para cocinar. Puré de boniato asado o cocido (700 g) con un poco de mantequilla. Emplatado bonito con el puré en quenelle.",
+        "busqueda_foto": "beef tenderloin mushroom sauce"
+      }
+    ]
+  },
+  "finde": null
+}
