@@ -1,360 +1,203 @@
 // Lo genera scripts/expandir.mjs a partir del plan de Claude. Ver AGENTE.md
 window.MENU_DATA = {
- "actualizado": "2026-12-31T05:59:14+01:00",
- "plan": "2026-12-31.json",
+ "actualizado": "2027-01-01T06:05:38+01:00",
+ "plan": "2027-01-01.json",
  "hoy": {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "cole": {},
-  "consejo": "Hoy no hay cole por las vacaciones de Navidad: para Nochevieja, cenas con pescado, legumbre o carne magra y mucha verdura, y si apetece celebrar, el solomillo de capricho.",
-  "explicacion": "Estamos de vacaciones, así que no tengo el menú del cole de esta semana y cuento solo las cenas: llevamos pescado casi cada noche (bacalao, merluza, lenguado, sepia y lubina), 3 de legumbre y 3 de huevo. Hoy, Nochevieja, propongo cosas ligeras y variadas (crema de coliflor con huevo, pavo con judías, albóndigas de merluza y nuggets de garbanzo para el peque) y, para celebrar, un solomillo con salsa de cava y setas.",
+  "consejo": "Hoy es Año Nuevo y no hay cole (además, aún no tengo el menú de enero: hay que pasárselo al agente): tras las comilonas de estos días, cenas ligeras con huevo, marisco, verdura y carne blanca, y poco hidrato.",
+  "explicacion": "Seguimos de vacaciones y no tengo el menú del cole de esta semana, así que cuento solo las cenas: vamos sobrados de pescado (casi cada noche), con 3 de legumbre, 3 de huevo y ya 2 de carne roja, así que hoy nada de ternera. Después de Nochevieja propongo cosas ligeras con mucha verdura (menestra con huevo, langostinos con espárragos, revuelto rápido), dos opciones fáciles para el peque (ñoquis y arroz a la cubana) y, de capricho, un pollo a la catalana con ciruelas muy de fiesta.",
   "cenas": [
    {
-    "id": "albondigas-merluza-salsa-tomate-guisantes",
-    "titulo": "Albóndigas de merluza en salsa de tomate",
-    "subtitulo": "Con guisantes",
-    "cocina": "Española",
-    "imagen": "pescado",
+    "id": "gnocchis-salteados-con-tomate-dulce-y-mozzarella",
+    "titulo": "Ñoquis salteados con tomate dulce y mozzarella fundida",
+    "subtitulo": "Un bocado tierno y reconfortante que gusta a todos",
+    "cocina": "Italiana",
+    "imagen": "pasta",
     "peques": true,
     "healthy": false,
     "gourmet": false,
-    "airfryer": false,
-    "rapida": false,
-    "tiempo": 30,
+    "tiempo": 20,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
      "verdura": 40,
-     "proteina": 40,
-     "hidratos": 20
+     "proteina": 20,
+     "hidratos": 40
     },
-    "porque": "Pescado sin espinas en un formato que el peque se come seguro.",
-    "truco": "Tritura la cebolla y la zanahoria en la salsa para que no se vean.",
+    "porque": "Un plato suave y seguro para el peque, con tomate y queso fundido, después de varios días de pescado.",
+    "truco": "Deja que la mozzarella se funda tapando la sartén al final para que cree hilos suaves que diviertan al peque.",
     "etiquetas": [
-     "Pescado",
-     "Sartén"
+     "gnocchi",
+     "pasta",
+     "tomate",
+     "peques"
     ],
-    "foto": "https://images.unsplash.com/photo-1565086869529-8c7802cca7a0?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8ZmlzaCUyMG1lYXRiYWxscyUyMHRvbWF0byUyMHNhdWNlfGVufDF8MHx8fDE3OTYxMDA2NDN8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Fidel Fernando / Unsplash",
+    "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gnocchi_alla_sorrentina.jpg/960px-Gnocchi_alla_sorrentina.jpg",
+    "fotoCredito": "Davide Zambelli / Wikimedia Commons (CC BY 3.0)",
     "fotosUrl": "",
     "ingredientes": [
-     "400 g de merluza en filetes sin piel ni espinas",
-     "1 huevo grande",
-     "40 g de pan rallado",
-     "1 diente de ajo pequeño (2 g)",
-     "5 g de perejil fresco picado",
-     "40 g de harina de trigo",
-     "3 cucharadas de aceite de oliva virgen extra (30 ml)",
-     "1 cebolla mediana (150 g)",
-     "1 zanahoria grande (100 g)",
-     "400 g de tomate triturado en conserva",
-     "100 g de guisantes tiernos",
-     "1 pizca de sal"
+     "500 g de ñoquis de patata",
+     "1 litro de agua",
+     "1 pizca de sal",
+     "1 cucharada de aceite de oliva virgen extra",
+     "250 g de salsa de tomate frito casero suave",
+     "150 g de queso mozzarella fresca en bola"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Lava la cebolla y la zanahoria, pélalas y córtalas en daditos muy pequeños con un cuchillo bien afilado.",
-      "usa": [
-       "1 cebolla mediana (150 g)",
-       "1 zanahoria grande (100 g)"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén a fuego suave, añade una cucharada de aceite y pocha la cebolla y la zanahoria durante 8 minutos. Pochar significa cocinar despacio hasta que la verdura esté blandita y transparente sin que se queme.",
-      "usa": [
-       "1 cebolla mediana (150 g)",
-       "1 zanahoria grande (100 g)",
-       "1 cucharada de aceite de oliva virgen extra (10 ml)"
-      ],
-      "fuego": "suave",
-      "min": 8,
-      "consejo": "Usa una cuchara de madera para mover la verdura de vez en cuando."
-     },
-     {
       "icono": "olla",
-      "texto": "Añade el tomate triturado y una pizca de sal a la sartén. Cocina a fuego suave durante 10 minutos removiendo de vez en cuando.",
+      "texto": "Vierte el agua y la pizca de sal en una olla mediana y ponla a calentar a fuego fuerte hasta que comience a hervir con burbujas grandes.",
       "usa": [
-       "400 g de tomate triturado en conserva",
+       "1 litro de agua",
        "1 pizca de sal"
       ],
-      "fuego": "suave",
-      "min": 10
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pasa la salsa de tomate y verduras al vaso de la batidora y tritura muy bien hasta que quede fina y sin trozos visibles.",
-      "consejo": "Triturar bien la salsa ayuda a que el niño coma la verdura sin protestar."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Corta la merluza picadita con el cuchillo. En un bol grande, mezcla la merluza con el huevo, el pan rallado, el ajo muy picado y el perejil.",
-      "usa": [
-       "400 g de merluza en filetes sin piel ni espinas",
-       "1 huevo grande",
-       "40 g de pan rallado",
-       "1 diente de ajo pequeño (2 g)",
-       "5 g de perejil fresco picado"
-      ]
-     },
-     {
-      "icono": "envolver",
-      "texto": "Con las manos limpias, forma bolitas del tamaño de una nuez con la masa y pásalas por la harina de trigo quitando el exceso.",
-      "usa": [
-       "40 g de harina de trigo"
-      ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "En una sartén limpia a fuego medio con dos cucharadas de aceite, dora las albóndigas 2 minutos por cada lado. No hace falta cocinarlas por dentro del todo aún.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra (20 ml)"
-      ],
-      "fuego": "medio",
-      "min": 4
-     },
-     {
-      "icono": "olla",
-      "texto": "Pon la salsa triturada en una olla a fuego suave, añade las albóndigas doradas y los guisantes. Cocina todo junto tapado durante 8 minutos.",
-      "usa": [
-       "100 g de guisantes tiernos"
-      ],
-      "fuego": "suave",
-      "min": 8,
-      "consejo": "Comprueba que las albóndigas estén tiernas pinchando una con un tenedor."
-     },
-     {
-      "icono": "emplatar",
-      "texto": "Sirve las albóndigas en los platos con abundante salsa. Para el niño de 4 años, ponle las albóndigas cortaditas por la mitad cubiertas con la salsa suave."
-     }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@fifernando?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
-   },
-   {
-    "id": "nuggets-garbanzo-zanahoria-airfryer",
-    "titulo": "Nuggets de garbanzo y zanahoria",
-    "subtitulo": "En air fryer, con salsa de yogur y pepino",
-    "cocina": "Casera",
-    "imagen": "garbanzos",
-    "peques": true,
-    "healthy": false,
-    "gourmet": false,
-    "airfryer": true,
-    "rapida": false,
-    "tiempo": 30,
-    "dificultad": "Fácil",
-    "raciones": 3,
-    "plato": {
-     "verdura": 40,
-     "proteina": 30,
-     "hidratos": 30
-    },
-    "porque": "Legumbre escondida en un rebozado crujiente hecho en la air fryer.",
-    "truco": "Dale forma de estrellitas o bolitas con él y que los moje en la salsa de yogur.",
-    "etiquetas": [
-     "Legumbre",
-     "Air fryer"
-    ],
-    "foto": "https://images.unsplash.com/photo-1564844536325-08c9e7f70617?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NHx8Y2hpY2twZWElMjBudWdnZXRzfGVufDF8MHx8fDE3OTYxMDA2NDJ8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Louis Hansel / Unsplash",
-    "fotosUrl": "",
-    "ingredientes": [
-     "400 g de garbanzos cocidos en bote (escurridos y aclarados)",
-     "1 zanahoria mediana (100 g)",
-     "1 huevo grande",
-     "40 g de queso rallado suave",
-     "1/4 cucharadita de comino molido",
-     "80 g de pan rallado",
-     "1 pepino mediano (200 g)",
-     "1 yogur natural no edulcorado (125 g)",
-     "2 tomates medianos (250 g)",
-     "2 cucharaditas de aceite de oliva en spray (10 ml)",
-     "1 pizca de sal"
-    ],
-    "pasos": [
-     {
-      "icono": "lavar",
-      "texto": "Aclarar los garbanzos cocidos bajo el grifo en un colador y escurrir muy bien. Lavar la zanahoria, el pepino y los tomates.",
-      "usa": [
-       "400 g de garbanzos cocidos en bote (escurridos y aclarados)",
-       "1 zanahoria mediana (100 g)",
-       "1 pepino mediano (200 g)",
-       "2 tomates medianos (250 g)"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Pelar la zanahoria y rallarla muy fina. En un bol grande, chafar los garbanzos con un tenedor hasta tener un puré con pequeños trocitos."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Añadir al bol de los garbanzos la zanahoria rallada, el huevo, el queso rallado, el comino molido, una pizca de sal y la mitad del pan rallado (40 g). Mezclar con la mano o espátula hasta conseguir una masa moldeable.",
-      "usa": [
-       "1 huevo grande",
-       "40 g de queso rallado suave",
-       "1/4 cucharadita de comino molido",
-       "40 g de pan rallado",
-       "1 pizca de sal"
-      ]
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Colocar los otros 40 g de pan rallado en un plato hondo. Formar porciones de masa aplastadas con las manos (o formas de estrellita/bolitas junto al niño) y pasarlas por el pan rallado para cubrir bien la superficie.",
-      "usa": [
-       "40 g de pan rallado"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Precalentar la freidora de aire (air fryer) a 190 °C durante 3 minutos.",
-      "min": 3
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Colocar los nuggets en la cesta de la air fryer en una sola capa sin amontonarlos (hacer dos tandas si es necesario) y pulverizar por encima con el aceite en spray.",
-      "usa": [
-       "2 cucharaditas de aceite de oliva en spray (10 ml)"
-      ]
-     },
-     {
-      "icono": "airfryer",
-      "texto": "Cocinar en la freidora de aire a 190 °C durante 12-14 minutos. Abrir la cesta a mitad del tiempo (minuto 6-7) y darles la vuelta suavemente con unas pinzas para que se doren por igual.",
-      "min": 13,
-      "consejo": "Estarán hechos cuando estén doraditos y crujientes por fuera."
+      "fuego": "fuerte",
+      "min": 5
      },
      {
       "icono": "cortar",
-      "texto": "Mientras se doran, pelar el pepino. Rallar la mitad y mezclarla en un cuenco con el yogur natural para la salsa. Cortar la otra mitad del pepino y los tomates en bastones y trozos seguros (sin trozos pequeños ni duros) para acompañar.",
+      "texto": "Saca la bola de mozzarella de su suero, sécala ligeramente con papel de cocina y córtala en dados pequeños de 1 cm sobre una tabla.",
       "usa": [
-       "1 yogur natural no edulcorado (125 g)"
+       "150 g de queso mozzarella fresca en bola"
       ]
      },
      {
+      "icono": "olla",
+      "texto": "Echa los ñoquis con cuidado en la olla con el agua hirviendo y vigílalos atentamente durante unos 2 minutos.",
+      "usa": [
+       "500 g de ñoquis de patata"
+      ],
+      "fuego": "fuerte",
+      "min": 2,
+      "consejo": "Sabrás que están listos exactamente cuando suban y floten en la superficie del agua."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Mientras tanto, en una sartén grande calienta la cucharada de aceite y vierte la salsa de tomate frito a fuego suave para que se temple.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra",
+       "250 g de salsa de tomate frito casero suave"
+      ],
+      "fuego": "suave",
+      "min": 2
+     },
+     {
+      "icono": "sarten",
+      "texto": "Recoge los ñoquis flotantes con una espumadera o colador, escúrrelos e incorpóralos directamente a la sartén con la salsa de tomate, mezclando con cuidado para que no se rompan.",
+      "fuego": "suave",
+      "min": 1
+     },
+     {
+      "icono": "sarten",
+      "texto": "Reparte los dados de mozzarella por encima de los ñoquis, tapa la sartén con una tapadera y cocina a fuego suave hasta que el queso se derrita formando hilos.",
+      "usa": [
+       "150 g de queso mozzarella fresca en bola"
+      ],
+      "fuego": "suave",
+      "min": 2,
+      "consejo": "El vapor atrapado por la tapa fundirá el queso sin necesidad de remover ni quemar el tomate."
+     },
+     {
       "icono": "emplatar",
-      "texto": "Servir los nuggets crujientes calientes en el plato junto con los bastones de verdura y el cuenco de salsa de yogur para mojar."
+      "texto": "Sirve los ñoquis templados en platos hondos para disfrutar de los hilos de queso suave.",
+      "consejo": "Comprueba con el dorso de la cuchara que no queden zonas demasiado calientes antes de servir al niño."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@louishansel?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "pavo-ajillo-suave-judias-zanahoria",
-    "titulo": "Pavo al ajillo suave con judías verdes",
-    "subtitulo": "Con zanahoria salteada",
+    "id": "revuelto-champinones-espinacas-rapido",
+    "titulo": "Revuelto rápido de champiñones y espinacas",
+    "subtitulo": "Con tostada integral y tomate rallado",
     "cocina": "Casera",
-    "imagen": "generico",
+    "imagen": "tortilla",
     "peques": false,
     "healthy": true,
     "gourmet": false,
     "airfryer": false,
-    "rapida": false,
-    "tiempo": 25,
+    "rapida": true,
+    "tiempo": 12,
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 50,
+     "verdura": 45,
      "proteina": 40,
-     "hidratos": 10
+     "hidratos": 15
     },
-    "porque": "Carne blanca magra y mucha verdura para una cena ligera antes de las uvas.",
-    "truco": "Córtale el pavo en tiritas y las judías en trocitos pequeños, y deja que moje en un poco de tomate.",
+    "porque": "La súper rápida del viernes: huevo y verdura en 10 minutos para el día de Año Nuevo.",
+    "truco": "Pon su parte en una tostada cortada en tiras para que la coja con la mano.",
     "etiquetas": [
-     "Carne blanca",
-     "Sartén"
+     "Huevo",
+     "Sartén",
+     "Rápida"
     ],
-    "foto": "https://images.unsplash.com/photo-1756652242315-a700af040e0e?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Nnx8dHVya2V5JTIwZ2FybGljJTIwZ3JlZW4lMjBiZWFuc3xlbnwxfDB8fHwxNzk4NjkzMDMwfDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Joceline Painho / Unsplash",
+    "foto": "https://images.unsplash.com/photo-1563690449029-d6e1b8d6003d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8Mnx8c2NyYW1ibGVkJTIwZWdncyUyMHNwaW5hY2glMjBtdXNocm9vbXN8ZW58MXwwfHx8MTc5NTQxMDMwM3ww&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+    "fotoCredito": "amirali mirhashemian / Unsplash",
     "fotosUrl": "",
     "ingredientes": [
-     "450 g de pechuga o solomillo de pavo",
-     "300 g de judías verdes planas o redondas",
-     "2 zanahorias medianas (unos 150 g)",
-     "2 dientes de ajo",
-     "1 cucharada de perejil fresco picado",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "1 cucharadita de zumo de limón",
-     "1 pizca de sal",
-     "3 cucharadas de salsa de tomate casera o triturado suave (opcional, para el niño)"
+     "5 huevos grandes",
+     "200 g de champiñones laminados (1 bandeja)",
+     "100 g de espinacas frescas (1 bolsa)",
+     "2 tomates maduros (200 g)",
+     "3 rodajas de pan integral (120 g)",
+     "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Lava las judías verdes y las zanahorias. Quita las puntas a las judías y córtalas en trozos de unos 3-4 centímetros. Pela las zanahorias y córtalas en bastoncitos finos (como cerillas gruesas).",
+      "icono": "mezclar",
+      "texto": "Ralla los tomates maduros con un rallador en un bol. En otro bol grande, casca los 5 huevos, añade una pizca muy suave de sal y bátelos bien con un tenedor.",
       "usa": [
-       "300 g de judías verdes planas o redondas",
-       "2 zanahorias medianas (unos 150 g)"
-      ]
-     },
-     {
-      "icono": "olla",
-      "texto": "Pon una olla mediana con agua a calentar a fuego fuerte. Cuando hierva a borbotones, echa las judías y las zanahorias con una pizca muy pequeña de sal, y deja cocer a fuego medio durante 8 minutos para que queden tiernas pero no deshechas. Luego escúrrelas y resérvalas.",
-      "usa": [
+       "2 tomates maduros (200 g)",
+       "5 huevos grandes",
        "1 pizca de sal"
-      ],
-      "fuego": "medio",
-      "min": 8,
-      "consejo": "Pincha un trozo de zanahoria con la punta del cuchillo: si entra sin apenas resistencia, ya están listas para escurrir."
-     },
-     {
-      "icono": "cortar",
-      "texto": "Corta el pavo en dados medianos de unos 2 centímetros. Pela los 2 dientes de ajo y córtalos en láminas finitas. Pica fino el perejil fresco.",
-      "usa": [
-       "450 g de pechuga o solomillo de pavo",
-       "2 dientes de ajo",
-       "1 cucharada de perejil fresco picado"
       ]
-     },
-     {
-      "icono": "sarten",
-      "texto": "Pon una sartén grande a fuego medio con 2 cucharadas de aceite de oliva. Añade los ajos laminados y deja que se cocinen despacio durante 1 minuto sin que cojan color marrón oscuro, solo que suelten su aroma.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra"
-      ],
-      "fuego": "medio",
-      "min": 1,
-      "consejo": "Si el ajo se dora demasiado amargará; si ves que toma color muy rápido, baja el fuego o retira la sartén unos segundos."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Sube el fuego a medio-fuerte y añade los dados de pavo a la sartén. Saltea removiendo de vez en cuando durante 5 minutos, hasta que la carne esté cocinada por fuera y bien hecha por dentro, sin resecarse.",
-      "fuego": "medio",
-      "min": 5,
-      "consejo": "Corta un dado por la mitad para comprobar que no queda nada rosado por dentro."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Baja el fuego a medio y añade a la sartén la última cucharada de aceite, las judías y las zanahorias cocidas. Saltea todo junto durante 2 o 3 minutos para que las verduras tomen el sabor del pavo y del ajo.",
-      "usa": [
-       "1 cucharada de aceite de oliva virgen extra"
-      ],
-      "fuego": "medio",
-      "min": 3
      },
      {
       "icono": "mezclar",
-      "texto": "Apaga el fuego, espolvorea el perejil picado por encima y vierte la cucharadita de zumo de limón, removiendo bien para integrar todos los jugos.",
+      "texto": "Tuesta las 3 rodajas de pan integral en la tostadora. Reparte el tomate rallado sobre el pan con una cuchara y añade 1 cucharada de aceite de oliva por encima.",
       "usa": [
-       "1 cucharadita de zumo de limón"
+       "3 rodajas de pan integral (120 g)",
+       "2 tomates maduros (200 g)",
+       "1 cucharada de aceite de oliva virgen extra (30 ml)"
       ]
      },
      {
-      "icono": "emplatar",
-      "texto": "Emplata en los platos de los adultos el salteado tal cual. Para el peque, corta varios dados de pavo en tiritas y las judías en trozos muy pequeñitos, y sírvelo en su plato junto a un cuenco pequeño con un poco de salsa de tomate para que moje a su gusto.",
+      "icono": "sarten",
+      "texto": "Pon una sartén a fuego medio con 1 cucharada de aceite de oliva. Añade los champiñones laminados de bandeja y las espinacas de bolsa, y cocina salteando durante 4 minutos.",
       "usa": [
-       "3 cucharadas de salsa de tomate casera o triturado suave (opcional, para el niño)"
-      ]
+       "200 g de champiñones laminados (1 bandeja)",
+       "100 g de espinacas frescas (1 bolsa)",
+       "1 cucharada de aceite de oliva virgen extra (30 ml)"
+      ],
+      "fuego": "medio",
+      "min": 4,
+      "consejo": "Saltear significa cocinar a fuego vivo moviendo los ingredientes para que no se peguen."
+     },
+     {
+      "icono": "sarten",
+      "texto": "Baja el fuego a suave e vierte los huevos batidos en la sartén. Remueve de forma continua con una espátula de silicona durante 2 minutos hasta que el huevo cuaje jugoso.",
+      "usa": [
+       "5 huevos grandes"
+      ],
+      "fuego": "suave",
+      "min": 2,
+      "consejo": "Retira la sartén del fuego un poco antes de lo deseado para evitar que el huevo se seque demasiado."
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Sirve el revuelto jugoso en los platos junto a las tostadas. Para el niño de 4 años, pon su parte sobre su tostada y córtala en tiras alargadas para que pueda cogerla con la mano."
      }
     ],
-    "fotoAutorUrl": "https://unsplash.com/@jpainho?utm_source=cenas_en_casa&utm_medium=referral",
+    "fotoAutorUrl": "https://unsplash.com/@amir_v_ali?utm_source=cenas_en_casa&utm_medium=referral",
     "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
    },
    {
-    "id": "crema-coliflor-puerro-huevo-jamon",
-    "titulo": "Crema de coliflor y puerro",
-    "subtitulo": "Con huevo duro y virutas de jamón",
-    "cocina": "Casera",
-    "imagen": "crema",
+    "id": "menestra-verduras-jamon-huevo-duro",
+    "titulo": "Menestra de verduras con jamón",
+    "subtitulo": "Con huevo duro",
+    "cocina": "Española",
+    "imagen": "generico",
     "peques": false,
     "healthy": true,
     "gourmet": false,
@@ -368,97 +211,202 @@ window.MENU_DATA = {
      "proteina": 30,
      "hidratos": 10
     },
-    "porque": "Una crema suave y caliente, con huevo y jamón para que lleve proteína sin pesar.",
-    "truco": "Ponle un quesito en su cuenco y que él espolvoree el huevo rallado por encima.",
+    "porque": "Mucha verdura y un poco de proteína para una cena ligera después de las fiestas.",
+    "truco": "Sírvele las verduras en trocitos pequeños y que él pele y parta su huevo duro por encima.",
     "etiquetas": [
      "Verdura",
      "Huevo",
      "Olla"
     ],
-    "foto": "https://images.unsplash.com/photo-1726160183189-a5bde27980f0?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8Y2F1bGlmbG93ZXIlMjBzb3VwJTIwZWdnfGVufDF8MHx8fDE3OTg2OTMwMzB8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "Mathis Mauprivez / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "1 coliflor mediana (unos 700 g limpia)",
-     "2 puerros medianos (la parte blanca y un trocito de la verde clara, unos 200 g)",
-     "600 ml de caldo de verduras suave bajo en sal",
-     "50 ml de leche entera o semidesnatada",
-     "3 huevos",
-     "60 g de jamón serrano en virutas finas",
-     "2 cucharadas de aceite de oliva virgen extra",
-     "1 pizca muy ligera de sal",
-     "1 quesito en porciones (opcional, para el peque)"
+     "700 g de verduras para menestra (judías verdes, guisantes, zanahoria, alcachofa y coliflor)",
+     "3 huevos grandes",
+     "1 cebolla mediana (150 g)",
+     "1 diente de ajo",
+     "80 g de taquitos de jamón serrano",
+     "3 cucharadas de aceite de oliva (30 ml)",
+     "1 pizca de sal",
+     "1.5 l de agua"
     ],
     "pasos": [
      {
       "icono": "olla",
-      "texto": "Pon un cazo pequeño con agua fría y los 3 huevos a fuego medio-fuerte. Cuando el agua rompa a hervir, cuenta 10 minutos exactos de cocción. Pasado ese tiempo, escúrrelos y pásalos por agua muy fría para cortar la cocción; cuando se enfríen, pélalos.",
+      "texto": "Poner 1.5 l de agua a hervir en una cazuela pequeña. Añadir los 3 huevos enteros y cocer a fuego medio durante 10 minutos.",
       "usa": [
-       "3 huevos"
+       "3 huevos grandes",
+       "1.5 l de agua"
       ],
       "fuego": "medio",
       "min": 10,
-      "consejo": "Enfriarlos en agua fría hace que la cáscara se desprenda mucho más fácil sin romper la clara."
+      "consejo": "Al terminar los 10 minutos, pasa los huevos inmediatamente a un bol con agua muy fría para poder pelarlos sin dificultad."
+     },
+     {
+      "icono": "olla",
+      "texto": "En una olla grande, poner agua con 1 pizca de sal a fuego fuerte. Cuando hierva, añadir los 700 g de verduras para menestra y cocer durante 12 minutos hasta que estén al dente (tiernas pero firmes). Escurrir bien el agua.",
+      "usa": [
+       "700 g de verduras para menestra (judías verdes, guisantes, zanahoria, alcachofa y coliflor)",
+       "1 pizca de sal"
+      ],
+      "fuego": "fuerte",
+      "min": 12
      },
      {
       "icono": "cortar",
-      "texto": "Lava los puerros y retira la capa exterior. Córtalos en rodajas finas de 1 centímetro. Separa la coliflor en ramilletes medianos retirando el tronco más duro, lávalos bajo el grifo y déjalos escurrir.",
+      "texto": "Picar la cebolla mediana en daditos muy pequeños y el diente de ajo bien finito.",
       "usa": [
-       "1 coliflor mediana (unos 700 g limpia)",
-       "2 puerros medianos (la parte blanca y un trocito de la verde clara, unos 200 g)"
+       "1 cebolla mediana (150 g)",
+       "1 diente de ajo"
       ]
      },
      {
-      "icono": "olla",
-      "texto": "En una olla mediana, pon las 2 cucharadas de aceite de oliva a fuego medio. Añade el puerro picado con una pizca mínima de sal y póchalo (cocinar a fuego suave sin que se dore hasta que esté blandito y transparente) durante unos 4 minutos.",
+      "icono": "sarten",
+      "texto": "En una cazuela ancha, poner las 3 cucharadas de aceite de oliva a fuego suave. Añadir la cebolla y el ajo picados y pochar (cocinar lentamente a fuego suave hasta que la cebolla esté blanda y transparente).",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra",
-       "1 pizca muy ligera de sal"
+       "3 cucharadas de aceite de oliva (30 ml)",
+       "1 cebolla mediana (150 g)",
+       "1 diente de ajo"
       ],
       "fuego": "suave",
-      "min": 4
+      "min": 8
      },
      {
-      "icono": "olla",
-      "texto": "Añade los ramilletes de coliflor a la olla y vierte los 600 ml de caldo de verduras, asegurándote de que casi cubra toda la verdura. Sube a fuego fuerte hasta que empiece a hervir, luego baja a fuego suave, tapa la olla y deja cocer durante 18-20 minutos hasta que la coliflor esté totalmente tierna.",
+      "icono": "sarten",
+      "texto": "Añadir los 80 g de taquitos de jamón serrano a la cazuela y remover 1 minuto a fuego medio. Incorporar los 700 g de verduras cocidas y saltear (remover todo junto suavemente) durante 4 minutos para que se mezclen los sabores.",
       "usa": [
-       "600 ml de caldo de verduras suave bajo en sal"
+       "80 g de taquitos de jamón serrano",
+       "700 g de verduras para menestra (judías verdes, guisantes, zanahoria, alcachofa y coliflor)"
       ],
-      "fuego": "suave",
-      "min": 20,
-      "consejo": "Pincha un tallo de coliflor: si se deshace con suavidad, está en el punto perfecto para triturar."
-     },
-     {
-      "icono": "mezclar",
-      "texto": "Apaga el fuego, retira un poco de caldo con un cazo (por si no la quieres muy líquida) y añade los 50 ml de leche. Tritura con la batidora de mano a máxima potencia durante 2 minutos hasta conseguir una crema muy fina y sin grumos; añade un poco más de caldo si la prefieres más ligera.",
-      "usa": [
-       "50 ml de leche entera o semidesnatada"
-      ],
-      "min": 2
+      "fuego": "medio",
+      "min": 5
      },
      {
       "icono": "cortar",
-      "texto": "Ralla 2 de los huevos duros con la parte gruesa del rallador o pícalos muy fino con un tenedor. Pica también el tercer huevo para el niño en un cuenco pequeño."
+      "texto": "Pelar los 3 huevos duros ya fríos y cortarlos en 4 cuartos a lo largo.",
+      "usa": [
+       "3 huevos grandes"
+      ]
      },
      {
       "icono": "emplatar",
-      "texto": "Sirve la crema caliente en cuencos hondos para los adultos con el jamón en virutas y huevo rallado por encima. En el plato hondo del niño, pon un quesito en el fondo, echa la crema tibia encima para que se funda, y deja que él mismo espolvoree su huevo rallado y unas poquitas virutas de jamón muy picadas.",
-      "usa": [
-       "60 g de jamón serrano en virutas finas",
-       "1 quesito en porciones (opcional, para el peque)"
-      ]
+      "texto": "Repartir la menestra con jamón en tres platos y colocar los cuartos de huevo duro por encima. Para el niño de 4 años, corta sus verduras en trocitos muy pequeños y deja que él pelé y parta su propio huevo duro sobre su plato."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@mathisvisuals?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "pasta-salsa-calabaza-gambas-parmesano",
-    "titulo": "Pasta con crema de calabaza y gambas",
-    "subtitulo": "Con parmesano rallado",
-    "cocina": "Italiana",
-    "imagen": "pasta",
+    "id": "langostinos-airfryer-esparragos-huevo",
+    "titulo": "Langostinos en air fryer con espárragos",
+    "subtitulo": "Con huevo duro y limón",
+    "cocina": "Mediterránea",
+    "imagen": "pescado",
     "peques": false,
+    "healthy": true,
+    "gourmet": false,
+    "airfryer": true,
+    "rapida": false,
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "raciones": 3,
+    "plato": {
+     "verdura": 50,
+     "proteina": 45,
+     "hidratos": 5
+    },
+    "porque": "Marisco y verdura sin apenas hidrato, hecho entero en la air fryer.",
+    "truco": "Pélale los langostinos del todo y que los moje en un poco de mayonesa suave con limón.",
+    "etiquetas": [
+     "Marisco",
+     "Air fryer"
+    ],
+    "foto": "",
+    "fotoCredito": "",
+    "fotosUrl": "",
+    "ingredientes": [
+     "400 g de espárragos trigueros (2 manojos)",
+     "400 g de langostinos crudos pelados",
+     "3 huevos grandes",
+     "2 cucharadas de aceite de oliva (20 ml)",
+     "1/2 cucharadita de ajo en polvo suave",
+     "1 cucharadita de perejil fresco picado",
+     "1 pizca de sal",
+     "1 limón",
+     "1.5 l de agua",
+     "2 cucharadas de mayonesa suave"
+    ],
+    "pasos": [
+     {
+      "icono": "olla",
+      "texto": "Poner a hervir 1.5 l de agua en un cazo pequeño a fuego medio. Añadir los 3 huevos grandes y cocer durante 10 minutos. Escurrir, enfriar con agua helada, pelar y reservar.",
+      "usa": [
+       "3 huevos grandes",
+       "1.5 l de agua"
+      ],
+      "fuego": "medio",
+      "min": 10
+     },
+     {
+      "icono": "lavar",
+      "texto": "Lavar los 2 manojos de espárragos trigueros y cortar la parte inferior dura del tallo doblando el espárrago con las manos (se romperá solo por el punto donde empieza a estar tierno).",
+      "usa": [
+       "400 g de espárragos trigueros (2 manojos)"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos. Colocar los espárragos en la cesta sin amontonar, añadir 1 cucharada de aceite de oliva y 1 pizca de sal, y cocinar a 190 °C durante 8 minutos, sacudiendo la cesta a la mitad.",
+      "usa": [
+       "400 g de espárragos trigueros (2 manojos)",
+       "1 cucharada de aceite de oliva (20 ml)",
+       "1 pizca de sal"
+      ],
+      "min": 8,
+      "consejo": "Sabrás que los espárragos están listos cuando al pincharlos con un tenedor en el centro estén tiernos y ligeramente dorados en las puntas."
+     },
+     {
+      "icono": "mezclar",
+      "texto": "En un bol grande, mezclar los 400 g de langostinos crudos pelados con 1 cucharada de aceite de oliva, 1/2 cucharadita de ajo en polvo suave y 1 cucharadita de perejil picado.",
+      "usa": [
+       "400 g de langostinos crudos pelados",
+       "1 cucharada de aceite de oliva (20 ml)",
+       "1/2 cucharadita de ajo en polvo suave",
+       "1 cucharadita de perejil fresco picado"
+      ]
+     },
+     {
+      "icono": "airfryer",
+      "texto": "Colocar los langostinos en la cesta de la air fryer en una sola capa. Cocinar a 200 °C durante 5 a 6 minutos hasta que se vuelvan rosados y firmes.",
+      "usa": [
+       "400 g de langostinos crudos pelados"
+      ],
+      "min": 6
+     },
+     {
+      "icono": "cortar",
+      "texto": "Cortar los 3 huevos duros pelados en cuartos y cortar el limón en gajos.",
+      "usa": [
+       "3 huevos grandes",
+       "1 limón"
+      ]
+     },
+     {
+      "icono": "emplatar",
+      "texto": "Servir en tres platos los espárragos y los langostinos acompañados de los cuartos de huevo y gajos de limón. Para el niño de 4 años, asegúrate de quitarle la cola a los langostinos y ponle 2 cucharadas de mayonesa suave con unas gotas de limón para mojar.",
+      "usa": [
+       "2 cucharadas de mayonesa suave",
+       "1 limón"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "arroz-cubana-huevo-tomate-casero",
+    "titulo": "Arroz a la cubana",
+    "subtitulo": "Con tomate casero y huevo",
+    "cocina": "Española",
+    "imagen": "arroz",
+    "peques": true,
     "healthy": false,
     "gourmet": false,
     "airfryer": false,
@@ -467,113 +415,103 @@ window.MENU_DATA = {
     "dificultad": "Fácil",
     "raciones": 3,
     "plato": {
-     "verdura": 35,
-     "proteina": 25,
+     "verdura": 30,
+     "proteina": 30,
      "hidratos": 40
     },
-    "porque": "Un plato de pasta con verdura en la salsa y marisco, rico y sin complicaciones.",
-    "truco": "Córtale las gambas en trocitos y que él ponga el parmesano.",
+    "porque": "Un clásico que casi todos los niños se comen, con la verdura escondida en el tomate.",
+    "truco": "Haz su arroz con un molde de flan para que salga como un castillo y que pinche él la yema.",
     "etiquetas": [
-     "Pasta",
-     "Marisco",
+     "Arroz",
+     "Huevo",
      "Sartén"
     ],
-    "foto": "https://images.unsplash.com/photo-1764925563135-3d461e72345d?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8NXx8cHVtcGtpbiUyMHBhc3RhJTIwc2hyaW1wfGVufDF8MHx8fDE3OTg2OTMwMzB8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
-    "fotoCredito": "chaewon you / Unsplash",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "240 g de pasta corta (macarrones o rigatoni)",
-     "400 g de calabaza pelada y limpia (en dados)",
-     "250 g de gambas peladas crudas (descongeladas si eran congeladas)",
-     "media cebolla dulce (unos 80 g)",
-     "1 diente de ajo",
-     "30 g de queso parmesano rallado (más un poco extra para servir)",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal"
+     "200 g de arroz blanco",
+     "500 ml de agua",
+     "400 g de tomate triturado en conserva",
+     "1 zanahoria mediana (100 g)",
+     "1/2 calabacín mediano (100 g)",
+     "1 cebolla pequeña (100 g)",
+     "3 huevos grandes",
+     "3 cucharadas de aceite de oliva (30 ml)",
+     "1/2 cucharadita de sal"
     ],
     "pasos": [
      {
-      "icono": "cortar",
-      "texto": "Pela la calabaza y córtala en dados pequeños de unos 2 centímetros. Pela la media cebolla y pícala en trozos finos. Pela el diente de ajo y pícalo muy menudo. Seca bien las gambas peladas con papel de cocina.",
+      "icono": "olla",
+      "texto": "Poner 500 ml de agua a hervir con una pizca de sal en una olla a fuego fuerte. Al romper a hervir, añadir los 200 g de arroz blanco, bajar a fuego medio y cocer durante 15 minutos hasta que absorba el agua.",
       "usa": [
-       "400 g de calabaza pelada y limpia (en dados)",
-       "media cebolla dulce (unos 80 g)",
-       "1 diente de ajo",
-       "250 g de gambas peladas crudas (descongeladas si eran congeladas)"
+       "200 g de arroz blanco",
+       "500 ml de agua",
+       "1/2 cucharadita de sal"
+      ],
+      "fuego": "medio",
+      "min": 15
+     },
+     {
+      "icono": "cortar",
+      "texto": "Lavar el medio calabacín y la zanahoria. Pelar la zanahoria. Rallar muy fino la zanahoria y el calabacín, y picar la cebolla en trocitos muy pequeños.",
+      "usa": [
+       "1 zanahoria mediana (100 g)",
+       "1/2 calabacín mediano (100 g)",
+       "1 cebolla pequeña (100 g)"
       ]
      },
      {
       "icono": "sarten",
-      "texto": "Pon una sartén honda o cazuela a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla picada y póchala durante 4 minutos hasta que esté tierna y transparente, sin quemarse.",
+      "texto": "En una sartén con 1 cucharada de aceite de oliva a fuego suave, añadir la cebolla, la zanahoria y el calabacín rallados. Pochar (cocinar despacio hasta que queden muy blanditos) durante 8 minutos.",
       "usa": [
-       "2 cucharadas de aceite de oliva virgen extra"
-      ],
-      "fuego": "medio",
-      "min": 4
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añade los dados de calabaza a la sartén junto con una pizca ligera de sal y medio vaso pequeño de agua (unos 100 ml). Tapa la sartén y deja cocer a fuego suave durante 12-14 minutos, hasta que la calabaza se aplaste fácilmente con un tenedor.",
-      "usa": [
-       "1 pizca de sal"
+       "1 cucharada de aceite de oliva (30 ml)",
+       "1 cebolla pequeña (100 g)",
+       "1 zanahoria mediana (100 g)",
+       "1/2 calabacín mediano (100 g)"
       ],
       "fuego": "suave",
-      "min": 14,
-      "consejo": "Si ves que se queda sin agua antes de estar blanda, añade 2 cucharadas más de agua para que no se pegue."
-     },
-     {
-      "icono": "olla",
-      "texto": "Mientras se cuece la calabaza, pon una olla grande con abundante agua a hervir a fuego fuerte. Cuando hierva con fuerza, echa la pasta corta y cuécela durante el tiempo indicado en el paquete (suele ser de 9 a 11 minutos) hasta que esté al dente. Antes de escurrirla, reserva media taza del agua de la cocción.",
-      "usa": [
-       "240 g de pasta corta (macarrones o rigatoni)"
-      ],
-      "fuego": "medio",
-      "min": 10,
-      "consejo": "Guardar el agua de cocción es clave: su almidón ayuda a que la salsa quede cremosa y se pegue a la pasta."
+      "min": 8
      },
      {
       "icono": "mezclar",
-      "texto": "Pasa la calabaza cocida con su cebolla al vaso de la batidora, añade los 30 g de queso parmesano rallado y unas 4 cucharadas del agua de cocción reservada. Tritura bien hasta lograr una salsa naranja, lisa y cremosa.",
+      "texto": "Verter los 400 g de tomate triturado en la sartén con las verduras pochadas y una pizca de sal. Cocinar a fuego medio-suave durante 10 minutos. Pasar la mezcla a un vaso batidor y triturar hasta tener una salsa fina sin trozos.",
       "usa": [
-       "30 g de queso parmesano rallado (más un poco extra para servir)"
-      ]
+       "400 g de tomate triturado en conserva",
+       "1/2 cucharadita de sal"
+      ],
+      "fuego": "suave",
+      "min": 10
      },
      {
       "icono": "sarten",
-      "texto": "En la misma sartén donde cocinaste la calabaza, añade la última cucharada de aceite a fuego medio-fuerte con el ajo picado. Añade las gambas peladas y saltéalas solo 1 o 2 minutos, justo hasta que cambien a color rosado y no estén crudas.",
+      "texto": "En una sartén antiadherente, añadir 2 cucharadas de aceite de oliva a fuego medio. Cascar los 3 huevos de uno en uno y cocinarlos a la plancha 2-3 minutos hasta que la clara esté blanca y cuajada pero la yema líquida.",
       "usa": [
-       "1 cucharada de aceite de oliva virgen extra"
+       "3 huevos grandes",
+       "2 cucharadas de aceite de oliva (30 ml)"
       ],
       "fuego": "medio",
-      "min": 2,
-      "consejo": "No las cocines de más para que se mantengan jugosas y tiernas para el niño."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Vierte la salsa de calabaza y la pasta escurrida en la sartén con las gambas. Mezcla todo junto a fuego muy suave durante 1 minuto para que la pasta se impregne bien del sabor y tome temperatura.",
-      "fuego": "suave",
-      "min": 1
+      "min": 3,
+      "consejo": "No utilices mucho aceite para no freírlos en exceso; basta con que la clara se dore ligeramente por abajo."
      },
      {
       "icono": "emplatar",
-      "texto": "Para los adultos, sirve los platos con un poquito más de parmesano por encima. Para el niño, saca unas cuantas gambas y córtalas en trocitos pequeños antes de mezclarlas con su pasta, y dale a él el botecito con el parmesano para que se lo eche por encima a su gusto."
+      "texto": "Rellenar una flanera o molde pequeño con el arroz cocido, apretar flojito y desmoldar en cada plato formando un castillo. Poner la salsa de tomate alrededor y coronar con un huevo a la plancha. Para el niño de 4 años, deja que él pinche la yema de su castillo de arroz con su tenedor."
      }
-    ],
-    "fotoAutorUrl": "https://unsplash.com/@chae_won_cw?utm_source=cenas_en_casa&utm_medium=referral",
-    "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral"
+    ]
    },
    {
-    "id": "solomillo-ternera-salsa-cava-setas-boniato",
-    "titulo": "Medallones de solomillo con salsa de cava y setas",
-    "subtitulo": "Con puré de boniato",
-    "cocina": "Mediterránea",
-    "imagen": "generico",
+    "id": "pollo-catalana-ciruelas-pure-patata",
+    "titulo": "Pollo a la catalana con ciruelas",
+    "subtitulo": "Con puré de patata suave",
+    "cocina": "Española",
+    "imagen": "pollo-horno",
     "peques": false,
     "healthy": false,
     "gourmet": true,
     "airfryer": false,
     "rapida": false,
-    "tiempo": 50,
+    "tiempo": 55,
     "dificultad": "Media",
     "raciones": 3,
     "plato": {
@@ -581,98 +519,104 @@ window.MENU_DATA = {
      "proteina": 40,
      "hidratos": 30
     },
-    "porque": "Para celebrar Nochevieja con una carne especial y una salsa de fiesta, pero factible en casa.",
-    "truco": "Sírvele su medallón cortado en tiritas con el puré y la salsa aparte, sin setas si no le gustan.",
+    "porque": "Un guiso de fiesta con carne blanca para celebrar el primer día del año sin repetir ternera.",
+    "truco": "Sírvele su pollo desmigado con un poco de salsa colada sobre el puré, y las ciruelas partidas en trocitos.",
     "etiquetas": [
-     "Carne",
-     "Sartén",
+     "Pollo",
+     "Cazuela",
      "Capricho"
     ],
-    "foto": "https://images.pexels.com/photos/36183176/pexels-photo-36183176.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "fotoCredito": "Pexels",
+    "foto": "",
+    "fotoCredito": "",
     "fotosUrl": "",
     "ingredientes": [
-     "600 g de solomillo de ternera en 6 medallones gruesos",
-     "700 g de boniato (unas 2 unidades medianas)",
-     "250 g de setas variadas o champiñones",
-     "2 chalotas (60 g)",
-     "150 ml de cava brut",
-     "100 ml de nata para cocinar",
-     "20 g de mantequilla",
-     "3 cucharadas de aceite de oliva virgen extra",
-     "1 pizca de sal",
-     "1 pizca de pimienta negra molida"
+     "6 contramuslos de pollo deshuesados (aprox. 750 g)",
+     "2 cebollas medianas (aprox. 300 g)",
+     "1 tomate maduro mediano (aprox. 150 g)",
+     "12 ciruelas pasas sin hueso",
+     "8 orejones de albaricoque",
+     "100 ml de vino blanco o rancio",
+     "200 ml de caldo de pollo bajo en sal",
+     "600 g de patatas",
+     "60 ml de leche",
+     "4 cucharadas de aceite de oliva virgen extra",
+     "1 pizca de sal"
     ],
     "pasos": [
      {
-      "icono": "olla",
-      "texto": "Pelamos los 700 g de boniato con un pelador de verduras y los cortamos en dados medianos de unos 2 a 3 cm. Los ponemos en una olla cubiertos de agua fría con una pizca de sal y llevamos a ebullición a fuego fuerte durante 20 minutos hasta que estén bien tiernos.",
+      "icono": "cortar",
+      "texto": "Pela las cebollas y pícalas en cuadraditos muy pequeños. Ralla el tomate con un rallador apoyado en un plato hondo y desecha la piel. Corta los orejones en trozos pequeños del tamaño de un bocado.",
       "usa": [
-       "700 g de boniato (unas 2 unidades medianas)",
-       "1 pizca de sal"
+       "2 cebollas medianas (aprox. 300 g)",
+       "1 tomate maduro mediano (aprox. 150 g)",
+       "8 orejones de albaricoque"
+      ]
+     },
+     {
+      "icono": "olla",
+      "texto": "Pela las patatas, lávalas con agua fría y córtalas en trozos medianos similares para que se cocinen a la vez. Ponlas en una olla con agua que las cubra por completo y una pizca de sal, y calienta a fuego medio hasta que hierva.",
+      "usa": [
+       "600 g de patatas",
+       "media pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 20,
+      "consejo": "Sabrás que están listas si al pincharlas en el centro con un tenedor o cuchillo entran y salen sin resistencia."
+     },
+     {
+      "icono": "olla",
+      "texto": "En una cazuela ancha, calienta 2 cucharadas de aceite de oliva a fuego medio-fuerte. Añade los contramuslos con media pizca de sal y dóralos durante 4 minutos por cada lado hasta que tomen buen color. Retira el pollo a un plato y resérvalo.",
+      "usa": [
+       "6 contramuslos de pollo deshuesados (aprox. 750 g)",
+       "2 cucharadas de aceite de oliva virgen extra",
+       "media pizca de sal"
+      ],
+      "fuego": "medio",
+      "min": 8,
+      "consejo": "No hace falta que se cocine por dentro en este paso, solo buscamos sellarlo para que quede dorado y jugoso."
+     },
+     {
+      "icono": "olla",
+      "texto": "En la misma cazuela y aprovechando el jugo del pollo, añade 1 cucharada de aceite y la cebolla picada. Pocha a fuego suave removiendo con una cuchara de madera durante 10 minutos, hasta que esté blandita, transparente y empiece a verse dorada.",
+      "usa": [
+       "1 cucharada de aceite de oliva virgen extra"
+      ],
+      "fuego": "suave",
+      "min": 10
+     },
+     {
+      "icono": "olla",
+      "texto": "Añade el tomate rallado a la cazuela y cocina durante 3 minutos. Después vierte el vino y deja hervir a fuego fuerte durante 2 o 3 minutos para que el alcohol se evapore por completo.",
+      "usa": [
+       "100 ml de vino blanco o rancio"
       ],
       "fuego": "fuerte",
-      "min": 20,
-      "consejo": "Para saber si el boniato está listo, pínchalo con un tenedor: debe entrar suavemente y sin resistencia."
+      "min": 5,
+      "consejo": "Sabrás que el alcohol se ha evaporado cuando deje de salir vapor con olor penetrante a vino y huela a salsa suave."
+     },
+     {
+      "icono": "olla",
+      "texto": "Regresa el pollo a la cazuela con el jugo que haya soltado en el plato. Incorpora el caldo de pollo, las ciruelas pasas enteras y los orejones troceados. Tapa la cazuela y deja guisar a fuego suave durante 25 minutos.",
+      "usa": [
+       "200 ml de caldo de pollo bajo en sal",
+       "12 ciruelas pasas sin hueso"
+      ],
+      "fuego": "suave",
+      "min": 25,
+      "consejo": "Si ves que la salsa se reduce demasiado antes de tiempo, añade 3 o 4 cucharadas más de agua o caldo."
      },
      {
       "icono": "mezclar",
-      "texto": "Escurrimos el boniato cocido en un colador y lo devolvemos a la olla. Añadimos los 20 g de mantequilla y lo chafamos todo con un tenedor o pasapurés hasta obtener un puré cremoso y homogéneo.",
+      "texto": "Escurre bien el agua de las patatas ya cocidas y colócalas en un bol hondo. Machácalas en caliente con un tenedor mientras añades la leche y 1 cucharada de aceite de oliva, mezclando hasta conseguir un puré suave y sin grumos.",
       "usa": [
-       "20 g de mantequilla"
+       "60 ml de leche",
+       "1 cucharada de aceite de oliva virgen extra"
       ],
-      "min": 5
-     },
-     {
-      "icono": "cortar",
-      "texto": "Picamos las 2 chalotas en trocitos muy pequeños (picar en brunoise: daditos muy finos). Limpiamos los 250 g de setas con papel de cocina húmedo sin mojarlas bajo el grifo para que no absorban agua, y las cortamos en láminas finas.",
-      "usa": [
-       "2 chalotas (60 g)",
-       "250 g de setas variadas o champiñones"
-      ],
-      "min": 5
-     },
-     {
-      "icono": "sarten",
-      "texto": "Calentamos una sartén grande a fuego fuerte con 1 cucharada de aceite de oliva. Cuando esté muy caliente, colocamos los 600 g de solomillo de ternera con una pizca de pimienta y los doramos (sellamos) durante 2 minutos por cada lado. Retiramos los medallones a un plato y reservamos.",
-      "usa": [
-       "600 g de solomillo de ternera en 6 medallones gruesos",
-       "1 cucharada de aceite de oliva virgen extra",
-       "1 pizca de pimienta negra molida"
-      ],
-      "fuego": "fuerte",
-      "min": 5,
-      "consejo": "No muevas los medallones mientras se doran para que se forme una costrita dorada por fuera que conserve los jugos dentro."
-     },
-     {
-      "icono": "sarten",
-      "texto": "En la misma sartén, añadimos las 2 cucharadas de aceite de oliva restantes y pochamos la chalota a fuego suave durante 3 minutos (pochar: cocinar a fuego bajo hasta que esté transparente). Añadimos las setas laminadas y salteamos todo junto durante 5 minutos a fuego medio.",
-      "usa": [
-       "2 cucharadas de aceite de oliva virgen extra"
-      ],
-      "fuego": "medio",
-      "min": 8
-     },
-     {
-      "icono": "sarten",
-      "texto": "Vertemos los 150 ml de cava en la sartén y subimos a fuego fuerte durante 3 minutos para que reduzca a la mitad (al hervir, todo el alcohol se evapora por completo). Bajamos a fuego suave, añadimos los 100 ml de nata para cocinar y removemos durante 2 minutos hasta que la salsa espese.",
-      "usa": [
-       "150 ml de cava brut",
-       "100 ml de nata para cocinar"
-      ],
-      "fuego": "suave",
-      "min": 5,
-      "consejo": "Reducir significa dejar hervir un líquido para que se evapore el agua o el alcohol y el sabor quede más concentrado."
-     },
-     {
-      "icono": "sarten",
-      "texto": "Añadimos los medallones de solomillo reservados a la sartén junto con los jugos que hayan soltado en el plato. Dejamos cocinar a fuego suave durante 2 minutos para que la carne absorba el sabor de la salsa sin pasarse.",
-      "fuego": "suave",
-      "min": 2
+      "consejo": "Si el puré queda algo espeso para el gusto del niño, añade una o dos cucharaditas más de leche tibia."
      },
      {
       "icono": "emplatar",
-      "texto": "Servimos los medallones bañados con la salsa de cava y setas, acompañados del puré de boniato caliente. Para el niño de 4 años, le servimos su medallón cortado en tiritas pequeñas con el puré al lado y la salsa aparte sin setas por si prefiere no mezclarlas."
+      "texto": "Sirve para los adultos dos piezas de pollo con ciruelas, orejones, salsa por encima y el puré al lado. Para el niño de 4 años, desmiga su contramuslo retirando cualquier resto de ternilla, corta sus ciruelas en trocitos pequeños y baña su puré con un poquito de salsa colada."
      }
     ]
    }

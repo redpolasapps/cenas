@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:59:14+01:00",
+ "actualizado": "2027-01-01T06:05:38+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -2087,6 +2087,11 @@
      "fecha": "2026-11-19",
      "dia": "Entre semana",
      "momento": "Cena"
+    },
+    {
+     "fecha": "2027-01-01",
+     "dia": "Entre semana",
+     "momento": "Cena"
     }
    ]
   },
@@ -4039,6 +4044,11 @@
    "usos": [
     {
      "fecha": "2026-11-23",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    },
+    {
+     "fecha": "2027-01-01",
      "dia": "Entre semana",
      "momento": "Cena"
     }
@@ -31685,6 +31695,462 @@
    "usos": [
     {
      "fecha": "2026-12-31",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "menestra-verduras-jamon-huevo-duro",
+   "titulo": "Menestra de verduras con jamón",
+   "subtitulo": "Con huevo duro",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 60,
+    "proteina": 30,
+    "hidratos": 10
+   },
+   "porque": "Mucha verdura y un poco de proteína para una cena ligera después de las fiestas.",
+   "truco": "Sírvele las verduras en trocitos pequeños y que él pele y parta su huevo duro por encima.",
+   "etiquetas": [
+    "Verdura",
+    "Huevo",
+    "Olla"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "700 g de verduras para menestra (judías verdes, guisantes, zanahoria, alcachofa y coliflor)",
+    "3 huevos grandes",
+    "1 cebolla mediana (150 g)",
+    "1 diente de ajo",
+    "80 g de taquitos de jamón serrano",
+    "3 cucharadas de aceite de oliva (30 ml)",
+    "1 pizca de sal",
+    "1.5 l de agua"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Poner 1.5 l de agua a hervir en una cazuela pequeña. Añadir los 3 huevos enteros y cocer a fuego medio durante 10 minutos.",
+     "usa": [
+      "3 huevos grandes",
+      "1.5 l de agua"
+     ],
+     "fuego": "medio",
+     "min": 10,
+     "consejo": "Al terminar los 10 minutos, pasa los huevos inmediatamente a un bol con agua muy fría para poder pelarlos sin dificultad."
+    },
+    {
+     "icono": "olla",
+     "texto": "En una olla grande, poner agua con 1 pizca de sal a fuego fuerte. Cuando hierva, añadir los 700 g de verduras para menestra y cocer durante 12 minutos hasta que estén al dente (tiernas pero firmes). Escurrir bien el agua.",
+     "usa": [
+      "700 g de verduras para menestra (judías verdes, guisantes, zanahoria, alcachofa y coliflor)",
+      "1 pizca de sal"
+     ],
+     "fuego": "fuerte",
+     "min": 12
+    },
+    {
+     "icono": "cortar",
+     "texto": "Picar la cebolla mediana en daditos muy pequeños y el diente de ajo bien finito.",
+     "usa": [
+      "1 cebolla mediana (150 g)",
+      "1 diente de ajo"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una cazuela ancha, poner las 3 cucharadas de aceite de oliva a fuego suave. Añadir la cebolla y el ajo picados y pochar (cocinar lentamente a fuego suave hasta que la cebolla esté blanda y transparente).",
+     "usa": [
+      "3 cucharadas de aceite de oliva (30 ml)",
+      "1 cebolla mediana (150 g)",
+      "1 diente de ajo"
+     ],
+     "fuego": "suave",
+     "min": 8
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añadir los 80 g de taquitos de jamón serrano a la cazuela y remover 1 minuto a fuego medio. Incorporar los 700 g de verduras cocidas y saltear (remover todo junto suavemente) durante 4 minutos para que se mezclen los sabores.",
+     "usa": [
+      "80 g de taquitos de jamón serrano",
+      "700 g de verduras para menestra (judías verdes, guisantes, zanahoria, alcachofa y coliflor)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pelar los 3 huevos duros ya fríos y cortarlos en 4 cuartos a lo largo.",
+     "usa": [
+      "3 huevos grandes"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Repartir la menestra con jamón en tres platos y colocar los cuartos de huevo duro por encima. Para el niño de 4 años, corta sus verduras en trocitos muy pequeños y deja que él pelé y parta su propio huevo duro sobre su plato."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2027-01-01",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "langostinos-airfryer-esparragos-huevo",
+   "titulo": "Langostinos en air fryer con espárragos",
+   "subtitulo": "Con huevo duro y limón",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 50,
+    "proteina": 45,
+    "hidratos": 5
+   },
+   "porque": "Marisco y verdura sin apenas hidrato, hecho entero en la air fryer.",
+   "truco": "Pélale los langostinos del todo y que los moje en un poco de mayonesa suave con limón.",
+   "etiquetas": [
+    "Marisco",
+    "Air fryer"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "400 g de espárragos trigueros (2 manojos)",
+    "400 g de langostinos crudos pelados",
+    "3 huevos grandes",
+    "2 cucharadas de aceite de oliva (20 ml)",
+    "1/2 cucharadita de ajo en polvo suave",
+    "1 cucharadita de perejil fresco picado",
+    "1 pizca de sal",
+    "1 limón",
+    "1.5 l de agua",
+    "2 cucharadas de mayonesa suave"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Poner a hervir 1.5 l de agua en un cazo pequeño a fuego medio. Añadir los 3 huevos grandes y cocer durante 10 minutos. Escurrir, enfriar con agua helada, pelar y reservar.",
+     "usa": [
+      "3 huevos grandes",
+      "1.5 l de agua"
+     ],
+     "fuego": "medio",
+     "min": 10
+    },
+    {
+     "icono": "lavar",
+     "texto": "Lavar los 2 manojos de espárragos trigueros y cortar la parte inferior dura del tallo doblando el espárrago con las manos (se romperá solo por el punto donde empieza a estar tierno).",
+     "usa": [
+      "400 g de espárragos trigueros (2 manojos)"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalentar la freidora de aire a 190 °C durante 3 minutos. Colocar los espárragos en la cesta sin amontonar, añadir 1 cucharada de aceite de oliva y 1 pizca de sal, y cocinar a 190 °C durante 8 minutos, sacudiendo la cesta a la mitad.",
+     "usa": [
+      "400 g de espárragos trigueros (2 manojos)",
+      "1 cucharada de aceite de oliva (20 ml)",
+      "1 pizca de sal"
+     ],
+     "min": 8,
+     "consejo": "Sabrás que los espárragos están listos cuando al pincharlos con un tenedor en el centro estén tiernos y ligeramente dorados en las puntas."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, mezclar los 400 g de langostinos crudos pelados con 1 cucharada de aceite de oliva, 1/2 cucharadita de ajo en polvo suave y 1 cucharadita de perejil picado.",
+     "usa": [
+      "400 g de langostinos crudos pelados",
+      "1 cucharada de aceite de oliva (20 ml)",
+      "1/2 cucharadita de ajo en polvo suave",
+      "1 cucharadita de perejil fresco picado"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Colocar los langostinos en la cesta de la air fryer en una sola capa. Cocinar a 200 °C durante 5 a 6 minutos hasta que se vuelvan rosados y firmes.",
+     "usa": [
+      "400 g de langostinos crudos pelados"
+     ],
+     "min": 6
+    },
+    {
+     "icono": "cortar",
+     "texto": "Cortar los 3 huevos duros pelados en cuartos y cortar el limón en gajos.",
+     "usa": [
+      "3 huevos grandes",
+      "1 limón"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Servir en tres platos los espárragos y los langostinos acompañados de los cuartos de huevo y gajos de limón. Para el niño de 4 años, asegúrate de quitarle la cola a los langostinos y ponle 2 cucharadas de mayonesa suave con unas gotas de limón para mojar.",
+     "usa": [
+      "2 cucharadas de mayonesa suave",
+      "1 limón"
+     ]
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2027-01-01",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "arroz-cubana-huevo-tomate-casero",
+   "titulo": "Arroz a la cubana",
+   "subtitulo": "Con tomate casero y huevo",
+   "cocina": "Española",
+   "imagen": "arroz",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 25,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 30,
+    "hidratos": 40
+   },
+   "porque": "Un clásico que casi todos los niños se comen, con la verdura escondida en el tomate.",
+   "truco": "Haz su arroz con un molde de flan para que salga como un castillo y que pinche él la yema.",
+   "etiquetas": [
+    "Arroz",
+    "Huevo",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "200 g de arroz blanco",
+    "500 ml de agua",
+    "400 g de tomate triturado en conserva",
+    "1 zanahoria mediana (100 g)",
+    "1/2 calabacín mediano (100 g)",
+    "1 cebolla pequeña (100 g)",
+    "3 huevos grandes",
+    "3 cucharadas de aceite de oliva (30 ml)",
+    "1/2 cucharadita de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "olla",
+     "texto": "Poner 500 ml de agua a hervir con una pizca de sal en una olla a fuego fuerte. Al romper a hervir, añadir los 200 g de arroz blanco, bajar a fuego medio y cocer durante 15 minutos hasta que absorba el agua.",
+     "usa": [
+      "200 g de arroz blanco",
+      "500 ml de agua",
+      "1/2 cucharadita de sal"
+     ],
+     "fuego": "medio",
+     "min": 15
+    },
+    {
+     "icono": "cortar",
+     "texto": "Lavar el medio calabacín y la zanahoria. Pelar la zanahoria. Rallar muy fino la zanahoria y el calabacín, y picar la cebolla en trocitos muy pequeños.",
+     "usa": [
+      "1 zanahoria mediana (100 g)",
+      "1/2 calabacín mediano (100 g)",
+      "1 cebolla pequeña (100 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén con 1 cucharada de aceite de oliva a fuego suave, añadir la cebolla, la zanahoria y el calabacín rallados. Pochar (cocinar despacio hasta que queden muy blanditos) durante 8 minutos.",
+     "usa": [
+      "1 cucharada de aceite de oliva (30 ml)",
+      "1 cebolla pequeña (100 g)",
+      "1 zanahoria mediana (100 g)",
+      "1/2 calabacín mediano (100 g)"
+     ],
+     "fuego": "suave",
+     "min": 8
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Verter los 400 g de tomate triturado en la sartén con las verduras pochadas y una pizca de sal. Cocinar a fuego medio-suave durante 10 minutos. Pasar la mezcla a un vaso batidor y triturar hasta tener una salsa fina sin trozos.",
+     "usa": [
+      "400 g de tomate triturado en conserva",
+      "1/2 cucharadita de sal"
+     ],
+     "fuego": "suave",
+     "min": 10
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén antiadherente, añadir 2 cucharadas de aceite de oliva a fuego medio. Cascar los 3 huevos de uno en uno y cocinarlos a la plancha 2-3 minutos hasta que la clara esté blanca y cuajada pero la yema líquida.",
+     "usa": [
+      "3 huevos grandes",
+      "2 cucharadas de aceite de oliva (30 ml)"
+     ],
+     "fuego": "medio",
+     "min": 3,
+     "consejo": "No utilices mucho aceite para no freírlos en exceso; basta con que la clara se dore ligeramente por abajo."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Rellenar una flanera o molde pequeño con el arroz cocido, apretar flojito y desmoldar en cada plato formando un castillo. Poner la salsa de tomate alrededor y coronar con un huevo a la plancha. Para el niño de 4 años, deja que él pinche la yema de su castillo de arroz con su tenedor."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2027-01-01",
+     "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pollo-catalana-ciruelas-pure-patata",
+   "titulo": "Pollo a la catalana con ciruelas",
+   "subtitulo": "Con puré de patata suave",
+   "cocina": "Española",
+   "imagen": "pollo-horno",
+   "peques": false,
+   "healthy": false,
+   "gourmet": true,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 55,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 30,
+    "proteina": 40,
+    "hidratos": 30
+   },
+   "porque": "Un guiso de fiesta con carne blanca para celebrar el primer día del año sin repetir ternera.",
+   "truco": "Sírvele su pollo desmigado con un poco de salsa colada sobre el puré, y las ciruelas partidas en trocitos.",
+   "etiquetas": [
+    "Pollo",
+    "Cazuela",
+    "Capricho"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "6 contramuslos de pollo deshuesados (aprox. 750 g)",
+    "2 cebollas medianas (aprox. 300 g)",
+    "1 tomate maduro mediano (aprox. 150 g)",
+    "12 ciruelas pasas sin hueso",
+    "8 orejones de albaricoque",
+    "100 ml de vino blanco o rancio",
+    "200 ml de caldo de pollo bajo en sal",
+    "600 g de patatas",
+    "60 ml de leche",
+    "4 cucharadas de aceite de oliva virgen extra",
+    "1 pizca de sal"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela las cebollas y pícalas en cuadraditos muy pequeños. Ralla el tomate con un rallador apoyado en un plato hondo y desecha la piel. Corta los orejones en trozos pequeños del tamaño de un bocado.",
+     "usa": [
+      "2 cebollas medianas (aprox. 300 g)",
+      "1 tomate maduro mediano (aprox. 150 g)",
+      "8 orejones de albaricoque"
+     ]
+    },
+    {
+     "icono": "olla",
+     "texto": "Pela las patatas, lávalas con agua fría y córtalas en trozos medianos similares para que se cocinen a la vez. Ponlas en una olla con agua que las cubra por completo y una pizca de sal, y calienta a fuego medio hasta que hierva.",
+     "usa": [
+      "600 g de patatas",
+      "media pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 20,
+     "consejo": "Sabrás que están listas si al pincharlas en el centro con un tenedor o cuchillo entran y salen sin resistencia."
+    },
+    {
+     "icono": "olla",
+     "texto": "En una cazuela ancha, calienta 2 cucharadas de aceite de oliva a fuego medio-fuerte. Añade los contramuslos con media pizca de sal y dóralos durante 4 minutos por cada lado hasta que tomen buen color. Retira el pollo a un plato y resérvalo.",
+     "usa": [
+      "6 contramuslos de pollo deshuesados (aprox. 750 g)",
+      "2 cucharadas de aceite de oliva virgen extra",
+      "media pizca de sal"
+     ],
+     "fuego": "medio",
+     "min": 8,
+     "consejo": "No hace falta que se cocine por dentro en este paso, solo buscamos sellarlo para que quede dorado y jugoso."
+    },
+    {
+     "icono": "olla",
+     "texto": "En la misma cazuela y aprovechando el jugo del pollo, añade 1 cucharada de aceite y la cebolla picada. Pocha a fuego suave removiendo con una cuchara de madera durante 10 minutos, hasta que esté blandita, transparente y empiece a verse dorada.",
+     "usa": [
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "fuego": "suave",
+     "min": 10
+    },
+    {
+     "icono": "olla",
+     "texto": "Añade el tomate rallado a la cazuela y cocina durante 3 minutos. Después vierte el vino y deja hervir a fuego fuerte durante 2 o 3 minutos para que el alcohol se evapore por completo.",
+     "usa": [
+      "100 ml de vino blanco o rancio"
+     ],
+     "fuego": "fuerte",
+     "min": 5,
+     "consejo": "Sabrás que el alcohol se ha evaporado cuando deje de salir vapor con olor penetrante a vino y huela a salsa suave."
+    },
+    {
+     "icono": "olla",
+     "texto": "Regresa el pollo a la cazuela con el jugo que haya soltado en el plato. Incorpora el caldo de pollo, las ciruelas pasas enteras y los orejones troceados. Tapa la cazuela y deja guisar a fuego suave durante 25 minutos.",
+     "usa": [
+      "200 ml de caldo de pollo bajo en sal",
+      "12 ciruelas pasas sin hueso"
+     ],
+     "fuego": "suave",
+     "min": 25,
+     "consejo": "Si ves que la salsa se reduce demasiado antes de tiempo, añade 3 o 4 cucharadas más de agua o caldo."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Escurre bien el agua de las patatas ya cocidas y colócalas en un bol hondo. Machácalas en caliente con un tenedor mientras añades la leche y 1 cucharada de aceite de oliva, mezclando hasta conseguir un puré suave y sin grumos.",
+     "usa": [
+      "60 ml de leche",
+      "1 cucharada de aceite de oliva virgen extra"
+     ],
+     "consejo": "Si el puré queda algo espeso para el gusto del niño, añade una o dos cucharaditas más de leche tibia."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve para los adultos dos piezas de pollo con ciruelas, orejones, salsa por encima y el puré al lado. Para el niño de 4 años, desmiga su contramuslo retirando cualquier resto de ternilla, corta sus ciruelas en trocitos pequeños y baña su puré con un poquito de salsa colada."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2027-01-01",
      "dia": "Entre semana",
      "momento": "Cena"
     }
