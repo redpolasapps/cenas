@@ -1,0 +1,54 @@
+{
+  "fecha": "2027-01-01",
+  "autor": "claude",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es Año Nuevo y no hay cole (además, aún no tengo el menú de enero: hay que pasárselo al agente): tras las comilonas de estos días, cenas ligeras con huevo, marisco, verdura y carne blanca, y poco hidrato.",
+    "explicacion": "Seguimos de vacaciones y no tengo el menú del cole de esta semana, así que cuento solo las cenas: vamos sobrados de pescado (casi cada noche), con 3 de legumbre, 3 de huevo y ya 2 de carne roja, así que hoy nada de ternera. Después de Nochevieja propongo cosas ligeras con mucha verdura (menestra con huevo, langostinos con espárragos, revuelto rápido), dos opciones fáciles para el peque (ñoquis y arroz a la cubana) y, de capricho, un pollo a la catalana con ciruelas muy de fiesta.",
+    "cenas": [
+      { "reutilizar": "gnocchis-salteados-con-tomate-dulce-y-mozzarella", "porque": "Un plato suave y seguro para el peque, con tomate y queso fundido, después de varios días de pescado." },
+      { "reutilizar": "revuelto-champinones-espinacas-rapido", "porque": "La súper rápida del viernes: huevo y verdura en 10 minutos para el día de Año Nuevo." },
+      {
+        "id": "menestra-verduras-jamon-huevo-duro", "titulo": "Menestra de verduras con jamón", "subtitulo": "Con huevo duro", "cocina": "Española", "imagen": "generico",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 60, "proteina": 30, "hidratos": 10 },
+        "porque": "Mucha verdura y un poco de proteína para una cena ligera después de las fiestas.",
+        "truco": "Sírvele las verduras en trocitos pequeños y que él pele y parta su huevo duro por encima.",
+        "etiquetas": ["Verdura", "Huevo", "Olla"],
+        "guia": "Menestra de verduras congelada o fresca (judías verdes, guisantes, zanahoria, alcachofa en cuartos y coliflor, unos 700 g) cocida al dente en agua con poca sal, y salteada después en cazuela con 1 cebolla pochada, 1 diente de ajo sin dorar y 80 g de taquitos de jamón serrano. Por encima, 3 huevos duros en cuartos. Sin picante.",
+        "busqueda_foto": "vegetable stew ham egg"
+      },
+      {
+        "id": "langostinos-airfryer-esparragos-huevo", "titulo": "Langostinos en air fryer con espárragos", "subtitulo": "Con huevo duro y limón", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 50, "proteina": 45, "hidratos": 5 },
+        "porque": "Marisco y verdura sin apenas hidrato, hecho entero en la air fryer.",
+        "truco": "Pélale los langostinos del todo y que los moje en un poco de mayonesa suave con limón.",
+        "etiquetas": ["Marisco", "Air fryer"],
+        "guia": "Espárragos trigueros (2 manojos, sin la parte dura) con un poco de aceite y sal en la air fryer a 190 °C 8 min; después 400 g de langostinos crudos pelados con aceite, ajo en polvo suave y perejil, a 200 °C 5-6 min. Se sirven con 3 huevos duros en cuartos y gajos de limón. Sin picante.",
+        "busqueda_foto": "shrimp asparagus"
+      },
+      {
+        "id": "arroz-cubana-huevo-tomate-casero", "titulo": "Arroz a la cubana", "subtitulo": "Con tomate casero y huevo", "cocina": "Española", "imagen": "arroz",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 25, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 30, "hidratos": 40 },
+        "porque": "Un clásico que casi todos los niños se comen, con la verdura escondida en el tomate.",
+        "truco": "Haz su arroz con un molde de flan para que salga como un castillo y que pinche él la yema.",
+        "etiquetas": ["Arroz", "Huevo", "Sartén"],
+        "guia": "Arroz blanco (200 g) cocido; salsa de tomate casera hecha con 400 g de tomate triturado, 1 zanahoria y ½ calabacín rallados finos y pochados y luego triturada (sin azúcar o muy poco); 3 huevos a la plancha con poco aceite (no fritos en mucho aceite). Sin plátano frito. Emplatar el arroz con molde.",
+        "busqueda_foto": "rice tomato sauce fried egg"
+      },
+      {
+        "id": "pollo-catalana-ciruelas-pure-patata", "titulo": "Pollo a la catalana con ciruelas", "subtitulo": "Con puré de patata suave", "cocina": "Española", "imagen": "pollo-horno",
+        "peques": false, "healthy": false, "gourmet": true, "airfryer": false, "rapida": false, "tiempo": 55, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 30, "proteina": 40, "hidratos": 30 },
+        "porque": "Un guiso de fiesta con carne blanca para celebrar el primer día del año sin repetir ternera.",
+        "truco": "Sírvele su pollo desmigado con un poco de salsa colada sobre el puré, y las ciruelas partidas en trocitos.",
+        "etiquetas": ["Pollo", "Cazuela", "Capricho"],
+        "guia": "Contramuslos de pollo deshuesados (6, unos 750 g) dorados en cazuela, guisados con 2 cebollas pochadas, 1 tomate rallado, 100 ml de vino rancio o blanco (que evapore bien), 200 ml de caldo, 12 ciruelas pasas sin hueso y 8 orejones, unos 30 min a fuego suave. SIN piñones ni frutos secos enteros. Puré de patata (600 g) con un poco de leche y aceite de oliva.",
+        "busqueda_foto": "chicken stew prunes"
+      }
+    ]
+  },
+  "finde": null
+}
