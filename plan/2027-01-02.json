@@ -1,0 +1,54 @@
+{
+  "fecha": "2027-01-02",
+  "autor": "claude",
+  "hoy": {
+    "cole": {},
+    "consejo": "Hoy es sábado y no hay cole (además, aún falta el menú de enero: hay que pasárselo al agente). Si a mediodía ha habido arroz, pastel de carne o canelones del plan del fin de semana, por la noche mejor algo ligero con pescado, huevo y mucha verdura.",
+    "explicacion": "Es sábado de vacaciones, así que hoy no contamos el equilibrio del cole. Están las dos cenas del plan del fin de semana (los mini burritos para el peque y el risotto de calabaza de capricho) y cuatro nuevas para compensar una comida contundente: emperador en air fryer con pisto y un pudin de calabacín al horno para cenar ligero, unas alubias con gambas y espinacas para sumar legumbre y unas croquetas de jamón y espinacas al horno que el niño se come sin protestar.",
+    "cenas": [
+      { "reutilizar": "mini-burritos-pollo-maiz-queso", "porque": "Es la cena del peque del plan de este sábado: pollo, maíz y queso en un formato que se come con las manos." },
+      {
+        "id": "emperador-airfryer-pisto-suave", "titulo": "Emperador en air fryer", "subtitulo": "Con pisto suave de calabacín y pimiento", "cocina": "Mediterránea", "imagen": "pescado",
+        "peques": false, "healthy": true, "gourmet": false, "airfryer": true, "rapida": false, "tiempo": 30, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Pescado sin espinas y mucha verdura para una cena ligera después de la comida del sábado.",
+        "truco": "Córtale su trozo de emperador en taquitos y mézclalo con el pisto, como si fuera un guiso.",
+        "etiquetas": ["Pescado", "Air fryer", "Verdura"],
+        "guia": "Filetes de emperador (pez espada) de 2 cm, sin piel, untados con aceite, limón y orégano, en la air fryer a 200 °C unos 8-10 minutos dándoles la vuelta a mitad. Pisto suave en sartén con cebolla, calabacín, pimiento rojo y tomate triturado, sin picante, cocinado hasta quedar muy tierno.",
+        "busqueda_foto": "swordfish steak vegetables"
+      },
+      {
+        "id": "pudin-calabacin-zanahoria-queso-horno", "titulo": "Pudin de calabacín y zanahoria", "subtitulo": "Al horno, con queso y ensalada de tomate", "cocina": "Casera", "imagen": "tortilla",
+        "peques": true, "healthy": true, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 40, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 55, "proteina": 35, "hidratos": 10 },
+        "porque": "Huevo y verdura con textura de flan, muy suave y ligero para la noche.",
+        "truco": "Desmóldalo y córtalo en cuadraditos; que él le ponga una cucharadita de tomate por encima.",
+        "etiquetas": ["Huevo", "Horno", "Verdura"],
+        "guia": "Calabacín y zanahoria rallados y rehogados con cebolla hasta que suelten el agua, mezclados con 5 huevos batidos, un chorrito de leche y queso rallado; en molde de plum-cake untado, al baño maría en el horno a 180 °C unos 30 minutos. Se sirve templado con ensalada de tomate pelado en dados.",
+        "busqueda_foto": "vegetable egg bake slice"
+      },
+      {
+        "id": "alubias-blancas-salteadas-gambas-espinacas", "titulo": "Alubias blancas salteadas con gambas", "subtitulo": "Con espinacas y ajo suave", "cocina": "Mediterránea", "imagen": "garbanzos",
+        "peques": false, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 20, "dificultad": "Fácil", "raciones": 3,
+        "plato": { "verdura": 40, "proteina": 35, "hidratos": 25 },
+        "porque": "Suma legumbre a la semana en un plato ligero y rápido, sin guiso largo.",
+        "truco": "Sírvele las gambas partidas en trocitos y chafa un poco las alubias con el tenedor.",
+        "etiquetas": ["Legumbre", "Marisco", "Sartén"],
+        "guia": "Alubias blancas cocidas de bote, bien enjuagadas, salteadas en sartén con ajo laminado suave (sin dorar), gambas peladas, espinacas frescas y un poco de tomate triturado; un chorrito de caldo para que quede jugoso. Sin picante.",
+        "busqueda_foto": "white beans shrimp spinach"
+      },
+      {
+        "id": "croquetas-jamon-espinacas-horno", "titulo": "Croquetas de jamón y espinacas", "subtitulo": "Al horno, con palitos de zanahoria", "cocina": "Española", "imagen": "generico",
+        "peques": true, "healthy": false, "gourmet": false, "airfryer": false, "rapida": false, "tiempo": 45, "dificultad": "Media", "raciones": 3,
+        "plato": { "verdura": 35, "proteina": 30, "hidratos": 35 },
+        "porque": "Un clásico casero que gusta a todos, con la verdura escondida dentro.",
+        "truco": "Las espinacas van muy picadas dentro de la bechamel: que él las reboce contigo en el pan rallado.",
+        "etiquetas": ["Jamón", "Horno", "Peques"],
+        "guia": "Bechamel espesa con cebolla muy picada, jamón serrano o york en taquitos pequeños y espinacas muy picadas; se enfría extendida en una fuente (lo ideal, preparada antes), se forman croquetas, se pasan por huevo y pan rallado, se pulverizan con aceite y se hornean a 200 °C unos 15 minutos, dándoles la vuelta. Se sirven con palitos de zanahoria y pepino.",
+        "busqueda_foto": "ham croquettes"
+      },
+      { "reutilizar": "risotto-calabaza-gorgonzola-suave", "porque": "El capricho del plan de este sábado: cremoso y de temporada, con la versión del peque sin gorgonzola." }
+    ]
+  },
+  "finde": null
+}
