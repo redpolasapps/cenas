@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T06:05:38+01:00",
+ "actualizado": "2027-01-02T05:55:33+01:00",
  "recetas": [
   {
    "id": "tortilla-patata-espinacas",
@@ -32152,6 +32152,496 @@
     {
      "fecha": "2027-01-01",
      "dia": "Entre semana",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "emperador-airfryer-pisto-suave",
+   "titulo": "Emperador en air fryer",
+   "subtitulo": "Con pisto suave de calabacín y pimiento",
+   "cocina": "Mediterránea",
+   "imagen": "pescado",
+   "peques": false,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": true,
+   "rapida": false,
+   "tiempo": 30,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Pescado sin espinas y mucha verdura para una cena ligera después de la comida del sábado.",
+   "truco": "Córtale su trozo de emperador en taquitos y mézclalo con el pisto, como si fuera un guiso.",
+   "etiquetas": [
+    "Pescado",
+    "Air fryer",
+    "Verdura"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "3 filetes de emperador sin piel ni espinas (450 g, de unos 2 cm de grosor)",
+    "1 cebolla dulce mediana (150 g)",
+    "1 calabacín mediano (250 g)",
+    "1 pimiento rojo mediano (150 g)",
+    "200 g de tomate triturado",
+    "3 cucharadas de aceite de oliva virgen extra (45 ml)",
+    "1 cucharada de zumo de limón (15 ml)",
+    "1 cucharadita de orégano seco",
+    "1 pizca de sal (aprox. 2 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Lava el calabacín y el pimiento. Pela la cebolla y corta las tres verduras en daditos pequeños de aproximadamente 1 cm para que queden tiernas rápidamente.",
+     "usa": [
+      "1 cebolla dulce mediana (150 g)",
+      "1 calabacín mediano (250 g)",
+      "1 pimiento rojo mediano (150 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén a fuego medio con 2 cucharadas de aceite de oliva. Añade la cebolla y el pimiento rojo picados y pocha (cocinar despacio hasta que se ablande) durante 6 minutos removiendo con una cuchara de madera.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 cebolla dulce picada",
+      "1 pimiento rojo picado"
+     ],
+     "fuego": "medio",
+     "min": 6
+    },
+    {
+     "icono": "sarten",
+     "texto": "Incorpora el calabacín en dados a la sartén junto con la mitad de la sal. Cocina a fuego medio durante 5 minutos más hasta que empiece a dorarse suavemente.",
+     "usa": [
+      "1 calabacín mediano picado",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "medio",
+     "min": 5
+    },
+    {
+     "icono": "sarten",
+     "texto": "Vierte el tomate triturado en la sartén. Baja el fuego a suave, tapa la sartén y deja cocer durante 10 minutos hasta que toda la verdura esté muy blanda y melosa.",
+     "usa": [
+      "200 g de tomate triturado"
+     ],
+     "fuego": "suave",
+     "min": 10,
+     "consejo": "Si ves que el tomate salpica o se seca demasiado rápido, añade 2 cucharadas de agua."
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Coloca los filetes de emperador limpios en un plato. Úntalos por ambos lados con la cucharada restante de aceite de oliva, el zumo de limón, el orégano seco y la pizca restante de sal.",
+     "usa": [
+      "3 filetes de emperador sin piel ni espinas (450 g)",
+      "1 cucharada de aceite de oliva virgen extra (15 ml)",
+      "1 cucharada de zumo de limón (15 ml)",
+      "1 cucharadita de orégano seco",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Precalienta la freidora de aire a 200 °C durante 3 minutos.",
+     "min": 3
+    },
+    {
+     "icono": "airfryer",
+     "texto": "Coloca los filetes de emperador en la cesta de la freidora de aire en una sola capa, sin amontonar. Cocina a 200 °C durante 8 a 10 minutos en total, dándoles la vuelta con una espátula a la mitad del tiempo (a los 4 o 5 minutos).",
+     "usa": [
+      "3 filetes de emperador marinados"
+     ],
+     "min": 9,
+     "consejo": "Para saber si el pescado está en su punto, pincha el centro con la punta de un tenedor: debe verse blanco y tierno, sin zonas traslúcidas pero sin quedar seco."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Sirve en los platos una cama del pisto tierno y coloca encima el emperador. Para el niño de 4 años, corta su ración de emperador en taquitos pequeños y mézclalo directamente con el pisto en su plato para que quede muy jugoso y fácil de masticar."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2027-01-02",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "pudin-calabacin-zanahoria-queso-horno",
+   "titulo": "Pudin de calabacín y zanahoria",
+   "subtitulo": "Al horno, con queso y ensalada de tomate",
+   "cocina": "Casera",
+   "imagen": "tortilla",
+   "peques": true,
+   "healthy": true,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 40,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 55,
+    "proteina": 35,
+    "hidratos": 10
+   },
+   "porque": "Huevo y verdura con textura de flan, muy suave y ligero para la noche.",
+   "truco": "Desmóldalo y córtalo en cuadraditos; que él le ponga una cucharadita de tomate por encima.",
+   "etiquetas": [
+    "Huevo",
+    "Horno",
+    "Verdura"
+   ],
+   "foto": "https://images.unsplash.com/photo-1673960729830-76830e8b3db4?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8M3x8dmVnZXRhYmxlJTIwZWdnJTIwYmFrZSUyMHNsaWNlfGVufDF8MHx8fDE3OTg4NjU2ODZ8MA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Sandie Clarke / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "2 calabacines medianos (400 g)",
+    "2 zanahorias medianas (200 g)",
+    "1 cebolla pequeña (100 g)",
+    "5 huevos medianos",
+    "60 ml de leche entera (unas 4 cucharadas)",
+    "100 g de queso suave rallado (tipo emmental o gouda)",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 cucharadita de mantequilla (para el molde)",
+    "2 tomates medianos maduros pero firmes (300 g)",
+    "1 pizca de sal (aprox. 2 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 180 °C con calor arriba y abajo. Unta el interior de un molde alargado tipo plum-cake con la cucharadita de mantequilla y prepara una bandeja honda de horno con 2 dedos de agua caliente para hacer el baño maría.",
+     "usa": [
+      "1 cucharadita de mantequilla"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla y pícala muy fina. Lava bien los calabacines y pela las zanahorias; ralla ambos con la parte gruesa de un rallador de cocina.",
+     "usa": [
+      "1 cebolla pequeña (100 g)",
+      "2 calabacines medianos (400 g)",
+      "2 zanahorias medianas (200 g)"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén a fuego medio con las 2 cucharadas de aceite de oliva. Añade la cebolla, el calabacín y la zanahoria rallados junto con la mitad de la sal, y rehoga (cocinar removiendo) durante 10 minutos hasta que suelten su agua y queden bien tiernos.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "1 cebolla pequeña picada",
+      "2 calabacines rallados",
+      "2 zanahorias ralladas",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "medio",
+     "min": 10
+    },
+    {
+     "icono": "mezclar",
+     "texto": "En un bol grande, casca y bate bien los 5 huevos con la leche y el queso rallado. Añade las verduras rehogadas (escurriendo previamente si tienen exceso de líquido) y mezcla todo con un tenedor o espátula.",
+     "usa": [
+      "5 huevos medianos",
+      "60 ml de leche entera",
+      "100 g de queso suave rallado"
+     ]
+    },
+    {
+     "icono": "horno",
+     "texto": "Vierte la mezcla en el molde untado. Coloca el molde dentro de la bandeja con agua caliente y hornea a 180 °C durante 30 minutos.",
+     "min": 30,
+     "consejo": "Para saber que el pudin está cuajado, pincha el centro con la punta de un cuchillo fino: si sale limpio y sin restos de huevo crudo, ya está listo."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras se hornea, pela los tomates maduros, retira las pepitas con una cuchara y corta la pulpa en dados pequeños de 1 cm. Colócalos en un cuenco con la pizca restante de sal.",
+     "usa": [
+      "2 tomates medianos maduros (300 g)",
+      "1 pizca de sal (1 g)"
+     ]
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca el molde del horno con cuidado de no quemarte y deja que se temple durante 10 minutos antes de desmoldar. Para los adultos, córtalo en rodajas y acompáñalo del tomate; para el niño, corta su porción en cuadraditos pequeños y deja que él mismo coloque una cucharadita de dados de tomate por encima."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@honeypoppet?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2027-01-02",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "alubias-blancas-salteadas-gambas-espinacas",
+   "titulo": "Alubias blancas salteadas con gambas",
+   "subtitulo": "Con espinacas y ajo suave",
+   "cocina": "Mediterránea",
+   "imagen": "garbanzos",
+   "peques": false,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 20,
+   "dificultad": "Fácil",
+   "raciones": 3,
+   "plato": {
+    "verdura": 40,
+    "proteina": 35,
+    "hidratos": 25
+   },
+   "porque": "Suma legumbre a la semana en un plato ligero y rápido, sin guiso largo.",
+   "truco": "Sírvele las gambas partidas en trocitos y chafa un poco las alubias con el tenedor.",
+   "etiquetas": [
+    "Legumbre",
+    "Marisco",
+    "Sartén"
+   ],
+   "foto": "",
+   "fotoCredito": "",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1 bote grande de alubias blancas cocidas (400 g de peso escurrido)",
+    "250 g de gambas peladas crudas (descongeladas)",
+    "150 g de espinacas frescas",
+    "2 dientes de ajo (10 g)",
+    "4 cucharadas de tomate triturado (60 g)",
+    "100 ml de caldo de verduras o de pescado suave",
+    "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+    "1 pizca de sal (1 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "lavar",
+     "texto": "Vierte las alubias de bote en un colador grande y lávalas con suavidad bajo el chorro de agua fría del grifo hasta eliminar toda la espuma del líquido de conserva. Deja que escurran bien el agua.",
+     "usa": [
+      "1 bote grande de alubias blancas cocidas (400 g escurrido)"
+     ]
+    },
+    {
+     "icono": "cortar",
+     "texto": "Pela los 2 dientes de ajo y córtalos en láminas muy finas. Seca las gambas con una hoja de papel absorbente para que no salpiquen al contacto con el aceite caliente.",
+     "usa": [
+      "2 dientes de ajo (10 g)",
+      "250 g de gambas peladas crudas"
+     ]
+    },
+    {
+     "icono": "sarten",
+     "texto": "En una sartén grande, pon 2 cucharadas de aceite de oliva a fuego suave. Agrega el ajo laminado y cocínalo durante 2 minutos con cuidado de que no coja color marrón para que no amargue.",
+     "usa": [
+      "2 cucharadas de aceite de oliva virgen extra (30 ml)",
+      "2 dientes de ajo laminados"
+     ],
+     "fuego": "suave",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Sube a fuego medio, echa las gambas peladas a la sartén con la pizca de sal y saltéalas durante 2 minutos hasta que cambien de grisáceo a un tono rosado.",
+     "usa": [
+      "250 g de gambas peladas",
+      "1 pizca de sal (1 g)"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade las espinacas frescas en tandas a la sartén. Remueve despacio a fuego medio durante 2 minutos hasta que mengüen y se integren por completo con las gambas.",
+     "usa": [
+      "150 g de espinacas frescas"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Agrega las 4 cucharadas de tomate triturado y las alubias bien escurridas. Mezcla con suavidad para evitar romper las alubias y cocina durante 2 minutos.",
+     "usa": [
+      "4 cucharadas de tomate triturado (60 g)",
+      "400 g de alubias blancas cocidas"
+     ],
+     "fuego": "medio",
+     "min": 2
+    },
+    {
+     "icono": "sarten",
+     "texto": "Vierte los 100 ml de caldo suave sobre la sartén. Deja cocer a fuego suave durante 4 minutos para que las alubias absorban el jugo y todo quede bien integrado y meloso.",
+     "usa": [
+      "100 ml de caldo de verduras o de pescado suave"
+     ],
+     "fuego": "suave",
+     "min": 4,
+     "consejo": "Si notas que el fondo se queda sin líquido muy rápido, añade un par de cucharadas extra de caldo o agua tibia para mantenerlo jugoso."
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Reparte en platos hondos. Para la ración del niño de 4 años, pasa sus gambas a una tabla, córtalas en trocitos pequeños fáciles de tragar y chafa un poco sus alubias con un tenedor para que pueda comerlas cómodamente con cuchara."
+    }
+   ],
+   "usos": [
+    {
+     "fecha": "2027-01-02",
+     "dia": "Sábado",
+     "momento": "Cena"
+    }
+   ]
+  },
+  {
+   "id": "croquetas-jamon-espinacas-horno",
+   "titulo": "Croquetas de jamón y espinacas",
+   "subtitulo": "Al horno, con palitos de zanahoria",
+   "cocina": "Española",
+   "imagen": "generico",
+   "peques": true,
+   "healthy": false,
+   "gourmet": false,
+   "airfryer": false,
+   "rapida": false,
+   "tiempo": 45,
+   "dificultad": "Media",
+   "raciones": 3,
+   "plato": {
+    "verdura": 35,
+    "proteina": 30,
+    "hidratos": 35
+   },
+   "porque": "Un clásico casero que gusta a todos, con la verdura escondida dentro.",
+   "truco": "Las espinacas van muy picadas dentro de la bechamel: que él las reboce contigo en el pan rallado.",
+   "etiquetas": [
+    "Jamón",
+    "Horno",
+    "Peques"
+   ],
+   "foto": "https://images.unsplash.com/photo-1674480367370-4e4bd64eb3c5?ixid=M3wxMTQxMzk5fDB8MXxzZWFyY2h8MXx8aGFtJTIwY3JvcXVldHRlc3xlbnwxfDB8fHwxNzk4ODY1Njg3fDA&ixlib=rb-4.1.0&fm=jpg&q=70&w=600&h=400&fit=crop",
+   "fotoCredito": "Div / Unsplash",
+   "fotosUrl": "",
+   "ingredientes": [
+    "1/2 cebolla pequeña (60 g)",
+    "80 g de espinacas frescas",
+    "40 g de mantequilla",
+    "1 cucharada de aceite de oliva virgen extra (10 ml)",
+    "70 g de jamón serrano en taquitos muy pequeños",
+    "50 g de harina de trigo",
+    "450 ml de leche entera tibia",
+    "1 pizca pequeña de sal",
+    "1 pizca de nuez moscada molida",
+    "2 huevos medianos",
+    "100 g de pan rallado",
+    "1 cucharada de aceite de oliva en spray (o para pincelar)",
+    "2 zanahorias medianas (150 g)",
+    "1 pepino pequeño (120 g)"
+   ],
+   "pasos": [
+    {
+     "icono": "cortar",
+     "texto": "Pela la cebolla y córtala en trocitos muy menudos con un cuchillo. Lava las espinacas frescas, sécalas con papel absorbente y pícalas también muy finas para que queden bien integradas.",
+     "usa": [
+      "1/2 cebolla pequeña (60 g)",
+      "80 g de espinacas frescas"
+     ],
+     "min": 5,
+     "consejo": "Picar la verdura muy pequeña ayuda a que se camufle perfectamente dentro de la masa y sea muy agradable para el niño."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Pon una sartén amplia a fuego medio y añade la mantequilla con el aceite. Cuando se derrita la mantequilla, echa la cebolla y póchala (cocinar despacio hasta que quede blanda y transparente) durante unos 4 minutos. Agrega las espinacas picadas y remueve 2 minutos más hasta que reduzcan su tamaño.",
+     "usa": [
+      "40 g de mantequilla",
+      "1 cucharada de aceite de oliva virgen extra (10 ml)"
+     ],
+     "fuego": "medio",
+     "min": 6,
+     "consejo": "Si notas que la cebolla empieza a dorarse demasiado pronto, baja un poco el fuego; queremos que quede tierna y dulce."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Añade a la sartén los taquitos de jamón serrano y la harina de trigo. Remueve de forma continua con una cuchara de madera durante 2 minutos a fuego medio para rehogar la harina y quitarle el sabor a crudo.",
+     "usa": [
+      "70 g de jamón serrano en taquitos muy pequeños",
+      "50 g de harina de trigo"
+     ],
+     "fuego": "medio",
+     "min": 2,
+     "consejo": "La mezcla formará una masa arenosa y dorada llamada roux, que servirá de base para espesar la bechamel."
+    },
+    {
+     "icono": "sarten",
+     "texto": "Vierte la leche tibia poco a poco en varias tandas, removiendo sin parar con unas varillas para deshacer los grumos. Agrega la sal y la pizca de nuez moscada. Cocina a fuego suave durante unos 8 minutos sin dejar de remover, hasta obtener una crema espesa y suave que se despegue de los bordes.",
+     "usa": [
+      "450 ml de leche entera tibia",
+      "1 pizca pequeña de sal",
+      "1 pizca de nuez moscada molida"
+     ],
+     "fuego": "suave",
+     "min": 8,
+     "consejo": "Sabrás que la masa está en su punto cuando al pasar la varilla por el fondo se abra un camino limpio que tarde unos segundos en cerrarse."
+    },
+    {
+     "icono": "envolver",
+     "texto": "Vierte la masa caliente en una fuente plana y extiéndela bien. Cubre la superficie pegando papel film directamente sobre la bechamel (a piel) para que no forme costra seca, y déjala enfriar en la nevera durante al menos 2 horas.",
+     "consejo": "Tener la masa muy fría es el truco para que las croquetas se dejen moldear fácilmente con las manos sin deshacerse."
+    },
+    {
+     "icono": "horno",
+     "texto": "Precalienta el horno a 200 °C con calor arriba y abajo. En un plato hondo bate los dos huevos con un tenedor y en otro plato hondo coloca el pan rallado.",
+     "usa": [
+      "2 huevos medianos",
+      "100 g de pan rallado"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "mezclar",
+     "texto": "Toma porciones de masa fría del tamaño de una nuez con dos cucharas y dales forma cilíndrica o redonda con las manos. Pásalas primero por el plato de huevo batido asegurando que queden bien mojadas, y luego rebózalas en el pan rallado cubriendo toda la superficie.",
+     "min": 10,
+     "consejo": "¡Aquí participa el peque! Deja que él haga rodar las croquetas en el plato de pan rallado; es una tarea divertida, limpia y totalmente segura."
+    },
+    {
+     "icono": "horno",
+     "texto": "Coloca las croquetas sobre una bandeja de horno cubierta con papel vegetal, dejando un par de dedos de separación entre ellas. Pulveriza o pincela la parte superior con un toque ligero de aceite de oliva y hornea a 200 °C durante 15 minutos, dándoles la vuelta a mitad del tiempo para que se doren por igual.",
+     "usa": [
+      "1 cucharada de aceite de oliva en spray (o para pincelar)"
+     ],
+     "min": 15,
+     "consejo": "Estarán en su punto cuando tengan un tono dorado uniforme y la capa exterior se note crujiente al rozarla con una cuchara."
+    },
+    {
+     "icono": "cortar",
+     "texto": "Mientras las croquetas están en el horno, pela las zanahorias y el pepino. Córtalos en bastoncitos alargados y manejables (del grosor de un dedo meñique), ideales para que el niño los agarre con facilidad.",
+     "usa": [
+      "2 zanahorias medianas (150 g)",
+      "1 pepino pequeño (120 g)"
+     ],
+     "min": 5
+    },
+    {
+     "icono": "emplatar",
+     "texto": "Saca las croquetas del horno y déjalas templar 3 minutos. Reparte las croquetas en los platos y acompáñalas con los palitos crujientes de zanahoria y pepino para aportar frescor.",
+     "min": 3,
+     "consejo": "Para el niño, abre un par de croquetas por la mitad con un tenedor antes de servir: la bechamel retiene mucho calor por dentro y así se enfriará rápidamente sin riesgo de quemarse."
+    }
+   ],
+   "fotoAutorUrl": "https://unsplash.com/@div21?utm_source=cenas_en_casa&utm_medium=referral",
+   "fotoFuenteUrl": "https://unsplash.com/?utm_source=cenas_en_casa&utm_medium=referral",
+   "usos": [
+    {
+     "fecha": "2027-01-02",
+     "dia": "Sábado",
      "momento": "Cena"
     }
    ]
